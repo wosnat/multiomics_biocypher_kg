@@ -10,7 +10,8 @@ issue tracker (the GitHub issues opened in Jan–Feb 2026 were all completed and
 none were ever closed).
 
 Remove a bullet when the work lands; the CHANGELOG records that it did. (Last sweep
-2026-11-11: closed and superseded items removed, `plans/interpro_redesign_backlog.md` merged in.)
+2026-11-25: done and superseded items removed, measured-and-parked items grouped,
+DE-table items gathered under their section.)
 Items that are one focused change get their own `plans/<topic>.md` when picked
 up — this file is the index, not the plan.
 
@@ -24,24 +25,6 @@ up — this file is the index, not the plan.
       Processing, which `config/kegg_pathway_exclusions.yaml` keeps (as it already keeps Endocytosis,
       Peroxisome, Autophagy - animal, Lysosome biogenesis). Decide whether to exclude subcategory
       "Transport and catabolism" eukaryotic maps by id, then rebuild step 6.
-
-- [x] **KEGG modules + per-organism module completeness (2026-11-18). DONE 2026-11-19 — see `docs/kg-changes/kegg-modules.md`; shape changed from this sketch (class tree is `KeggModule` levels 0–2, not a BRITE tree).** The KG carries only the
-      `ko00001` tree (category → subcategory → pathway map → KO); a map mixes biosynthesis,
-      degradation and side branches, so "has N of the map's KOs" says nothing about whether a
-      route is there. spock_osnat `2026-11-04-aa_utilization_genomics` had to curate KO step lists
-      by hand for this. Shape: `KeggModule` nodes (own label, not `KeggTerm` — keeps the `ko00001`
-      subtree counts clean; name, type pathway|signature, `definition`, step count), the `ko00002`
-      class tree as a further `BriteCategory` tree, KO → module edges (step index, optional flag),
-      module → pathway map edges, and the payoff, build-time `Organism_has_kegg_module` with
-      `steps_total` / `steps_present` / completeness status / missing KOs, from evaluating the
-      DEFINITION expression (space = step, `,` = alternative, `+` = complex subunit, `-` =
-      optional) in Python, KEGG Mapper style. No gene → module edge (reach it via the KO). Data:
-      step 6 — `list/module`, `link/module/ko`, `link/pathway/module`, `br:ko00002`, `get/M…`
-      batched 10 per call (~50 calls) for the definitions. eggNOG's `KEGG_Module` field already
-      lands in `gene_annotations_merged.json` (`kegg_module`; MED4 502 genes / 169 modules) but
-      is unused and only says "the gene's KO occurs in a module", so derive from the KO instead.
-      Caveat for the docs: completeness is as good as the KO calls (mostly eggNOG
-      `family_inferred`) — "complete" means the genes are there, not that the route runs.
 
 - [ ] **Migrate CB0101 to GCF_000179235.2 (2026-11-18).** The registry pins the 2010
       contig-level `GCF_000179235.1`; NCBI's current record is `.2` (Complete Genome, 2019, PacBio,
@@ -60,15 +43,6 @@ up — this file is the index, not the plan.
       build, so systems TCDB added since then are in the hierarchy (range-only) but no gene can be
       called onto them. Re-run `/tcdb-diamond --refresh-tcdb --force` + steps 2 6 once
       `last-modified` moves.
-
-- [ ] **Re-scan all strains with InterProScan 110 (2026-10-31).** The calls.json
-      artifacts come from InterProScan 5.78-109.0, but the reference was refreshed
-      to InterPro 110.0. The adapter now drops the 38 accessions 110.0 retired
-      (1,665 gene edges, 35 auto-named PANTHER families), and accessions 110.0
-      added (+854) are never called. Re-scanning (new image + data under
-      `~/tools/InterProScan/`, `/interproscan-run --force` per strain, then
-      `prepare_data.sh --steps 9 2 --force`) restores both. Heavy: many hours
-      over 118 strains — run one strain at a time (OOM).
 
 - [ ] **Metabolite identity review lists (2026-10-31).** Two lists in
       `cache/data/metabolomics/metabolite_identity_report.json` are written every step-6
@@ -98,6 +72,27 @@ up — this file is the index, not the plan.
       2.29 Mb assembly NCBI does not carry, so the NCBI ↔ Cyanorak gene-merge QC failed; its
       Ford 2021 rows are dropped. Revisit if NCBI gains that assembly or a Cyanorak-only genome
       path is added. (UH18301 has only SRA reads, no assembly: not actionable.)
+
+- [ ] **MIT9313 — 17 Tier-1 conflicts left after the stale-RS fix (2026-11-11).**
+      The 8 rows of `MIT9313_genbank.tsv` whose RS `locus_tag` named a paralog
+      are blanked in `MIT9313_genbank_modified.tsv` (33 → 17 conflicts; the
+      `PMTid` column was *not* the stale one — genome position sides with it in
+      every disagreeing row). The 17 left, in
+      `cache/data/Prochlorococcus/genomes/MIT9313/gene_id_mapping.json` `conflicts`:
+      (a) `PMT_nnnn`/`PMTnnnn` twins the position merge did not pair —
+      `PMT_0637`/`PMT0637`, `PMT_0849`/`PMT0849`, `PMT_2063`/`PMT2063` (same
+      start 2171875), likely position-fallback misses worth checking against
+      `docs/methods_position_fallback_merge.md`; (b) a `P9313name` or `PMT_`
+      tag claimed by two genes (`PMT_0166`/`PMT_2291`, `PMT0837`/`PMT1609`,
+      `PMT1389`/`PMT1390`, `PMT_2023`/`PMT_2022`, `PMT2133`/`PMT1611`, …),
+      needing the same position arbitration row by row. Low value; the conflict
+      mechanism already refuses them. Experiment harness: rerun steps 3+4 with
+      `--strains MIT9313 --force --no-ipg` and diff the resolved CSVs.
+
+## Measured and parked (revisit only with a concrete use case)
+
+Each was measured and judged not worth landing; the bullet keeps the numbers so a later
+revisit starts from them.
 
 - [ ] **MEROPS GO bridge — rejected on measurement (2026-08-18), revisit only
       with a concrete use case.** All-kingdom member rollup yields median 19 /
@@ -145,22 +140,6 @@ up — this file is the index, not the plan.
       `enrich_interpro_fields` uses `ncbifam_reference.json` for naming only). NCBIfam
       **EC** propagation was never measured; do that first if this is revisited.
 
-- [ ] **MIT9313 — 17 Tier-1 conflicts left after the stale-RS fix (2026-11-11).**
-      The 8 rows of `MIT9313_genbank.tsv` whose RS `locus_tag` named a paralog
-      are blanked in `MIT9313_genbank_modified.tsv` (33 → 17 conflicts; the
-      `PMTid` column was *not* the stale one — genome position sides with it in
-      every disagreeing row). The 17 left, in
-      `cache/data/Prochlorococcus/genomes/MIT9313/gene_id_mapping.json` `conflicts`:
-      (a) `PMT_nnnn`/`PMTnnnn` twins the position merge did not pair —
-      `PMT_0637`/`PMT0637`, `PMT_0849`/`PMT0849`, `PMT_2063`/`PMT2063` (same
-      start 2171875), likely position-fallback misses worth checking against
-      `docs/methods_position_fallback_merge.md`; (b) a `P9313name` or `PMT_`
-      tag claimed by two genes (`PMT_0166`/`PMT_2291`, `PMT0837`/`PMT1609`,
-      `PMT1389`/`PMT1390`, `PMT_2023`/`PMT_2022`, `PMT2133`/`PMT1611`, …),
-      needing the same position arbitration row by row. Low value; the conflict
-      mechanism already refuses them. Experiment harness: rerun steps 3+4 with
-      `--strains MIT9313 --force --no-ipg` and diff the resolved CSVs.
-
 - [ ] **InterPro MetaCyc pathway xrefs — measured 2026-08-18, benefit is thin;
       revisit only with a concrete use case.** Populated in
       `cache/data/interpro/interpro_reference.json` (`pathways`, 5,091 entries)
@@ -187,17 +166,17 @@ Merged in from `plans/interpro_redesign_backlog.md` (2026-11-11; that file is re
 Origin: the 2026-08-17 multi-ontology redesign
 (`docs/superpowers/specs/2026-08-17-interpro-multi-ontology-redesign-design.md`,
 `docs/kg-changes/interpro-multi-ontology.md`); all triaged OK-to-defer. The NCBIfam→GO,
-MetaCyc and multi-source NCBIfam items sit under KG semantics above.
+MetaCyc and multi-source NCBIfam items sit under "Measured and parked" below.
 
 - [ ] **antiSMASH BGC detection.** `/add-a-tool` candidate: siderophore / vitamin
       cross-feeding currency; per-genome region calls (a new calls.json shape, per the
       add-a-tool table).
 - [ ] **Further member-DB elevation** (PANTHER, HAMAP-as-ontology, CDD, folds …). Each is one
       merge-config line + a small adapter under the faceted design. Only on demonstrated need.
-- Not tasks, watch notes: the `acc_to_ipr` last-write-wins note in
-  `ncbifam_adapter.get_edges` must be re-checked after the InterProScan 110 re-scan above; if
-  several adapters ever need the same pruned InterPro tree, materialize a committed pruned
-  artifact then (spec §3.2).
+- Not a task, watch note: if several adapters ever need the same pruned InterPro tree,
+  materialize a committed pruned artifact then (spec §3.2). (The `acc_to_ipr` last-write-wins
+  check in `ncbifam_adapter.get_edges` was re-run after the 2026-11-18 IPS6 rescan: 0 of 2,706
+  NCBIfam accessions map to two InterPro entries over 118 strains; re-run after the next rescan.)
 
 ## GEO processed-supplements drop
 
@@ -281,6 +260,7 @@ Section references below are into that plan file, which holds the full designs.
 - [ ] **Johnson 2026b — `media-7` per-iModulon enrichment tables** (GO / COG /
       KEGG-Module / KEGG-Pathway per module). Not independently wired-worthy —
       should feed the §2.1C cluster `functional_description`s when 2.1C lands.
+
 ## Analysis-driven asks — pro_n_import_coculture (2026-10-13)
 
 Filed from `multiomics_analysis/analyses/2026-10-06-pro_n_import_coculture/gaps_and_friction.md`
@@ -290,21 +270,7 @@ the explorer tool bugs (non-unique paging sort, `gene_neighbors` window OOM, sil
 reach) are filed in the explorer repo. Sizes below were measured on 2026-10-13 against
 the committed caches, not taken from the log. Ordered by proposed priority.
 
-
 **P2 — needs a design pass**
-
-- [ ] **Two table rows → one gene: 14 edges left over 3 papers (2026-11-25).** Root-caused and
-      fixed where the second row was a resolution error (85 → 14 colliding edges; step-4
-      `enforce_one_row_per_gene` + Domínguez / Ferrer / Coe builder fixes, CHANGELOG `### Data`).
-      Left, because nothing in the data says which row is right: **Biller 2018** nirA PMN2A_1298 —
-      two adjacent rows, identical in every id and annotation column, values differ (axenic 48 h
-      6.47 vs 0); probably the NCBI/RAST doubling seen in Coe 2024 (same lab), but the table lost
-      the model column; **Thompson 2016** — three rows whose locus tag is wrong in the source
-      (PMM0870 rpmG vs an rpsR/S18 row, PMM0817 / PMM1399 hli paralog rows); fix only from the
-      authors' feature ids. **Ma 2022** E. coli proteomics repeats are identical (INFO log only).
-      Also unchanged: Fang 2019 PMT2276 is now unresolved, but its values run opposite in sign to
-      PMT0173a (petL) at every time point, so it may be a different feature, not a second petL model.
-      → `multiomics_kg/utils/gene_id_utils.py` (`enforce_one_row_per_gene`)
 
 - [ ] **TCDB substrate plausibility per gene** (the one live part of the old "Deferred TCDB
       spec"; its `substrate_depth` / `substrate_breadth` / most-specific-reach / name-hygiene
@@ -483,21 +449,34 @@ Smaller ID follow-ups from the same batch (not concepts, just mapping work):
 ## DE table quality — follow-ups (spec `docs/superpowers/specs/2026-11-18-de-table-quality-design.md`)
 
 The first delivery is the mechanism plus the cases the spec names (spec §7.6). Everything below
-was deferred out of it on 2026-11-19. The related KG-bug items stay where they are and are only
-pointed to here: row collisions (P2, "Two table rows → one gene"), zero-count magnitudes (KG semantics).
+was deferred out of it on 2026-11-19. Done since: the caveat backfill reviewed all 193 DE
+experiments (spec §3.4 suspects included), and low-signal level columns are declared in 10
+papers. Zero-count fold-change magnitudes stay under KG semantics.
 
-- [x] **Backfill the caveat review on existing DE experiments.** *Done 2026-11-19: all 164 reviewed by paper (7 parallel agents), the file deleted; after the provenance split, 193 DE experiments carry 17 data caveats, 29 provenance values and 16 notes with no tag (Methods-only concerns went to the notes untagged, so some "borderline" items below are now moot); the validator check stays because a missing file is an empty list. Findings that fit no caveat are in the item below.* Every DE experiment present
-      when the mechanism lands goes on the unreviewed allowlist (spec §7.4); the validator requires
-      `data_caveats` + `data_caveats_reviewed_on` on everything else. Review in batches by paper:
-      read the source, set `data_caveats` (`[]` allowed) + the date, remove the experiments from
-      the list. Done when the list is empty; then delete the file and its validator check. Use the
-      explorer's "stands out, not reviewed" list as the review queue. → spec §7.4
-- [x] **Wire the low-signal level columns into paperconfigs** (done 2026-11-25). Declared in
-      Aharonovich 2016 (5 tables), Beliaev 2014 (6), Al-Hosani 2015 (per-arm), Hackl 2023 (3) and
-      Anjur 2026 (`mean_level_cols`), then after a survey of all 63 paperconfigs also He 2022,
-      Hennon 2017, Weissberg 2025, Doron 2016 (`mean_level_cols`) and Christie-Oleza 2017 S2A
-      (spectral counts per replicate); `OPTIONAL_PROPS` entries removed from `test_schema_coverage.py`
-      (needs the Docker rebuild before `pytest -m kg` passes). Per-paper counts: CHANGELOG `### Data`.
+- [ ] **Two table rows → one gene: 14 edges left over 3 papers (2026-11-25).** Root-caused and
+      fixed where the second row was a resolution error (85 → 14 colliding edges; step-4
+      `enforce_one_row_per_gene` + Domínguez / Ferrer / Coe builder fixes, CHANGELOG `### Data`).
+      Left, because nothing in the data says which row is right: **Biller 2018** nirA PMN2A_1298 —
+      two adjacent rows, identical in every id and annotation column, values differ (axenic 48 h
+      6.47 vs 0); probably the NCBI/RAST doubling seen in Coe 2024 (same lab), but the table lost
+      the model column; **Thompson 2016** — three rows whose locus tag is wrong in the source
+      (PMM0870 rpmG vs an rpsR/S18 row, PMM0817 / PMM1399 hli paralog rows); fix only from the
+      authors' feature ids. **Ma 2022** E. coli proteomics repeats are identical (INFO log only).
+      Also unchanged: Fang 2019 PMT2276 is now unresolved, but its values run opposite in sign to
+      PMT0173a (petL) at every time point, so it may be a different feature, not a second petL model.
+      → `multiomics_kg/utils/gene_id_utils.py` (`enforce_one_row_per_gene`)
+
+- [ ] **Low-signal follow-ups (2026-11-25, from declaring level columns).** Capovilla 2023
+      would need a `_modified.csv` builder joining sd04 / sd05 VST counts (floors 5.84 / 9.85)
+      into the DE tables. Al-Hosani 2015 drops 26 zero-arm rows with non-finite fold change
+      (A9601_03971, A9601_15911 have p = 0: genes switched off in salt) — same family as the
+      `#NAME?` loss in the caveat follow-ups. Validator QA counts footnote / blank rows as
+      low-signal (Beliaev S5: 7 vs 5); the adapter does not. Not declared on purpose (no usable
+      floor): Thompson 2016, Domínguez 2017 (significant-only tables), Fuszard 2012 (iTRAQ
+      ratios; spec §4.4 wrongly lists it), Moreno 2023 (no zero floor in 115 of 120 columns),
+      Koch 2019 (NSAF is proteomics, the contrasts RNA-seq), Capovilla 2023 (counts in separate
+      files).
+
 - [ ] **Caveat backfill follow-ups (2026-11-19 curation).** Found while reviewing; nothing here
       was changed. Agent reports: session scratchpad `curation/report_{A..G}.md` (not kept).
       - *Problems no caveat value fits* (candidate new values, decide before minting):
@@ -512,7 +491,7 @@ pointed to here: row collisions (P2, "Two table rows → one gene"), zero-count 
         0, the builder turns log2(0) into NaN and the row is dropped (~8 rows, the strongest off
         responses); Al-Hosani 2015 two significant `#NAME?` (-Inf) rows dropped.
       - *Gene ID*: Thompson 2016 repeated rows (PMM0817, PMM1399 at 0.5 h; PMM0870 rpmG vs rpsR
-        at 8.5 h) — see the row-collision item. (Domínguez 2017 / Coe 2024: fixed 2026-11-25.)
+        at 8.5 h) — see "Two table rows → one gene" above. (Domínguez 2017 / Coe 2024: fixed 2026-11-25.)
       - *Paperconfig text to check*: Ma 2022 RNA-seq table_scope_detail says FC > 1.5 / padj 0.05
         but the paper uses log2 > 1 / p 0.05; Ma 2022 proteomics table_scope significant_only →
         filtered_subset (39 selected of 251); Lindell 2007 background_factors [light] vs cluster entry
@@ -533,26 +512,6 @@ pointed to here: row collisions (P2, "Two table rows → one gene"), zero-count 
         (median -0.36) untagged.
       - *Validator QA prompt false positives*: the stated-count parser reads "MIT1002" as 1002 and
         the 1 in "|log2FC| >= 1" as a count; extend the significance-word anchor.
-- [x] **Declare level columns for the ~11 papers that publish them** (done 2026-11-25; see the
-      item above). Not declared, by finding: Thompson 2016 and Domínguez 2017 (significant-only
-      tables, the column minimum is the weakest significant gene), Fuszard 2012 (iTRAQ ratios, no
-      floor; spec §4.4 is wrong to list it), Moreno 2023 (normalised abundances, no zero floor in
-      115 of 120 columns; would flag each arm's least-abundant protein), Koch 2019 (NSAF is
-      proteomics, the DE contrasts are RNA-seq), Capovilla 2023 (counts live in separate files).
-      The validator QA now prints `level columns with no floor` for this case.
-      - Christie-Oleza 2017 S2A tagged `fold_change_inflated_at_low_counts` (25 presence/absence
-        proteins); Weissberg 2025 `AveExpr` (mean over all samples of the model) accepted.
-      - *Follow-ups*: Capovilla 2023 would need a `_modified.csv` builder joining sd04 / sd05 VST
-        counts (floors 5.84 / 9.85) into the DE tables. Al-Hosani 2015 drops 26 zero-arm rows with
-        non-finite fold change (A9601_03971, A9601_15911 have p = 0: genes switched off in salt) —
-        same family as the `#NAME?` loss in the caveat follow-ups. Validator QA counts footnote /
-        blank rows as low-signal (Beliaev S5: 7 vs 5); the adapter does not.
-- [ ] **Check the §3.4 suspects and tag only if confirmed:** Moreno 2023 proteomics,
-      `nmicrobiol.2017.100` late coculture, Al-Hosani 2015, Kaur 2018 DSS-3 exoproteome (15 edges
-      with |log2FC| > 10), Biller 2018 NATL2A extended darkness, Koch 2019 83-1 glucose.
-      → spec §3.4, §4 item 1
-- [ ] **Steglich 2006 publication title contains "/H17188"** (explorer E1). A Publication bug,
-      outside this spec's experiment scope. → spec §3.1
 - [ ] **Microarray probe-level features** (removed from the DE-table-quality spec 2026-11-19,
       §10): `Experiment.array_design`, shared-probe paralog twins (edge `shares_probe_with` +
       caveat), and the per-design gene universe (which genes a significant-only array table could
