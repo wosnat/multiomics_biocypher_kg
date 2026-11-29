@@ -1,30 +1,75 @@
 Topics resolution report: Moreno 2023
 Strains: ['Prochlorococcus MED4', 'Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)', 'Synechococcus WH7803', 'Synechococcus WH8102', 'Synechococcus sp. BL107', 'Marinobacter (MarRef v6)', 'Alteromonas (MarRef v6)']
 
-Genes:    42/52 resolved (80.8%)
-  methods: multi:v=36, multi_ci:v=6, unresolved=10
-Pathways: 7/10 resolved (70.0%)
-  methods: id=7, unresolved=3
+Genes:    67/121 resolved (55.4%)
+  methods: locus_tag:v=1, multi:v=56, multi_ci:v=9, tier1:v=1, unresolved=40, unspecified_strain=14
+Pathways: 13/16 resolved (81.2%)
+  methods: id=13, unresolved=3
 
-Captured identifiers: 9  (truncated/bare-number: 0)
-Unresolved gene reasons: {'lookup_miss': 5, 'descriptive_only': 5}
+Captured identifiers: 27  (truncated/bare-number: 0)
+Unresolved gene reasons: {'unspecified_strain': 14, 'lookup_miss': 16, 'descriptive_only': 24}
     descriptive_only = function/enzyme phrase, no symbol or id (paper style)
     truncated_id_only = bare locus number, recoverable via strain prefix
     lookup_miss       = had a name/full id but no mapping match
+    unspecified_strain = no strain attribution and no strain-specific id
 
-Unresolved gene mentions (10):
+Unresolved gene mentions (54):
+  - phosphofructokinase  [unspecified_strain]  strain=unspecified
+  - rpi  [lookup_miss]  strain=Synechococcus WH7803
   - rpi  [lookup_miss]  strain=Synechococcus WH8102
+  - tal  [lookup_miss]  strain=Synechococcus sp. BL107
   - cbbT/tkt  [lookup_miss]  strain=Synechococcus WH8102
+  - cbbT/tkt  [lookup_miss]  strain=Synechococcus sp. BL107
+  - fbp  [lookup_miss]  strain=Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)
+  - prk  [lookup_miss]  strain=Synechococcus sp. BL107
   - gpm  [lookup_miss]  strain=Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)
-  - RubisCO large subunit  [descriptive_only]  strain=Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)
-  - RubisCO small subunit  [descriptive_only]  strain=Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)
-  - RubisCO operon transcriptional regulator  [descriptive_only]  strain=Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)
-  - L-lactate dehydrogenase  [descriptive_only]  strain=unspecified
-  - pstS  [lookup_miss]  strain=Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)
+  - L-lactate dehydrogenase  [descriptive_only]  strain=Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)
+  - 12-kDa extrinsic protein  [lookup_miss]  strain=Synechococcus sp. BL107  ids=['Q05YG2']
+  - Psb28  [lookup_miss]  strain=Synechococcus sp. BL107  ids=['Q066J5']
+  - C-phycoerythrin  [lookup_miss]  strain=Synechococcus sp. BL107  ids=['Q05ZA5', 'Q05Z96']
+  - R-phycocyanin alpha subunit  [descriptive_only]  strain=Synechococcus WH7803
+  - phycobilisome linker polypeptide  [lookup_miss]  strain=Synechococcus sp. BL107  ids=['Q05Z87']
+  - allophycocyanin  [lookup_miss]  strain=Synechococcus sp. BL107  ids=['Q064Q2']
+  - PstS  [lookup_miss]  strain=Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)
+  - phosphoglycerate kinase  [descriptive_only]  strain=Alteromonas (MarRef v6)
+  - transketolase  [descriptive_only]  strain=Alteromonas (MarRef v6)
+  - transaldolase  [descriptive_only]  strain=Alteromonas (MarRef v6)
+  - pyruvate kinase  [descriptive_only]  strain=Alteromonas (MarRef v6)
+  - glucose-6-phosphate isomerase  [descriptive_only]  strain=Alteromonas (MarRef v6)
+  - malate dehydrogenase  [descriptive_only]  strain=Alteromonas (MarRef v6)
+  - glutamine synthetase  [descriptive_only]  strain=Alteromonas (MarRef v6)
+  - isocitrate dehydrogenase  [descriptive_only]  strain=Alteromonas (MarRef v6)
+  - phosphogluconate dehydratase  [descriptive_only]  strain=Alteromonas (MarRef v6)
+  - phosphoribulokinase  [descriptive_only]  strain=Alteromonas (MarRef v6)
+  - G6P dehydrogenase  [descriptive_only]  strain=Alteromonas (MarRef v6)
+  - citrate synthase  [descriptive_only]  strain=Alteromonas (MarRef v6)
+  - isocitrate dehydrogenase  [descriptive_only]  strain=Marinobacter (MarRef v6)
+  - PII protein  [descriptive_only]  strain=Marinobacter (MarRef v6)
+  - phosphoglycerate kinase  [descriptive_only]  strain=Marinobacter (MarRef v6)
+  - glyceraldehyde-3-phosphate dehydrogenase  [descriptive_only]  strain=Marinobacter (MarRef v6)
+  - 6-phosphogluconolactonase  [descriptive_only]  strain=Marinobacter (MarRef v6)
+  - G6P dehydrogenase  [descriptive_only]  strain=Marinobacter (MarRef v6)
+  - transketolase  [descriptive_only]  strain=Marinobacter (MarRef v6)
+  - citrate synthase  [descriptive_only]  strain=Marinobacter (MarRef v6)
+  - malate dehydrogenase  [descriptive_only]  strain=Marinobacter (MarRef v6)
+  - 6-phosphogluconate-dehydratase  [unspecified_strain]  strain=unspecified
+  - 2-keto-3-deoxy-phosphogluconate aldolase  [unspecified_strain]  strain=unspecified
+  - fructose bisphosphate aldolase  [unspecified_strain]  strain=unspecified
+  - triose isomerase  [unspecified_strain]  strain=unspecified
+  - fructose 1,6-bisphosphatase  [unspecified_strain]  strain=unspecified
   - lactate dehydrogenase  [descriptive_only]  strain=Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)
-  - kai  [lookup_miss]  strain=all
+  - glucokinase  [unspecified_strain]  strain=unspecified
+  - glucose-6-phosphate dehydrogenase  [unspecified_strain]  strain=unspecified
+  - KaiB  [unspecified_strain]  strain=unspecified
+  - KaiC  [unspecified_strain]  strain=unspecified
+  - PstS  [lookup_miss]  strain=Synechococcus WH7803
+  - PstS  [lookup_miss]  strain=Synechococcus WH8102
+  - glyceraldehyde-3P-dehydrogenase; glyceraldehyde-3-phosphate dehydrogenase  [unspecified_strain]  strain=unspecified
+  - 6-phosphogluconate dehydrogenase  [unspecified_strain]  strain=unspecified
+  - phosphoribulokinase  [unspecified_strain]  strain=unspecified
+  - succinate dehydrogenase  [unspecified_strain]  strain=unspecified
 
 Unresolved pathway mentions (3):
-  - glycogen metabolism  (raw id=—)
-  - circadian rhythm  (raw id=map04710)
-  - lactic acid fermentation  (raw id=—)
+  - Entner-Doudoroff pathway  (raw id=—)
+  - Circadian rhythms in cyanobacteria  (raw id=—)
+  - Lactic acid fermentation  (raw id=—)

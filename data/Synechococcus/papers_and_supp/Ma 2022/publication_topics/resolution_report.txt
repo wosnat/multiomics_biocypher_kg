@@ -1,13 +1,26 @@
 Topics resolution report: Ma 2022
 Strains: ['Synechococcus elongatus UTEX 2973', 'Escherichia coli']
 
-Genes:    37/37 resolved (100.0%)
-  methods: locus_tag:v=37
-Pathways: 8/8 resolved (100.0%)
-  methods: id=8
+Genes:    46/52 resolved (88.5%)
+  methods: locus_tag:v=40, multi:v=2, multi_ci:v=4, no_mapping=3, unresolved=3
+Pathways: 17/19 resolved (89.5%)
+  methods: id=17, unresolved=2
 
-Captured identifiers: 37  (truncated/bare-number: 0)
-Unresolved gene reasons: {}
+Captured identifiers: 92  (truncated/bare-number: 0)
+Unresolved gene reasons: {'lookup_miss': 3, 'no_mapping': 3}
     descriptive_only = function/enzyme phrase, no symbol or id (paper style)
     truncated_id_only = bare locus number, recoverable via strain prefix
     lookup_miss       = had a name/full id but no mapping match
+    no_mapping        = attributed strain has no gene mapping (e.g. a phage)
+
+Unresolved gene mentions (6):
+  - cscB  [lookup_miss]  strain=Synechococcus elongatus UTEX 2973  ids=['cscB+']
+  - M744_03935  [lookup_miss]  strain=Synechococcus elongatus UTEX 2973  ids=['M744_03935']
+  - M744_05340  [lookup_miss]  strain=Synechococcus elongatus UTEX 2973  ids=['M744_05340']
+  - katG  [no_mapping]  strain=Escherichia coli  ids=['katG']
+  - katF  [no_mapping]  strain=Escherichia coli  ids=['katF']
+  - katE  [no_mapping]  strain=Escherichia coli  ids=['katE']
+
+Unresolved pathway mentions (2):
+  - Phosphate assimilation  (raw id=—)
+  - Phosphoketolase pathway  (raw id=—)

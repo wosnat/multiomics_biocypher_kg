@@ -7,14 +7,15 @@
       "Prochlorococcus NATL2A",
       "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)"
     ],
-    "model": "gpt-4.1",
+    "model": "gpt-6.2-sol",
+    "n_chunks": 1,
+    "chunk_pages": 15,
     "self_assessment": "high",
-    "assessment_notes": "All genes and pathways were explicitly named in the narrative. No locus tags or protein IDs were given in the main text.",
-    "uncaptured_identifiers": "some",
-    "uncaptured_identifiers_note": "Additional file 1: Table S1 likely contains protein IDs and peptides not captured here.",
-    "extracted_at": "2026-06-04T10:08:39.109998",
-    "input_tokens": 11078,
-    "output_tokens": 2188
+    "uncaptured_identifiers": "many",
+    "uncaptured_identifiers_note": "Figures 3 and 4 print protein and ORF labels for entries not named in the prose; the referenced supplementary Table S1 was not supplied.",
+    "extracted_at": "2026-11-29T10:05:22.224225",
+    "input_tokens": 17619,
+    "output_tokens": 4497
   },
   "genes": [
     {
@@ -23,7 +24,15 @@
       "identifiers": [],
       "strain": "Prochlorococcus MIT9312",
       "prominence": "central",
-      "evidence": "the Pi stress related porin PhoE is > 15-fold more abundant (Figure 3) (Results, p3)"
+      "evidence": "\u201cthe Pi stress related porinPhoE is > 15-fold more abundant\u201d (Results and discussion, Nutrient acquisition, p3)"
+    },
+    {
+      "surface_form": "PhoE",
+      "gene_name": "phoE",
+      "identifiers": [],
+      "strain": "Prochlorococcus NATL2A",
+      "prominence": "central",
+      "evidence": "\u201cneither PhoA nor PhoE was observed with mass spectrometry here\u201d (Results and discussion, Nutrient acquisition, p3)"
     },
     {
       "surface_form": "PhoA",
@@ -31,7 +40,15 @@
       "identifiers": [],
       "strain": "Prochlorococcus MIT9312",
       "prominence": "central",
-      "evidence": "the putative alkaline phosphatase PhoA appears to be > 9-fold greater (Results, p3)"
+      "evidence": "\u201cthe putative alkaline phosphatase PhoA appears to be > 9-fold greater\u201d (Results and discussion, Nutrient acquisition, p3)"
+    },
+    {
+      "surface_form": "PhoA",
+      "gene_name": "phoA",
+      "identifiers": [],
+      "strain": "Prochlorococcus NATL2A",
+      "prominence": "central",
+      "evidence": "\u201cneither PhoA nor PhoE was observed with mass spectrometry here\u201d (Results and discussion, Nutrient acquisition, p3)"
     },
     {
       "surface_form": "PstS",
@@ -39,7 +56,7 @@
       "identifiers": [],
       "strain": "Prochlorococcus MIT9312",
       "prominence": "central",
-      "evidence": "the periplasmic Pi binding protein PstS > 3 times more than the replete cultures (Results, p3)"
+      "evidence": "\u201cthe periplasmic Pi binding protein PstS > 3 times more than the replete cultures\u201d (Results and discussion, Nutrient acquisition, p3)"
     },
     {
       "surface_form": "PstS",
@@ -47,23 +64,39 @@
       "identifiers": [],
       "strain": "Prochlorococcus NATL2A",
       "prominence": "central",
-      "evidence": "Within NATL2A, PstS abundance is significantly greater within Pi-deplete conditions (Results, p3)"
+      "evidence": "\u201cWithin NATL2A, PstS abundance is significantly greater within Pi-deplete conditions\u201d (Results and discussion, Nutrient acquisition, p3)"
     },
     {
       "surface_form": "PstS",
       "gene_name": "pstS",
       "identifiers": [],
       "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
-      "prominence": "peripheral",
-      "evidence": "SS120 is deficient in most Pi acquisition genes [14,15], however it does have two copies of PstS, neither of which were present in our assay (Results, p4)"
+      "prominence": "central",
+      "evidence": "\u201cit does have two copies of PstS, neither of which were present in our assay\u201d (Results and discussion, Nutrient acquisition, p4)"
     },
     {
       "surface_form": "phoBR",
-      "gene_name": "phoBR",
+      "gene_name": "",
       "identifiers": [],
-      "strain": "all",
+      "strain": "Prochlorococcus MIT9312",
       "prominence": "central",
-      "evidence": "the two component response regulation system phoBR, behaved quite differently to Pi starvation [14] (Background, p2)"
+      "evidence": "\u201cactivation of the phoBR response mechanisms within MIT9312 and NATL2A\u201d (Results and discussion, Nutrient acquisition, p4)"
+    },
+    {
+      "surface_form": "phoBR",
+      "gene_name": "",
+      "identifiers": [],
+      "strain": "Prochlorococcus NATL2A",
+      "prominence": "central",
+      "evidence": "\u201cactivation of the phoBR response mechanisms within MIT9312 and NATL2A\u201d (Results and discussion, Nutrient acquisition, p4)"
+    },
+    {
+      "surface_form": "phoBR",
+      "gene_name": "",
+      "identifiers": [],
+      "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
+      "prominence": "central",
+      "evidence": "\u201cdoes not possess phoBR, yet has two copies of the periplasmic phosphate binding protein, PstS\u201d (Background, p2)"
     },
     {
       "surface_form": "RbcL",
@@ -71,63 +104,55 @@
       "identifiers": [],
       "strain": "Prochlorococcus MIT9312",
       "prominence": "central",
-      "evidence": "a depression of the Rubisco protein RbcL abundance in this strain (Abstract, Results, p1, p4)"
+      "evidence": "\u201cfor MIT9312, both Rubisco subunits (RbcL and RbcS) are noticeably lower in abundance\u201d (Results and discussion, Photosynthesis, biosynthesis and central metabolism, p4)"
+    },
+    {
+      "surface_form": "RbcL",
+      "gene_name": "rbcL",
+      "identifiers": [],
+      "strain": "all",
+      "prominence": "peripheral",
+      "evidence": "\u201c6 were found in all three strains (Figure 2B)\u201d and \u201crubisco subunit RbcL\u201d (Results and discussion, Overview, p3)"
     },
     {
       "surface_form": "RbcS",
       "gene_name": "rbcS",
       "identifiers": [],
       "strain": "Prochlorococcus MIT9312",
-      "prominence": "peripheral",
-      "evidence": "both Rubisco subunits (RbcL and RbcS) are noticeably lower in abundance (Results, p4)"
+      "prominence": "central",
+      "evidence": "\u201cfor MIT9312, both Rubisco subunits (RbcL and RbcS) are noticeably lower in abundance\u201d (Results and discussion, Photosynthesis, biosynthesis and central metabolism, p4)"
     },
     {
-      "surface_form": "ChlP",
-      "gene_name": "chlP",
+      "surface_form": "RplL",
+      "gene_name": "rplL",
       "identifiers": [],
       "strain": "Prochlorococcus MIT9312",
       "prominence": "peripheral",
-      "evidence": "an essential chlorophyll biosynthetic protein (ChlP) appears to be less abundant within Pi-deplete MIT9312 cells (Results, p4)"
+      "evidence": "\u201cwe see similarities between strains, such as the presence of RplL, RbcL and CsoS1\u201d (Results and discussion, Overview, p3; strain resolved in Fig. 4D, p5)"
     },
     {
-      "surface_form": "FumC",
-      "gene_name": "fumC",
-      "identifiers": [],
-      "strain": "Prochlorococcus NATL2A",
-      "prominence": "peripheral",
-      "evidence": "Fumerase (FumC) ... appears to be more abundant within NATL2A cells when Pi-deplete (Results, p5)"
-    },
-    {
-      "surface_form": "AcpP",
-      "gene_name": "acpP",
-      "identifiers": [],
-      "strain": "Prochlorococcus NATL2A",
-      "prominence": "peripheral",
-      "evidence": "the acyl carrier protein (AcpP) ... is more abundant in Pi-deplete NATL2A cells (Results, p5)"
-    },
-    {
-      "surface_form": "CobJ",
-      "gene_name": "cobJ",
-      "identifiers": [],
-      "strain": "Prochlorococcus NATL2A",
-      "prominence": "peripheral",
-      "evidence": "lower abundance of CobJ, a Precorrin-3B C17-methyltransferase region-containing protein ... part of the aerobic vitamin B12 biosynthesis pathway (Results, p5)"
-    },
-    {
-      "surface_form": "CitT",
-      "gene_name": "citT",
+      "surface_form": "RplL",
+      "gene_name": "rplL",
       "identifiers": [],
       "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
       "prominence": "peripheral",
-      "evidence": "the abundance of CitT within Pi-stressed SS120 cells (Results, p5)"
+      "evidence": "\u201cwe see similarities between strains, such as the presence of RplL, RbcL and CsoS1\u201d (Results and discussion, Overview, p3; strain resolved in Fig. 4D, p5)"
     },
     {
-      "surface_form": "LuxR",
-      "gene_name": "luxR",
+      "surface_form": "PetH",
+      "gene_name": "petH",
       "identifiers": [],
-      "strain": "Prochlorococcus NATL2A",
+      "strain": "Prochlorococcus MIT9312",
       "prominence": "peripheral",
-      "evidence": "the presence of LuxR, the response regulatory family protein involved in quorum sensing within bacteria, in NATL2A cells (Results, p6)"
+      "evidence": "\u201ca high pI protein, PetH, is present in both MIT 9312 and SS120 samples\u201d (Results and discussion, Overview, p3)"
+    },
+    {
+      "surface_form": "PetH",
+      "gene_name": "petH",
+      "identifiers": [],
+      "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
+      "prominence": "peripheral",
+      "evidence": "\u201ca high pI protein, PetH, is present in both MIT 9312 and SS120 samples\u201d (Results and discussion, Overview, p3)"
     },
     {
       "surface_form": "AtpA",
@@ -135,7 +160,7 @@
       "identifiers": [],
       "strain": "all",
       "prominence": "peripheral",
-      "evidence": "They are the ATP synthase subunits AtpA and AtpD ... found in all three strains (Results, p3)"
+      "evidence": "\u201c6 were found in all three strains (Figure 2B). They are the ATP synthase subunits AtpA and AtpD\u201d (Results and discussion, Overview, p3)"
     },
     {
       "surface_form": "AtpD",
@@ -143,7 +168,7 @@
       "identifiers": [],
       "strain": "all",
       "prominence": "peripheral",
-      "evidence": "They are the ATP synthase subunits AtpA and AtpD ... found in all three strains (Results, p3)"
+      "evidence": "\u201c6 were found in all three strains (Figure 2B). They are the ATP synthase subunits AtpA and AtpD\u201d (Results and discussion, Overview, p3)"
     },
     {
       "surface_form": "PsbO",
@@ -151,7 +176,7 @@
       "identifiers": [],
       "strain": "all",
       "prominence": "peripheral",
-      "evidence": "the PSII protein PsbO ... found in all three strains (Results, p3)"
+      "evidence": "\u201c6 were found in all three strains (Figure 2B)\u201d and \u201cthe PSII protein PsbO\u201d (Results and discussion, Overview, p3)"
     },
     {
       "surface_form": "GlnK",
@@ -159,7 +184,7 @@
       "identifiers": [],
       "strain": "all",
       "prominence": "peripheral",
-      "evidence": "the nitrogen regulatory protein GlnK ... found in all three strains (Results, p3)"
+      "evidence": "\u201c6 were found in all three strains (Figure 2B)\u201d and \u201cthe nitrogen regulatory protein GlnK\u201d (Results and discussion, Overview, p3)"
     },
     {
       "surface_form": "CsoS1",
@@ -167,55 +192,129 @@
       "identifiers": [],
       "strain": "all",
       "prominence": "peripheral",
-      "evidence": "the carboxysome shell protein CsoS1 ... found in all three strains (Results, p3)"
+      "evidence": "\u201c6 were found in all three strains (Figure 2B)\u201d and \u201cthe carboxysome shell protein CsoS1\u201d (Results and discussion, Overview, p3)"
     },
     {
-      "surface_form": "PetH",
-      "gene_name": "petH",
+      "surface_form": "ChlP",
+      "gene_name": "chlP",
       "identifiers": [],
       "strain": "Prochlorococcus MIT9312",
-      "prominence": "peripheral",
-      "evidence": "a high pI protein, PetH, is present in both MIT 9312 and SS120 samples (Results, p3)"
+      "prominence": "central",
+      "evidence": "\u201can essential chlorophyll biosynthetic protein (ChlP) appears to be less abundant within Pi-deplete MIT9312 cells\u201d (Results and discussion, Photosynthesis, biosynthesis and central metabolism, p5)"
     },
     {
-      "surface_form": "PetH",
-      "gene_name": "petH",
+      "surface_form": "Pcb",
+      "gene_name": "pcb",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9312",
+      "prominence": "central",
+      "evidence": "\u201cthe light harvesting protein (Pcb) within Pi-deplete MIT9312, which was noticed in MED4 [21], but there is no change\u201d (Results and discussion, Photosynthesis, biosynthesis and central metabolism, p5)"
+    },
+    {
+      "surface_form": "FumC",
+      "gene_name": "fumC",
+      "identifiers": [],
+      "strain": "Prochlorococcus NATL2A",
+      "prominence": "central",
+      "evidence": "\u201c(FumC) is an enzyme associated with both the tricarboxylic acid (TCA) cycle and arginine/proline biosynthesis, and appears to be more abundant within NATL2A cells when Pi-deplete\u201d (Results and discussion, pp5\u20136)"
+    },
+    {
+      "surface_form": "AcpP",
+      "gene_name": "acpP",
+      "identifiers": [],
+      "strain": "Prochlorococcus NATL2A",
+      "prominence": "central",
+      "evidence": "\u201cthe acyl carrier protein (AcpP) is an essential component of fatty acid biosynthesis, and is more abundant in Pi-deplete NATL2A cells\u201d (Results and discussion, p6)"
+    },
+    {
+      "surface_form": "CobJ",
+      "gene_name": "cobJ",
+      "identifiers": [],
+      "strain": "Prochlorococcus NATL2A",
+      "prominence": "central",
+      "evidence": "\u201cthis explanation cannot immediately address the lower abundance of CobJ\u201d (Results and discussion, NATL2A comparison, p6)"
+    },
+    {
+      "surface_form": "CitT",
+      "gene_name": "citT",
       "identifiers": [],
       "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
+      "prominence": "central",
+      "evidence": "\u201cAn interesting observation is the abundance of CitT within Pi-stressed SS120 cells\u201d (Results and discussion, p6)"
+    },
+    {
+      "surface_form": "LuxR",
+      "gene_name": "luxR",
+      "identifiers": [],
+      "strain": "Prochlorococcus NATL2A",
+      "prominence": "central",
+      "evidence": "\u201cthe presence of LuxR, the response regulatory family protein involved in quorum sensing within bacteria, in NATL2A cells\u201d (Results and discussion, Other proteins, p6)"
+    },
+    {
+      "surface_form": "LuxI",
+      "gene_name": "luxI",
+      "identifiers": [],
+      "strain": "Prochlorococcus NATL2A",
+      "prominence": "central",
+      "evidence": "\u201cwe were unable to locate any LuxI homologues, an essential protein required for effective quorum sensing, within NATL2A\u201d (Results and discussion, Other proteins, p6)"
+    },
+    {
+      "surface_form": "16S rRNA",
+      "gene_name": "",
+      "identifiers": [],
+      "strain": "unspecified",
       "prominence": "peripheral",
-      "evidence": "a high pI protein, PetH, is present in both MIT 9312 and SS120 samples (Results, p3)"
+      "evidence": "\u201csubdivisions have been implemented through phylogenetic analyses of 16S rRNA sequences\u201d (Background, p1)"
     }
   ],
   "pathways": [
     {
-      "surface_form": "tricarboxylic acid (TCA) cycle",
-      "kegg_pathway_id": "ko00020",
-      "prominence": "peripheral",
-      "evidence": "Fumerase (FumC) is an enzyme associated with both the tricarboxylic acid (TCA) cycle and arginine/proline biosynthesis (Results, p5)"
+      "surface_form": "Two-component system (PhoBR phosphate response)",
+      "kegg_pathway_id": "map02020",
+      "prominence": "central",
+      "evidence": "\u201cthe two component response regulation system phoBR\u201d (Background, p2); \u201cactivation of the phoBR response mechanisms within MIT9312 and NATL2A\u201d (Results and discussion, p4)"
     },
     {
-      "surface_form": "aerobic vitamin B12 biosynthesis pathway",
-      "kegg_pathway_id": "",
-      "prominence": "peripheral",
-      "evidence": "CobJ, ... part of the aerobic vitamin B12 biosynthesis pathway within Pi-stressed cells (Results, p5)"
+      "surface_form": "Photosynthesis",
+      "kegg_pathway_id": "map00195",
+      "prominence": "central",
+      "evidence": "\u201ca dissociation of photosynthesis from central metabolic pathways, and a staggered breakdown of the photosystems allowing prolonged photophosphorylated ATP generation\u201d (Conclusions, p6)"
     },
     {
-      "surface_form": "chlorophyll biosynthetic pathway",
-      "kegg_pathway_id": "",
-      "prominence": "peripheral",
-      "evidence": "B12 synthesis is a sub pathway offshoot from the main chlorophyll biosynthetic pathway (Results, p5)"
+      "surface_form": "Glycolysis",
+      "kegg_pathway_id": "map00010",
+      "prominence": "central",
+      "evidence": "\u201cthis strain may be supplementing an affected glycolysis pathway through acquiring external carbon sources\u201d (Results and discussion, SS120 comparison, p6)"
     },
     {
-      "surface_form": "arginine and proline metabolism",
-      "kegg_pathway_id": "ko00330",
-      "prominence": "peripheral",
-      "evidence": "its function within the cell is within arginine and proline metabolism (Results, p5)"
+      "surface_form": "Citrate cycle (tricarboxylic acid cycle)",
+      "kegg_pathway_id": "map00020",
+      "prominence": "central",
+      "evidence": "\u201cAs NATL2A has an incomplete TCA cycle, it is safe to assume that its function within the cell is within arginine and proline metabolism\u201d (Results and discussion, p6)"
     },
     {
-      "surface_form": "fatty acid biosynthesis",
-      "kegg_pathway_id": "ko00061",
-      "prominence": "peripheral",
-      "evidence": "the acyl carrier protein (AcpP) is an essential component of fatty acid biosynthesis (Results, p5)"
+      "surface_form": "Arginine and proline metabolism",
+      "kegg_pathway_id": "map00330",
+      "prominence": "central",
+      "evidence": "\u201cits function within the cell is within arginine and proline metabolism\u201d (Results and discussion, NATL2A comparison, p6)"
+    },
+    {
+      "surface_form": "Fatty acid biosynthesis",
+      "kegg_pathway_id": "map00061",
+      "prominence": "central",
+      "evidence": "\u201cthe acyl carrier protein (AcpP) is an essential component of fatty acid biosynthesis, and is more abundant in Pi-deplete NATL2A cells\u201d (Results and discussion, p6)"
+    },
+    {
+      "surface_form": "Porphyrin metabolism (chlorophyll and aerobic vitamin B12 biosynthesis)",
+      "kegg_pathway_id": "map00860",
+      "prominence": "central",
+      "evidence": "\u201cpart of the aerobic vitamin B12 biosynthesis pathway within Pi-stressed cells\u201d and \u201cB12 synthesis is a sub pathway offshoot from the main chlorophyll biosynthetic pathway\u201d (Results and discussion, p6)"
+    },
+    {
+      "surface_form": "Quorum sensing",
+      "kegg_pathway_id": "map02024",
+      "prominence": "central",
+      "evidence": "\u201cthe presence of LuxR, the response regulatory family protein involved in quorum sensing within bacteria, in NATL2A cells\u201d (Results and discussion, Other proteins, p6)"
     }
   ]
 }

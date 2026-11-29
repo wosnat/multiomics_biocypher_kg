@@ -1,25 +1,36 @@
 Topics resolution report: Al-Hosani 2015
 Strains: ['Prochlorococcus AS9601']
 
-Genes:    47/50 resolved (94.0%)
-  methods: locus_tag:v=7, multi:v=40, unresolved=3
-Pathways: 1/6 resolved (16.7%)
-  methods: id=1, unresolved=5
+Genes:    43/58 resolved (74.1%)
+  methods: multi:v=42, multi_ci:v=1, unresolved=14, unspecified_strain=1
+Pathways: 7/10 resolved (70.0%)
+  methods: id=7, unresolved=3
 
-Captured identifiers: 50  (truncated/bare-number: 0)
-Unresolved gene reasons: {'lookup_miss': 3}
+Captured identifiers: 83  (truncated/bare-number: 0)
+Unresolved gene reasons: {'lookup_miss': 13, 'unspecified_strain': 1, 'descriptive_only': 1}
     descriptive_only = function/enzyme phrase, no symbol or id (paper style)
     truncated_id_only = bare locus number, recoverable via strain prefix
     lookup_miss       = had a name/full id but no mapping match
+    unspecified_strain = no strain attribution and no strain-specific id
 
-Unresolved gene mentions (3):
-  - psbA  [lookup_miss]  strain=Prochlorococcus AS9601  ids=['psbA']
-  - psbF  [lookup_miss]  strain=Prochlorococcus AS9601  ids=['psbF']
-  - csoS1  [lookup_miss]  strain=Prochlorococcus AS9601  ids=['csoS1']
+Unresolved gene mentions (15):
+  - psbA  [lookup_miss]  strain=Prochlorococcus AS9601  ids=['psbA', 'PsbA', 'D1']
+  - psbF  [lookup_miss]  strain=Prochlorococcus AS9601  ids=['psbF', 'PsbF']
+  - ndhD  [unspecified_strain]  strain=unspecified  ids=['ndhD']
+  - ggpS  [lookup_miss]  strain=Prochlorococcus AS9601  ids=['ggpS']
+  - A9601 08971  [lookup_miss]  strain=Prochlorococcus AS9601  ids=['A9601 08971']
+  - A9601 03711  [lookup_miss]  strain=Prochlorococcus AS9601  ids=['A9601 03711']
+  - A9601 03031  [lookup_miss]  strain=Prochlorococcus AS9601  ids=['A9601 03031']
+  - A9601 04581  [lookup_miss]  strain=Prochlorococcus AS9601  ids=['A9601 04581']
+  - tRNA for glycine  [lookup_miss]  strain=Prochlorococcus AS9601  ids=['A9601 tRNAGly', 'tRNA-Gly']
+  - tRNA for valine  [lookup_miss]  strain=Prochlorococcus AS9601  ids=['A9601 tRNAVal', 'tRNA-Val']
+  - A9601 10521  [lookup_miss]  strain=Prochlorococcus AS9601  ids=['A9601 10521']
+  - A9601 04791  [lookup_miss]  strain=Prochlorococcus AS9601  ids=['A9601 04791']
+  - 23S rDNA  [lookup_miss]  strain=Prochlorococcus AS9601  ids=['23S']
+  - 16S rDNA  [lookup_miss]  strain=Prochlorococcus AS9601  ids=['16S']
+  - high light inducible proteins  [descriptive_only]  strain=Prochlorococcus AS9601
 
-Unresolved pathway mentions (5):
-  - respiratory electron flow  (raw id=—)
-  - osmolyte/compatible solute biosynthesis  (raw id=—)
-  - inorganic ion transport  (raw id=—)
-  - photosynthetic electron transport  (raw id=—)
-  - cell division  (raw id=ko04110)
+Unresolved pathway mentions (3):
+  - Glucosylglycerate (GGA) biosynthesis  (raw id=—)
+  - Glucosylglycerol (GG) biosynthesis  (raw id=—)
+  - Glycine betaine (GB) biosynthesis  (raw id=—)

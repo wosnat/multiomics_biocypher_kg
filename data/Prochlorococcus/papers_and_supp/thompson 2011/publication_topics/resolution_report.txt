@@ -1,21 +1,28 @@
 Topics resolution report: Thompson 2011
 Strains: ['Prochlorococcus MED4', 'Prochlorococcus MIT9313']
 
-Genes:    32/38 resolved (84.2%)
-  methods: locus_tag:v=13, multi:v=18, tier1:v=1, unresolved=6
-Pathways: 0/0 resolved (0.0%)
-  methods: 
+Genes:    42/54 resolved (77.8%)
+  methods: locus_tag:v=16, multi:v=24, tier1:v=1, tier1_ci:v=1, unresolved=10, unspecified_strain=2
+Pathways: 4/4 resolved (100.0%)
+  methods: id=4
 
-Captured identifiers: 39  (truncated/bare-number: 0)
-Unresolved gene reasons: {'lookup_miss': 6}
+Captured identifiers: 26  (truncated/bare-number: 0)
+Unresolved gene reasons: {'lookup_miss': 8, 'descriptive_only': 2, 'unspecified_strain': 2}
     descriptive_only = function/enzyme phrase, no symbol or id (paper style)
     truncated_id_only = bare locus number, recoverable via strain prefix
     lookup_miss       = had a name/full id but no mapping match
+    unspecified_strain = no strain attribution and no strain-specific id
 
-Unresolved gene mentions (6):
-  - petF  [lookup_miss]  strain=all  ids=['petF']
-  - cytochrome b6/f complex subunit VII  [lookup_miss]  strain=Prochlorococcus MIT9313  ids=['cytochrome b6/f complex subunit VII']
-  - Yfr11  [lookup_miss]  strain=all  ids=['Yfr11']
-  - Yfr19  [lookup_miss]  strain=all  ids=['Yfr19']
-  - iraI  [lookup_miss]  strain=Prochlorococcus MED4  ids=['iraI']
-  - pcbB  [lookup_miss]  strain=Prochlorococcus MIT9313  ids=['pcbB']
+Unresolved gene mentions (12):
+  - petF  [lookup_miss]  strain=all
+  - cytochrome b6/f complex subunit VII  [descriptive_only]  strain=Prochlorococcus MIT9313
+  - Yfr1  [unspecified_strain]  strain=unspecified
+  - Yfr11  [lookup_miss]  strain=Prochlorococcus MED4
+  - Yfr19  [lookup_miss]  strain=Prochlorococcus MED4
+  - MIT9313 nitrite reductase  [descriptive_only]  strain=Prochlorococcus MIT9313
+  - ftsH  [lookup_miss]  strain=Prochlorococcus MED4  ids=['FtsH']
+  - D1 protein of PSII  [unspecified_strain]  strain=unspecified  ids=['D1']
+  - fepC  [lookup_miss]  strain=Prochlorococcus MED4
+  - iraI  [lookup_miss]  strain=Prochlorococcus MED4
+  - pcbB  [lookup_miss]  strain=Prochlorococcus MIT9313  ids=['PcbB']
+  - pcbA  [lookup_miss]  strain=all

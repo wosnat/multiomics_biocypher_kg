@@ -1,39 +1,42 @@
 Topics resolution report: Hackl 2023
 Strains: ['Prochlorococcus MIT0604', 'Prochlorococcus MED4', 'Prochlorococcus AS9601', 'Prochlorococcus MIT9301', 'Prochlorococcus MIT9312', 'Prochlorococcus MIT9313', 'Prochlorococcus MIT9303', 'Prochlorococcus NATL1A', 'Prochlorococcus NATL2A', 'Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)', 'Prochlorococcus MIT1314', 'Prochlorococcus RSP50']
 
-Genes:    0/16 resolved (0.0%)
-  methods: unresolved=16
-Pathways: 1/7 resolved (14.3%)
-  methods: id=1, unresolved=6
+Genes:    0/21 resolved (0.0%)
+  methods: unresolved=9, unspecified_strain=12
+Pathways: 4/7 resolved (57.1%)
+  methods: id=4, unresolved=3
 
-Captured identifiers: 1  (truncated/bare-number: 0)
-Unresolved gene reasons: {'descriptive_only': 11, 'lookup_miss': 5}
+Captured identifiers: 47  (truncated/bare-number: 0)
+Unresolved gene reasons: {'lookup_miss': 7, 'descriptive_only': 2, 'unspecified_strain': 12}
     descriptive_only = function/enzyme phrase, no symbol or id (paper style)
     truncated_id_only = bare locus number, recoverable via strain prefix
     lookup_miss       = had a name/full id but no mapping match
+    unspecified_strain = no strain attribution and no strain-specific id
 
-Unresolved gene mentions (16):
-  - nitrate assimilation cassette  [descriptive_only]  strain=Prochlorococcus MIT0604
-  - site-specific tyrosine recombinase  [descriptive_only]  strain=all
-  - integrase  [descriptive_only]  strain=all
-  - MerR-like transcriptional regulator  [descriptive_only]  strain=all
-  - major capsid protein  [descriptive_only]  strain=all
-  - DnaB-like replicative helicase  [descriptive_only]  strain=all
-  - xis  [lookup_miss]  strain=all
-  - polymerases  [descriptive_only]  strain=all
-  - pri  [lookup_miss]  strain=all
-  - hel  [lookup_miss]  strain=all
-  - PrimPol  [lookup_miss]  strain=all  ids=['cd04859']
-  - MCP  [descriptive_only]  strain=all
-  - terS  [descriptive_only]  strain=all
+Unresolved gene mentions (21):
+  - tRNA-proline (TGG)  [lookup_miss]  strain=all  ids=['Ptgg', 'Protgg']
+  - tRNA-serine (TGA)  [lookup_miss]  strain=all  ids=['Stga', 'Sertga']
+  - tRNA-alanine (GGC)  [lookup_miss]  strain=all  ids=['Aggc', 'Alaggc']
+  - tRNA-threonine (GGT)  [lookup_miss]  strain=all  ids=['Tggt', 'Thrggt']
+  - tRNA-arginine (TCT)  [lookup_miss]  strain=all  ids=['Rtct', 'Argtct']
+  - tRNA-methionine (CAT), one of three copies  [lookup_miss]  strain=all  ids=['Mcat', 'Metcat']
+  - tmRNA gene  [descriptive_only]  strain=all
+  - site-specific tyrosine recombinase  [unspecified_strain]  strain=unspecified  ids=['YR', 'YR3', 'YR-1', 'YR-2', 'YR-3', 'YR-4', 'YR-5', 'YR-6', 'YR-7', 'YR-8', 'YR-9', 'YR-P', 'YR-R', 'YR-tm', 'YR-T1', 'YR-T2', 'YR-A', 'YR-S', 'YR-M']
   - integrase associated with a cargo-carrying tycheposon  [descriptive_only]  strain=Prochlorococcus MIT0604
-  - xis  [lookup_miss]  strain=Prochlorococcus MIT0604
-  - replication genes  [descriptive_only]  strain=Prochlorococcus MIT0604
+  - large serine recombinase  [unspecified_strain]  strain=unspecified  ids=['LSR']
+  - xis  [unspecified_strain]  strain=unspecified  ids=['xis', 'xis1']
+  - putative transcriptional regulator (MerR-like)  [unspecified_strain]  strain=unspecified  ids=['reg']
+  - major capsid protein (HK97-fold)  [unspecified_strain]  strain=unspecified  ids=['MCP', 'MCPHK97']
+  - terS  [lookup_miss]  strain=Prochlorococcus MIT0604  ids=['terS']
+  - replicative helicase (DnaB-like)  [unspecified_strain]  strain=unspecified  ids=['helDnaB', 'cd00984']
+  - replicative helicase (RecA-fold)  [unspecified_strain]  strain=unspecified  ids=['cd01125']
+  - replicative helicase (VirE-like)  [unspecified_strain]  strain=unspecified  ids=['helVirE', 'PF05272']
+  - replicative helicase (MCM-like)  [unspecified_strain]  strain=unspecified  ids=['COG1241']
+  - multifunctional primase-polymerase (PrimPol)  [unspecified_strain]  strain=unspecified  ids=['PrimPol', 'cd04859', 'priPrim-Pol']
+  - transposases  [unspecified_strain]  strain=unspecified
+  - protein-primed type B DNA polymerase  [unspecified_strain]  strain=unspecified
 
-Unresolved pathway mentions (6):
-  - nitrate assimilation  (raw id=—)
-  - phosphate assimilation  (raw id=—)
-  - phosphite assimilation  (raw id=—)
-  - siderophore-mediated iron uptake  (raw id=—)
-  - phage defense  (raw id=—)
-  - zinc homeostasis  (raw id=—)
+Unresolved pathway mentions (3):
+  - Phosphate assimilation  (raw id=—)
+  - Phosphite assimilation  (raw id=—)
+  - Siderophore-mediated iron uptake  (raw id=—)

@@ -1,26 +1,40 @@
 Topics resolution report: Huang 2021
-Strains: ['Synechococcus WH7803', 'Phage']
+Strains: ['Synechococcus WH7803', 'Synechococcus phage S-SBP1']
 
-Genes:    12/19 resolved (63.2%)
-  methods: multi:v=6, no_mapping=5, tier1:v=6, unresolved=2
-Pathways: 5/7 resolved (71.4%)
-  methods: id=5, unresolved=2
+Genes:    27/50 resolved (54.0%)
+  methods: no_mapping=12, tier1:v=27, unspecified_strain=11
+Pathways: 7/7 resolved (100.0%)
+  methods: id=7
 
-Captured identifiers: 6  (truncated/bare-number: 0)
-Unresolved gene reasons: {'lookup_miss': 7}
+Captured identifiers: 56  (truncated/bare-number: 14, e.g. ['30', '34', '35', '37', '38', '39', '40', '41', '43', '44'])
+Unresolved gene reasons: {'no_mapping': 12, 'unspecified_strain': 11}
     descriptive_only = function/enzyme phrase, no symbol or id (paper style)
     truncated_id_only = bare locus number, recoverable via strain prefix
     lookup_miss       = had a name/full id but no mapping match
+    no_mapping        = attributed strain has no gene mapping (e.g. a phage)
+    unspecified_strain = no strain attribution and no strain-specific id
 
-Unresolved gene mentions (7):
-  - pol  [lookup_miss]  strain=Phage
-  - psbA  [lookup_miss]  strain=Phage
-  - hli  [lookup_miss]  strain=Phage
-  - talC  [lookup_miss]  strain=Phage
-  - thyX  [lookup_miss]  strain=Phage
-  - rpoD  [lookup_miss]  strain=unspecified
-  - clpS  [lookup_miss]  strain=unspecified
-
-Unresolved pathway mentions (2):
-  - phosphorus acquisition  (raw id=—)
-  - SOS response  (raw id=—)
+Unresolved gene mentions (23):
+  - thyX  [no_mapping]  strain=Synechococcus phage S-SBP1  ids=['S-SBP1_gp55', '55']
+  - psbA  [no_mapping]  strain=Synechococcus phage S-SBP1  ids=['S-SBP1_gp30', '30']
+  - hli  [no_mapping]  strain=Synechococcus phage S-SBP1  ids=['S-SBP1_gp26']
+  - talC  [unspecified_strain]  strain=unspecified
+  - nrd  [unspecified_strain]  strain=unspecified
+  - Tail tube A  [no_mapping]  strain=Synechococcus phage S-SBP1  ids=['34', 'S-SBP1_gp34']
+  - Tail tube B  [no_mapping]  strain=Synechococcus phage S-SBP1  ids=['35', 'S-SBP1_gp35']
+  - gene 37  [no_mapping]  strain=Synechococcus phage S-SBP1  ids=['37', 'S-SBP1_gp37']
+  - gene 38  [no_mapping]  strain=Synechococcus phage S-SBP1  ids=['38', 'S-SBP1_gp38']
+  - Internal core protein  [no_mapping]  strain=Synechococcus phage S-SBP1  ids=['39', 'S-SBP1_gp39']
+  - tail fibers  [no_mapping]  strain=Synechococcus phage S-SBP1  ids=['40', 'S-SBP1_gp40', '41', 'S-SBP1_gp41', '43', 'S-SBP1_gp43', '44', 'S-SBP1_gp44']
+  - SNV-bearing gene 9  [no_mapping]  strain=Synechococcus phage S-SBP1  ids=['9', 'S-SBP1_gp09']
+  - SNV-bearing gene 47  [no_mapping]  strain=Synechococcus phage S-SBP1  ids=['47', 'S-SBP1_gp47']
+  - SNV-bearing gene 50  [no_mapping]  strain=Synechococcus phage S-SBP1  ids=['50', 'S-SBP1_gp50']
+  - rpoC2  [unspecified_strain]  strain=unspecified
+  - rpoD  [unspecified_strain]  strain=unspecified
+  - rne  [unspecified_strain]  strain=unspecified
+  - rnhB  [unspecified_strain]  strain=unspecified
+  - dus  [unspecified_strain]  strain=unspecified
+  - sun  [unspecified_strain]  strain=unspecified
+  - clpS  [unspecified_strain]  strain=unspecified
+  - hli  [unspecified_strain]  strain=unspecified
+  - phoH  [unspecified_strain]  strain=unspecified

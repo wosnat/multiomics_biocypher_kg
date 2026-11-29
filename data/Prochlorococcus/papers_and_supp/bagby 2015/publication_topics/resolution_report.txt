@@ -1,19 +1,20 @@
 Topics resolution report: Bagby and Chisholm 2015
 Strains: ['Prochlorococcus MED4']
 
-Genes:    61/65 resolved (93.8%)
-  methods: locus_tag:v=27, multi:v=34, unresolved=4
-Pathways: 4/4 resolved (100.0%)
-  methods: id=4
+Genes:    25/30 resolved (83.3%)
+  methods: locus_tag:v=18, multi:v=7, unresolved=5
+Pathways: 10/10 resolved (100.0%)
+  methods: id=10
 
-Captured identifiers: 70  (truncated/bare-number: 0)
-Unresolved gene reasons: {'lookup_miss': 2, 'descriptive_only': 2}
+Captured identifiers: 21  (truncated/bare-number: 0)
+Unresolved gene reasons: {'lookup_miss': 5}
     descriptive_only = function/enzyme phrase, no symbol or id (paper style)
     truncated_id_only = bare locus number, recoverable via strain prefix
     lookup_miss       = had a name/full id but no mapping match
 
-Unresolved gene mentions (4):
+Unresolved gene mentions (5):
+  - hli  [lookup_miss]  strain=Prochlorococcus MED4
+  - rpoABC1C2  [lookup_miss]  strain=Prochlorococcus MED4
   - Yfr20  [lookup_miss]  strain=Prochlorococcus MED4  ids=['Yfr20']
-  - photosystem genes  [descriptive_only]  strain=Prochlorococcus MED4
-  - cytochrome b6f  [descriptive_only]  strain=Prochlorococcus MED4
+  - ATP synthase complex genes  [lookup_miss]  strain=Prochlorococcus MED4  ids=['PMM1438–1439', 'PMM1450–1457']
   - ndh  [lookup_miss]  strain=Prochlorococcus MED4

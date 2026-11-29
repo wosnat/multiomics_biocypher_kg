@@ -4,65 +4,163 @@
     "doi": null,
     "strains": [
       "Prochlorococcus MED4",
-      "Phage"
+      "Prochlorococcus phage P-HM2"
     ],
-    "model": "gpt-4.1",
+    "model": "gpt-6.2-sol",
     "n_chunks": 2,
     "chunk_pages": 15,
-    "self_assessment": "high",
+    "self_assessment": "low",
     "uncaptured_identifiers": "many",
-    "uncaptured_identifiers_note": "Supplementary tables (S3 Table) likely list locus tags for Prochlorococcus MED4 genes, but these are not included here as they are not in the main text.; Numerous NCBI locus tags and DEGs are referenced as being in S1, S5, S6, and S7 Tables, but none are printed in the narrative text.",
-    "extracted_at": "2026-06-04T15:55:51.844934",
-    "input_tokens": 29615,
-    "output_tokens": 2353,
+    "uncaptured_identifiers_note": "Figures 2\u20133 contain labels for genes not named in the narrative; Supplementary Tables S2\u2013S4 are referenced for gene-level identifiers, but their full contents were not supplied.",
+    "extracted_at": "2026-11-29T09:57:27.334281",
+    "input_tokens": 59903,
+    "output_tokens": 5076,
     "resolution": {
-      "gene_records": 26,
-      "genes_resolved": 16,
+      "gene_records": 45,
+      "genes_resolved": 20,
       "gene_methods": {
-        "multi:v": 15,
-        "no_mapping": 6,
-        "multi_named:v": 1,
-        "unresolved": 4
+        "no_mapping": 9,
+        "unspecified_strain": 2,
+        "unresolved": 14,
+        "multi:v": 19,
+        "multi_named:v": 1
       },
-      "pathway_records": 4,
-      "pathways_resolved": 3,
+      "pathway_records": 5,
+      "pathways_resolved": 5,
       "pathway_methods": {
-        "id": 3,
-        "unresolved": 1
+        "id": 5
       },
       "paper_strains": [
         "Prochlorococcus MED4",
-        "Phage"
+        "Prochlorococcus phage P-HM2"
       ],
-      "captured_identifiers": 8,
-      "truncated_identifiers": 0,
-      "truncated_examples": [],
+      "captured_identifiers": 12,
+      "truncated_identifiers": 6,
+      "truncated_examples": [
+        "11",
+        "14",
+        "17",
+        "19",
+        "6",
+        "7"
+      ],
       "unresolved_reasons": {
-        "lookup_miss": 10
+        "no_mapping": 9,
+        "unspecified_strain": 2,
+        "descriptive_only": 7,
+        "lookup_miss": 7
       }
     }
   },
   "genes": [
     {
-      "surface_form": "psbA",
-      "gene_name": "psbA",
+      "surface_form": "Calvin cycle inhibitor CP12",
+      "gene_name": "cp12",
       "identifiers": [],
       "prominence": "central",
-      "evidence": "phage genes for the light reactions (psbA) ... were highly expressed during infection in the light (Introduction, p2)",
-      "mention_strain": "all",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0223",
-      "resolved_from": "psbA",
-      "resolution_method": "multi:v"
+      "evidence": "\u201ccp12 (Calvin cycle inhibitor CP12) and talC (transaldolase), were among the most highly expressed phage genes in the light\u201d (Results, p. 7)",
+      "mention_strain": "Prochlorococcus phage P-HM2",
+      "strain": "Prochlorococcus phage P-HM2",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "no_mapping"
     },
     {
-      "surface_form": "talC",
+      "surface_form": "transaldolase",
       "gene_name": "talC",
       "identifiers": [],
       "prominence": "central",
-      "evidence": "phage genes for ... pentose phosphate pathway (talC, gnd, zwf) ... were highly expressed during infection in the light (Introduction, p2)",
-      "mention_strain": "Phage",
-      "strain": "Phage",
+      "evidence": "\u201ccp12 (Calvin cycle inhibitor CP12) and talC (transaldolase), were among the most highly expressed phage genes in the light\u201d (Results, p. 7)",
+      "mention_strain": "Prochlorococcus phage P-HM2",
+      "strain": "Prochlorococcus phage P-HM2",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "no_mapping"
+    },
+    {
+      "surface_form": "phage psbA",
+      "gene_name": "psbA",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cphage psbA, cp12, talC, nrdA, and nrdB were expressed concurrently\u201d (Results, p. 7)",
+      "mention_strain": "Prochlorococcus phage P-HM2",
+      "strain": "Prochlorococcus phage P-HM2",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "no_mapping"
+    },
+    {
+      "surface_form": "psbD",
+      "gene_name": "psbD",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cpsbA and psbD, photosystem II D1 and D2 proteins\u201d (Results, Fig. 1 caption, p. 7)",
+      "mention_strain": "Prochlorococcus phage P-HM2",
+      "strain": "Prochlorococcus phage P-HM2",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "no_mapping"
+    },
+    {
+      "surface_form": "high-light inducible proteins",
+      "gene_name": "hli",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201chli, high-light inducible proteins\u201d (Results, Fig. 1 caption, p. 7)",
+      "mention_strain": "Prochlorococcus phage P-HM2",
+      "strain": "Prochlorococcus phage P-HM2",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "no_mapping"
+    },
+    {
+      "surface_form": "ribonucleotide reductase alpha subunit",
+      "gene_name": "nrdA",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cRNR genes (nrdA and nrdB) were among the highly expressed phage middle cluster.\u201d (Discussion, p. 13)",
+      "mention_strain": "Prochlorococcus phage P-HM2",
+      "strain": "Prochlorococcus phage P-HM2",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "no_mapping"
+    },
+    {
+      "surface_form": "ribonucleotide reductase beta subunit",
+      "gene_name": "nrdB",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cRNR genes (nrdA and nrdB) were among the highly expressed phage middle cluster.\u201d (Discussion, p. 13)",
+      "mention_strain": "Prochlorococcus phage P-HM2",
+      "strain": "Prochlorococcus phage P-HM2",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "no_mapping"
+    },
+    {
+      "surface_form": "g61",
+      "gene_name": "g61",
+      "identifiers": [
+        "g61"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201cknown T4-like phage early/middle genes (g61, g43)\u201d (Results, p. 7)",
+      "mention_strain": "Prochlorococcus phage P-HM2",
+      "strain": "Prochlorococcus phage P-HM2",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "no_mapping"
+    },
+    {
+      "surface_form": "g43",
+      "gene_name": "g43",
+      "identifiers": [
+        "g43"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201cknown T4-like phage early/middle genes (g61, g43)\u201d (Results, p. 7)",
+      "mention_strain": "Prochlorococcus phage P-HM2",
+      "strain": "Prochlorococcus phage P-HM2",
       "locus_tag": null,
       "resolved_from": "",
       "resolution_method": "no_mapping"
@@ -72,205 +170,31 @@
       "gene_name": "gnd",
       "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "phage genes for ... pentose phosphate pathway (talC, gnd, zwf) ... were highly expressed during infection in the light (Introduction, p2)",
-      "mention_strain": "Phage",
-      "strain": "Phage",
+      "evidence": "\u201cpentose phosphate pathway (talC, gnd, zwf)\u201d (Introduction, p. 2)",
+      "mention_strain": "unspecified",
+      "strain": "unspecified",
       "locus_tag": null,
       "resolved_from": "",
-      "resolution_method": "no_mapping"
+      "resolution_method": "unspecified_strain"
     },
     {
       "surface_form": "zwf",
       "gene_name": "zwf",
       "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "phage genes for ... pentose phosphate pathway (talC, gnd, zwf) ... were highly expressed during infection in the light (Introduction, p2)",
-      "mention_strain": "Phage",
-      "strain": "Phage",
+      "evidence": "\u201cpentose phosphate pathway (talC, gnd, zwf)\u201d (Introduction, p. 2)",
+      "mention_strain": "unspecified",
+      "strain": "unspecified",
       "locus_tag": null,
       "resolved_from": "",
-      "resolution_method": "no_mapping"
+      "resolution_method": "unspecified_strain"
     },
     {
-      "surface_form": "cp12",
-      "gene_name": "cp12",
+      "surface_form": "ferredoxin\u2013NADP+ reductase (FNR)",
+      "gene_name": "",
       "identifiers": [],
       "prominence": "central",
-      "evidence": "phage gene for CP12, which putatively inhibits the Calvin cycle enzyme ... was highly expressed in light infection (Abstract, p1)",
-      "mention_strain": "Phage",
-      "strain": "Phage",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "no_mapping"
-    },
-    {
-      "surface_form": "nrdA",
-      "gene_name": "nrdA",
-      "identifiers": [],
-      "prominence": "central",
-      "evidence": "phage psbA, cp12, talC, nrdA, and nrdB were expressed concurrently with known T4-like phage early/middle genes (Introduction, p2)",
-      "mention_strain": "Phage",
-      "strain": "Phage",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "no_mapping"
-    },
-    {
-      "surface_form": "nrdB",
-      "gene_name": "nrdB",
-      "identifiers": [],
-      "prominence": "central",
-      "evidence": "phage psbA, cp12, talC, nrdA, and nrdB were expressed concurrently with known T4-like phage early/middle genes (Introduction, p2)",
-      "mention_strain": "Phage",
-      "strain": "Phage",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "no_mapping"
-    },
-    {
-      "surface_form": "hli genes (hli5,6,7,11,14,17,19,22)",
-      "gene_name": "",
-      "identifiers": [
-        "hli5",
-        "hli6",
-        "hli7",
-        "hli11",
-        "hli14",
-        "hli17",
-        "hli19",
-        "hli22"
-      ],
-      "prominence": "central",
-      "evidence": "high-light inducible genes (hli5,6,7,11,14,17,19) ... were enriched in light (depleted in dark) much more so in infected than uninfected cells (Results, p8)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1404",
-      "resolved_from": "hli5",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "hli genes (hli5,6,7,11,14,17,19,22)",
-      "gene_name": "",
-      "identifiers": [
-        "hli5",
-        "hli6",
-        "hli7",
-        "hli11",
-        "hli14",
-        "hli17",
-        "hli19",
-        "hli22"
-      ],
-      "prominence": "central",
-      "evidence": "high-light inducible genes (hli5,6,7,11,14,17,19) ... were enriched in light (depleted in dark) much more so in infected than uninfected cells (Results, p8)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1317",
-      "resolved_from": "hli6",
-      "resolution_method": "multi_named:v"
-    },
-    {
-      "surface_form": "hli genes (hli5,6,7,11,14,17,19,22)",
-      "gene_name": "",
-      "identifiers": [
-        "hli5",
-        "hli6",
-        "hli7",
-        "hli11",
-        "hli14",
-        "hli17",
-        "hli19",
-        "hli22"
-      ],
-      "prominence": "central",
-      "evidence": "high-light inducible genes (hli5,6,7,11,14,17,19) ... were enriched in light (depleted in dark) much more so in infected than uninfected cells (Results, p8)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1385",
-      "resolved_from": "hli11",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "hli genes (hli5,6,7,11,14,17,19,22)",
-      "gene_name": "",
-      "identifiers": [
-        "hli5",
-        "hli6",
-        "hli7",
-        "hli11",
-        "hli14",
-        "hli17",
-        "hli19",
-        "hli22"
-      ],
-      "prominence": "central",
-      "evidence": "high-light inducible genes (hli5,6,7,11,14,17,19) ... were enriched in light (depleted in dark) much more so in infected than uninfected cells (Results, p8)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1135",
-      "resolved_from": "hli14",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "hli genes (hli5,6,7,11,14,17,19,22)",
-      "gene_name": "",
-      "identifiers": [
-        "hli5",
-        "hli6",
-        "hli7",
-        "hli11",
-        "hli14",
-        "hli17",
-        "hli19",
-        "hli22"
-      ],
-      "prominence": "central",
-      "evidence": "high-light inducible genes (hli5,6,7,11,14,17,19) ... were enriched in light (depleted in dark) much more so in infected than uninfected cells (Results, p8)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0815",
-      "resolved_from": "hli19",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "hli genes (hli5,6,7,11,14,17,19,22)",
-      "gene_name": "",
-      "identifiers": [
-        "hli5",
-        "hli6",
-        "hli7",
-        "hli11",
-        "hli14",
-        "hli17",
-        "hli19",
-        "hli22"
-      ],
-      "prominence": "central",
-      "evidence": "high-light inducible genes (hli5,6,7,11,14,17,19) ... were enriched in light (depleted in dark) much more so in infected than uninfected cells (Results, p8)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0689",
-      "resolved_from": "hli22",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "plastoquinol terminal oxidase (PTOX)",
-      "gene_name": "PTOX",
-      "identifiers": [],
-      "prominence": "central",
-      "evidence": "plastoquinol terminal oxidase (PTOX) were enriched in light (depleted in dark) much more so in infected than uninfected cells (Results, p8)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0336",
-      "resolved_from": "PTOX",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "cytochrome c oxidase (COX)",
-      "gene_name": "COX",
-      "identifiers": [],
-      "prominence": "central",
-      "evidence": "cytochrome c oxidase (COX)\u2014suggesting a requirement for maintenance of electron flow in the thylakoid membrane (Results, p8)",
+      "evidence": "\u201cThe large decrease in host FNR transcripts during infection points to diminished electron flow through this oxidoreductase.\u201d (Discussion, p. 13)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": null,
@@ -278,11 +202,59 @@
       "resolution_method": "unresolved"
     },
     {
+      "surface_form": "plastoquinol terminal oxidase (PTOX)",
+      "gene_name": "",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cHost PTOX and COX transcripts were both enriched in light infection\u201d (Discussion, p. 13)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM0336",
+      "resolved_from": "plastoquinol terminal oxidase (PTOX)",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "COX subunit VIb-like",
+      "gene_name": "",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cenriched in light infection but diminished in dark infection: COX subunit VIb-like and RpoD-like sigma factor.\u201d (Results, p. 10)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "cytochrome b6f",
+      "gene_name": "petN",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201cThe decrease in transcripts of genes encoding cytochrome b6f and COX is notable\u201d (Results, p. 10; subunit labeled petN in Fig. 2A)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM0740",
+      "resolved_from": "petN",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "host psbA",
+      "gene_name": "psbA",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201chost psbA was enriched in light infection but not dark infection\u201d (Results, p. 8)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM0223",
+      "resolved_from": "psbA",
+      "resolution_method": "multi:v"
+    },
+    {
       "surface_form": "psbK",
       "gene_name": "psbK",
       "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "psbA and psbK and cytochrome c oxidase (COX)\u2014suggesting a requirement for maintenance of electron flow (Results, p8)",
+      "prominence": "central",
+      "evidence": "\u201cthe host psbA and psbK response was contingent on both infection and light\u201d (Results, p. 8)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0272",
@@ -290,23 +262,11 @@
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "Ferredoxin\u2013NADP+ reductase (FNR)",
-      "gene_name": "FNR",
-      "identifiers": [],
-      "prominence": "central",
-      "evidence": "Among the most diminished transcripts in both light and dark infection was ferredoxin\u2013NADP+ reductase (FNR) (Abstract, p1)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "ycf37",
+      "surface_form": "photosystem I assembly protein Ycf37",
       "gene_name": "ycf37",
       "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "Host transcripts that were diminished in light infection included photosystem I assembly protein Ycf37 (Results, p8)",
+      "prominence": "central",
+      "evidence": "\u201cexpression of ycf37, encoding photosystem I assembly protein Ycf37 [59], was diminished.\u201d (Discussion, p. 13)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1663",
@@ -314,11 +274,181 @@
       "resolution_method": "multi:v"
     },
     {
+      "surface_form": "hli5",
+      "gene_name": "hli5",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201chigh-light inducible genes (hli5,6,7,11,14,17,19)\u201d (Results, p. 8)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM1404",
+      "resolved_from": "hli5",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "hli6",
+      "gene_name": "hli6",
+      "identifiers": [
+        "6"
+      ],
+      "prominence": "central",
+      "evidence": "\u201chigh-light inducible genes (hli5,6,7,11,14,17,19)\u201d (Results, p. 8)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM1317",
+      "resolved_from": "hli6",
+      "resolution_method": "multi_named:v"
+    },
+    {
+      "surface_form": "hli7",
+      "gene_name": "hli7",
+      "identifiers": [
+        "7"
+      ],
+      "prominence": "central",
+      "evidence": "\u201chigh-light inducible genes (hli5,6,7,11,14,17,19)\u201d (Results, p. 8)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "hli11",
+      "gene_name": "hli11",
+      "identifiers": [
+        "11"
+      ],
+      "prominence": "central",
+      "evidence": "\u201chigh-light inducible genes (hli5,6,7,11,14,17,19)\u201d (Results, p. 8)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM1385",
+      "resolved_from": "hli11",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "hli14",
+      "gene_name": "hli14",
+      "identifiers": [
+        "14"
+      ],
+      "prominence": "central",
+      "evidence": "\u201chigh-light inducible genes (hli5,6,7,11,14,17,19)\u201d (Results, p. 8)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM1135",
+      "resolved_from": "hli14",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "hli17",
+      "gene_name": "hli17",
+      "identifiers": [
+        "17"
+      ],
+      "prominence": "central",
+      "evidence": "\u201chigh-light inducible genes (hli5,6,7,11,14,17,19)\u201d (Results, p. 8)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "hli19",
+      "gene_name": "hli19",
+      "identifiers": [
+        "19"
+      ],
+      "prominence": "central",
+      "evidence": "\u201chigh-light inducible genes (hli5,6,7,11,14,17,19)\u201d (Results, p. 8)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM0815",
+      "resolved_from": "hli19",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "hli22",
+      "gene_name": "hli22",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cDiminished transcripts included hli22 (not among the enriched hli transcripts in light infection)\u201d (Results, p. 10)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM0689",
+      "resolved_from": "hli22",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "host gene for CP12",
+      "gene_name": "cp12",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cthe host gene for CP12 (cp12) is enriched\u201d (Discussion, p. 13)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM0220",
+      "resolved_from": "cp12",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "glyceraldehyde-3-phosphate dehydrogenase (GAPDH)",
+      "gene_name": "gap2",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cglyceraldehyde-3-phosphate dehydrogenase (gap2) and phosphoribulokinase (prkB) are diminished\u201d (Discussion, p. 13)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM0023",
+      "resolved_from": "gap2",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "phosphoribulokinase",
+      "gene_name": "prkB",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cglyceraldehyde-3-phosphate dehydrogenase (gap2) and phosphoribulokinase (prkB) are diminished\u201d (Discussion, p. 13)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM0785",
+      "resolved_from": "prkB",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "RpoD-like sigma factor",
+      "gene_name": "rpoD",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cHost sigma factor RpoD transcripts were enriched in light infection but diminished in dark infection.\u201d (Results, p. 8)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM0496",
+      "resolved_from": "rpoD",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "transcription factor CopG",
+      "gene_name": "copG",
+      "identifiers": [
+        "CyCOG 3686"
+      ],
+      "prominence": "central",
+      "evidence": "\u201ctranscripts of copG, for the transcription factor CopG, were enriched in the dark in both infected and uninfected treatments.\u201d (Discussion, p. 14)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
+    },
+    {
       "surface_form": "ftsZ",
       "gene_name": "ftsZ",
       "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "cell division (ftsZ) and sigma factor (rpoD) transcripts among the most diminished (Results, p8)",
+      "evidence": "\u201cftsZ transcripts were also diminished in all dark treatments\u201d (Results, p. 8)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1309",
@@ -330,7 +460,7 @@
       "gene_name": "ftsK",
       "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "Cell division transcripts ftsZ, ftsK, and tig were also diminished in light infection (Results, p8)",
+      "evidence": "\u201cCell division transcripts ftsZ, ftsK, and tig were also diminished in light infection.\u201d (Results, p. 8)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": null,
@@ -342,7 +472,7 @@
       "gene_name": "tig",
       "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "Cell division transcripts ftsZ, ftsK, and tig were also diminished in light infection (Results, p8)",
+      "evidence": "\u201cCell division transcripts ftsZ, ftsK, and tig were also diminished in light infection.\u201d (Results, p. 8)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1655",
@@ -350,23 +480,23 @@
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "rpoD",
-      "gene_name": "rpoD",
+      "surface_form": "proline iminopeptidase",
+      "gene_name": "",
       "identifiers": [],
-      "prominence": "central",
-      "evidence": "Host sigma factor RpoD transcripts were enriched in light infection but diminished in dark infection (Results, p8)",
+      "prominence": "peripheral",
+      "evidence": "\u201cproline iminopeptidase and transcriptional regulation (copG) transcripts among the most enriched\u201d (Results, p. 8)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0496",
-      "resolved_from": "rpoD",
-      "resolution_method": "multi:v"
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
     },
     {
-      "surface_form": "amt1",
+      "surface_form": "ammonium transporter",
       "gene_name": "amt1",
       "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "Transcripts enriched only in dark infection included those encoding transport functions (amt1 for ammonium transporter, several porins) (Results, p10)",
+      "evidence": "\u201cThe increase in transcripts of genes encoding several porins and an ammonium transporter (amt1)\u201d (Results, p. 10)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0263",
@@ -374,35 +504,112 @@
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "gap2",
-      "gene_name": "gap2",
+      "surface_form": "several porins",
+      "gene_name": "som",
       "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "host genes for the key Calvin cycle enzymes glyceraldehyde-3-phosphate dehydrogenase (gap2) ... are diminished (Discussion, p13)",
+      "evidence": "\u201cThe increase in transcripts of genes encoding several porins and an ammonium transporter (amt1)\u201d (Results, p. 10; two porin rows labeled som in Fig. 2A)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0023",
-      "resolved_from": "gap2",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "Crp family",
+      "gene_name": "",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201ctranscription (Crp family), and translation (tRNAs and 5S RNA).\u201d (Results, p. 10)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "5S RNA",
+      "gene_name": "",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201ctranscription (Crp family), and translation (tRNAs and 5S RNA).\u201d (Results, p. 10)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "pcyA",
+      "gene_name": "pcyA",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201cpigment biosynthesis (pcyA), LPS biosynthesis, proteolysis (clpS), nuclease (RNase III)\u201d (Results, p. 10)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM0747",
+      "resolved_from": "pcyA",
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "prkB",
-      "gene_name": "prkB",
+      "surface_form": "clpS",
+      "gene_name": "clpS",
       "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "host genes for the key Calvin cycle enzymes glyceraldehyde-3-phosphate dehydrogenase (gap2) and phosphoribulokinase (prkB) are diminished (Discussion, p13)",
+      "evidence": "\u201cproteolysis (clpS), nuclease (RNase III), transcription (rpoD), and translation (tRNAs).\u201d (Results, p. 10)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0785",
-      "resolved_from": "prkB",
+      "locus_tag": "PMM1499",
+      "resolved_from": "clpS",
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "copG",
-      "gene_name": "copG",
+      "surface_form": "RNase III",
+      "gene_name": "",
+      "identifiers": [
+        "COG1939"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201cnuclease (RNase III)\u201d (Results, p. 10); \u201cCOG1939: Ribonuclease III family protein\u201d (Fig. 2A, p. 9)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "tRNA-Arg2",
+      "gene_name": "",
+      "identifiers": [
+        "tRNA-Arg2",
+        "tRNA-Arg-CCG"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201cThe other three were diminished in both light and dark infection: FNR, tRNA-Arg2, and photosystem I assembly protein Ycf37.\u201d (Results, p. 10; anticodon label in Fig. 2)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "ferredoxin (Fd)",
+      "gene_name": "",
       "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "transcriptional regulation (copG) transcripts among the most enriched (Results, p8)",
+      "evidence": "\u201cIn linear PET, NADP+ receives electrons from ferredoxin (Fd) via FNR\u201d (Discussion, p. 13)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "plastocyanin (PC)",
+      "gene_name": "",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201cthis complex in accepting electrons from the plastocyanin (PC) pool during infection\u201d (Discussion, p. 13)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": null,
@@ -412,39 +619,48 @@
   ],
   "pathways": [
     {
-      "surface_form": "pentose phosphate pathway",
-      "kegg_pathway_id_raw": "ko00030",
+      "surface_form": "Photosynthesis: photosynthetic electron transport and cyclic photophosphorylation",
+      "kegg_pathway_id_raw": "map00195",
       "prominence": "central",
-      "evidence": "phage augment NADPH production via the pentose phosphate pathway (PPP) (Abstract, p1)",
+      "evidence": "\u201cphage can direct PET to favor cyclic photophosphorylation and ATP production, using oxidases as terminal electron acceptors.\u201d (Conclusion, p. 14)",
+      "pathway_id": "ko00195",
+      "pathway_name": "photosynthesis",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "Pentose phosphate pathway",
+      "kegg_pathway_id_raw": "map00030",
+      "prominence": "central",
+      "evidence": "\u201cthe pentose phosphate pathway is the primary source of NADPH\u201d (Discussion, p. 10)",
       "pathway_id": "ko00030",
       "pathway_name": "pentose phosphate pathway",
       "resolution_method": "id"
     },
     {
-      "surface_form": "Calvin cycle",
-      "kegg_pathway_id_raw": "ko00710",
+      "surface_form": "Carbon fixation by the Calvin cycle",
+      "kegg_pathway_id_raw": "map00710",
       "prominence": "central",
-      "evidence": "phage gene for CP12, which putatively inhibits the Calvin cycle enzyme ... was highly expressed in light infection (Abstract, p1)",
+      "evidence": "\u201cNADPH is not consumed by carbon fixation, which is inhibited under phage infection\u201d (Discussion, p. 10)",
       "pathway_id": "ko00710",
       "pathway_name": "carbon fixation by calvin cycle",
       "resolution_method": "id"
     },
     {
-      "surface_form": "photosynthetic electron transport (PET)",
-      "kegg_pathway_id_raw": "",
+      "surface_form": "Nucleotide metabolism: nucleotide biosynthesis",
+      "kegg_pathway_id_raw": "map01232",
       "prominence": "central",
-      "evidence": "Many cyanophages encode multiple photosynthetic electron transport (PET) proteins (Abstract, p1)",
-      "pathway_id": null,
-      "pathway_name": null,
-      "resolution_method": "unresolved"
+      "evidence": "\u201cThe sink of ATP and NADPH is proposed to be cyanophage nucleotide biosynthesis.\u201d (Discussion, p. 10)",
+      "pathway_id": "ko01232",
+      "pathway_name": "nucleotide metabolism",
+      "resolution_method": "id"
     },
     {
-      "surface_form": "nucleotide biosynthesis",
-      "kegg_pathway_id_raw": "ko00230",
-      "prominence": "central",
-      "evidence": "nucleotide biosynthesis is a key product of cyanophage-infected host metabolism; indeed, nucleotide biosynthesis genes are common in cyanophage genomes (Introduction, p2)",
-      "pathway_id": "ko00230",
-      "pathway_name": "purine metabolism",
+      "surface_form": "Lipopolysaccharide biosynthesis",
+      "kegg_pathway_id_raw": "map00540",
+      "prominence": "peripheral",
+      "evidence": "\u201cpigment biosynthesis (pcyA), LPS biosynthesis, proteolysis (clpS)\u201d (Results, p. 10)",
+      "pathway_id": "ko00540",
+      "pathway_name": "lipopolysaccharide biosynthesis",
       "resolution_method": "id"
     }
   ]

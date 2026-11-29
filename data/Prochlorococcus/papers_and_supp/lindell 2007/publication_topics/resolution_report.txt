@@ -1,27 +1,31 @@
 Topics resolution report: Lindell 2007
-Strains: ['Prochlorococcus MED4', 'Phage']
+Strains: ['Prochlorococcus MED4', 'Prochlorococcus phage P-SSP7']
 
-Genes:    14/26 resolved (53.8%)
-  methods: multi:v=14, no_mapping=6, unresolved=6
-Pathways: 1/1 resolved (100.0%)
-  methods: id=1
+Genes:    16/31 resolved (51.6%)
+  methods: multi:v=15, multi_ci:v=1, no_mapping=9, unresolved=6
+Pathways: 7/7 resolved (100.0%)
+  methods: id=7
 
-Captured identifiers: 31  (truncated/bare-number: 0)
-Unresolved gene reasons: {'lookup_miss': 12}
+Captured identifiers: 15  (truncated/bare-number: 0)
+Unresolved gene reasons: {'no_mapping': 9, 'lookup_miss': 3, 'descriptive_only': 3}
     descriptive_only = function/enzyme phrase, no symbol or id (paper style)
     truncated_id_only = bare locus number, recoverable via strain prefix
     lookup_miss       = had a name/full id but no mapping match
+    no_mapping        = attributed strain has no gene mapping (e.g. a phage)
 
-Unresolved gene mentions (12):
-  - psbA  [lookup_miss]  strain=Phage  ids=['psbA', 'ORF 027']
-  - hli  [lookup_miss]  strain=Phage  ids=['hli', 'ORF 026']
-  - talC  [lookup_miss]  strain=Phage  ids=['talC', 'ORF 054']
-  - nrd  [lookup_miss]  strain=Phage  ids=['nrd', 'ORF 020']
-  - marR  [lookup_miss]  strain=Phage  ids=['marR']
-  - DNA polymerase gene (gene 5/DNApol)  [lookup_miss]  strain=Phage  ids=['gene 5', 'DNApol']
-  - hli  [lookup_miss]  strain=Prochlorococcus MED4  ids=['hli']
-  - rbcLS  [lookup_miss]  strain=Prochlorococcus MED4  ids=['rbcLS']
-  - dus  [lookup_miss]  strain=Prochlorococcus MED4  ids=['dus']
-  - AAA ATPase family gene  [lookup_miss]  strain=Prochlorococcus MED4  ids=['AAA ATPase family gene']
-  - HNH endonuclease  [lookup_miss]  strain=Prochlorococcus MED4  ids=['HNH endonuclease']
-  - sigma factor genes  [lookup_miss]  strain=Prochlorococcus MED4  ids=['sigma factor genes']
+Unresolved gene mentions (15):
+  - nrd  [no_mapping]  strain=Prochlorococcus phage P-SSP7  ids=['ORF 020', 'nrd-020']
+  - hli  [no_mapping]  strain=Prochlorococcus phage P-SSP7  ids=['ORF 026', 'hli-026']
+  - psbA  [no_mapping]  strain=Prochlorococcus phage P-SSP7  ids=['ORF 027', 'psbA-027']
+  - talC  [no_mapping]  strain=Prochlorococcus phage P-SSP7  ids=['ORF 054', 'talC-054']
+  - marR  [no_mapping]  strain=Prochlorococcus phage P-SSP7
+  - T7 homologue (g0.7)  [no_mapping]  strain=Prochlorococcus phage P-SSP7  ids=['g0.7']
+  - RNA polymerase (RNAP)  [no_mapping]  strain=Prochlorococcus phage P-SSP7  ids=['RNAP']
+  - ORF 052  [no_mapping]  strain=Prochlorococcus phage P-SSP7  ids=['ORF 052']
+  - DNApol  [no_mapping]  strain=Prochlorococcus phage P-SSP7  ids=['gene 5', 'DNApol']
+  - hli  [lookup_miss]  strain=Prochlorococcus MED4
+  - rbcLS  [lookup_miss]  strain=Prochlorococcus MED4
+  - dus  [lookup_miss]  strain=Prochlorococcus MED4
+  - AAA ATPase family gene  [descriptive_only]  strain=Prochlorococcus MED4
+  - HNH endonuclease  [descriptive_only]  strain=Prochlorococcus MED4
+  - heat-shock genes  [descriptive_only]  strain=Prochlorococcus MED4

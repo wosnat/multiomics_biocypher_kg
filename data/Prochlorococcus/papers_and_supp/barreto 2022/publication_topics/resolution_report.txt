@@ -1,51 +1,51 @@
 Topics resolution report: Barreto 2022
 Strains: ['Prochlorococcus MIT9312', 'Synechococcus CC9311', 'Synechococcus WH8102', 'Alteromonas macleodii EZ55']
 
-Genes:    6/37 resolved (16.2%)
-  methods: multi:v=6, unresolved=31
-Pathways: 7/10 resolved (70.0%)
-  methods: id=7, unresolved=3
+Genes:    21/54 resolved (38.9%)
+  methods: multi:v=20, multi_ci:v=1, unresolved=33
+Pathways: 17/18 resolved (94.4%)
+  methods: id=17, unresolved=1
 
-Captured identifiers: 0  (truncated/bare-number: 0)
-Unresolved gene reasons: {'descriptive_only': 29, 'lookup_miss': 2}
+Captured identifiers: 39  (truncated/bare-number: 0)
+Unresolved gene reasons: {'lookup_miss': 11, 'descriptive_only': 22}
     descriptive_only = function/enzyme phrase, no symbol or id (paper style)
     truncated_id_only = bare locus number, recoverable via strain prefix
     lookup_miss       = had a name/full id but no mapping match
 
-Unresolved gene mentions (31):
-  - catalase  [descriptive_only]  strain=Alteromonas macleodii EZ55
+Unresolved gene mentions (33):
+  - monofunctional catalases  [lookup_miss]  strain=Alteromonas macleodii EZ55  ids=['catalase 1', 'catalase 2']
   - catalase-peroxidase  [descriptive_only]  strain=Alteromonas macleodii EZ55
-  - alkyl hydroperoxide reductase  [descriptive_only]  strain=Alteromonas macleodii EZ55
-  - NH4+ transporter  [descriptive_only]  strain=Alteromonas macleodii EZ55
-  - fucose permease  [descriptive_only]  strain=Alteromonas macleodii EZ55
+  - alkylhydroperoxide reductase genes  [descriptive_only]  strain=Alteromonas macleodii EZ55
+  - glcDF  [lookup_miss]  strain=Alteromonas macleodii EZ55  ids=['glcDF', 'GlcDF']
+  - plant-like LOX/GOX enzyme candidates  [lookup_miss]  strain=Alteromonas macleodii EZ55  ids=['LOX', 'GOX']
+  - 2PG phosphatase (no analog detected)  [descriptive_only]  strain=Prochlorococcus MIT9312
+  - tartronate semialdehyde reductase candidate  [descriptive_only]  strain=Alteromonas macleodii EZ55
+  - tartronate semialdehyde reductase candidate  [descriptive_only]  strain=Synechococcus CC9311
+  - tartronate semialdehyde reductase candidate  [descriptive_only]  strain=Synechococcus WH8102
+  - hyi  [lookup_miss]  strain=Alteromonas macleodii EZ55  ids=['hyi']
+  - glyoxylate carboligase (no candidate detected)  [descriptive_only]  strain=all
+  - aceB  [lookup_miss]  strain=Alteromonas macleodii EZ55  ids=['aceB']
+  - nitrogen regulatory protein P-II  [lookup_miss]  strain=Alteromonas macleodii EZ55  ids=['P-II']
+  - ammonium transporter  [descriptive_only]  strain=Alteromonas macleodii EZ55
+  - phosphate transporters  [descriptive_only]  strain=Alteromonas macleodii EZ55
+  - iron transporters  [descriptive_only]  strain=Alteromonas macleodii EZ55
   - acetate transporter  [descriptive_only]  strain=Alteromonas macleodii EZ55
+  - lactate transporters  [descriptive_only]  strain=Alteromonas macleodii EZ55
+  - propanoate transporters  [descriptive_only]  strain=Alteromonas macleodii EZ55
+  - fucose permeases  [descriptive_only]  strain=Alteromonas macleodii EZ55
   - B-vitamin transport genes  [descriptive_only]  strain=Alteromonas macleodii EZ55
-  - glycine cleavage system (GCS)  [descriptive_only]  strain=Alteromonas macleodii EZ55
-  - malate synthase  [descriptive_only]  strain=Alteromonas macleodii EZ55
-  - isocitrate lyase  [descriptive_only]  strain=Alteromonas macleodii EZ55
-  - valine catabolism genes  [descriptive_only]  strain=Alteromonas macleodii EZ55
-  - acetate catabolism genes  [descriptive_only]  strain=Alteromonas macleodii EZ55
-  - glycine betaine synthesis genes  [descriptive_only]  strain=Alteromonas macleodii EZ55
-  - pyruvate dehydrogenase  [descriptive_only]  strain=Alteromonas macleodii EZ55
-  - beta-oxidation of fatty acids genes  [descriptive_only]  strain=Alteromonas macleodii EZ55
-  - glycine betaine metabolism genes  [descriptive_only]  strain=Alteromonas macleodii EZ55
+  - sucrose phosphorylase  [descriptive_only]  strain=Alteromonas macleodii EZ55
+  - amylosucrase  [descriptive_only]  strain=Alteromonas macleodii EZ55
+  - RUBISCO genes  [lookup_miss]  strain=Prochlorococcus MIT9312  ids=['rbcLS']
+  - RUBISCO genes  [lookup_miss]  strain=Synechococcus WH8102  ids=['rbcLS']
+  - rubisco  [lookup_miss]  strain=Synechococcus CC9311  ids=['rbcLS']
   - carboxysome shell genes  [descriptive_only]  strain=Prochlorococcus MIT9312
-  - RUBISCO genes  [descriptive_only]  strain=Prochlorococcus MIT9312
-  - high-light inducible (HLI) genes  [descriptive_only]  strain=Prochlorococcus MIT9312
+  - carboxysome genes  [descriptive_only]  strain=Synechococcus WH8102
+  - high-light inducible (HLI) genes  [lookup_miss]  strain=Prochlorococcus MIT9312  ids=['HLI']
+  - high-light inducible (HLI) genes  [lookup_miss]  strain=Synechococcus CC9311  ids=['HLI']
+  - heat-shock proteins  [descriptive_only]  strain=Synechococcus CC9311
   - spectrin repeat co-culture response gene  [descriptive_only]  strain=Prochlorococcus MIT9312
-  - RUBISCO and carboxysome genes  [descriptive_only]  strain=Synechococcus WH8102
-  - N-acquisition genes  [descriptive_only]  strain=Synechococcus WH8102
-  - DNA mismatch repair system  [descriptive_only]  strain=Prochlorococcus MIT9312
-  - photosynthesis antenna protein synthesis genes  [descriptive_only]  strain=Synechococcus CC9311
-  - aminoacyl-tRNA biosynthesis genes  [descriptive_only]  strain=Synechococcus CC9311
-  - glcD  [lookup_miss]  strain=Alteromonas macleodii EZ55
-  - GlcDF fusion protein  [descriptive_only]  strain=Alteromonas macleodii EZ55
-  - lctD  [lookup_miss]  strain=Alteromonas macleodii EZ55
-  - glycolate/lactate oxidase (GOX/LOX)  [descriptive_only]  strain=Alteromonas macleodii EZ55
-  - nitrogen regulatory protein P-II  [descriptive_only]  strain=Alteromonas macleodii EZ55
-  - glutamine synthetase  [descriptive_only]  strain=Alteromonas macleodii EZ55
+  - nitrate transporter  [descriptive_only]  strain=Synechococcus WH8102
 
-Unresolved pathway mentions (3):
-  - amino acid catabolism  (raw id=—)
-  - methylcitrate cycle  (raw id=—)
-  - glycine betaine synthesis from choline  (raw id=—)
+Unresolved pathway mentions (1):
+  - Beta-hydroxyaspartate cycle  (raw id=—)

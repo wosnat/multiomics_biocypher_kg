@@ -5,14 +5,15 @@
     "strains": [
       "Prochlorococcus MED4"
     ],
-    "model": "gpt-4.1",
-    "self_assessment": "high",
-    "assessment_notes": "All genes and pathways included are explicitly named and discussed in the main text. No ambiguous strain attributions.",
-    "uncaptured_identifiers": "many",
-    "uncaptured_identifiers_note": "Supplementary tables (e.g., S3\u2013S14) and figures likely list additional gene locus tags and identifiers not mentioned in the main text.",
-    "extracted_at": "2026-06-04T10:06:38.276661",
-    "input_tokens": 19970,
-    "output_tokens": 1268
+    "model": "gpt-6.2-sol",
+    "n_chunks": 1,
+    "chunk_pages": 15,
+    "self_assessment": "medium",
+    "uncaptured_identifiers": "none",
+    "uncaptured_identifiers_note": "",
+    "extracted_at": "2026-11-29T09:56:07.048765",
+    "input_tokens": 25600,
+    "output_tokens": 2657
   },
   "genes": [
     {
@@ -21,41 +22,44 @@
       "identifiers": [],
       "strain": "Prochlorococcus MED4",
       "prominence": "central",
-      "evidence": "The global nitrogen stress response regulator, NtcA (Sauer et al., 1999), is responsible for inducing the expression of assimilation pathways for a variety of N compounds. Consistent with previous reports (Tolonen et al., 2006), we found that members of the NtcA regulon are induced in response to N deprivation in Prochlorococcus MED4 (Supplementary Table S5). (p5, Results)"
+      "evidence": "\u201cwe found that members of the NtcA regulon are induced in response to N deprivation in Prochlorococcus MED4\u201d (Results and discussion, p. 2271)"
     },
     {
-      "surface_form": "glnA",
+      "surface_form": "glutamine synthase gene glnA",
       "gene_name": "glnA",
       "identifiers": [],
       "strain": "Prochlorococcus MED4",
-      "prominence": "central",
-      "evidence": "Members of the NtcA regulon that exhibited increased transcript abundance during N-deprivation included genes encoding the assimilation pathways for urea and cyanate, as well as the glutamine synthase gene glnA (Supplementary Tables S3\u2013S6). (p5, Results)"
+      "prominence": "peripheral",
+      "evidence": "\u201cthe assimilation pathways for urea and cyanate, as well as the glutamine synthase gene glnA\u201d (Results and discussion, p. 2271)"
     },
     {
       "surface_form": "ureA-C",
       "gene_name": "",
       "identifiers": [
-        "ureA",
-        "ureB",
-        "ureC"
+        "ureA-C"
       ],
       "strain": "Prochlorococcus MED4",
-      "prominence": "central",
-      "evidence": "All subunits of the urease enzyme (ureA-C) were co-expressed and showed similar increases in relative abundance at 12 h post N deprivation. (p5, Results)"
+      "prominence": "peripheral",
+      "evidence": "\u201cAll subunits of the urease enzyme (ureA-C) were co-expressed and showed similar increases in relative abundance\u201d (Results and discussion, p. 2271)"
     },
     {
       "surface_form": "urtA-E",
       "gene_name": "",
       "identifiers": [
-        "urtA",
-        "urtB",
-        "urtC",
-        "urtD",
-        "urtE"
+        "urtA-E",
+        "Urt"
       ],
       "strain": "Prochlorococcus MED4",
-      "prominence": "central",
-      "evidence": "The urea transporter genes (urtA-E) were transcribed in a similar manner with the reads gathering at the TSS for urtA, the first gene in the operon (Supplementary Figure S1). (p5, Results)"
+      "prominence": "peripheral",
+      "evidence": "\u201cThe urea transporter genes (urtA-E) were transcribed in a similar manner\u201d (Results and discussion, p. 2271)"
+    },
+    {
+      "surface_form": "urtA",
+      "gene_name": "urtA",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "peripheral",
+      "evidence": "\u201cthe reads gathering at the TSS for urtA, the first gene in the operon\u201d (Results and discussion, p. 2271)"
     },
     {
       "surface_form": "Hli10",
@@ -65,7 +69,17 @@
       ],
       "strain": "Prochlorococcus MED4",
       "prominence": "peripheral",
-      "evidence": "One of these high light inducible proteins, Hli10, is encoded by a gene predicted to be regulated by NtcA (Tolonen et al., 2006). (p5, Results)"
+      "evidence": "\u201cOne of these high light inducible proteins, Hli10, is encoded by a gene predicted to be regulated by NtcA\u201d (Results and discussion, p. 2271)"
+    },
+    {
+      "surface_form": "ammonium transporter Amt1",
+      "gene_name": "",
+      "identifiers": [
+        "Amt1"
+      ],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "peripheral",
+      "evidence": "\u201ca marked increase in transcripts encoding the urea transporter Urt and ammonium transporter Amt1\u201d (Results and discussion, p. 2272)"
     },
     {
       "surface_form": "PMM0149 (ndhF)",
@@ -74,8 +88,8 @@
         "PMM0149"
       ],
       "strain": "Prochlorococcus MED4",
-      "prominence": "peripheral",
-      "evidence": "Figure 2 Primary transcriptome mapping to three genes during N deprivation. Values indicate the number of primary reads mapping to the (a). PMM0149 (ndhF)... (p7, Results)"
+      "prominence": "central",
+      "evidence": "\u201cPMM0149 (ndhF)\u201d (Results and discussion, Fig. 2a, p. 2273)"
     },
     {
       "surface_form": "PMM0058 (conserved hypothetical protein)",
@@ -84,42 +98,114 @@
         "PMM0058"
       ],
       "strain": "Prochlorococcus MED4",
-      "prominence": "peripheral",
-      "evidence": "Figure 2 Primary transcriptome mapping to three genes during N deprivation. Values indicate the number of primary reads mapping to the ... (b). PMM0058 (conserved hypothetical protein)... (p7, Results)"
+      "prominence": "central",
+      "evidence": "\u201cPMM0058 (conserved hypothetical protein)\u201d (Results and discussion, Fig. 2b, p. 2273)"
     },
     {
-      "surface_form": "PMM1485 (rpoB)",
+      "surface_form": "PMM1485 (rpoB); RNA polymerase",
       "gene_name": "rpoB",
       "identifiers": [
         "PMM1485"
       ],
       "strain": "Prochlorococcus MED4",
-      "prominence": "peripheral",
-      "evidence": "Figure 2 Primary transcriptome mapping to three genes during N deprivation. Values indicate the number of primary reads mapping to the ... (c). PMM1485 (rpoB)... (p7, Results)"
+      "prominence": "central",
+      "evidence": "\u201cPMM1485 (rpoB)\u201d (Fig. 2c, p. 2273); \u201cRNA polymerase, vital for producing actual transcripts, has an internal TSS\u201d (Results and discussion, p. 2275)"
     },
     {
-      "surface_form": "PMM0370 (cyanate ABC transporter)",
+      "surface_form": "cyanate ABC transporter (PMM0370)",
       "gene_name": "",
       "identifiers": [
         "PMM0370"
       ],
       "strain": "Prochlorococcus MED4",
       "prominence": "central",
-      "evidence": "Considering transcripts most relevant to N-stress, one of these\u2014the cyanate ABC transporter (PMM0370)\u2014evidences no structural differences between the full length translated protein and the shortened protein (Figure 3a, Supplementary Table S14). (p8, Results)"
+      "evidence": "\u201cthe cyanate ABC transporter (PMM0370)\u2014evidences no structural differences between the full length translated protein and the shortened protein\u201d (Results and discussion, p. 2274)"
+    },
+    {
+      "surface_form": "ferredoxin-NADP reductase",
+      "gene_name": "",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cFor ferredoxin-NADP reductase, there are no discernible changes in the threaded protein structure of the internal transcript\u201d (Results and discussion, p. 2275)"
+    },
+    {
+      "surface_form": "flavodoxin",
+      "gene_name": "",
+      "identifiers": [],
+      "strain": "unspecified",
+      "prominence": "peripheral",
+      "evidence": "\u201cProchlorococcus expresses the non-iron containing oxidoreductase flavodoxin instead of the iron-sulfur containing ferredoxin\u201d (Results and discussion, p. 2275)"
+    },
+    {
+      "surface_form": "ferredoxin",
+      "gene_name": "",
+      "identifiers": [],
+      "strain": "unspecified",
+      "prominence": "peripheral",
+      "evidence": "\u201cflavodoxin instead of the iron-sulfur containing ferredoxin\u201d (Results and discussion, p. 2275)"
+    },
+    {
+      "surface_form": "16 S rRNA",
+      "gene_name": "",
+      "identifiers": [],
+      "strain": "unspecified",
+      "prominence": "peripheral",
+      "evidence": "\u201c16 S rRNA in the ribosome to mediate pausing\u201d (Results and discussion, p. 2275)"
+    },
+    {
+      "surface_form": "ribosomal protein S1",
+      "gene_name": "",
+      "identifiers": [
+        "S1"
+      ],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cTo examine whether ribosomal protein S1-based translation initiation is likely to occur in Prochlorococcus MED4\u201d (Results and discussion, p. 2276)"
     }
   ],
   "pathways": [
     {
-      "surface_form": "urea assimilation pathway",
-      "kegg_pathway_id": "",
+      "surface_form": "Nitrogen metabolism: N assimilation pathways for urea and cyanate",
+      "kegg_pathway_id": "map00910",
       "prominence": "central",
-      "evidence": "Members of the NtcA regulon that exhibited increased transcript abundance during N-deprivation included genes encoding the assimilation pathways for urea and cyanate... (p5, Results)"
+      "evidence": "\u201cincluded genes encoding the assimilation pathways for urea and cyanate\u201d (Results and discussion, p. 2271)"
     },
     {
-      "surface_form": "cyanate assimilation pathway",
-      "kegg_pathway_id": "",
+      "surface_form": "ABC transporters",
+      "kegg_pathway_id": "map02010",
       "prominence": "central",
-      "evidence": "Members of the NtcA regulon that exhibited increased transcript abundance during N-deprivation included genes encoding the assimilation pathways for urea and cyanate... (p5, Results)"
+      "evidence": "\u201cthe cyanate ABC transporter (PMM0370)\u2014evidences no structural differences between the full length translated protein and the shortened protein\u201d (Results and discussion, p. 2274)"
+    },
+    {
+      "surface_form": "Alanine, aspartate and glutamate metabolism: glutamate synthesis",
+      "kegg_pathway_id": "map00250",
+      "prominence": "peripheral",
+      "evidence": "\u201cimportant physiological functions, such as RNA synthesis, glutamate synthesis, fatty acid biosynthesis\u201d (Results and discussion, p. 2273)"
+    },
+    {
+      "surface_form": "Fatty acid biosynthesis",
+      "kegg_pathway_id": "map00061",
+      "prominence": "peripheral",
+      "evidence": "\u201cimportant physiological functions, such as RNA synthesis, glutamate synthesis, fatty acid biosynthesis\u201d (Results and discussion, p. 2273)"
+    },
+    {
+      "surface_form": "RNA polymerase: RNA synthesis",
+      "kegg_pathway_id": "map03020",
+      "prominence": "central",
+      "evidence": "\u201cRNA polymerase, vital for producing actual transcripts, has an internal TSS\u201d (Results and discussion, p. 2275)"
+    },
+    {
+      "surface_form": "Photosynthesis",
+      "kegg_pathway_id": "map00195",
+      "prominence": "peripheral",
+      "evidence": "\u201cMaximum PSII photochemical efficiency, Fv/Fm, was used as a measure of the cells\u2019 physiological response to N deprivation\u201d (Results and discussion, p. 2270)"
+    },
+    {
+      "surface_form": "Ribosome: translation initiation and pausing",
+      "kegg_pathway_id": "map03010",
+      "prominence": "central",
+      "evidence": "\u201cmRNAs lacking a 5\u2019 UTR directly bind 70 S monosomes, thus initiating translation\u201d (Results and discussion, p. 2276)"
     }
   ]
 }

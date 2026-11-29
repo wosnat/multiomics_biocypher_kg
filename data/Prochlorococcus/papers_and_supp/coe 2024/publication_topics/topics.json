@@ -6,14 +6,15 @@
       "Prochlorococcus NATL2A",
       "Alteromonas macleodii MIT1002"
     ],
-    "model": "gpt-4.1",
+    "model": "gpt-6.2-sol",
+    "n_chunks": 1,
+    "chunk_pages": 15,
     "self_assessment": "high",
-    "assessment_notes": "Gene and pathway mentions were explicit and supported by figure references. Some gene locus tags were only in figures.",
     "uncaptured_identifiers": "some",
-    "uncaptured_identifiers_note": "Figures and supplementary tables (e.g., Table S2, S3, S4) likely contain additional locus tags and gene IDs not listed here.",
-    "extracted_at": "2026-06-04T10:01:50.061188",
-    "input_tokens": 22820,
-    "output_tokens": 3876
+    "uncaptured_identifiers_note": "Figs. 3\u20137 print locus tags and symbols for genes not individually named in the prose; Pro1404 appears only in reference 12, and the cited supplementary tables were not supplied.",
+    "extracted_at": "2026-11-29T09:44:22.587881",
+    "input_tokens": 31507,
+    "output_tokens": 3760
   },
   "genes": [
     {
@@ -22,7 +23,7 @@
       "identifiers": [],
       "strain": "Prochlorococcus NATL2A",
       "prominence": "central",
-      "evidence": "transcripts for all clock genes (sasA, rpaA, kaiB, and kaiC) were depleted relative to parental cells (Fig. 2) (Results, p5)"
+      "evidence": "\u201ctranscripts for all clock genes (sasA, rpaA, kaiB, and kaiC) were depleted relative to parental cells\u201d (Results and discussion, p. 3)"
     },
     {
       "surface_form": "rpaA",
@@ -30,7 +31,7 @@
       "identifiers": [],
       "strain": "Prochlorococcus NATL2A",
       "prominence": "central",
-      "evidence": "transcripts for all clock genes (sasA, rpaA, kaiB, and kaiC) were depleted relative to parental cells (Fig. 2) (Results, p5)"
+      "evidence": "\u201ctranscripts for all clock genes (sasA, rpaA, kaiB, and kaiC) were depleted relative to parental cells\u201d (Results and discussion, p. 3)"
     },
     {
       "surface_form": "kaiB",
@@ -38,7 +39,7 @@
       "identifiers": [],
       "strain": "Prochlorococcus NATL2A",
       "prominence": "central",
-      "evidence": "transcripts for all clock genes (sasA, rpaA, kaiB, and kaiC) were depleted relative to parental cells (Fig. 2) (Results, p5)"
+      "evidence": "\u201ctranscripts for all clock genes (sasA, rpaA, kaiB, and kaiC) were depleted relative to parental cells\u201d (Results and discussion, p. 3)"
     },
     {
       "surface_form": "kaiC",
@@ -46,354 +47,191 @@
       "identifiers": [],
       "strain": "Prochlorococcus NATL2A",
       "prominence": "central",
-      "evidence": "transcripts for all clock genes (sasA, rpaA, kaiB, and kaiC) were depleted relative to parental cells (Fig. 2) (Results, p5)"
+      "evidence": "\u201ctranscripts for all clock genes (sasA, rpaA, kaiB, and kaiC) were depleted relative to parental cells\u201d (Results and discussion, p. 3)"
     },
     {
-      "surface_form": "NDH",
-      "gene_name": "",
-      "identifiers": [
-        "ndhI",
-        "PMN2A_RS0735"
-      ],
+      "surface_form": "ferredoxin-NADP oxidoreductase (FNR)",
+      "gene_name": "petH",
+      "identifiers": [],
       "strain": "Prochlorococcus NATL2A",
       "prominence": "central",
-      "evidence": "transcripts of genes involved in mediating respiratory electron flow, such as NADH dehydrogenase (NDH)... were relatively enriched (Fig. 3, blue panels) (Results, p5)"
+      "evidence": "\u201cferredoxin-NADP oxidoreductase (FNR) were depleted in dark-tolerant cells\u201d (Results and discussion, p. 5; symbol in Fig. 3)"
     },
     {
-      "surface_form": "COX",
-      "gene_name": "",
-      "identifiers": [
-        "ctaD"
-      ],
+      "surface_form": "plastocyanin (PC)",
+      "gene_name": "petE",
+      "identifiers": [],
       "strain": "Prochlorococcus NATL2A",
       "prominence": "central",
-      "evidence": "transcripts of genes involved in mediating respiratory electron flow, such as NADH dehydrogenase (NDH) and cytochrome oxidase (COX), were relatively enriched (Fig. 3, blue panels) (Results, p5)"
-    },
-    {
-      "surface_form": "PSI",
-      "gene_name": "",
-      "identifiers": [
-        "psaB"
-      ],
-      "strain": "Prochlorococcus NATL2A",
-      "prominence": "central",
-      "evidence": "transcripts of genes involved in mediating photosynthetic electron flow (i.e. genes involved in photosystem I and II (PSI and PSII)... were depleted in dark-tolerant cells (Fig. 3, red panels) (Results, p5)"
-    },
-    {
-      "surface_form": "PSII",
-      "gene_name": "",
-      "identifiers": [
-        "PMN2A_RS0735"
-      ],
-      "strain": "Prochlorococcus NATL2A",
-      "prominence": "central",
-      "evidence": "transcripts of genes involved in mediating photosynthetic electron flow (i.e. genes involved in photosystem I and II (PSI and PSII)... were depleted in dark-tolerant cells (Fig. 3, red panels) (Results, p5)"
-    },
-    {
-      "surface_form": "FNR",
-      "gene_name": "",
-      "identifiers": [
-        "petH"
-      ],
-      "strain": "Prochlorococcus NATL2A",
-      "prominence": "central",
-      "evidence": "ferredoxin-NADP oxidoreductase (FNR) were depleted in dark-tolerant cells (Fig. 3, red panels) (Results, p5)"
-    },
-    {
-      "surface_form": "cytochrome b6f",
-      "gene_name": "",
-      "identifiers": [
-        "petB"
-      ],
-      "strain": "Prochlorococcus NATL2A",
-      "prominence": "central",
-      "evidence": "cytochrome b6f (Cyt b6f)... showed more subtle changes (Fig. 3, black panels) (Results, p5)"
-    },
-    {
-      "surface_form": "plastocyanin",
-      "gene_name": "",
-      "identifiers": [
-        "petE"
-      ],
-      "strain": "Prochlorococcus NATL2A",
-      "prominence": "central",
-      "evidence": "plastocyanin (PC), showed more subtle changes (Fig. 3, black panels) (Results, p5)"
-    },
-    {
-      "surface_form": "ATP synthase",
-      "gene_name": "",
-      "identifiers": [
-        "atpA"
-      ],
-      "strain": "Prochlorococcus NATL2A",
-      "prominence": "central",
-      "evidence": "ATP synthase genes were depleted in dark-tolerant cells (Fig. 3, Table S2) (Results, p5)"
-    },
-    {
-      "surface_form": "rbcL",
-      "gene_name": "rbcL",
-      "identifiers": [
-        "rbcL"
-      ],
-      "strain": "Prochlorococcus NATL2A",
-      "prominence": "central",
-      "evidence": "Transcripts of genes involved in CO2-fixation via the Calvin cycle... were depleted in dark-tolerant cells (Fig. 4) (Results, p5)"
-    },
-    {
-      "surface_form": "tal",
-      "gene_name": "tal",
-      "identifiers": [
-        "tal"
-      ],
-      "strain": "Prochlorococcus NATL2A",
-      "prominence": "peripheral",
-      "evidence": "expression levels of genes from the pentose phosphate pathway... either changed little or increased (Fig. 4) (Results, p5)"
+      "evidence": "\u201ctranscripts for Cyt b6f and PC were relatively enriched at dusk\u201d (Results and discussion, p. 5; symbol in Fig. 3)"
     },
     {
       "surface_form": "salY",
       "gene_name": "salY",
-      "identifiers": [
-        "salY"
-      ],
+      "identifiers": [],
       "strain": "Prochlorococcus NATL2A",
-      "prominence": "peripheral",
-      "evidence": "genes for a putative pyruvate exporter, salY, were depleted in dark-tolerant cells (Fig. 4) (Results, p5)"
+      "prominence": "central",
+      "evidence": "\u201ca putative pyruvate exporter, salY, were depleted in dark-tolerant cells\u201d (Results and discussion, p. 5)"
     },
     {
-      "surface_form": "glgC",
-      "gene_name": "glgC",
-      "identifiers": [
-        "glgC"
-      ],
-      "strain": "Prochlorococcus NATL2A",
-      "prominence": "peripheral",
-      "evidence": "Expression for all glycogen synthesis genes is lower in dark-tolerant cells (Fig. 5) (Results, p6)"
-    },
-    {
-      "surface_form": "glgP",
+      "surface_form": "glycogen phosphorylase (GlgP)",
       "gene_name": "glgP",
-      "identifiers": [
-        "glgP"
-      ],
+      "identifiers": [],
       "strain": "Prochlorococcus NATL2A",
-      "prominence": "peripheral",
-      "evidence": "glycogen phosphorylase (GlgP)... is significantly higher around sunrise (Fig. 5) (Results, p6)"
+      "prominence": "central",
+      "evidence": "\u201cglycogen phosphorylase (GlgP), which mediates glycogen breakdown to glucose-1-phosphate, is significantly higher around sunrise\u201d (Results and discussion, p. 6; symbol in Fig. 5)"
     },
     {
-      "surface_form": "sps",
-      "gene_name": "sps",
-      "identifiers": [
-        "sps"
-      ],
-      "strain": "Prochlorococcus NATL2A",
-      "prominence": "peripheral",
-      "evidence": "transcripts of genes involved in sucrose metabolism were largely unchanged (Fig. 5) (Results, p6)"
-    },
-    {
-      "surface_form": "glgA",
-      "gene_name": "glgA",
-      "identifiers": [
-        "glgA"
-      ],
-      "strain": "Prochlorococcus NATL2A",
-      "prominence": "peripheral",
-      "evidence": "transcripts of genes involved in sucrose metabolism were largely unchanged (Fig. 5) (Results, p6)"
-    },
-    {
-      "surface_form": "glgB",
-      "gene_name": "glgB",
-      "identifiers": [
-        "glgB"
-      ],
-      "strain": "Prochlorococcus NATL2A",
-      "prominence": "peripheral",
-      "evidence": "transcripts of genes involved in sucrose metabolism were largely unchanged (Fig. 5) (Results, p6)"
-    },
-    {
-      "surface_form": "glgX",
-      "gene_name": "glgX",
-      "identifiers": [
-        "glgX"
-      ],
-      "strain": "Prochlorococcus NATL2A",
-      "prominence": "peripheral",
-      "evidence": "transcripts of genes involved in the recycling of glucosylglycerate... were enriched (Fig. 5) (Results, p6)"
-    },
-    {
-      "surface_form": "PMN2A_RS04155",
+      "surface_form": "putative transporter gene within the glucosylglycerate metabolism operon",
       "gene_name": "",
       "identifiers": [
         "PMN2A_RS04155"
       ],
       "strain": "Prochlorococcus NATL2A",
-      "prominence": "peripheral",
-      "evidence": "transporter gene that we identified within the glucosylglycerate metabolism operon... are enriched in dark-tolerant cells (Fig. 5) (Results, p6)"
+      "prominence": "central",
+      "evidence": "\u201ctranscripts for a putative transporter gene that we identified within the glucosylglycerate metabolism operon\u201d (Results and discussion, pp. 6\u20138; locus in Fig. 5A)"
     },
     {
-      "surface_form": "PMN2A_RS04170",
-      "gene_name": "",
-      "identifiers": [
-        "PMN2A_RS04170"
-      ],
-      "strain": "Prochlorococcus NATL2A",
-      "prominence": "peripheral",
-      "evidence": "transcripts of genes involved in the de novo synthesis of glucosyl 3-phosphoglycerate (G3PG)... were depleted in dark-tolerant cells (Fig. 5) (Results, p6)"
-    },
-    {
-      "surface_form": "PMN2A_RS04160",
-      "gene_name": "",
-      "identifiers": [
-        "PMN2A_RS04160"
-      ],
-      "strain": "Prochlorococcus NATL2A",
-      "prominence": "peripheral",
-      "evidence": "transcripts of genes involved in the de novo synthesis of glucosyl 3-phosphoglycerate (G3PG)... were depleted in dark-tolerant cells (Fig. 5) (Results, p6)"
-    },
-    {
-      "surface_form": "PMN2A_RS04175",
-      "gene_name": "",
-      "identifiers": [
-        "PMN2A_RS04175"
-      ],
-      "strain": "Prochlorococcus NATL2A",
-      "prominence": "peripheral",
-      "evidence": "transcripts of genes involved in the recycling of glucosylglycerate... were enriched (Fig. 5) (Results, p6)"
-    },
-    {
-      "surface_form": "hpf",
+      "surface_form": "hibernation promoting factor hpf",
       "gene_name": "hpf",
-      "identifiers": [
-        "hpf"
-      ],
+      "identifiers": [],
       "strain": "Prochlorococcus NATL2A",
-      "prominence": "peripheral",
-      "evidence": "nighttime enrichment of transcripts for the hibernation promoting factor hpf (Fig. S8D) in dark-tolerant cells (Results, p9)"
-    },
-    {
-      "surface_form": "MT1002_02405",
-      "gene_name": "",
-      "identifiers": [
-        "MT1002_02405"
-      ],
-      "strain": "Alteromonas macleodii MIT1002",
-      "prominence": "peripheral",
-      "evidence": "genes in the pentose phosphate pathway... (Fig. 6) (Results, p8)"
-    },
-    {
-      "surface_form": "MT1002_02423",
-      "gene_name": "",
-      "identifiers": [
-        "MT1002_02423"
-      ],
-      "strain": "Alteromonas macleodii MIT1002",
-      "prominence": "peripheral",
-      "evidence": "genes in the pentose phosphate pathway... (Fig. 6) (Results, p8)"
-    },
-    {
-      "surface_form": "MT1002_03869",
-      "gene_name": "",
-      "identifiers": [
-        "MT1002_03869"
-      ],
-      "strain": "Alteromonas macleodii MIT1002",
-      "prominence": "peripheral",
-      "evidence": "transcripts for cytochrome c oxidase (COX)... were depleted (Fig. 7) (Results, p9)"
-    },
-    {
-      "surface_form": "MT1002_03852",
-      "gene_name": "",
-      "identifiers": [
-        "MT1002_03852"
-      ],
-      "strain": "Alteromonas macleodii MIT1002",
-      "prominence": "peripheral",
-      "evidence": "transcripts for cytochrome c oxidase (COX)... were depleted (Fig. 7) (Results, p9)"
-    },
-    {
-      "surface_form": "MT1002_00215",
-      "gene_name": "",
-      "identifiers": [
-        "MT1002_00215"
-      ],
-      "strain": "Alteromonas macleodii MIT1002",
-      "prominence": "peripheral",
-      "evidence": "transcripts for cytochrome c oxidase (COX)... were depleted (Fig. 7) (Results, p9)"
-    },
-    {
-      "surface_form": "sdhA",
-      "gene_name": "sdhA",
-      "identifiers": [
-        "sdhA"
-      ],
-      "strain": "Alteromonas macleodii MIT1002",
-      "prominence": "peripheral",
-      "evidence": "expression of Cytochrome c oxidase (COX) and ATP synthetase (Fig. 7) (Results, p8)"
-    },
-    {
-      "surface_form": "atpA",
-      "gene_name": "atpA",
-      "identifiers": [
-        "atpA"
-      ],
-      "strain": "Alteromonas macleodii MIT1002",
-      "prominence": "peripheral",
-      "evidence": "expression of Cytochrome c oxidase (COX) and ATP synthetase (Fig. 7) (Results, p8)"
+      "prominence": "central",
+      "evidence": "\u201cnighttime enrichment of transcripts for the hibernation promoting factor hpf\u201d (Results and discussion, p. 9)"
     }
   ],
   "pathways": [
     {
-      "surface_form": "Calvin cycle",
-      "kegg_pathway_id": "ko00710",
+      "surface_form": "Photosynthesis",
+      "kegg_pathway_id": "map00195",
       "prominence": "central",
-      "evidence": "Transcripts of genes involved in CO2-fixation via the Calvin cycle... were depleted in dark-tolerant cells (Fig. 4) (Results, p5)"
+      "evidence": "\u201ca relative shift from photosynthesis toward respiration\u201d (Results and discussion, p. 5)"
+    },
+    {
+      "surface_form": "Oxidative phosphorylation (respiratory electron transport and ATP synthesis)",
+      "kegg_pathway_id": "map00190",
+      "prominence": "central",
+      "evidence": "\u201ctranscripts of genes involved in mediating respiratory electron flow, such as NADH dehydrogenase (NDH) and cytochrome oxidase (COX), were relatively enriched\u201d (Results and discussion, p. 5)"
+    },
+    {
+      "surface_form": "Carbon fixation in photosynthetic organisms (Calvin cycle)",
+      "kegg_pathway_id": "map00710",
+      "prominence": "central",
+      "evidence": "\u201cCO\u2082-fixation via the Calvin cycle\u2014a major sink of ATP and reductants\u2014were depleted in dark-tolerant cells\u201d (Results and discussion, p. 5)"
     },
     {
       "surface_form": "Pentose phosphate pathway",
-      "kegg_pathway_id": "ko00030",
+      "kegg_pathway_id": "map00030",
       "prominence": "central",
-      "evidence": "expression levels of genes from the pentose phosphate pathway... either changed little or increased (Fig. 4) (Results, p5)"
+      "evidence": "\u201cexpression levels of genes from the pentose phosphate pathway, which feeds reductants into the respiratory electron transport chain, either changed little or increased\u201d (Results and discussion, p. 5)"
     },
     {
-      "surface_form": "EMP glycolysis",
-      "kegg_pathway_id": "ko00010",
+      "surface_form": "Glycolysis / Gluconeogenesis",
+      "kegg_pathway_id": "map00010",
       "prominence": "central",
-      "evidence": "meta-transcriptome analysis revealed... changes in important metabolic processes such as the electron transport chain, Calvin Cycle, EMP glycolysis, and the TCA cycle (Abstract, p1)"
+      "evidence": "\u201ca relative shift toward a more gluconeogenic metabolism in Alteromonas during the emergence of dark tolerance in Prochlorococcus\u201d (Results and discussion, p. 8)"
     },
     {
-      "surface_form": "TCA cycle",
-      "kegg_pathway_id": "ko00020",
+      "surface_form": "Citrate cycle (TCA cycle)",
+      "kegg_pathway_id": "map00020",
       "prominence": "central",
-      "evidence": "meta-transcriptome analysis revealed... changes in important metabolic processes such as the electron transport chain, Calvin Cycle, EMP glycolysis, and the TCA cycle (Abstract, p1)"
+      "evidence": "\u201cthe respiratory function of the TCA cycle is unchanged or relatively increased in these cells\u201d (Results and discussion, p. 5)"
     },
     {
-      "surface_form": "Photosynthesis",
-      "kegg_pathway_id": "ko00195",
+      "surface_form": "Glyoxylate and dicarboxylate metabolism (glyoxylate bypass)",
+      "kegg_pathway_id": "map00630",
       "prominence": "central",
-      "evidence": "Prochlorococcus undergoes a relative shift from photosynthesis to respiration (Abstract, p1)"
+      "evidence": "\u201ca relatively unchanged expression of genes for the glyoxylate bypass\u201d (Results and discussion, p. 8)"
     },
     {
-      "surface_form": "Respiratory electron transport chain",
+      "surface_form": "Starch and sucrose metabolism (glycogen and sucrose metabolism)",
+      "kegg_pathway_id": "map00500",
+      "prominence": "central",
+      "evidence": "\u201cExpression for all glycogen synthesis genes is lower in dark-tolerant cells\u201d (Results and discussion, p. 6, which also compares sucrose metabolism)"
+    },
+    {
+      "surface_form": "Glucosylglycerate metabolism",
       "kegg_pathway_id": "",
       "prominence": "central",
-      "evidence": "meta-transcriptome analysis revealed... changes in important metabolic processes such as the electron transport chain (Abstract, p1)"
+      "evidence": "\u201cthere were clear transcriptional changes in the metabolism of glucosylglycerate\u201d (Results and discussion, p. 6)"
     },
     {
-      "surface_form": "Glycogen metabolism",
-      "kegg_pathway_id": "ko00500",
-      "prominence": "peripheral",
-      "evidence": "we looked at genes related to metabolism of glycogen, considered the major carbon storage compound in Prochlorococcus (Results, p6)"
+      "surface_form": "Two-component system (SasA-RpaA)",
+      "kegg_pathway_id": "map02020",
+      "prominence": "central",
+      "evidence": "\u201ca two-component regulatory system, SasA-RpaA, to transmit the clock\u2019s output to the rest of the genome\u201d (Results and discussion, p. 3)"
     },
     {
-      "surface_form": "Gluconeogenesis",
-      "kegg_pathway_id": "ko00010",
-      "prominence": "peripheral",
-      "evidence": "suggests a relative shift toward a more gluconeogenic metabolism in Alteromonas during the emergence of dark tolerance in Prochlorococcus (Results, p8)"
+      "surface_form": "Cyanobacterial circadian rhythm (KaiBC circadian oscillator)",
+      "kegg_pathway_id": "",
+      "prominence": "central",
+      "evidence": "\u201cProchlorococcus has a partial KaiBC circadian oscillator which must be reset each morning to sustain periodicity\u201d (Results and discussion, p. 3)"
     },
     {
-      "surface_form": "Glyoxylate bypass",
-      "kegg_pathway_id": "ko00630",
+      "surface_form": "Purine metabolism",
+      "kegg_pathway_id": "map00230",
+      "prominence": "central",
+      "evidence": "\u201ctranscripts of several biosynthesis genes of tyrosine, proline and purines were elevated in dark-tolerant Prochlorococcus cells\u201d (Results and discussion, p. 9)"
+    },
+    {
+      "surface_form": "Biosynthesis of amino acids",
+      "kegg_pathway_id": "map01230",
+      "prominence": "central",
+      "evidence": "\u201can enrichment of transcripts involved in the biosynthesis of amino acids and purines in dark-tolerant Prochlorococcus\u201d (Conclusions, p. 11)"
+    },
+    {
+      "surface_form": "Phenylalanine, tyrosine and tryptophan biosynthesis (tyrosine biosynthesis branch)",
+      "kegg_pathway_id": "map00400",
+      "prominence": "central",
+      "evidence": "\u201ctranscripts for the biosynthesis of tyrosine in Prochlorococcus were enriched during the night period\u201d (Results and discussion, p. 9)"
+    },
+    {
+      "surface_form": "Tyrosine metabolism (tyrosine degradation)",
+      "kegg_pathway_id": "map00350",
+      "prominence": "central",
+      "evidence": "\u201ctranscripts for degradation of tyrosine in Alteromonas were enriched during the day\u201d (Results and discussion, p. 9)"
+    },
+    {
+      "surface_form": "Phenylalanine metabolism (phenylalanine degradation)",
+      "kegg_pathway_id": "map00360",
       "prominence": "peripheral",
-      "evidence": "expression of genes for the glyoxylate bypass, which often serves as the endpoint of organic acid degradation... was relatively unchanged (Results, p8)"
+      "evidence": "\u201cenrichment of transcripts for genes involved in degradation of tyrosine, phenylalanine, proline, threonine, tryptophan, benzoate, and purines\u201d (Results and discussion, p. 9)"
+    },
+    {
+      "surface_form": "Arginine and proline metabolism (proline biosynthesis and degradation)",
+      "kegg_pathway_id": "map00330",
+      "prominence": "central",
+      "evidence": "\u201ctranscripts of several biosynthesis genes of tyrosine, proline and purines were elevated in dark-tolerant Prochlorococcus cells\u201d (Results and discussion, p. 9)"
+    },
+    {
+      "surface_form": "Glycine, serine and threonine metabolism (threonine degradation)",
+      "kegg_pathway_id": "map00260",
+      "prominence": "peripheral",
+      "evidence": "\u201cenrichment of transcripts for genes involved in degradation of tyrosine, phenylalanine, proline, threonine, tryptophan, benzoate, and purines\u201d (Results and discussion, p. 9)"
+    },
+    {
+      "surface_form": "Tryptophan metabolism (tryptophan degradation)",
+      "kegg_pathway_id": "map00380",
+      "prominence": "peripheral",
+      "evidence": "\u201cenrichment of transcripts for genes involved in degradation of tyrosine, phenylalanine, proline, threonine, tryptophan, benzoate, and purines\u201d (Results and discussion, p. 9)"
+    },
+    {
+      "surface_form": "Benzoate degradation",
+      "kegg_pathway_id": "map00362",
+      "prominence": "peripheral",
+      "evidence": "\u201cenrichment of transcripts for genes involved in degradation of tyrosine, phenylalanine, proline, threonine, tryptophan, benzoate, and purines\u201d (Results and discussion, p. 9)"
+    },
+    {
+      "surface_form": "Stringent response pathway",
+      "kegg_pathway_id": "",
+      "prominence": "central",
+      "evidence": "\u201cactivate the stringent response pathway, a regulatory mechanism designed to slow down growth and conserve cellular resources\u201d (Results and discussion, p. 9)"
+    },
+    {
+      "surface_form": "Fermentation (acetate and lactate production)",
+      "kegg_pathway_id": "",
+      "prominence": "peripheral",
+      "evidence": "\u201ctranscripts of genes involved in producing acetate and lactate, two key fermentation products, are relatively unchanged\u201d (Results and discussion, p. 8)"
     }
   ]
 }

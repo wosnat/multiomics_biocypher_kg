@@ -5,46 +5,51 @@
     "strains": [
       "Prochlorococcus MED4"
     ],
-    "model": "gpt-4.1",
+    "model": "gpt-6.2-sol",
+    "n_chunks": 1,
+    "chunk_pages": 15,
     "self_assessment": "high",
-    "assessment_notes": "All genes and pathways are explicitly named in the narrative. Most gene mentions are peripheral, with only pathways being central to the findings.",
-    "uncaptured_identifiers": "many",
-    "uncaptured_identifiers_note": "Numerous additional gene identifiers are present in supplementary files and tables, but only those discussed in the main text are included here.",
-    "extracted_at": "2026-06-04T10:08:04.849685",
-    "input_tokens": 20989,
-    "output_tokens": 2043,
+    "uncaptured_identifiers": "none",
+    "uncaptured_identifiers_note": "",
+    "extracted_at": "2026-11-29T10:03:27.761010",
+    "input_tokens": 30840,
+    "output_tokens": 2899,
     "resolution": {
-      "gene_records": 19,
-      "genes_resolved": 11,
+      "gene_records": 16,
+      "genes_resolved": 10,
       "gene_methods": {
-        "unresolved": 8,
-        "locus_tag:v": 9,
+        "unresolved": 6,
+        "locus_tag:v": 7,
+        "multi:v": 1,
         "tier1:v": 2
       },
-      "pathway_records": 5,
-      "pathways_resolved": 2,
+      "pathway_records": 7,
+      "pathways_resolved": 5,
       "pathway_methods": {
-        "id": 2,
-        "unresolved": 3
+        "id": 5,
+        "unresolved": 2
       },
       "paper_strains": [
         "Prochlorococcus MED4"
       ],
-      "captured_identifiers": 14,
-      "truncated_identifiers": 0,
-      "truncated_examples": [],
+      "captured_identifiers": 13,
+      "truncated_identifiers": 1,
+      "truncated_examples": [
+        "1385"
+      ],
       "unresolved_reasons": {
-        "lookup_miss": 8
+        "descriptive_only": 4,
+        "lookup_miss": 2
       }
     }
   },
   "genes": [
     {
       "surface_form": "kaiBC circadian clock",
-      "gene_name": "kaiBC",
+      "gene_name": "",
       "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "kaiBC circadian clock ... were also included in the operon map (Additional file 1) (p2)",
+      "evidence": "\u201csuch as kaiBC circadian clock\u201d (Results, p. 2)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": null,
@@ -52,11 +57,11 @@
       "resolution_method": "unresolved"
     },
     {
-      "surface_form": "phoRB two-component system",
-      "gene_name": "phoRB",
+      "surface_form": "two-component system phoRB",
+      "gene_name": "",
       "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "two-component system phoRB ... were also included in the operon map (Additional file 1) (p2)",
+      "evidence": "\u201ctwo-component system phoRB\u201d (Results, p. 2)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": null,
@@ -64,11 +69,11 @@
       "resolution_method": "unresolved"
     },
     {
-      "surface_form": "psaAB photosystem I core apparatus",
-      "gene_name": "psaAB",
+      "surface_form": "photosystem I core apparatus psaAB",
+      "gene_name": "",
       "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "photosystem I core apparatus psaAB ... were also included in the operon map (Additional file 1) (p2)",
+      "evidence": "\u201cphotosystem I core apparatus psaAB\u201d (Results, p. 2)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": null,
@@ -76,11 +81,11 @@
       "resolution_method": "unresolved"
     },
     {
-      "surface_form": "cso cluster (carboxysome shell proteins)",
-      "gene_name": "cso",
+      "surface_form": "carboxysome shell proteins cso cluster",
+      "gene_name": "",
       "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "carboxysome shell proteins cso cluster ... were also included in the operon map (Additional file 1) (p2)",
+      "evidence": "\u201ccarboxysome shell proteins cso cluster\u201d (Results, p. 2)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": null,
@@ -93,8 +98,8 @@
       "identifiers": [
         "TibYfr5"
       ],
-      "prominence": "peripheral",
-      "evidence": "TibYfr5 was the highest expressed ncRNA among five predicted ncRNAs (p3)",
+      "prominence": "central",
+      "evidence": "\u201cTibYfr5 was the highest expressed ncRNA among five predicted ncRNAs\u201d (Results, p. 3)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": null,
@@ -107,8 +112,8 @@
       "identifiers": [
         "TibYfr1"
       ],
-      "prominence": "peripheral",
-      "evidence": "TibYfr1 consistently showed the highest abundance under the light\u2013dark conditions (p3)",
+      "prominence": "central",
+      "evidence": "\u201cTibYfr1 consistently showed the highest abundance under the light\u2013dark conditions\u201d (Results, p. 3)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": null,
@@ -116,25 +121,13 @@
       "resolution_method": "unresolved"
     },
     {
-      "surface_form": "hli genes",
-      "gene_name": "hli",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "hli genes exhibited high expression levels (Figure 5a, p5)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "PMM1384 (hli12)",
+      "surface_form": "hli12",
       "gene_name": "hli12",
       "identifiers": [
         "PMM1384"
       ],
-      "prominence": "peripheral",
-      "evidence": "PMM1384 and 1385 (hli12 and hli11), are highly expressed when cells are exposed to high light conditions (p5)",
+      "prominence": "central",
+      "evidence": "\u201cPMM1384 and 1385 (hli12 and hli11), are highly expressed when cells are exposed to high light conditions\u201d (Results, p. 5)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1384",
@@ -142,27 +135,27 @@
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "PMM1385 (hli11)",
+      "surface_form": "hli11",
       "gene_name": "hli11",
       "identifiers": [
-        "PMM1385"
+        "1385"
       ],
-      "prominence": "peripheral",
-      "evidence": "PMM1384 and 1385 (hli12 and hli11), are highly expressed when cells are exposed to high light conditions (p5)",
+      "prominence": "central",
+      "evidence": "\u201cPMM1384 and 1385 (hli12 and hli11), are highly expressed when cells are exposed to high light conditions\u201d (Results, p. 5)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1385",
-      "resolved_from": "PMM1385",
-      "resolution_method": "locus_tag:v"
+      "resolved_from": "hli11",
+      "resolution_method": "multi:v"
     },
     {
-      "surface_form": "PMM1390 (hli10)",
+      "surface_form": "hli10",
       "gene_name": "hli10",
       "identifiers": [
         "PMM1390"
       ],
-      "prominence": "peripheral",
-      "evidence": "PMM1390 (hli10) was slightly transcribed (p5)",
+      "prominence": "central",
+      "evidence": "\u201cPMM1390 (hli10) was slightly transcribed\u201d (Results, p. 5)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1390",
@@ -170,41 +163,13 @@
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "PMM1119",
-      "gene_name": "",
-      "identifiers": [
-        "PMM1119"
-      ],
-      "prominence": "peripheral",
-      "evidence": "PMM1119 and PMM112 (two P-limitation-inducible porins) [47] ... were highly expressed (p5)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1119",
-      "resolved_from": "PMM1119",
-      "resolution_method": "locus_tag:v"
-    },
-    {
-      "surface_form": "PMM112",
-      "gene_name": "",
-      "identifiers": [
-        "PMM112"
-      ],
-      "prominence": "peripheral",
-      "evidence": "PMM1119 and PMM112 (two P-limitation-inducible porins) [47] ... were highly expressed (p5)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "amt1 (PMM0263)",
+      "surface_form": "amt1",
       "gene_name": "amt1",
       "identifiers": [
         "PMM0263"
       ],
-      "prominence": "peripheral",
-      "evidence": "one ammonium transporter (amt1, PMM0263) were highly expressed (p5, Sheet 3 of Additional file 3)",
+      "prominence": "central",
+      "evidence": "\u201cone ammonium transporter (amt1, PMM0263) were highly expressed\u201d (Results, p. 5)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0263",
@@ -212,27 +177,13 @@
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "psbA (PMM0223)",
-      "gene_name": "psbA",
-      "identifiers": [
-        "PMM0223"
-      ],
-      "prominence": "peripheral",
-      "evidence": "psbA (PsbA protein D1, PMM0223) ... strongly transcribed turnover very slowly (p7)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0223",
-      "resolved_from": "PMM0223",
-      "resolution_method": "locus_tag:v"
-    },
-    {
-      "surface_form": "som-1 (PMM1119)",
+      "surface_form": "som-1",
       "gene_name": "som-1",
       "identifiers": [
         "PMM1119"
       ],
-      "prominence": "peripheral",
-      "evidence": "som-1/2 (porins, PMM1119 and PMM1121) ... strongly transcribed turnover very slowly (p7)",
+      "prominence": "central",
+      "evidence": "\u201cPMM1119 and PMM112 (two P-limitation-inducible porins)\u201d (Results, p. 5); \u201csom-1/2 (porins, PMM1119 and PMM1121)\u201d (Results, p. 7)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1119",
@@ -240,13 +191,14 @@
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "som-2 (PMM1121)",
+      "surface_form": "som-2",
       "gene_name": "som-2",
       "identifiers": [
+        "PMM112",
         "PMM1121"
       ],
-      "prominence": "peripheral",
-      "evidence": "som-1/2 (porins, PMM1119 and PMM1121) ... strongly transcribed turnover very slowly (p7)",
+      "prominence": "central",
+      "evidence": "\u201cPMM1119 and PMM112 (two P-limitation-inducible porins)\u201d (Results, p. 5); \u201csom-1/2 (porins, PMM1119 and PMM1121)\u201d (Results, p. 7)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1121",
@@ -254,13 +206,27 @@
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "pcb (PMM0627)",
+      "surface_form": "psbA",
+      "gene_name": "psbA",
+      "identifiers": [
+        "PMM0223"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201cpsbA (PsbA protein D1, PMM0223)\u201d (Results, pp. 6\u20137; slow-turnover exception)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM0223",
+      "resolved_from": "PMM0223",
+      "resolution_method": "locus_tag:v"
+    },
+    {
+      "surface_form": "pcb",
       "gene_name": "pcb",
       "identifiers": [
         "PMM0627"
       ],
       "prominence": "peripheral",
-      "evidence": "pcb (light harvesting complex protein, PMM0627) ... strongly transcribed turnover very slowly (p7)",
+      "evidence": "\u201cpcb (light harvesting complex protein, PMM0627)\u201d (Results, p. 7; slow-turnover exception)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0627",
@@ -274,7 +240,7 @@
         "HyPMM53"
       ],
       "prominence": "peripheral",
-      "evidence": "two hypothetical genes (HyPMM53 and HyPMM165), that were strongly transcribed turnover very slowly (p7)",
+      "evidence": "\u201ctwo hypothetical genes (HyPMM53 and HyPMM165), that were strongly transcribed turnover very slowly\u201d (Results, p. 7)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1846",
@@ -288,7 +254,7 @@
         "HyPMM165"
       ],
       "prominence": "peripheral",
-      "evidence": "two hypothetical genes (HyPMM53 and HyPMM165), that were strongly transcribed turnover very slowly (p7)",
+      "evidence": "\u201ctwo hypothetical genes (HyPMM53 and HyPMM165), that were strongly transcribed turnover very slowly\u201d (Results, p. 7)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM2057",
@@ -298,46 +264,64 @@
   ],
   "pathways": [
     {
-      "surface_form": "photosynthesis",
-      "kegg_pathway_id_raw": "ko00195",
+      "surface_form": "Photosynthesis",
+      "kegg_pathway_id_raw": "map00195",
       "prominence": "central",
-      "evidence": "Photosynthesis and carbon metabolism pathway genes were expressed at the highest level (Figure 5a, p5)",
+      "evidence": "\u201cPhotosynthesis and carbon metabolism pathway genes were expressed at the highest level\u201d (Results, p. 5)",
       "pathway_id": "ko00195",
       "pathway_name": "photosynthesis",
       "resolution_method": "id"
     },
     {
-      "surface_form": "carbon metabolism",
-      "kegg_pathway_id_raw": "ko01200",
+      "surface_form": "Carbon metabolism",
+      "kegg_pathway_id_raw": "map01200",
       "prominence": "central",
-      "evidence": "Photosynthesis and carbon metabolism pathway genes were expressed at the highest level (Figure 5a, p5)",
+      "evidence": "\u201cPhotosynthesis and carbon metabolism pathway genes were expressed at the highest level\u201d (Results, p. 5)",
       "pathway_id": "ko01200",
       "pathway_name": "carbon metabolism",
       "resolution_method": "id"
     },
     {
-      "surface_form": "phosphate acquisition",
-      "kegg_pathway_id_raw": "",
+      "surface_form": "Ribosome",
+      "kegg_pathway_id_raw": "map03010",
+      "prominence": "central",
+      "evidence": "\u201cusing the ribosomal component as an expression standard because of its universally high expression level\u201d (Results, p. 5)",
+      "pathway_id": "ko03010",
+      "pathway_name": "ribosome",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "RNA degradation",
+      "kegg_pathway_id_raw": "map03018",
+      "prominence": "central",
+      "evidence": "\u201cthe mRNA turnover rate for genes within the core genome was faster than that of the flexible genome\u201d (Results, p. 7)",
+      "pathway_id": "ko03018",
+      "pathway_name": "rna degradation",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "Two-component system",
+      "kegg_pathway_id_raw": "map02020",
       "prominence": "peripheral",
-      "evidence": "phosphate acquisition ... no significant enrichment in the four expression subclasses (Figure 5b, p5)",
+      "evidence": "\u201ctwo-component system phoRB\u201d (Results, p. 2; operon map)",
+      "pathway_id": "ko02020",
+      "pathway_name": "two-component system",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "Phosphate acquisition",
+      "kegg_pathway_id_raw": "",
+      "prominence": "central",
+      "evidence": "\u201cFor phosphorus and nitrogen acquisition genes, there was no significant enrichment in the four expression subclasses\u201d (Results, p. 5)",
       "pathway_id": null,
       "pathway_name": null,
       "resolution_method": "unresolved"
     },
     {
-      "surface_form": "nitrogen acquisition",
+      "surface_form": "Nitrogen acquisition",
       "kegg_pathway_id_raw": "",
-      "prominence": "peripheral",
-      "evidence": "nitrogen acquisition ... no significant enrichment in the four expression subclasses (Figure 5b, p5)",
-      "pathway_id": null,
-      "pathway_name": null,
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "phage infection",
-      "kegg_pathway_id_raw": "",
-      "prominence": "peripheral",
-      "evidence": "phage-related genes displayed the lowest expression levels in this study (p5)",
+      "prominence": "central",
+      "evidence": "\u201cFor phosphorus and nitrogen acquisition genes, there was no significant enrichment in the four expression subclasses\u201d (Results, p. 5)",
       "pathway_id": null,
       "pathway_name": null,
       "resolution_method": "unresolved"

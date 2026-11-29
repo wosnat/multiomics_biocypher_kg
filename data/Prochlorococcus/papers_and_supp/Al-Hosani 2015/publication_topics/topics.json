@@ -5,55 +5,28 @@
     "strains": [
       "Prochlorococcus AS9601"
     ],
-    "model": "gpt-4.1",
-    "self_assessment": "high",
-    "assessment_notes": "All genes and pathways discussed in the main text and Table 2 were included. Some gene IDs (e.g., A9601_...) are included as printed.",
+    "model": "gpt-6.2-sol",
+    "n_chunks": 1,
+    "chunk_pages": 15,
+    "self_assessment": "medium",
     "uncaptured_identifiers": "some",
-    "uncaptured_identifiers_note": "Supplementary tables may contain additional locus tags or abbreviated IDs not discussed in the main text.",
-    "extracted_at": "2026-06-04T09:59:17.570523",
-    "input_tokens": 15619,
-    "output_tokens": 5858
+    "uncaptured_identifiers_note": "Table 2 prints identifiers not individually named in the prose, including A9601 0071, A9601 1851, A9601 19201, and several photosystem subunit symbols; the cited supplementary tables were not supplied.",
+    "extracted_at": "2026-11-29T09:36:31.222545",
+    "input_tokens": 20693,
+    "output_tokens": 7224
   },
   "genes": [
-    {
-      "surface_form": "psbA",
-      "gene_name": "psbA",
-      "identifiers": [
-        "psbA"
-      ],
-      "strain": "Prochlorococcus AS9601",
-      "prominence": "central",
-      "evidence": "The AS9601 strain harbors one copy of the D1 coding gene, and an increase in transcript levels for D1 in salt acclimated Prochlorococcus AS9601 could be caused by a relatively high turnover of the D1 protein (Results, p3)"
-    },
     {
       "surface_form": "psbB",
       "gene_name": "psbB",
       "identifiers": [
-        "psbB"
+        "psbB",
+        "PsbB",
+        "CP47"
       ],
       "strain": "Prochlorococcus AS9601",
       "prominence": "central",
-      "evidence": "This includes components of Photosystem II (e.g. psbB, psbT, psbJ), and Photosystem I (e.g. psaB, psaK, psaL)... (Results, p3)"
-    },
-    {
-      "surface_form": "psbC",
-      "gene_name": "psbC",
-      "identifiers": [
-        "psbC"
-      ],
-      "strain": "Prochlorococcus AS9601",
-      "prominence": "central",
-      "evidence": "With the exception of three PSII genes \u2013 those encoding D1, D2 and CP43 proteins of the reaction center (psbA and psbD, PsbC) increased by log2fold 0.25, 1, and 0.25 respectively (Table 2). (Results, p3)"
-    },
-    {
-      "surface_form": "psbD",
-      "gene_name": "psbD",
-      "identifiers": [
-        "psbD"
-      ],
-      "strain": "Prochlorococcus AS9601",
-      "prominence": "central",
-      "evidence": "With the exception of three PSII genes \u2013 those encoding D1, D2 and CP43 proteins of the reaction center (psbA and psbD, PsbC) increased by log2fold 0.25, 1, and 0.25 respectively (Table 2). (Results, p3)"
+      "evidence": "\u201ccomponents of Photosystem II (e.g. psbB, psbT, psbJ)\u201d (Results and Discussion, p. 23)"
     },
     {
       "surface_form": "psbT",
@@ -62,8 +35,8 @@
         "psbT"
       ],
       "strain": "Prochlorococcus AS9601",
-      "prominence": "peripheral",
-      "evidence": "This includes components of Photosystem II (e.g. psbB, psbT, psbJ)... (Results, p3)"
+      "prominence": "central",
+      "evidence": "\u201ccomponents of Photosystem II (e.g. psbB, psbT, psbJ)\u201d (Results and Discussion, p. 23)"
     },
     {
       "surface_form": "psbJ",
@@ -72,8 +45,8 @@
         "psbJ"
       ],
       "strain": "Prochlorococcus AS9601",
-      "prominence": "peripheral",
-      "evidence": "This includes components of Photosystem II (e.g. psbB, psbT, psbJ)... (Results, p3)"
+      "prominence": "central",
+      "evidence": "\u201ccomponents of Photosystem II (e.g. psbB, psbT, psbJ)\u201d (Results and Discussion, p. 23)"
     },
     {
       "surface_form": "psaB",
@@ -83,17 +56,18 @@
       ],
       "strain": "Prochlorococcus AS9601",
       "prominence": "central",
-      "evidence": "This includes components of Photosystem II (e.g. psbB, psbT, psbJ), and Photosystem I (e.g. psaB, psaK, psaL)... (Results, p3)"
+      "evidence": "\u201cPhotosystem I (e.g. psaB, psaK, psaL)\u201d (Results and Discussion, p. 23)"
     },
     {
       "surface_form": "psaK",
       "gene_name": "psaK",
       "identifiers": [
-        "psaK"
+        "psaK",
+        "PsaK"
       ],
       "strain": "Prochlorococcus AS9601",
-      "prominence": "peripheral",
-      "evidence": "This includes components of Photosystem II (e.g. psbB, psbT, psbJ), and Photosystem I (e.g. psaB, psaK, psaL)... (Results, p3)"
+      "prominence": "central",
+      "evidence": "\u201cPhotosystem I (e.g. psaB, psaK, psaL)\u201d (Results and Discussion, p. 23)"
     },
     {
       "surface_form": "psaL",
@@ -102,8 +76,8 @@
         "psaL"
       ],
       "strain": "Prochlorococcus AS9601",
-      "prominence": "peripheral",
-      "evidence": "This includes components of Photosystem II (e.g. psbB, psbT, psbJ), and Photosystem I (e.g. psaB, psaK, psaL)... (Results, p3)"
+      "prominence": "central",
+      "evidence": "\u201cPhotosystem I (e.g. psaB, psaK, psaL)\u201d (Results and Discussion, p. 23)"
     },
     {
       "surface_form": "chlG",
@@ -112,18 +86,19 @@
         "chlG"
       ],
       "strain": "Prochlorococcus AS9601",
-      "prominence": "peripheral",
-      "evidence": "as well as chlorophyll/bacteriochlorophylls encoding genes (e.g. chlG, chlB, chlb, psaA and psaB)... (Results, p3)"
+      "prominence": "central",
+      "evidence": "\u201cchlorophyll/bacteriochlorophylls encoding genes (e.g. chlG, chlB, chlb, psaA and psaB)\u201d (Results and Discussion, p. 23)"
     },
     {
       "surface_form": "chlB",
       "gene_name": "chlB",
       "identifiers": [
-        "chlB"
+        "chlB",
+        "chlb"
       ],
       "strain": "Prochlorococcus AS9601",
-      "prominence": "peripheral",
-      "evidence": "as well as chlorophyll/bacteriochlorophylls encoding genes (e.g. chlG, chlB, chlb, psaA and psaB)... (Results, p3)"
+      "prominence": "central",
+      "evidence": "\u201cchlorophyll/bacteriochlorophylls encoding genes (e.g. chlG, chlB, chlb, psaA and psaB)\u201d (Results and Discussion, p. 23)"
     },
     {
       "surface_form": "psaA",
@@ -132,28 +107,65 @@
         "psaA"
       ],
       "strain": "Prochlorococcus AS9601",
-      "prominence": "peripheral",
-      "evidence": "as well as chlorophyll/bacteriochlorophylls encoding genes (e.g. chlG, chlB, chlb, psaA and psaB)... (Results, p3)"
+      "prominence": "central",
+      "evidence": "\u201cchlorophyll/bacteriochlorophylls encoding genes (e.g. chlG, chlB, chlb, psaA and psaB)\u201d (Results and Discussion, p. 23)"
     },
     {
-      "surface_form": "petE",
+      "surface_form": "psbA",
+      "gene_name": "psbA",
+      "identifiers": [
+        "psbA",
+        "PsbA",
+        "D1"
+      ],
+      "strain": "Prochlorococcus AS9601",
+      "prominence": "central",
+      "evidence": "\u201cThe AS9601 strain harbors one copy of the D1 coding gene\u201d (Results and Discussion, p. 23)"
+    },
+    {
+      "surface_form": "psbD",
+      "gene_name": "psbD",
+      "identifiers": [
+        "psbD",
+        "PsbD",
+        "D2"
+      ],
+      "strain": "Prochlorococcus AS9601",
+      "prominence": "central",
+      "evidence": "\u201cthose encoding D1, D2 and CP43 proteins of the reaction center (psbA and psbD, PsbC) increased\u201d (Results and Discussion, p. 23)"
+    },
+    {
+      "surface_form": "PsbC",
+      "gene_name": "psbC",
+      "identifiers": [
+        "psbC",
+        "PsbC",
+        "CP43"
+      ],
+      "strain": "Prochlorococcus AS9601",
+      "prominence": "central",
+      "evidence": "\u201cthose encoding D1, D2 and CP43 proteins of the reaction center (psbA and psbD, PsbC) increased\u201d (Results and Discussion, p. 23)"
+    },
+    {
+      "surface_form": "plastocyanin (petE)",
       "gene_name": "petE",
       "identifiers": [
         "petE"
       ],
       "strain": "Prochlorococcus AS9601",
       "prominence": "central",
-      "evidence": "Other genes encoding photosynthetic electron intermediates were also found to be repressed. These includes plastocyanin (petE, \u22120.53 log2fold)... (Results, p3)"
+      "evidence": "\u201cThese includes plastocyanin (petE, \u22120.53 log2fold)\u201d (Results and Discussion, p. 23)"
     },
     {
       "surface_form": "petA",
       "gene_name": "petA",
       "identifiers": [
-        "petA"
+        "petA",
+        "PetA"
       ],
       "strain": "Prochlorococcus AS9601",
-      "prominence": "peripheral",
-      "evidence": "cytochrome b6/b6f (petA, petB, petM, petD, petN) and cytochrome b559 (PsbE and PsbF) (Table 2). (Results, p3)"
+      "prominence": "central",
+      "evidence": "\u201ccytochrome b6/b6f (petA, petB, petM, petD, petN)\u201d (Results and Discussion, p. 23)"
     },
     {
       "surface_form": "petB",
@@ -162,18 +174,19 @@
         "petB"
       ],
       "strain": "Prochlorococcus AS9601",
-      "prominence": "peripheral",
-      "evidence": "cytochrome b6/b6f (petA, petB, petM, petD, petN) and cytochrome b559 (PsbE and PsbF) (Table 2). (Results, p3)"
+      "prominence": "central",
+      "evidence": "\u201ccytochrome b6/b6f (petA, petB, petM, petD, petN)\u201d (Results and Discussion, p. 23)"
     },
     {
       "surface_form": "petM",
       "gene_name": "petM",
       "identifiers": [
-        "petM"
+        "petM",
+        "PetM"
       ],
       "strain": "Prochlorococcus AS9601",
-      "prominence": "peripheral",
-      "evidence": "cytochrome b6/b6f (petA, petB, petM, petD, petN) and cytochrome b559 (PsbE and PsbF) (Table 2). (Results, p3)"
+      "prominence": "central",
+      "evidence": "\u201ccytochrome b6/b6f (petA, petB, petM, petD, petN)\u201d (Results and Discussion, p. 23)"
     },
     {
       "surface_form": "petD",
@@ -182,8 +195,8 @@
         "petD"
       ],
       "strain": "Prochlorococcus AS9601",
-      "prominence": "peripheral",
-      "evidence": "cytochrome b6/b6f (petA, petB, petM, petD, petN) and cytochrome b559 (PsbE and PsbF) (Table 2). (Results, p3)"
+      "prominence": "central",
+      "evidence": "\u201ccytochrome b6/b6f (petA, petB, petM, petD, petN)\u201d (Results and Discussion, p. 23)"
     },
     {
       "surface_form": "petN",
@@ -192,28 +205,40 @@
         "petN"
       ],
       "strain": "Prochlorococcus AS9601",
-      "prominence": "peripheral",
-      "evidence": "cytochrome b6/b6f (petA, petB, petM, petD, petN) and cytochrome b559 (PsbE and PsbF) (Table 2). (Results, p3)"
+      "prominence": "central",
+      "evidence": "\u201ccytochrome b6/b6f (petA, petB, petM, petD, petN)\u201d (Results and Discussion, p. 23)"
     },
     {
       "surface_form": "PsbE",
       "gene_name": "psbE",
       "identifiers": [
-        "psbE"
+        "psbE",
+        "PsbE"
       ],
       "strain": "Prochlorococcus AS9601",
-      "prominence": "peripheral",
-      "evidence": "cytochrome b6/b6f (petA, petB, petM, petD, petN) and cytochrome b559 (PsbE and PsbF) (Table 2). (Results, p3)"
+      "prominence": "central",
+      "evidence": "\u201ccytochrome b559 (PsbE and PsbF)\u201d (Results and Discussion, p. 23)"
     },
     {
       "surface_form": "PsbF",
       "gene_name": "psbF",
       "identifiers": [
-        "psbF"
+        "psbF",
+        "PsbF"
       ],
       "strain": "Prochlorococcus AS9601",
-      "prominence": "peripheral",
-      "evidence": "cytochrome b6/b6f (petA, petB, petM, petD, petN) and cytochrome b559 (PsbE and PsbF) (Table 2). (Results, p3)"
+      "prominence": "central",
+      "evidence": "\u201ccytochrome b559 (PsbE and PsbF)\u201d (Results and Discussion, p. 23)"
+    },
+    {
+      "surface_form": "petC",
+      "gene_name": "petC",
+      "identifiers": [
+        "petC"
+      ],
+      "strain": "Prochlorococcus AS9601",
+      "prominence": "central",
+      "evidence": "\u201cReiske-iron sulfur protein (petC) are down-regulated in salt acclimated cells compared to control cells\u201d (Results and Discussion, p. 24)"
     },
     {
       "surface_form": "ndhF",
@@ -223,7 +248,7 @@
       ],
       "strain": "Prochlorococcus AS9601",
       "prominence": "central",
-      "evidence": "transcripts for four of these genes (ndhF, ndhK, ndhI and ndhB) were between 0.3 and 0.7 log2fold higher in salt acclimated cells (Table 2). (Results, p3)"
+      "evidence": "\u201ctranscripts for four of these genes (ndhF, ndhK, ndhI and ndhB) were between 0.3 and 0.7 log2fold higher in salt acclimated cells\u201d (Results and Discussion, p. 23)"
     },
     {
       "surface_form": "ndhK",
@@ -233,7 +258,7 @@
       ],
       "strain": "Prochlorococcus AS9601",
       "prominence": "central",
-      "evidence": "transcripts for four of these genes (ndhF, ndhK, ndhI and ndhB) were between 0.3 and 0.7 log2fold higher in salt acclimated cells (Table 2). (Results, p3)"
+      "evidence": "\u201ctranscripts for four of these genes (ndhF, ndhK, ndhI and ndhB) were between 0.3 and 0.7 log2fold higher in salt acclimated cells\u201d (Results and Discussion, p. 23)"
     },
     {
       "surface_form": "ndhI",
@@ -243,7 +268,7 @@
       ],
       "strain": "Prochlorococcus AS9601",
       "prominence": "central",
-      "evidence": "transcripts for four of these genes (ndhF, ndhK, ndhI and ndhB) were between 0.3 and 0.7 log2fold higher in salt acclimated cells (Table 2). (Results, p3)"
+      "evidence": "\u201ctranscripts for four of these genes (ndhF, ndhK, ndhI and ndhB) were between 0.3 and 0.7 log2fold higher in salt acclimated cells\u201d (Results and Discussion, p. 23)"
     },
     {
       "surface_form": "ndhB",
@@ -253,17 +278,28 @@
       ],
       "strain": "Prochlorococcus AS9601",
       "prominence": "central",
-      "evidence": "transcripts for four of these genes (ndhF, ndhK, ndhI and ndhB) were between 0.3 and 0.7 log2fold higher in salt acclimated cells (Table 2). (Results, p3)"
+      "evidence": "\u201cthe ndhB gene encodes subunit B involved in both respiration and inorganic carbon transport\u201d (Results and Discussion, p. 23)"
     },
     {
-      "surface_form": "glgX",
+      "surface_form": "ndhD",
+      "gene_name": "ndhD",
+      "identifiers": [
+        "ndhD"
+      ],
+      "strain": "unspecified",
+      "prominence": "peripheral",
+      "evidence": "\u201cndhF and ndhD genes encodes subunit F and D that are involved in cyclical electron flow around PSI\u201d (Results and Discussion, p. 23)"
+    },
+    {
+      "surface_form": "glgx",
       "gene_name": "glgX",
       "identifiers": [
+        "glgx",
         "glgX"
       ],
       "strain": "Prochlorococcus AS9601",
-      "prominence": "peripheral",
-      "evidence": "increase in transcripts for genes involved in the degradation of glycogen (glgx; log2fold change 0.83)... (Results, p4)"
+      "prominence": "central",
+      "evidence": "\u201can increase in transcripts for genes involved in the degradation of glycogen (glgx; log2fold change 0.83)\u201d (Results and Discussion, p. 24)"
     },
     {
       "surface_form": "gap2",
@@ -272,8 +308,8 @@
         "gap2"
       ],
       "strain": "Prochlorococcus AS9601",
-      "prominence": "peripheral",
-      "evidence": "and carbohydrates (e.g. gap2; log2fold change 0.87 and pdhB; log2fold change 0.38) (Table 2). (Results, p4)"
+      "prominence": "central",
+      "evidence": "\u201cand carbohydrates (e.g. gap2; log2fold change 0.87 and pdhB; log2fold change 0.38)\u201d (Results and Discussion, p. 24)"
     },
     {
       "surface_form": "pdhB",
@@ -282,8 +318,8 @@
         "pdhB"
       ],
       "strain": "Prochlorococcus AS9601",
-      "prominence": "peripheral",
-      "evidence": "and carbohydrates (e.g. gap2; log2fold change 0.87 and pdhB; log2fold change 0.38) (Table 2). (Results, p4)"
+      "prominence": "central",
+      "evidence": "\u201cand carbohydrates (e.g. gap2; log2fold change 0.87 and pdhB; log2fold change 0.38)\u201d (Results and Discussion, p. 24)"
     },
     {
       "surface_form": "ctaE",
@@ -293,7 +329,7 @@
       ],
       "strain": "Prochlorococcus AS9601",
       "prominence": "peripheral",
-      "evidence": "genes encoding subunits of the main terminal oxidase, ctaE, ctaC and cyoB (cytochrome c oxidase, COX) of the respiratory electron transport chain are the same in salt acclimated and control cells. (Results, p4)"
+      "evidence": "\u201cctaE, ctaC and cyoB (cytochrome c oxidase, COX) of the respiratory electron transport chain are the same in salt acclimated and control cells\u201d (Results and Discussion, p. 24)"
     },
     {
       "surface_form": "ctaC",
@@ -303,7 +339,7 @@
       ],
       "strain": "Prochlorococcus AS9601",
       "prominence": "peripheral",
-      "evidence": "genes encoding subunits of the main terminal oxidase, ctaE, ctaC and cyoB (cytochrome c oxidase, COX) of the respiratory electron transport chain are the same in salt acclimated and control cells. (Results, p4)"
+      "evidence": "\u201cctaE, ctaC and cyoB (cytochrome c oxidase, COX) of the respiratory electron transport chain are the same in salt acclimated and control cells\u201d (Results and Discussion, p. 24)"
     },
     {
       "surface_form": "cyoB",
@@ -313,7 +349,7 @@
       ],
       "strain": "Prochlorococcus AS9601",
       "prominence": "peripheral",
-      "evidence": "genes encoding subunits of the main terminal oxidase, ctaE, ctaC and cyoB (cytochrome c oxidase, COX) of the respiratory electron transport chain are the same in salt acclimated and control cells. (Results, p4)"
+      "evidence": "\u201cctaE, ctaC and cyoB (cytochrome c oxidase, COX) of the respiratory electron transport chain are the same in salt acclimated and control cells\u201d (Results and Discussion, p. 24)"
     },
     {
       "surface_form": "rbcL",
@@ -323,7 +359,7 @@
       ],
       "strain": "Prochlorococcus AS9601",
       "prominence": "central",
-      "evidence": "RubisCO (rbcL and rbcS) and carboxysome shell protein (csoS1, csoS2 and csoS3) are up-regulated in salt acclimated AS9601 cells (Table 2). (Results, p4)"
+      "evidence": "\u201cRubisCO (rbcL and rbcS) and carboxysome shell protein (csoS1, csoS2 and csoS3) are up-regulated in salt acclimated AS9601 cells\u201d (Results and Discussion, p. 24)"
     },
     {
       "surface_form": "rbcS",
@@ -333,37 +369,42 @@
       ],
       "strain": "Prochlorococcus AS9601",
       "prominence": "central",
-      "evidence": "RubisCO (rbcL and rbcS) and carboxysome shell protein (csoS1, csoS2 and csoS3) are up-regulated in salt acclimated AS9601 cells (Table 2). (Results, p4)"
+      "evidence": "\u201cRubisCO (rbcL and rbcS) and carboxysome shell protein (csoS1, csoS2 and csoS3) are up-regulated in salt acclimated AS9601 cells\u201d (Results and Discussion, p. 24)"
     },
     {
       "surface_form": "csoS1",
-      "gene_name": "csoS1",
+      "gene_name": "ccmK",
       "identifiers": [
-        "csoS1"
+        "csoS1",
+        "ccmK",
+        "CsoS1"
       ],
       "strain": "Prochlorococcus AS9601",
       "prominence": "central",
-      "evidence": "RubisCO (rbcL and rbcS) and carboxysome shell protein (csoS1, csoS2 and csoS3) are up-regulated in salt acclimated AS9601 cells (Table 2). (Results, p4)"
+      "evidence": "\u201ccarboxysome shell protein (csoS1, csoS2 and csoS3) are up-regulated in salt acclimated AS9601 cells\u201d (Results and Discussion, p. 24; linked to ccmK in Table 2)"
     },
     {
       "surface_form": "csoS2",
       "gene_name": "csoS2",
       "identifiers": [
-        "csoS2"
+        "csoS2",
+        "CsoS2",
+        "cso2"
       ],
       "strain": "Prochlorococcus AS9601",
       "prominence": "central",
-      "evidence": "RubisCO (rbcL and rbcS) and carboxysome shell protein (csoS1, csoS2 and csoS3) are up-regulated in salt acclimated AS9601 cells (Table 2). (Results, p4)"
+      "evidence": "\u201ccarboxysome shell protein (csoS1, csoS2 and csoS3) are up-regulated in salt acclimated AS9601 cells\u201d (Results and Discussion, p. 24)"
     },
     {
       "surface_form": "csoS3",
       "gene_name": "csoS3",
       "identifiers": [
-        "csoS3"
+        "csoS3",
+        "CsoS3"
       ],
       "strain": "Prochlorococcus AS9601",
       "prominence": "central",
-      "evidence": "RubisCO (rbcL and rbcS) and carboxysome shell protein (csoS1, csoS2 and csoS3) are up-regulated in salt acclimated AS9601 cells (Table 2). (Results, p4)"
+      "evidence": "\u201ccarboxysome shell protein (csoS1, csoS2 and csoS3) are up-regulated in salt acclimated AS9601 cells\u201d (Results and Discussion, p. 24)"
     },
     {
       "surface_form": "afuA",
@@ -373,57 +414,60 @@
       ],
       "strain": "Prochlorococcus AS9601",
       "prominence": "central",
-      "evidence": "repression of a gene encoding a periplasmic ABC-type Fe3+ transporter (afuA) by a \u22120.61 log2fold change (Table 2). (Results, p4)"
+      "evidence": "\u201cthe repression of a gene encoding a periplasmic ABC-type Fe3+ transporter (afuA)\u201d (Results and Discussion, p. 24)"
     },
     {
-      "surface_form": "petC",
-      "gene_name": "petC",
-      "identifiers": [
-        "petC"
-      ],
-      "strain": "Prochlorococcus AS9601",
-      "prominence": "peripheral",
-      "evidence": "genes encoding heme containing proteins (e.g. cytochrome b6-f) and Reiske-iron sulfur protein (petC) are down-regulated in salt acclimated cells compared to control cells (Table 2). (Results, p4)"
-    },
-    {
-      "surface_form": "isiB",
+      "surface_form": "flavodoxin (isiB)",
       "gene_name": "isiB",
       "identifiers": [
-        "isiB"
-      ],
-      "strain": "Prochlorococcus AS9601",
-      "prominence": "peripheral",
-      "evidence": "salt acclimated cells have lower transcript abundance for the iron free electron transfer gene, flavodoxin (isiB) (Table 2). (Results, p4)"
-    },
-    {
-      "surface_form": "gpgS",
-      "gene_name": "gpgS",
-      "identifiers": [
-        "A9601_08961"
+        "isiB",
+        "FldA"
       ],
       "strain": "Prochlorococcus AS9601",
       "prominence": "central",
-      "evidence": "the AS9601 genome contains orthologs for the two genes involved in GGA biosynthesis \u2013 gpgS, encoding glucosyl-phosphoglycerate synthase... In this study, the gpgS ortholog (A9601 08961) is up-regulated by a log2fold value of 0.66 in salt acclimated cells (Results, p5)"
+      "evidence": "\u201csalt acclimated cells have lower transcript abundance for the iron free electron transfer gene, flavodoxin (isiB)\u201d (Results and Discussion, p. 24)"
     },
     {
-      "surface_form": "gpgP",
+      "surface_form": "ggpS",
+      "gene_name": "ggpS",
+      "identifiers": [
+        "ggpS"
+      ],
+      "strain": "Prochlorococcus AS9601",
+      "prominence": "peripheral",
+      "evidence": "\u201cgenes for GB biosynthesis and the ggpS gene involved in GG biosynthesis are absent\u201d (Results and Discussion, p. 25)"
+    },
+    {
+      "surface_form": "gpgS ortholog",
+      "gene_name": "gpgS",
+      "identifiers": [
+        "gpgS",
+        "A9601 08961"
+      ],
+      "strain": "Prochlorococcus AS9601",
+      "prominence": "central",
+      "evidence": "\u201cthe gpgS ortholog (A9601 08961) is up-regulated by a log2fold value of 0.66 in salt acclimated cells\u201d (Results and Discussion, p. 25)"
+    },
+    {
+      "surface_form": "gpgP ortholog",
       "gene_name": "gpgP",
       "identifiers": [
-        "A9601_08981"
+        "gpgP",
+        "A9601 08981"
       ],
       "strain": "Prochlorococcus AS9601",
-      "prominence": "peripheral",
-      "evidence": "the AS9601 genome contains orthologs for the two genes involved in GGA biosynthesis \u2013 gpgS, encoding glucosyl-phosphoglycerate synthase and gpgP, encoding glucosyl-phosphoglycerate gpgS (A9601 08961 and A9601 08981 respectively) (Results, p5)"
+      "prominence": "central",
+      "evidence": "\u201cthere are no differences in transcript abundances for the gpgP ortholog (A9601 08981) when compared to control cells\u201d (Results and Discussion, p. 25)"
     },
     {
-      "surface_form": "A9601_08971",
+      "surface_form": "A9601 08971",
       "gene_name": "",
       "identifiers": [
-        "A9601_08971"
+        "A9601 08971"
       ],
       "strain": "Prochlorococcus AS9601",
-      "prominence": "peripheral",
-      "evidence": "Transcripts for a gene (A9601 08971) encoding glycoside hydrolase family 13 that is involved in carbohydrate and sucrose metabolism is present at higher levels in salt acclimated cells (Results, p5)"
+      "prominence": "central",
+      "evidence": "\u201ca gene (A9601 08971) encoding glycoside hydrolase family 13 that is involved in carbohydrate and sucrose metabolism\u201d (Results and Discussion, p. 25)"
     },
     {
       "surface_form": "citT",
@@ -432,8 +476,8 @@
         "citT"
       ],
       "strain": "Prochlorococcus AS9601",
-      "prominence": "peripheral",
-      "evidence": "there is a 0.52 log2fold increase in transcript abundance of genes encoding sodium transporters (citT and trkG) in salt acclimated cells (Results, p5)"
+      "prominence": "central",
+      "evidence": "\u201ctranscript abundance of genes encoding sodium transporters (citT and trkG) in salt acclimated cells\u201d (Results and Discussion, p. 25)"
     },
     {
       "surface_form": "trkG",
@@ -442,68 +486,28 @@
         "trkG"
       ],
       "strain": "Prochlorococcus AS9601",
-      "prominence": "peripheral",
-      "evidence": "there is a 0.52 log2fold increase in transcript abundance of genes encoding sodium transporters (citT and trkG) in salt acclimated cells (Results, p5)"
+      "prominence": "central",
+      "evidence": "\u201ctranscript abundance of genes encoding sodium transporters (citT and trkG) in salt acclimated cells\u201d (Results and Discussion, p. 25)"
     },
     {
-      "surface_form": "A9601_03711",
+      "surface_form": "A9601 03711",
       "gene_name": "",
       "identifiers": [
-        "A9601_03711"
+        "A9601 03711"
       ],
       "strain": "Prochlorococcus AS9601",
       "prominence": "peripheral",
-      "evidence": "genes involved in secondary metabolite biosynthesis (A9601 03711 and A9601 03031)... appear to be highly-induced in salt acclimated cells (Results, p5)"
+      "evidence": "\u201cgenes involved in secondary metabolite biosynthesis (A9601 03711 and A9601 03031)\u201d (Results and Discussion, p. 25)"
     },
     {
-      "surface_form": "A9601_04581",
+      "surface_form": "A9601 03031",
       "gene_name": "",
       "identifiers": [
-        "A9601_04581"
+        "A9601 03031"
       ],
       "strain": "Prochlorococcus AS9601",
       "prominence": "peripheral",
-      "evidence": "amino acid transport/metabolism (A9601 04581)... appear to be highly-induced in salt acclimated cells (Results, p5)"
-    },
-    {
-      "surface_form": "A9601_19201",
-      "gene_name": "",
-      "identifiers": [
-        "A9601_19201"
-      ],
-      "strain": "Prochlorococcus AS9601",
-      "prominence": "peripheral",
-      "evidence": "A9601 19201 Sucrose phosphate synthase (Table 2)"
-    },
-    {
-      "surface_form": "A9601_10521",
-      "gene_name": "",
-      "identifiers": [
-        "A9601_10521"
-      ],
-      "strain": "Prochlorococcus AS9601",
-      "prominence": "peripheral",
-      "evidence": "ABC transporter (A9601 10521) appear to be highly-induced in salt acclimated cells (Results, p5)"
-    },
-    {
-      "surface_form": "minE",
-      "gene_name": "minE",
-      "identifiers": [
-        "minE"
-      ],
-      "strain": "Prochlorococcus AS9601",
-      "prominence": "peripheral",
-      "evidence": "genes that appear to be repressed in salt acclimated cells are those involved in cell cycle control (minE)... (Results, p5)"
-    },
-    {
-      "surface_form": "menC",
-      "gene_name": "menC",
-      "identifiers": [
-        "menC"
-      ],
-      "strain": "Prochlorococcus AS9601",
-      "prominence": "peripheral",
-      "evidence": "genes that appear to be repressed in salt acclimated cells are those involved in... lipid transport and metabolism (A9601 04791) and cell wall/membrane biogenesis (menC) (Table 2). (Results, p5)"
+      "evidence": "\u201cgenes involved in secondary metabolite biosynthesis (A9601 03711 and A9601 03031)\u201d (Results and Discussion, p. 25)"
     },
     {
       "surface_form": "murI",
@@ -513,45 +517,170 @@
       ],
       "strain": "Prochlorococcus AS9601",
       "prominence": "peripheral",
-      "evidence": "cell wall membrane biogenesis (murI)... appear to be highly-induced in salt acclimated cells (Results, p5)"
+      "evidence": "\u201ccell wall membrane biogenesis (murI)\u201d (Results and Discussion, p. 25)"
+    },
+    {
+      "surface_form": "A9601 04581",
+      "gene_name": "",
+      "identifiers": [
+        "A9601 04581"
+      ],
+      "strain": "Prochlorococcus AS9601",
+      "prominence": "peripheral",
+      "evidence": "\u201camino acid transport/metabolism (A9601 04581)\u201d (Results and Discussion, p. 25)"
+    },
+    {
+      "surface_form": "tRNA for glycine",
+      "gene_name": "",
+      "identifiers": [
+        "A9601 tRNAGly",
+        "tRNA-Gly"
+      ],
+      "strain": "Prochlorococcus AS9601",
+      "prominence": "peripheral",
+      "evidence": "\u201cRNA (tRNAs for glycine and valine)\u201d (Results and Discussion, p. 25; identifiers in Table 2)"
+    },
+    {
+      "surface_form": "tRNA for valine",
+      "gene_name": "",
+      "identifiers": [
+        "A9601 tRNAVal",
+        "tRNA-Val"
+      ],
+      "strain": "Prochlorococcus AS9601",
+      "prominence": "peripheral",
+      "evidence": "\u201cRNA (tRNAs for glycine and valine)\u201d (Results and Discussion, p. 25; identifiers in Table 2)"
+    },
+    {
+      "surface_form": "A9601 10521",
+      "gene_name": "",
+      "identifiers": [
+        "A9601 10521"
+      ],
+      "strain": "Prochlorococcus AS9601",
+      "prominence": "peripheral",
+      "evidence": "\u201cABC transporter (A9601 10521) appear to be highly-induced in salt acclimated cells\u201d (Results and Discussion, p. 25)"
+    },
+    {
+      "surface_form": "minE",
+      "gene_name": "minE",
+      "identifiers": [
+        "minE",
+        "MinE"
+      ],
+      "strain": "Prochlorococcus AS9601",
+      "prominence": "central",
+      "evidence": "\u201cgenes that appear to be repressed in salt acclimated cells are those involved in cell cycle control (minE)\u201d (Results and Discussion, p. 25)"
+    },
+    {
+      "surface_form": "A9601 04791",
+      "gene_name": "",
+      "identifiers": [
+        "A9601 04791"
+      ],
+      "strain": "Prochlorococcus AS9601",
+      "prominence": "peripheral",
+      "evidence": "\u201clipid transport and metabolism (A9601 04791)\u201d (Results and Discussion, p. 25)"
+    },
+    {
+      "surface_form": "menC",
+      "gene_name": "menC",
+      "identifiers": [
+        "menC"
+      ],
+      "strain": "Prochlorococcus AS9601",
+      "prominence": "peripheral",
+      "evidence": "\u201ccell wall/membrane biogenesis (menC)\u201d (Results and Discussion, p. 25)"
+    },
+    {
+      "surface_form": "23S rDNA",
+      "gene_name": "",
+      "identifiers": [
+        "23S"
+      ],
+      "strain": "Prochlorococcus AS9601",
+      "prominence": "peripheral",
+      "evidence": "\u201c98% mapped to 23S and 16S rDNA ORFs\u201d (Results and Discussion, p. 23)"
+    },
+    {
+      "surface_form": "16S rDNA",
+      "gene_name": "",
+      "identifiers": [
+        "16S"
+      ],
+      "strain": "Prochlorococcus AS9601",
+      "prominence": "peripheral",
+      "evidence": "\u201c98% mapped to 23S and 16S rDNA ORFs\u201d (Results and Discussion, p. 23)"
+    },
+    {
+      "surface_form": "high light inducible proteins",
+      "gene_name": "",
+      "identifiers": [],
+      "strain": "Prochlorococcus AS9601",
+      "prominence": "central",
+      "evidence": "\u201c8 encoded possible high light inducible proteins\u201d (Results and Discussion, p. 25)"
     }
   ],
   "pathways": [
     {
-      "surface_form": "respiratory electron flow",
+      "surface_form": "Photosynthesis (photosynthetic electron transport)",
+      "kegg_pathway_id": "map00195",
+      "prominence": "central",
+      "evidence": "\u201cgenes involved in photosynthetic electron transport chain appear to be down-regulated in salt acclimated cells\u201d (Results and Discussion, p. 23)"
+    },
+    {
+      "surface_form": "Oxidative phosphorylation (respiratory electron transport)",
+      "kegg_pathway_id": "map00190",
+      "prominence": "central",
+      "evidence": "\u201cGlobal transcriptome analysis suggests that salt acclimated cells increase respiratory electron flow\u201d (Conclusion, p. 27)"
+    },
+    {
+      "surface_form": "Carbon fixation in photosynthetic organisms",
+      "kegg_pathway_id": "map00710",
+      "prominence": "central",
+      "evidence": "\u201cTranscripts for enzymes and proteins that are central to carbon fixation and concentration\u201d (Results and Discussion, p. 24)"
+    },
+    {
+      "surface_form": "Porphyrin and chlorophyll metabolism (chlorophyll and bacteriochlorophyll biosynthesis)",
+      "kegg_pathway_id": "map00860",
+      "prominence": "peripheral",
+      "evidence": "\u201cchlorophyll/bacteriochlorophylls encoding genes (e.g. chlG, chlB, chlb, psaA and psaB)\u201d (Results and Discussion, p. 23)"
+    },
+    {
+      "surface_form": "Starch and sucrose metabolism (glycogen degradation and sucrose metabolism)",
+      "kegg_pathway_id": "map00500",
+      "prominence": "central",
+      "evidence": "\u201ca gene (A9601 08971) encoding glycoside hydrolase family 13 that is involved in carbohydrate and sucrose metabolism\u201d (Results and Discussion, p. 25)"
+    },
+    {
+      "surface_form": "ABC transporters",
+      "kegg_pathway_id": "map02010",
+      "prominence": "central",
+      "evidence": "\u201cInvolvement of ABC-type transporters in osmoregulation and translocation of compatible solutes has been reported in cyanobacteria\u201d (Results and Discussion, p. 27)"
+    },
+    {
+      "surface_form": "Biosynthesis of secondary metabolites",
+      "kegg_pathway_id": "map01110",
+      "prominence": "peripheral",
+      "evidence": "\u201cgenes involved in secondary metabolite biosynthesis (A9601 03711 and A9601 03031)\u201d (Results and Discussion, p. 25)"
+    },
+    {
+      "surface_form": "Glucosylglycerate (GGA) biosynthesis",
       "kegg_pathway_id": "",
       "prominence": "central",
-      "evidence": "Transcript abundance were higher for genes involved in respiratory electron flow, carbon fixation, osmolyte/compatible solute biosynthesis and inorganic ion transport. (Abstract)"
+      "evidence": "\u201cthe AS9601 genome contains orthologs for the two genes involved in GGA biosynthesis\u201d (Results and Discussion, p. 25)"
     },
     {
-      "surface_form": "carbon fixation",
-      "kegg_pathway_id": "ko00710",
-      "prominence": "central",
-      "evidence": "Transcript abundance were higher for genes involved in respiratory electron flow, carbon fixation, osmolyte/compatible solute biosynthesis and inorganic ion transport. (Abstract)"
-    },
-    {
-      "surface_form": "osmolyte/compatible solute biosynthesis",
+      "surface_form": "Glucosylglycerol (GG) biosynthesis",
       "kegg_pathway_id": "",
-      "prominence": "central",
-      "evidence": "Transcript abundance were higher for genes involved in respiratory electron flow, carbon fixation, osmolyte/compatible solute biosynthesis and inorganic ion transport. (Abstract)"
+      "prominence": "peripheral",
+      "evidence": "\u201cthe ggpS gene involved in GG biosynthesis\u201d (Results and Discussion, p. 25; discussed as absent in AS9601)"
     },
     {
-      "surface_form": "inorganic ion transport",
+      "surface_form": "Glycine betaine (GB) biosynthesis",
       "kegg_pathway_id": "",
-      "prominence": "central",
-      "evidence": "Transcript abundance were higher for genes involved in respiratory electron flow, carbon fixation, osmolyte/compatible solute biosynthesis and inorganic ion transport. (Abstract)"
-    },
-    {
-      "surface_form": "photosynthetic electron transport",
-      "kegg_pathway_id": "",
-      "prominence": "central",
-      "evidence": "Transcript abundance were lower for genes involved in photosynthetic electron transport and cell division. (Abstract)"
-    },
-    {
-      "surface_form": "cell division",
-      "kegg_pathway_id": "ko04110",
-      "prominence": "central",
-      "evidence": "Transcript abundance were lower for genes involved in photosynthetic electron transport and cell division. (Abstract)"
+      "prominence": "peripheral",
+      "evidence": "\u201cgenes for GB biosynthesis and the ggpS gene involved in GG biosynthesis are absent\u201d (Results and Discussion, p. 25)"
     }
   ]
 }

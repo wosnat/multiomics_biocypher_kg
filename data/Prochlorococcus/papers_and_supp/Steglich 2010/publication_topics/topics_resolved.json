@@ -5,38 +5,37 @@
     "strains": [
       "Prochlorococcus MED4"
     ],
-    "model": "gpt-5.4",
+    "model": "gpt-6.2-sol",
     "n_chunks": 1,
     "chunk_pages": 15,
     "self_assessment": "medium",
-    "uncaptured_identifiers": "some",
-    "uncaptured_identifiers_note": "Many ribosomal protein names and antisense RNA identifiers are printed in figures and Table 2, but not all were captured because they are largely illustrative or tabulated rather than substantively discussed.",
-    "extracted_at": "2026-08-19T08:36:30.631325",
-    "input_tokens": 20363,
-    "output_tokens": 3807,
+    "uncaptured_identifiers": "many",
+    "uncaptured_identifiers_note": "Tables 1\u20132 and the labels in Figures 4, 6, and 7 print additional gene and RNA identifiers not indexed as narrative mentions.",
+    "extracted_at": "2026-11-29T10:13:29.521009",
+    "input_tokens": 31870,
+    "output_tokens": 4132,
     "resolution": {
-      "gene_records": 54,
-      "genes_resolved": 30,
+      "gene_records": 30,
+      "genes_resolved": 19,
       "gene_methods": {
-        "locus_tag:v": 6,
-        "multi:v": 20,
-        "unresolved": 24,
+        "locus_tag:v": 4,
+        "multi:v": 11,
+        "unresolved": 11,
         "multi_named:v": 4
       },
-      "pathway_records": 4,
-      "pathways_resolved": 3,
+      "pathway_records": 5,
+      "pathways_resolved": 5,
       "pathway_methods": {
-        "id": 3,
-        "unresolved": 1
+        "id": 5
       },
       "paper_strains": [
         "Prochlorococcus MED4"
       ],
-      "captured_identifiers": 6,
+      "captured_identifiers": 11,
       "truncated_identifiers": 0,
       "truncated_examples": [],
       "unresolved_reasons": {
-        "lookup_miss": 23,
+        "lookup_miss": 10,
         "descriptive_only": 1
       }
     }
@@ -48,8 +47,8 @@
       "identifiers": [
         "PMM1003"
       ],
-      "prominence": "peripheral",
-      "evidence": "The hypothetical gene PMM1003 displayed the shortest half-life and decay rate at 33 seconds (Results and discussion, p2)",
+      "prominence": "central",
+      "evidence": "\u201cThe hypothetical gene PMM1003 displayed the shortest half-life and decay rate at 33 seconds.\u201d (Results, p. 2)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1003",
@@ -57,11 +56,11 @@
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "psbA",
+      "surface_form": "psbA (PsbA protein D1)",
       "gene_name": "psbA",
       "identifiers": [],
       "prominence": "central",
-      "evidence": "The longest half-lives of protein-coding transcripts were found for psbA (PsbA protein D1) (Results and discussion, p2)",
+      "evidence": "\u201cthe half-lives for photosystem II genes ranged from 1.1 minutes (psbH) to 18.5 minutes (psbA)\u201d (Results and discussion, p. 5)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0223",
@@ -73,7 +72,7 @@
       "gene_name": "amt1",
       "identifiers": [],
       "prominence": "central",
-      "evidence": "The longest half-lives of protein-coding transcripts were found for amt1 (permease for ammonium transport) (Results and discussion, p2)",
+      "evidence": "\u201camt1 (permease for ammonium transport)\u201d (Results, p. 2, among the longest-lived protein-coding transcripts)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0263",
@@ -85,7 +84,7 @@
       "gene_name": "pcb",
       "identifiers": [],
       "prominence": "central",
-      "evidence": "The longest half-lives of protein-coding transcripts were found for pcb (light harvesting complex protein) (Results and discussion, p2)",
+      "evidence": "\u201cpcb (light harvesting complex protein)\u201d (Results, p. 2, among the longest-lived protein-coding transcripts)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0627",
@@ -93,13 +92,13 @@
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "som",
+      "surface_form": "som (PMM1121, porin)",
       "gene_name": "som",
       "identifiers": [
         "PMM1121"
       ],
       "prominence": "central",
-      "evidence": "The longest half-lives of protein-coding transcripts were found for som (PMM1121, porin) (Results and discussion, p2)",
+      "evidence": "\u201csom (PMM1121, porin; Additional file 1)\u201d (Results, p. 2, among the longest-lived protein-coding transcripts)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1121",
@@ -107,195 +106,23 @@
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "psbAI",
-      "gene_name": "psbAI",
+      "surface_form": "psbH",
+      "gene_name": "psbH",
       "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "Kulkarni et al. determined a half-life of 18 minutes for psbAI in Synechococcus PCC 7942 (Results and discussion, p2)",
-      "mention_strain": "unspecified",
-      "strain": "unspecified",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "PMM1077",
-      "gene_name": "",
-      "identifiers": [
-        "PMM1077"
-      ],
-      "prominence": "peripheral",
-      "evidence": "Comparison of decay rates and half-lives of 17 selected genes includes PMM1077 (Table 1, p3)",
+      "evidence": "\u201cthe half-lives for photosystem II genes ranged from 1.1 minutes (psbH) to 18.5 minutes (psbA)\u201d (Results and discussion, p. 5)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1077",
-      "resolved_from": "PMM1077",
-      "resolution_method": "locus_tag:v"
-    },
-    {
-      "surface_form": "dnaN",
-      "gene_name": "dnaN",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "Comparison of decay rates and half-lives of 17 selected genes includes dnaN (Table 1, p3)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0001",
-      "resolved_from": "dnaN",
+      "locus_tag": "PMM0251",
+      "resolved_from": "psbH",
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "psaK",
-      "gene_name": "psaK",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "Comparison of decay rates and half-lives of 17 selected genes includes psaK (Table 1, p3)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0906",
-      "resolved_from": "psaK",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "atpA",
-      "gene_name": "atpA",
-      "identifiers": [],
-      "prominence": "central",
-      "evidence": "Comparison of decay rates and half-lives of 17 selected genes includes atpA; the ATPase operon is analyzed in depth (Table 1 and p6-p10)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1451",
-      "resolved_from": "atpA",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "recN",
-      "gene_name": "recN",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "the recA and recN repair genes (Additional file 2) (Results and discussion, p6)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1713",
-      "resolved_from": "recN",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "recA",
-      "gene_name": "recA",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "the recA and recN repair genes (Additional file 2) (Results and discussion, p6)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1562",
-      "resolved_from": "recA",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "ftsZ",
-      "gene_name": "ftsZ",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "Comparison of decay rates and half-lives of 17 selected genes includes ftsZ (Table 1, p3)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1309",
-      "resolved_from": "ftsZ",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "psbD",
-      "gene_name": "psbD",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "Comparison of decay rates and half-lives of 17 selected genes includes psbD (Table 1, p3)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1157",
-      "resolved_from": "psbD",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "PMM1447",
-      "gene_name": "",
-      "identifiers": [
-        "PMM1447"
-      ],
-      "prominence": "central",
-      "evidence": "The insert on top shows gene expression over time of all genes of the ATPase operon ending with PMM1447 (Figure 7 legend, p10)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1447",
-      "resolved_from": "PMM1447",
-      "resolution_method": "locus_tag:v"
-    },
-    {
-      "surface_form": "atpE",
-      "gene_name": "atpE",
-      "identifiers": [],
-      "prominence": "central",
-      "evidence": "we have mapped two transcriptional start sites for the atp1BEGFHAC operon ... an alternative promoter upstream of atpE (Results and discussion, p7)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1439",
-      "resolved_from": "atpE",
-      "resolution_method": "multi_named:v"
-    },
-    {
-      "surface_form": "atpB",
-      "gene_name": "atpB",
-      "identifiers": [],
-      "prominence": "central",
-      "evidence": "very unstable transcripts for the first two genes (atp1 and atpB) (Results and discussion, p8)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1438",
-      "resolved_from": "atpB",
-      "resolution_method": "multi_named:v"
-    },
-    {
-      "surface_form": "atp1",
-      "gene_name": "atp1",
-      "identifiers": [],
-      "prominence": "central",
-      "evidence": "The atp1BEGFHAC operon, which encodes subunits of the ATPase complex, is a typical example of a type II operon (Results and discussion, p6)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1457",
-      "resolved_from": "atp1",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "16S rRNA",
-      "gene_name": "",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "Comparison of decay rates and half-lives of 17 selected genes includes 16S rRNA (Table 1, p3)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "ssrA",
-      "gene_name": "ssrA",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "Those with longer decay rates are members of clusters 2 or 4 and represent housekeeping RNAs like ssrA (Results and discussion, p4)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "rnpB",
+      "surface_form": "rnpB (RNase P sRNA)",
       "gene_name": "rnpB",
       "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "Those with longer decay rates are members of clusters 2 or 4 and represent housekeeping RNAs like ... rnpB (Results and discussion, p4)",
+      "prominence": "central",
+      "evidence": "\u201crnpB, ffs (SRP RNA)\u201d (Results and discussion, p. 4, examples of long-lived housekeeping RNAs)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": null,
@@ -303,11 +130,11 @@
       "resolution_method": "unresolved"
     },
     {
-      "surface_form": "ffs",
+      "surface_form": "ffs (SRP RNA)",
       "gene_name": "ffs",
       "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "Those with longer decay rates are members of clusters 2 or 4 and represent housekeeping RNAs like ... ffs (SRP RNA) (Results and discussion, p4)",
+      "prominence": "central",
+      "evidence": "\u201crnpB, ffs (SRP RNA)\u201d (Results and discussion, p. 4, examples of long-lived housekeeping RNAs)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": null,
@@ -315,11 +142,25 @@
       "resolution_method": "unresolved"
     },
     {
-      "surface_form": "ssrS",
-      "gene_name": "ssrS",
+      "surface_form": "ssrA (tmRNA)",
+      "gene_name": "ssrA",
       "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "Those with longer decay rates are members of clusters 2 or 4 and represent housekeeping RNAs like ... ssrS (tmRNA) (Results and discussion, p4)",
+      "prominence": "central",
+      "evidence": "\u201cssrA (tmRNA)\u201d (Table 2, p. 6; named among long-lived housekeeping RNAs in Results and discussion, p. 4)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "ssrS (6S RNA;Yfr7)",
+      "gene_name": "ssrS",
+      "identifiers": [
+        "Yfr7"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cssrS (6S RNA;Yfr7)\u201d (Table 2, p. 6; named among long-lived housekeeping RNAs in Results and discussion, p. 4)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": null,
@@ -329,9 +170,11 @@
     {
       "surface_form": "Yfr1",
       "gene_name": "Yfr1",
-      "identifiers": [],
+      "identifiers": [
+        "Yfr1"
+      ],
       "prominence": "peripheral",
-      "evidence": "The functions of ncRNAs Yfr1 to Yfr21 are unknown (Results and discussion, p4)",
+      "evidence": "\u201cThe functions of ncRNAs Yfr1 to Yfr21 [22,23] are unknown.\u201d (Results and discussion, p. 4)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": null,
@@ -341,9 +184,11 @@
     {
       "surface_form": "Yfr2",
       "gene_name": "Yfr2",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "the other long-lived ncRNAs Yfr2, Yfr4, Yfr5 and Yfr16 may also be involved in general processes in the cell (Results and discussion, p4)",
+      "identifiers": [
+        "Yfr2"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cncRNAs Yfr2, Yfr4, Yfr5 and Yfr16 may also be involved in general processes in the cell.\u201d (Results and discussion, p. 4)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": null,
@@ -353,9 +198,11 @@
     {
       "surface_form": "Yfr4",
       "gene_name": "Yfr4",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "the other long-lived ncRNAs Yfr2, Yfr4, Yfr5 and Yfr16 may also be involved in general processes in the cell (Results and discussion, p4)",
+      "identifiers": [
+        "Yfr4"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cncRNAs Yfr2, Yfr4, Yfr5 and Yfr16 may also be involved in general processes in the cell.\u201d (Results and discussion, p. 4)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": null,
@@ -365,9 +212,11 @@
     {
       "surface_form": "Yfr5",
       "gene_name": "Yfr5",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "the other long-lived ncRNAs Yfr2, Yfr4, Yfr5 and Yfr16 may also be involved in general processes in the cell (Results and discussion, p4)",
+      "identifiers": [
+        "Yfr5"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cncRNAs Yfr2, Yfr4, Yfr5 and Yfr16 may also be involved in general processes in the cell.\u201d (Results and discussion, p. 4)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": null,
@@ -377,117 +226,11 @@
     {
       "surface_form": "Yfr16",
       "gene_name": "Yfr16",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "the other long-lived ncRNAs Yfr2, Yfr4, Yfr5 and Yfr16 may also be involved in general processes in the cell (Results and discussion, p4)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "Yfr6",
-      "gene_name": "Yfr6",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "Table 2 shows decay rates determined for all expressed ncRNAs and asRNAs ... Yfr6 4.0 (p6)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "Yfr7",
-      "gene_name": "Yfr7",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "ssrS (6S RNA;Yfr7) (Table 2, p6)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "Yfr8",
-      "gene_name": "Yfr8",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "Table 2 shows decay rates determined for all expressed ncRNAs and asRNAs ... Yfr8 19.7 (p6)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "Yfr9",
-      "gene_name": "Yfr9",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "ncRNA_Yfr9 6.9 (Table 2, p6)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "Yfr11",
-      "gene_name": "Yfr11",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "Yfr11 4.8 (Table 2, p6)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "Yfr13",
-      "gene_name": "Yfr13",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "Yfr13 2.2 (Table 2, p6)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "Yfr14",
-      "gene_name": "Yfr14",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "Yfr14 11.6 (Table 2, p6)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "Yfr19",
-      "gene_name": "Yfr19",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "Yfr19 2.2 (Table 2, p6)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "Yfr20",
-      "gene_name": "Yfr20",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "Yfr20 2.0 (Table 2, p6)",
+      "identifiers": [
+        "Yfr16"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cncRNAs Yfr2, Yfr4, Yfr5 and Yfr16 may also be involved in general processes in the cell.\u201d (Results and discussion, p. 4)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": null,
@@ -497,83 +240,11 @@
     {
       "surface_form": "Yfr21",
       "gene_name": "Yfr21",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "Yfr21 1.5 (Table 2, p6)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "psbH",
-      "gene_name": "psbH",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "the half-lives for photosystem II genes ranged from 1.1 minutes (psbH) to 18.5 minutes (psbA) (Results and discussion, p5)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0251",
-      "resolved_from": "psbH",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "glsF",
-      "gene_name": "glsF",
       "identifiers": [
-        "PMM1512"
+        "Yfr21"
       ],
       "prominence": "peripheral",
-      "evidence": "RNA decay profiles of single probes of glsF ... PMM1512 (glsF) (Figure 5 legend, p8)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1512",
-      "resolved_from": "PMM1512",
-      "resolution_method": "locus_tag:v"
-    },
-    {
-      "surface_form": "rpoB",
-      "gene_name": "rpoB",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "RNA decay profiles of type I and type II operons ... rpoB (1) (Figure 6, p9)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1485",
-      "resolved_from": "rpoB",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "rpoC1",
-      "gene_name": "rpoC1",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "RNA decay profiles of type I and type II operons ... rpoC1 (2) (Figure 6, p9)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1484",
-      "resolved_from": "rpoC1",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "rpoC2",
-      "gene_name": "rpoC2",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "RNA decay profiles of type I and type II operons ... rpoC2 (3) (Figure 6, p9)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1483",
-      "resolved_from": "rpoC2",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "hli03",
-      "gene_name": "hli03",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "RNA decay profiles of type I and type II operons ... hli03 (4) (Figure 6, p9)",
+      "evidence": "\u201cThe functions of ncRNAs Yfr1 to Yfr21 [22,23] are unknown.\u201d (Results and discussion, p. 4)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": null,
@@ -581,59 +252,71 @@
       "resolution_method": "unresolved"
     },
     {
-      "surface_form": "des9",
-      "gene_name": "des9",
+      "surface_form": "recA",
+      "gene_name": "recA",
       "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "RNA decay profiles of type I and type II operons ... des9 (1) (Figure 6, p9)",
+      "evidence": "\u201cthe recA and recN repair genes\u201d (Results and discussion, p. 6, example of matching decay profiles)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1672",
-      "resolved_from": "des9",
+      "locus_tag": "PMM1562",
+      "resolved_from": "recA",
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "rpl9",
-      "gene_name": "rpl9",
+      "surface_form": "recN",
+      "gene_name": "recN",
       "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "RNA decay profiles of type I and type II operons ... rpl9 (2) (Figure 6, p9)",
+      "evidence": "\u201cthe recA and recN repair genes\u201d (Results and discussion, p. 6, example of matching decay profiles)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1673",
-      "resolved_from": "rpl9",
+      "locus_tag": "PMM1713",
+      "resolved_from": "recN",
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "dnaB",
-      "gene_name": "dnaB",
+      "surface_form": "atp1",
+      "gene_name": "atp1",
       "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "RNA decay profiles of type I and type II operons ... dnaB (3) (Figure 6, p9)",
+      "prominence": "central",
+      "evidence": "\u201cthe primary promoter upstream of atp1 and an alternative promoter upstream of atpE\u201d (Results and discussion, p. 7)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1674",
-      "resolved_from": "dnaB",
+      "locus_tag": "PMM1457",
+      "resolved_from": "atp1",
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "gidA",
-      "gene_name": "gidA",
+      "surface_form": "atpB",
+      "gene_name": "atpB",
       "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "RNA decay profiles of type I and type II operons ... gidA (4) (Figure 6, p9)",
+      "prominence": "central",
+      "evidence": "\u201cThe atp1BEGFHAC operon, which encodes subunits of the ATPase complex, is a typical example of a type II operon.\u201d (Results, p. 6; individual symbol in Fig. 7)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
+      "locus_tag": "PMM1438",
+      "resolved_from": "atpB",
+      "resolution_method": "multi_named:v"
+    },
+    {
+      "surface_form": "atpE",
+      "gene_name": "atpE",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cthe primary promoter upstream of atp1 and an alternative promoter upstream of atpE\u201d (Results and discussion, p. 7)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM1439",
+      "resolved_from": "atpE",
+      "resolution_method": "multi_named:v"
     },
     {
       "surface_form": "atpG",
       "gene_name": "atpG",
       "identifiers": [],
       "prominence": "central",
-      "evidence": "The insert on top shows gene expression over time of all genes of the ATPase operon ... atpG (Figure 7 legend, p10)",
+      "evidence": "\u201cThe atp1BEGFHAC operon, which encodes subunits of the ATPase complex, is a typical example of a type II operon.\u201d (Results, p. 6; individual symbol in Fig. 7)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1454",
@@ -645,7 +328,7 @@
       "gene_name": "atpF",
       "identifiers": [],
       "prominence": "central",
-      "evidence": "The insert on top shows gene expression over time of all genes of the ATPase operon ... atpF (Figure 7 legend, p10)",
+      "evidence": "\u201cThe atp1BEGFHAC operon, which encodes subunits of the ATPase complex, is a typical example of a type II operon.\u201d (Results, p. 6; individual symbol in Fig. 7)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1453",
@@ -657,7 +340,7 @@
       "gene_name": "atpH",
       "identifiers": [],
       "prominence": "central",
-      "evidence": "The insert on top shows gene expression over time of all genes of the ATPase operon ... atpH (Figure 7 legend, p10)",
+      "evidence": "\u201cThe atp1BEGFHAC operon, which encodes subunits of the ATPase complex, is a typical example of a type II operon.\u201d (Results, p. 6; individual symbol in Fig. 7)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1455",
@@ -665,11 +348,23 @@
       "resolution_method": "multi_named:v"
     },
     {
+      "surface_form": "atpA",
+      "gene_name": "atpA",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cThe atp1BEGFHAC operon, which encodes subunits of the ATPase complex, is a typical example of a type II operon.\u201d (Results, p. 6; individual symbol in Fig. 7)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM1451",
+      "resolved_from": "atpA",
+      "resolution_method": "multi:v"
+    },
+    {
       "surface_form": "atpC",
       "gene_name": "atpC",
       "identifiers": [],
       "prominence": "central",
-      "evidence": "The insert on top shows gene expression over time of all genes of the ATPase operon ... atpC (Figure 7 legend, p10)",
+      "evidence": "\u201cThe atp1BEGFHAC operon, which encodes subunits of the ATPase complex, is a typical example of a type II operon.\u201d (Results, p. 6; individual symbol in Fig. 7)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1450",
@@ -677,68 +372,103 @@
       "resolution_method": "multi_named:v"
     },
     {
-      "surface_form": "petF",
-      "gene_name": "petF",
-      "identifiers": [],
+      "surface_form": "PMM1447",
+      "gene_name": "",
+      "identifiers": [
+        "PMM1447"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201cstarting with atp1 (dark blue line) and ending with PMM1447 (conserved hypothetical in light blue)\u201d (Results, Fig. 7 caption, p. 10)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM1447",
+      "resolved_from": "PMM1447",
+      "resolution_method": "locus_tag:v"
+    },
+    {
+      "surface_form": "glsF (ferredoxin-dependent glutamate synthase)",
+      "gene_name": "glsF",
+      "identifiers": [
+        "PMM1512"
+      ],
       "prominence": "central",
-      "evidence": "The insert on top shows gene expression over time of all genes of the ATPase operon ... petF (Figure 7 legend, p10)",
+      "evidence": "\u201cRNA decay profiles of single probes of glsF (ferredoxin-dependent glutamate synthase)\u201d (Results, Fig. 5 caption, p. 8)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM1512",
+      "resolved_from": "PMM1512",
+      "resolution_method": "locus_tag:v"
+    },
+    {
+      "surface_form": "\u03b2 subunit of RNA polymerase",
+      "gene_name": "rpoB",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201cbinding to the \u03b2 subunit of RNA polymerase\u201d (Results, p. 2; symbol printed in Fig. 6, p. 9)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM1485",
+      "resolved_from": "rpoB",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "endoribonuclease E",
+      "gene_name": "",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201cprocessivity of endoribonuclease E, the major enzyme during mRNA degradation\u201d (Results and discussion, p. 7)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": null,
       "resolved_from": "",
       "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "PMM1448",
-      "gene_name": "",
-      "identifiers": [
-        "PMM1448"
-      ],
-      "prominence": "central",
-      "evidence": "The insert on top shows gene expression over time of all genes of the ATPase operon ... PMM1448 (Figure 7 legend, p10)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1448",
-      "resolved_from": "PMM1448",
-      "resolution_method": "locus_tag:v"
     }
   ],
   "pathways": [
     {
-      "surface_form": "Photosystem II",
+      "surface_form": "RNA degradation",
+      "kegg_pathway_id_raw": "map03018",
+      "prominence": "central",
+      "evidence": "\u201cwe have detected unusual kinetics of RNA degradation for large transcripts and operons in Prochlorococcus\u201d (Conclusions, p. 9)",
+      "pathway_id": "ko03018",
+      "pathway_name": "rna degradation",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "RNA polymerase",
+      "kegg_pathway_id_raw": "map03020",
+      "prominence": "central",
+      "evidence": "\u201cThe average rate of transcription in Prochlorococcus MED4 is remarkably slower than that reported for E. coli\u201d (Results, p. 9)",
+      "pathway_id": "ko03020",
+      "pathway_name": "rna polymerase",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "Ribosome",
+      "kegg_pathway_id_raw": "map03010",
+      "prominence": "central",
+      "evidence": "\u201cRNA decay profiles of all ribosomal protein transcripts.\u201d (Results, Fig. 4 caption, p. 7; discussed on pp. 4\u20135)",
+      "pathway_id": "ko03010",
+      "pathway_name": "ribosome",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "Photosynthesis",
       "kegg_pathway_id_raw": "map00195",
       "prominence": "peripheral",
-      "evidence": "the half-lives for photosystem II genes ranged from 1.1 minutes (psbH) to 18.5 minutes (psbA) (Results and discussion, p5)",
+      "evidence": "\u201cthe half-lives for photosystem II genes ranged from 1.1 minutes (psbH) to 18.5 minutes (psbA)\u201d (Results and discussion, p. 5)",
       "pathway_id": "ko00195",
       "pathway_name": "photosynthesis",
       "resolution_method": "id"
     },
     {
-      "surface_form": "ATPase complex",
-      "kegg_pathway_id_raw": "map00190",
-      "prominence": "central",
-      "evidence": "The atp1BEGFHAC operon, which encodes subunits of the ATPase complex, is a typical example of a type II operon (Results and discussion, p6)",
-      "pathway_id": "ko00190",
-      "pathway_name": "oxidative phosphorylation",
-      "resolution_method": "id"
-    },
-    {
-      "surface_form": "CO2 fixation",
+      "surface_form": "Carbon fixation in photosynthetic organisms",
       "kegg_pathway_id_raw": "map00710",
       "prominence": "peripheral",
-      "evidence": "cluster 11 also appears to be enriched for ... CO2 fixation related genes (5 out of 9) (Results and discussion, p4)",
+      "evidence": "\u201cCO\u2082 fixation related genes (5 out of 9)\u201d (Results and discussion, p. 4, cluster 11)",
       "pathway_id": "ko00710",
       "pathway_name": "carbon fixation by calvin cycle",
       "resolution_method": "id"
-    },
-    {
-      "surface_form": "Ammonium transport",
-      "kegg_pathway_id_raw": "",
-      "prominence": "peripheral",
-      "evidence": "amt1 (permease for ammonium transport) (Results and discussion, p2)",
-      "pathway_id": null,
-      "pathway_name": null,
-      "resolution_method": "unresolved"
     }
   ]
 }

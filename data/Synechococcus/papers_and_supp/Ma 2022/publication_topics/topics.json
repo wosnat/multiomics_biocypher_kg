@@ -6,435 +6,665 @@
       "Synechococcus elongatus UTEX 2973",
       "Escherichia coli"
     ],
-    "model": "gpt-4.1",
+    "model": "gpt-6.2-sol",
+    "n_chunks": 1,
+    "chunk_pages": 15,
     "self_assessment": "high",
-    "assessment_notes": "All gene and pathway mentions were directly quoted from the main text and figures. Strain attribution is clear from context and locus tags.",
-    "uncaptured_identifiers": "some",
-    "uncaptured_identifiers_note": "Supplementary tables (S1, S2, S4) likely list additional differentially expressed genes/proteins by locus tag not discussed in the main text.",
-    "extracted_at": "2026-06-04T10:12:29.197150",
-    "input_tokens": 24143,
-    "output_tokens": 4620
+    "uncaptured_identifiers": "many",
+    "uncaptured_identifiers_note": "Figure 2 contains gene and protein labels not linked to loci in the narrative; supplementary Tables S1\u2013S4 are referenced but their contents were not supplied.",
+    "extracted_at": "2026-11-29T10:31:32.633943",
+    "input_tokens": 35246,
+    "output_tokens": 7840
   },
   "genes": [
     {
-      "surface_form": "M744_11065 (Hli)",
-      "gene_name": "Hli",
+      "surface_form": "cscB+",
+      "gene_name": "cscB",
       "identifiers": [
-        "M744_11065"
+        "cscB+"
+      ],
+      "strain": "Synechococcus elongatus UTEX 2973",
+      "prominence": "peripheral",
+      "evidence": "\u201cto generate high expression-level heterologous enzymes such as cscB+\u201d (Results and discussion, p6)"
+    },
+    {
+      "surface_form": "high light-inducible protein M744_11065 (Hli)",
+      "gene_name": "hli",
+      "identifiers": [
+        "M744_11065",
+        "Hli",
+        "hli",
+        "M744_01810"
       ],
       "strain": "Synechococcus elongatus UTEX 2973",
       "prominence": "central",
-      "evidence": "significant decreases in transcripts of oxidative stress-related genes were found in co-cultivated Synechococcus cscB+, including high light-inducible protein M744_11065 (Hli) (Results, p5)"
+      "evidence": "\u201cincluding high light-inducible protein M744_11065 (Hli)\u201d (Results and discussion, p5)"
     },
     {
-      "surface_form": "M744_03995 (Tpx-Q)",
+      "surface_form": "peroxiredoxin Q protein M744_03995 (Tpx-Q)",
       "gene_name": "Tpx-Q",
       "identifiers": [
-        "M744_03995"
+        "M744_03995",
+        "Tpx-Q"
       ],
       "strain": "Synechococcus elongatus UTEX 2973",
       "prominence": "central",
-      "evidence": "significant decreases in transcripts of oxidative stress-related genes... peroxiredoxin Q protein M744_03995 (Tpx-Q) (Results, p5)"
+      "evidence": "\u201cperoxiredoxin Q protein M744_03995 (Tpx-Q)\u201d (Results and discussion, p5)"
     },
     {
-      "surface_form": "M744_11810 (DinB)",
-      "gene_name": "DinB",
+      "surface_form": "damage-inducible protein M744_11810 (DinB)",
+      "gene_name": "dinB",
       "identifiers": [
-        "M744_11810"
+        "M744_11810",
+        "DinB",
+        "dinB"
       ],
       "strain": "Synechococcus elongatus UTEX 2973",
       "prominence": "central",
-      "evidence": "significant decreases in transcripts of oxidative stress-related genes... damage-inducible protein M744_11810 (DinB) (Results, p5)"
+      "evidence": "\u201cdamage-inducible protein M744_11810 (DinB)\u201d (Results and discussion, p5)"
     },
     {
-      "surface_form": "M744_06055 (Flv)",
-      "gene_name": "Flv",
+      "surface_form": "flavoprotein (Flv) M744_06055",
+      "gene_name": "flv",
       "identifiers": [
-        "M744_06055"
-      ],
-      "strain": "Synechococcus elongatus UTEX 2973",
-      "prominence": "central",
-      "evidence": "significant decreases in transcripts of oxidative stress-related genes... flavoprotein (Flv) M744_06055 (Results, p5)"
-    },
-    {
-      "surface_form": "M744_09730 (Flv)",
-      "gene_name": "Flv",
-      "identifiers": [
+        "M744_06055",
+        "Flv",
+        "flv",
         "M744_09730"
       ],
       "strain": "Synechococcus elongatus UTEX 2973",
       "prominence": "central",
-      "evidence": "significant decreases in transcripts of oxidative stress-related genes... flavoprotein (Flv) M744_09730 (Results, p5)"
+      "evidence": "\u201cflavoprotein (Flv) M744_06055 and M744_09730\u201d (Results and discussion, p5)"
     },
     {
       "surface_form": "M744_01095 (mlaE)",
       "gene_name": "mlaE",
       "identifiers": [
-        "M744_01095"
+        "M744_01095",
+        "mlaE",
+        "MlaE"
+      ],
+      "strain": "Synechococcus elongatus UTEX 2973",
+      "prominence": "central",
+      "evidence": "\u201cthe relative expression of M744_01095 (mlaE) was also increased in cocultured Synechococcus cscB+\u201d (Results and discussion, p5)"
+    },
+    {
+      "surface_form": "M744_13675",
+      "gene_name": "",
+      "identifiers": [
+        "M744_13675"
       ],
       "strain": "Synechococcus elongatus UTEX 2973",
       "prominence": "peripheral",
-      "evidence": "the relative expression of M744_01095 (mlaE) was also increased in cocultured Synechococcus cscB+ (Results, p5)"
+      "evidence": "\u201cribosomal proteins (M744_13675, M744_13670, M744_05205, M744_05210, M744_12320, M744_05185)\u201d (Results and discussion, p5)"
     },
     {
-      "surface_form": "M744_08450 (cmpD)",
+      "surface_form": "M744_13670",
+      "gene_name": "",
+      "identifiers": [
+        "M744_13670"
+      ],
+      "strain": "Synechococcus elongatus UTEX 2973",
+      "prominence": "peripheral",
+      "evidence": "\u201cribosomal proteins (M744_13675, M744_13670, M744_05205, M744_05210, M744_12320, M744_05185)\u201d (Results and discussion, p5)"
+    },
+    {
+      "surface_form": "M744_05205",
+      "gene_name": "",
+      "identifiers": [
+        "M744_05205"
+      ],
+      "strain": "Synechococcus elongatus UTEX 2973",
+      "prominence": "peripheral",
+      "evidence": "\u201cribosomal proteins (M744_13675, M744_13670, M744_05205, M744_05210, M744_12320, M744_05185)\u201d (Results and discussion, p5)"
+    },
+    {
+      "surface_form": "M744_05210",
+      "gene_name": "",
+      "identifiers": [
+        "M744_05210"
+      ],
+      "strain": "Synechococcus elongatus UTEX 2973",
+      "prominence": "peripheral",
+      "evidence": "\u201cribosomal proteins (M744_13675, M744_13670, M744_05205, M744_05210, M744_12320, M744_05185)\u201d (Results and discussion, p5)"
+    },
+    {
+      "surface_form": "M744_12320",
+      "gene_name": "",
+      "identifiers": [
+        "M744_12320"
+      ],
+      "strain": "Synechococcus elongatus UTEX 2973",
+      "prominence": "peripheral",
+      "evidence": "\u201cribosomal proteins (M744_13675, M744_13670, M744_05205, M744_05210, M744_12320, M744_05185)\u201d (Results and discussion, p5)"
+    },
+    {
+      "surface_form": "M744_05185",
+      "gene_name": "",
+      "identifiers": [
+        "M744_05185"
+      ],
+      "strain": "Synechococcus elongatus UTEX 2973",
+      "prominence": "peripheral",
+      "evidence": "\u201cribosomal proteins (M744_13675, M744_13670, M744_05205, M744_05210, M744_12320, M744_05185)\u201d (Results and discussion, p5)"
+    },
+    {
+      "surface_form": "M744_03935",
+      "gene_name": "",
+      "identifiers": [
+        "M744_03935"
+      ],
+      "strain": "Synechococcus elongatus UTEX 2973",
+      "prominence": "peripheral",
+      "evidence": "\u201ctRNA synthetases (M744_03935, M744_05340)\u201d (Results and discussion, p5)"
+    },
+    {
+      "surface_form": "M744_05340",
+      "gene_name": "",
+      "identifiers": [
+        "M744_05340"
+      ],
+      "strain": "Synechococcus elongatus UTEX 2973",
+      "prominence": "peripheral",
+      "evidence": "\u201ctRNA synthetases (M744_03935, M744_05340)\u201d (Results and discussion, p5)"
+    },
+    {
+      "surface_form": "RNA binding protein (M744_12800)",
+      "gene_name": "",
+      "identifiers": [
+        "M744_12800"
+      ],
+      "strain": "Synechococcus elongatus UTEX 2973",
+      "prominence": "peripheral",
+      "evidence": "\u201cRNA binding protein (M744_12800) were significantly increased\u201d (Results and discussion, p5)"
+    },
+    {
+      "surface_form": "CmpA",
+      "gene_name": "cmpA",
+      "identifiers": [
+        "cmpA",
+        "CmpA"
+      ],
+      "strain": "Synechococcus elongatus UTEX 2973",
+      "prominence": "peripheral",
+      "evidence": "\u201cthe changes in the other three genes in this operon were not obvious\u201d (Results and discussion, p8, after naming cmpA, cmpB, cmpC and cmpD)"
+    },
+    {
+      "surface_form": "M744_08440 (CmpB)",
+      "gene_name": "cmpB",
+      "identifiers": [
+        "M744_08440",
+        "CmpB",
+        "cmpB"
+      ],
+      "strain": "Synechococcus elongatus UTEX 2973",
+      "prominence": "central",
+      "evidence": "\u201cM744_08440 (CmpB), M744_08445 (CmpC), and M744_08450 (CmpD) were downregulated\u201d (Results and discussion, p8)"
+    },
+    {
+      "surface_form": "M744_08445 (CmpC)",
+      "gene_name": "cmpC",
+      "identifiers": [
+        "M744_08445",
+        "CmpC",
+        "cmpC"
+      ],
+      "strain": "Synechococcus elongatus UTEX 2973",
+      "prominence": "central",
+      "evidence": "\u201cM744_08440 (CmpB), M744_08445 (CmpC), and M744_08450 (CmpD) were downregulated\u201d (Results and discussion, p8)"
+    },
+    {
+      "surface_form": "M744_08450 (CmpD)",
       "gene_name": "cmpD",
       "identifiers": [
-        "M744_08450"
+        "M744_08450",
+        "CmpD",
+        "cmpD"
       ],
       "strain": "Synechococcus elongatus UTEX 2973",
       "prominence": "central",
-      "evidence": "the M744_08450 gene (cmpD encoding a bicarbonate transporter) was significantly downregulated (Results, p6)"
+      "evidence": "\u201cM744_08450 (encoding cmpD) was significantly downregulated\u201d (Results and discussion, p8)"
     },
     {
-      "surface_form": "M744_04015 (pstS, sphX)",
-      "gene_name": "pstS, sphX",
+      "surface_form": "M744_04015 (sphX)",
+      "gene_name": "sphX",
       "identifiers": [
-        "M744_04015"
+        "M744_04015",
+        "sphX",
+        "SphX",
+        "pstS"
       ],
       "strain": "Synechococcus elongatus UTEX 2973",
       "prominence": "central",
-      "evidence": "The upregulated phosphate transporters, including the permease genes M744_04015 (pstS, sphX)... (Results, p7)"
+      "evidence": "\u201cM744_04015 (pstS, sphX) and M744_04030 (pstA)\u201d (Results and discussion, p7; pp8\u20139 use SphX for M744_04015)"
     },
     {
-      "surface_form": "M744_04030 (pstA)",
+      "surface_form": "M744_04030 (PstA)",
       "gene_name": "pstA",
       "identifiers": [
-        "M744_04030"
+        "M744_04030",
+        "PstA",
+        "pstA"
       ],
       "strain": "Synechococcus elongatus UTEX 2973",
       "prominence": "central",
-      "evidence": "The upregulated phosphate transporters, including the permease genes... M744_04030 (pstA), in the cocultured Synechococcus cscB+ strain (Results, p7)"
+      "evidence": "\u201ctranscript levels of M744_04015 (sphX) and M744_04030 (pstA) were also found\u201d (Results and discussion, p9)"
     },
     {
       "surface_form": "M744_04035 (PstB)",
-      "gene_name": "PstB",
+      "gene_name": "pstB",
       "identifiers": [
-        "M744_04035"
+        "M744_04035",
+        "PstB"
       ],
       "strain": "Synechococcus elongatus UTEX 2973",
       "prominence": "central",
-      "evidence": "Those proteins involved in the phosphate transport system, including M744_04035 (PstB)... were upregulated (Results, p9)"
+      "evidence": "\u201cM744_04035 (PstB), M744_04025 (PstC), M744_04020 (PstS) and M744_04015 (SphX), were upregulated\u201d (Results and discussion, p8)"
     },
     {
       "surface_form": "M744_04025 (PstC)",
-      "gene_name": "PstC",
+      "gene_name": "pstC",
       "identifiers": [
-        "M744_04025"
+        "M744_04025",
+        "PstC"
       ],
       "strain": "Synechococcus elongatus UTEX 2973",
       "prominence": "central",
-      "evidence": "Those proteins involved in the phosphate transport system, including... M744_04025 (PstC)... were upregulated (Results, p9)"
+      "evidence": "\u201cM744_04035 (PstB), M744_04025 (PstC), M744_04020 (PstS) and M744_04015 (SphX), were upregulated\u201d (Results and discussion, p8)"
     },
     {
       "surface_form": "M744_04020 (PstS)",
-      "gene_name": "PstS",
+      "gene_name": "pstS",
       "identifiers": [
-        "M744_04020"
+        "M744_04020",
+        "PstS"
       ],
       "strain": "Synechococcus elongatus UTEX 2973",
       "prominence": "central",
-      "evidence": "Those proteins involved in the phosphate transport system, including... M744_04020 (PstS)... were upregulated (Results, p9)"
+      "evidence": "\u201cM744_04020 (PstS) and M744_04015 (SphX), were upregulated\u201d (Results and discussion, p8)"
     },
     {
-      "surface_form": "M744_09635 (alkaline phosphatase)",
+      "surface_form": "ferredoxin (PetF, M744_01325)",
+      "gene_name": "petF",
+      "identifiers": [
+        "PetF",
+        "M744_01325"
+      ],
+      "strain": "Synechococcus elongatus UTEX 2973",
+      "prominence": "central",
+      "evidence": "\u201cferredoxin (PetF, M744_01325)\u201d (Results and discussion, p8, among upregulated energy-metabolism proteins)"
+    },
+    {
+      "surface_form": "phycobiliprotein terminal rod linker (CpcD, M744_11425)",
+      "gene_name": "cpcD",
+      "identifiers": [
+        "CpcD",
+        "M744_11425"
+      ],
+      "strain": "Synechococcus elongatus UTEX 2973",
+      "prominence": "central",
+      "evidence": "\u201cphycobiliprotein terminal rod linker (CpcD, M744_11425)\u201d (Results and discussion, p8)"
+    },
+    {
+      "surface_form": "photosystem II reaction centre H (PsbH, M744_01910)",
+      "gene_name": "psbH",
+      "identifiers": [
+        "PsbH",
+        "M744_01910"
+      ],
+      "strain": "Synechococcus elongatus UTEX 2973",
+      "prominence": "central",
+      "evidence": "\u201cphotosystem II reaction centre H (PsbH, M744_01910)\u201d (Results and discussion, p8)"
+    },
+    {
+      "surface_form": "photosystem II D1 protein (PsbA, M744_00850)",
+      "gene_name": "psbA",
+      "identifiers": [
+        "PsbA",
+        "M744_00850"
+      ],
+      "strain": "Synechococcus elongatus UTEX 2973",
+      "prominence": "central",
+      "evidence": "\u201cphotosystem II D1 protein (PsbA, M744_00850)\u201d (Results and discussion, p8)"
+    },
+    {
+      "surface_form": "NAD(P)H-quinone oxidoreductase subunit 4 (NadhD, M744_05920)",
+      "gene_name": "nadhD",
+      "identifiers": [
+        "NadhD",
+        "M744_05920"
+      ],
+      "strain": "Synechococcus elongatus UTEX 2973",
+      "prominence": "central",
+      "evidence": "\u201cNAD(P)H-quinone oxidoreductase subunit 4 (NadhD, M744_05920)\u201d (Results and discussion, p8)"
+    },
+    {
+      "surface_form": "NAD(P)H-quinone oxidoreductase subunit 5 (NadhF, M744_01470)",
+      "gene_name": "nadhF",
+      "identifiers": [
+        "NadhF",
+        "M744_01470"
+      ],
+      "strain": "Synechococcus elongatus UTEX 2973",
+      "prominence": "central",
+      "evidence": "\u201cNAD(P)H-quinone oxidoreductase subunit 5 (NadhF, M744_01470)\u201d (Results and discussion, p8)"
+    },
+    {
+      "surface_form": "M744_09635",
       "gene_name": "",
       "identifiers": [
         "M744_09635"
       ],
       "strain": "Synechococcus elongatus UTEX 2973",
       "prominence": "central",
-      "evidence": "two alkaline phosphatases (M744_09635 and M744_11635) in co-cultivated Synechococcus cscB+ were found to be upregulated (Results, p9)"
+      "evidence": "\u201ctwo alkaline phosphatases (M744_09635 and M744_11635)\u201d (Results and discussion, p9)"
     },
     {
-      "surface_form": "M744_11635 (alkaline phosphatase)",
+      "surface_form": "M744_11635",
       "gene_name": "",
       "identifiers": [
         "M744_11635"
       ],
       "strain": "Synechococcus elongatus UTEX 2973",
       "prominence": "central",
-      "evidence": "two alkaline phosphatases (M744_09635 and M744_11635) in co-cultivated Synechococcus cscB+ were found to be upregulated (Results, p9)"
+      "evidence": "\u201ctwo alkaline phosphatases (M744_09635 and M744_11635)\u201d (Results and discussion, p9)"
     },
     {
-      "surface_form": "M744_01325 (PetF)",
-      "gene_name": "PetF",
+      "surface_form": "light-independent protochlorophyllide reductase subunit B (ChlB) (M744_07280)",
+      "gene_name": "chlB",
       "identifiers": [
-        "M744_01325"
-      ],
-      "strain": "Synechococcus elongatus UTEX 2973",
-      "prominence": "peripheral",
-      "evidence": "proteins involved in energy metabolism, such as ferredoxin (PetF, M744_01325)... were upregulated (Results, p8)"
-    },
-    {
-      "surface_form": "M744_11425 (CpcD)",
-      "gene_name": "CpcD",
-      "identifiers": [
-        "M744_11425"
-      ],
-      "strain": "Synechococcus elongatus UTEX 2973",
-      "prominence": "peripheral",
-      "evidence": "proteins involved in energy metabolism, such as... phycobiliprotein terminal rod linker (CpcD, M744_11425)... were upregulated (Results, p8)"
-    },
-    {
-      "surface_form": "M744_01910 (PsbH)",
-      "gene_name": "PsbH",
-      "identifiers": [
-        "M744_01910"
-      ],
-      "strain": "Synechococcus elongatus UTEX 2973",
-      "prominence": "peripheral",
-      "evidence": "proteins involved in energy metabolism, such as... photosystem II reaction centre H (PsbH, M744_01910)... were upregulated (Results, p8)"
-    },
-    {
-      "surface_form": "M744_00850 (PsbA)",
-      "gene_name": "PsbA",
-      "identifiers": [
-        "M744_00850"
-      ],
-      "strain": "Synechococcus elongatus UTEX 2973",
-      "prominence": "peripheral",
-      "evidence": "proteins involved in energy metabolism, such as... photosystem II D1 protein (PsbA, M744_00850)... were upregulated (Results, p8)"
-    },
-    {
-      "surface_form": "M744_05920 (NadhD)",
-      "gene_name": "NadhD",
-      "identifiers": [
-        "M744_05920"
-      ],
-      "strain": "Synechococcus elongatus UTEX 2973",
-      "prominence": "peripheral",
-      "evidence": "proteins involved in energy metabolism, such as... NAD(P)H-quinone oxidoreductase subunit 4 (NadhD, M744_05920)... were upregulated (Results, p8)"
-    },
-    {
-      "surface_form": "M744_01470 (NadhF)",
-      "gene_name": "NadhF",
-      "identifiers": [
-        "M744_01470"
-      ],
-      "strain": "Synechococcus elongatus UTEX 2973",
-      "prominence": "peripheral",
-      "evidence": "proteins involved in energy metabolism, such as... NAD(P)H-quinone oxidoreductase subunit 5 (NadhF, M744_01470)... were upregulated (Results, p8)"
-    },
-    {
-      "surface_form": "M744_08440 (CmpB)",
-      "gene_name": "CmpB",
-      "identifiers": [
-        "M744_08440"
-      ],
-      "strain": "Synechococcus elongatus UTEX 2973",
-      "prominence": "peripheral",
-      "evidence": "proteomics analysis showed that M744_08440 (CmpB)... were downregulated (Results, p8)"
-    },
-    {
-      "surface_form": "M744_08445 (CmpC)",
-      "gene_name": "CmpC",
-      "identifiers": [
-        "M744_08445"
-      ],
-      "strain": "Synechococcus elongatus UTEX 2973",
-      "prominence": "peripheral",
-      "evidence": "proteomics analysis showed that... M744_08445 (CmpC)... were downregulated (Results, p8)"
-    },
-    {
-      "surface_form": "M744_07280 (ChlB)",
-      "gene_name": "ChlB",
-      "identifiers": [
+        "ChlB",
         "M744_07280"
       ],
       "strain": "Synechococcus elongatus UTEX 2973",
-      "prominence": "peripheral",
-      "evidence": "increased protein abundance of light-independent protochlorophyllide reductase subunit B (ChlB) (M744_07280)... was observed (Results, p10)"
+      "prominence": "central",
+      "evidence": "\u201cincreased protein abundance of light-independent protochlorophyllide reductase subunit B (ChlB) (M744_07280)\u201d (Results and discussion, p10)"
     },
     {
       "surface_form": "M744_10450 (NrtB)",
-      "gene_name": "NrtB",
+      "gene_name": "nrtB",
       "identifiers": [
-        "M744_10450"
+        "M744_10450",
+        "NrtB"
       ],
       "strain": "Synechococcus elongatus UTEX 2973",
       "prominence": "central",
-      "evidence": "three nitrate/nitrite transport system ATP-binding proteins, M744_10450 (NrtB)... were found to be upregulated (Results, p10)"
+      "evidence": "\u201cthree nitrate/nitrite transport system ATP-binding proteins, M744_10450 (NrtB), M744_10455 (NrtC), and M744_10460 (NrtD)\u201d (Results and discussion, p10)"
     },
     {
       "surface_form": "M744_10455 (NrtC)",
-      "gene_name": "NrtC",
+      "gene_name": "nrtC",
       "identifiers": [
-        "M744_10455"
+        "M744_10455",
+        "NrtC"
       ],
       "strain": "Synechococcus elongatus UTEX 2973",
       "prominence": "central",
-      "evidence": "three nitrate/nitrite transport system ATP-binding proteins... M744_10455 (NrtC)... were found to be upregulated (Results, p10)"
+      "evidence": "\u201cthree nitrate/nitrite transport system ATP-binding proteins, M744_10450 (NrtB), M744_10455 (NrtC), and M744_10460 (NrtD)\u201d (Results and discussion, p10)"
     },
     {
       "surface_form": "M744_10460 (NrtD)",
-      "gene_name": "NrtD",
+      "gene_name": "nrtD",
       "identifiers": [
-        "M744_10460"
+        "M744_10460",
+        "NrtD"
       ],
       "strain": "Synechococcus elongatus UTEX 2973",
       "prominence": "central",
-      "evidence": "three nitrate/nitrite transport system ATP-binding proteins... M744_10460 (NrtD)... were found to be upregulated (Results, p10)"
+      "evidence": "\u201cthree nitrate/nitrite transport system ATP-binding proteins, M744_10450 (NrtB), M744_10455 (NrtC), and M744_10460 (NrtD)\u201d (Results and discussion, p10)"
     },
     {
-      "surface_form": "M744_10440 (ferredoxin-nitrite reductase)",
+      "surface_form": "M744_10440",
       "gene_name": "",
       "identifiers": [
         "M744_10440"
       ],
       "strain": "Synechococcus elongatus UTEX 2973",
       "prominence": "central",
-      "evidence": "two ferredoxin-nitrite reductases (M744_10440 and M744_07195) were found to be upregulated (Results, p10)"
+      "evidence": "\u201ctwo ferredoxin-nitrite reductases (M744_10440 and M744_07195) were found to be upregulated\u201d (Results and discussion, p10)"
     },
     {
-      "surface_form": "M744_07195 (ferredoxin-nitrite reductase)",
+      "surface_form": "M744_07195",
       "gene_name": "",
       "identifiers": [
         "M744_07195"
       ],
       "strain": "Synechococcus elongatus UTEX 2973",
       "prominence": "central",
-      "evidence": "two ferredoxin-nitrite reductases (M744_10440 and M744_07195) were found to be upregulated (Results, p10)"
+      "evidence": "\u201ctwo ferredoxin-nitrite reductases (M744_10440 and M744_07195) were found to be upregulated\u201d (Results and discussion, p10)"
     },
     {
-      "surface_form": "M744_02210 (glutamine synthetase)",
+      "surface_form": "glutamine synthetase (M744_02210)",
       "gene_name": "",
       "identifiers": [
         "M744_02210"
       ],
       "strain": "Synechococcus elongatus UTEX 2973",
       "prominence": "central",
-      "evidence": "glutamine synthetase (M744_02210), which was also found to be upregulated in cocultured Synechococcus cscB+ (Results, p10)"
+      "evidence": "\u201cglutamine synthetase (M744_02210), which was also found to be upregulated\u201d (Results and discussion, p10)"
     },
     {
-      "surface_form": "M744_01810 (Hli protein)",
-      "gene_name": "Hli",
+      "surface_form": "M744_05500",
+      "gene_name": "fur",
       "identifiers": [
-        "M744_01810"
-      ],
-      "strain": "Synechococcus elongatus UTEX 2973",
-      "prominence": "peripheral",
-      "evidence": "proteins including Hli protein (M744_01810 and M744_11065)... were downregulated (Results, p10)"
-    },
-    {
-      "surface_form": "M744_05500 (Fur)",
-      "gene_name": "Fur",
-      "identifiers": [
-        "M744_05500"
-      ],
-      "strain": "Synechococcus elongatus UTEX 2973",
-      "prominence": "peripheral",
-      "evidence": "fur family transcription regulator (Fur) (M744_05500 and M744_12665) were downregulated (Results, p10)"
-    },
-    {
-      "surface_form": "M744_12665 (Fur)",
-      "gene_name": "Fur",
-      "identifiers": [
+        "M744_05500",
+        "Fur",
+        "fur",
         "M744_12665"
       ],
       "strain": "Synechococcus elongatus UTEX 2973",
-      "prominence": "peripheral",
-      "evidence": "fur family transcription regulator (Fur) (M744_05500 and M744_12665) were downregulated (Results, p10)"
+      "prominence": "central",
+      "evidence": "\u201cfur family transcription regulator (Fur) (M744_05500 and M744_12665) were downregulated\u201d (Results and discussion, p10)"
     },
     {
-      "surface_form": "M744_05470 (AfuA)",
-      "gene_name": "AfuA",
+      "surface_form": "AfuA (M744_05470)",
+      "gene_name": "afuA",
       "identifiers": [
+        "AfuA",
         "M744_05470"
       ],
       "strain": "Synechococcus elongatus UTEX 2973",
-      "prominence": "peripheral",
-      "evidence": "significant decrease in the protein abundance of Fe3+ transporters, including AfuA (M744_05470)... (Results, p11)"
+      "prominence": "central",
+      "evidence": "\u201cAfuA (M744_05470) and AfuB (M744_09555)\u201d (Results and discussion, p11, among decreased iron transporters)"
     },
     {
-      "surface_form": "M744_09555 (AfuB)",
-      "gene_name": "AfuB",
+      "surface_form": "AfuB (M744_09555)",
+      "gene_name": "afuB",
       "identifiers": [
+        "AfuB",
         "M744_09555"
       ],
       "strain": "Synechococcus elongatus UTEX 2973",
-      "prominence": "peripheral",
-      "evidence": "significant decrease in the protein abundance of Fe3+ transporters, including... AfuB (M744_09555)... (Results, p11)"
+      "prominence": "central",
+      "evidence": "\u201cAfuA (M744_05470) and AfuB (M744_09555)\u201d (Results and discussion, p11, among decreased iron transporters)"
     },
     {
-      "surface_form": "M744_03415 (cysteine desulfurase)",
+      "surface_form": "hydroperoxidase I (katG)",
+      "gene_name": "katG",
+      "identifiers": [
+        "katG"
+      ],
+      "strain": "Escherichia coli",
+      "prominence": "peripheral",
+      "evidence": "\u201cincluding hydroperoxidase I (katG), hydroperoxidase II (katF), and hydroperoxidase III (katE)\u201d (Results and discussion, p11, citing prior coculture findings)"
+    },
+    {
+      "surface_form": "hydroperoxidase II (katF)",
+      "gene_name": "katF",
+      "identifiers": [
+        "katF"
+      ],
+      "strain": "Escherichia coli",
+      "prominence": "peripheral",
+      "evidence": "\u201cincluding hydroperoxidase I (katG), hydroperoxidase II (katF), and hydroperoxidase III (katE)\u201d (Results and discussion, p11, citing prior coculture findings)"
+    },
+    {
+      "surface_form": "hydroperoxidase III (katE)",
+      "gene_name": "katE",
+      "identifiers": [
+        "katE"
+      ],
+      "strain": "Escherichia coli",
+      "prominence": "peripheral",
+      "evidence": "\u201cincluding hydroperoxidase I (katG), hydroperoxidase II (katF), and hydroperoxidase III (katE)\u201d (Results and discussion, p11, citing prior coculture findings)"
+    },
+    {
+      "surface_form": "cysteine desulfurase (M744_03415)",
       "gene_name": "",
       "identifiers": [
         "M744_03415"
       ],
       "strain": "Synechococcus elongatus UTEX 2973",
       "prominence": "peripheral",
-      "evidence": "cysteine desulfurase (M744_03415)... was upregulated (Results, p11)"
+      "evidence": "\u201cThe upregulation of M744_03415 may be beneficial for cyanobacteria to maintain higher cell growth during coculture.\u201d (Results and discussion, p11)"
     },
     {
-      "surface_form": "M744_11180 (ThiC)",
-      "gene_name": "ThiC",
+      "surface_form": "phosphomethylpyrimidine synthase (ThiC) (M744_11180)",
+      "gene_name": "thiC",
       "identifiers": [
+        "ThiC",
         "M744_11180"
       ],
       "strain": "Synechococcus elongatus UTEX 2973",
       "prominence": "peripheral",
-      "evidence": "phosphomethylpyrimidine synthase (ThiC) (M744_11180)... was upregulated (Results, p11)"
+      "evidence": "\u201c(ThiC) (M744_11180), an essential enzyme for TPP biosynthesis, was upregulated\u201d (Results and discussion, p11)"
     },
     {
-      "surface_form": "M744_09410 (MenD)",
-      "gene_name": "MenD",
+      "surface_form": "MenD, M744_09410",
+      "gene_name": "menD",
       "identifiers": [
+        "MenD",
         "M744_09410"
       ],
       "strain": "Synechococcus elongatus UTEX 2973",
       "prominence": "peripheral",
-      "evidence": "2-succinyl-5-enolpyruvyl-6-hydroxy-3-cyclohexene-1-carboxylate synthase (MenD, M744_09410)... was upregulated (Results, p11)"
+      "evidence": "\u201c(MenD, M744_09410), which is involved in the biosynthesis of menaquinone and phylloquinone, was upregulated\u201d (Results and discussion, p11)"
+    },
+    {
+      "surface_form": "xylose-5-phosphate/fructose 6-phosphate phosphotransketolase (Xfp)",
+      "gene_name": "xfp",
+      "identifiers": [
+        "Xfp"
+      ],
+      "strain": "Synechococcus elongatus UTEX 2973",
+      "prominence": "central",
+      "evidence": "\u201c6-phosphate phosphotransketolase (Xfp), was found to be upregulated\u201d (Results and discussion, p11)"
     }
   ],
   "pathways": [
     {
-      "surface_form": "photosynthesis",
-      "kegg_pathway_id": "ko00195",
+      "surface_form": "Photosynthesis",
+      "kegg_pathway_id": "map00195",
       "prominence": "central",
-      "evidence": "proteins involved in the photosynthetic apparatus were significantly upregulated... suggesting that photosynthesis in the cocultured cyanobacteria was reinforced (Results, p6)"
+      "evidence": "\u201cProteins involved in the photosynthetic apparatus were significantly upregulated\u201d (Results and discussion, p6)"
     },
     {
-      "surface_form": "nitrogen metabolism",
-      "kegg_pathway_id": "ko00910",
+      "surface_form": "Oxidative phosphorylation",
+      "kegg_pathway_id": "map00190",
       "prominence": "central",
-      "evidence": "KEGG enrichment analysis suggested that seven pathways were significantly enriched... including 'nitrogen metabolism' (Results, p8)"
+      "evidence": "\u201ctranscripts involved in photosynthesis and oxidative phosphorylation were significantly upregulated\u201d (Results and discussion, p8)"
     },
     {
       "surface_form": "ABC transporters",
-      "kegg_pathway_id": "ko02010",
+      "kegg_pathway_id": "map02010",
       "prominence": "central",
-      "evidence": "KEGG enrichment analysis suggested that seven pathways were significantly enriched... including 'ABC transporters' (Results, p8)"
+      "evidence": "\u201conly \u2018ABC transporters\u2019 was significantly enriched\u201d (Results and discussion, p8, downregulated proteins)"
     },
     {
-      "surface_form": "glyoxylate and dicarboxylate metabolism",
-      "kegg_pathway_id": "ko00630",
-      "prominence": "peripheral",
-      "evidence": "KEGG enrichment analysis suggested that seven pathways were significantly enriched... including 'glyoxylate and dicarboxylate metabolism' (Results, p8)"
+      "surface_form": "Nitrogen metabolism",
+      "kegg_pathway_id": "map00910",
+      "prominence": "central",
+      "evidence": "\u201cSignificant upregulation of the proteins in the nitrogen uptake and assimilation pathways\u201d (Results and discussion, p10)"
     },
     {
-      "surface_form": "two-component system",
-      "kegg_pathway_id": "ko02020",
-      "prominence": "peripheral",
-      "evidence": "KEGG enrichment analysis suggested that seven pathways were significantly enriched... including 'two-component system' (Results, p8)"
+      "surface_form": "Phosphate assimilation",
+      "kegg_pathway_id": "",
+      "prominence": "central",
+      "evidence": "\u201cthe nitrogen and phosphate assimilation pathways\u201d (Abstract, p1)"
     },
     {
-      "surface_form": "lipoic acid metabolism",
-      "kegg_pathway_id": "ko00785",
+      "surface_form": "Two-component system",
+      "kegg_pathway_id": "map02020",
       "prominence": "peripheral",
-      "evidence": "KEGG enrichment analysis suggested that seven pathways were significantly enriched... including 'lipoic acid metabolism' (Results, p8)"
+      "evidence": "\u201ctwo-component system\u201d (Results and discussion, p8, pathways enriched among upregulated proteins)"
     },
     {
-      "surface_form": "sulfur relay system",
-      "kegg_pathway_id": "ko04122",
+      "surface_form": "Biofilm formation \u2013 Escherichia coli",
+      "kegg_pathway_id": "map02026",
       "prominence": "peripheral",
-      "evidence": "KEGG enrichment analysis suggested that seven pathways were significantly enriched... including 'sulfur relay system' (Results, p8)"
+      "evidence": "\u201cbiofilm formation-E. coli\u201d (Results and discussion, p8, KEGG enrichment of cyanobacterial proteins)"
     },
     {
-      "surface_form": "biofilm formation - E. coli",
-      "kegg_pathway_id": "ko02026",
+      "surface_form": "Lipoic acid metabolism",
+      "kegg_pathway_id": "map00785",
       "prominence": "peripheral",
-      "evidence": "KEGG enrichment analysis suggested that seven pathways were significantly enriched... including 'biofilm formation-E. coli' (Results, p8)"
+      "evidence": "\u201clipoic acid metabolism\u201d (Results and discussion, p8, pathways enriched among upregulated proteins)"
+    },
+    {
+      "surface_form": "Sulfur relay system",
+      "kegg_pathway_id": "map04122",
+      "prominence": "peripheral",
+      "evidence": "\u201csulfur relay system\u201d (Results and discussion, p8, pathways enriched among upregulated proteins)"
+    },
+    {
+      "surface_form": "Glyoxylate and dicarboxylate metabolism",
+      "kegg_pathway_id": "map00630",
+      "prominence": "peripheral",
+      "evidence": "\u201cglyoxylate and dicarboxylate metabolism\u201d (Results and discussion, p8, pathways enriched among upregulated proteins)"
+    },
+    {
+      "surface_form": "Ribosome",
+      "kegg_pathway_id": "map03010",
+      "prominence": "peripheral",
+      "evidence": "\u201cribosomal proteins (M744_13675, M744_13670, M744_05205, M744_05210, M744_12320, M744_05185)\u201d (Results and discussion, p5, among increased transcripts)"
+    },
+    {
+      "surface_form": "Starch and sucrose metabolism",
+      "kegg_pathway_id": "map00500",
+      "prominence": "central",
+      "evidence": "\u201cthe significant improvement of these two metabolites was consistent with the high sucrose biosynthesis and secretion in the cocultured cyanobacteria\u201d (Results and discussion, p11)"
+    },
+    {
+      "surface_form": "Porphyrin metabolism (chlorophyll biosynthesis)",
+      "kegg_pathway_id": "map00860",
+      "prominence": "peripheral",
+      "evidence": "\u201cthe biosynthesis and turnover rate of photosynthetic pigments might be improved during cocultivation\u201d (Results and discussion, p10, after describing chlorophyllide a formation)"
+    },
+    {
+      "surface_form": "Thiamine metabolism",
+      "kegg_pathway_id": "map00730",
+      "prominence": "peripheral",
+      "evidence": "\u201c(ThiC) (M744_11180), an essential enzyme for TPP biosynthesis, was upregulated\u201d (Results and discussion, p11)"
+    },
+    {
+      "surface_form": "Ubiquinone and other terpenoid-quinone biosynthesis",
+      "kegg_pathway_id": "map00130",
+      "prominence": "peripheral",
+      "evidence": "\u201cinvolved in the biosynthesis of menaquinone and phylloquinone\u201d (Results and discussion, p11)"
+    },
+    {
+      "surface_form": "Glycolysis / Gluconeogenesis",
+      "kegg_pathway_id": "map00010",
+      "prominence": "central",
+      "evidence": "\u201c21 metabolites involved in glycolysis, amino acids, and the TCA cycle were detected\u201d (Results and discussion, p11)"
+    },
+    {
+      "surface_form": "Pentose phosphate pathway",
+      "kegg_pathway_id": "map00030",
+      "prominence": "peripheral",
+      "evidence": "\u201csuch as glycolysis, the pentose phosphate pathway and the citric acid cycle (TCA cycle)\u201d (Results and discussion, p11)"
+    },
+    {
+      "surface_form": "Citrate cycle (TCA cycle)",
+      "kegg_pathway_id": "map00020",
+      "prominence": "central",
+      "evidence": "\u201cThe abundance of the key metabolite in the TCA cycle, acetyl-CoA, was also increased\u201d (Results and discussion, p11)"
+    },
+    {
+      "surface_form": "Phosphoketolase pathway",
+      "kegg_pathway_id": "",
+      "prominence": "central",
+      "evidence": "\u201cthe biosynthesis of acetyl-CoA in Synechococcus 2973 is phosphoketolase pathway dependent\u201d (Results and discussion, p11)"
     }
   ]
 }

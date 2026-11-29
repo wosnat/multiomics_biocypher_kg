@@ -1,27 +1,28 @@
 Topics resolution report: Kujawinski 2023
 Strains: ['Prochlorococcus MIT9301', 'Prochlorococcus MIT0801', 'Prochlorococcus MIT9313']
 
-Genes:    9/17 resolved (52.9%)
-  methods: multi:v=6, tier1_ci:v=3, unresolved=8
-Pathways: 6/8 resolved (75.0%)
-  methods: id=6, unresolved=2
+Genes:    9/18 resolved (50.0%)
+  methods: multi:v=6, tier1_ci:v=3, unresolved=9
+Pathways: 15/17 resolved (88.2%)
+  methods: id=15, unresolved=2
 
-Captured identifiers: 1  (truncated/bare-number: 0)
-Unresolved gene reasons: {'lookup_miss': 2, 'descriptive_only': 6}
+Captured identifiers: 5  (truncated/bare-number: 0)
+Unresolved gene reasons: {'lookup_miss': 2, 'descriptive_only': 7}
     descriptive_only = function/enzyme phrase, no symbol or id (paper style)
     truncated_id_only = bare locus number, recoverable via strain prefix
     lookup_miss       = had a name/full id but no mapping match
 
-Unresolved gene mentions (8):
-  - SAM-dependent cytosine methyltransferase (EC.2.1.1.199)  [lookup_miss]  strain=Prochlorococcus MIT9301  ids=['EC.2.1.1.199']
-  - hli  [lookup_miss]  strain=Prochlorococcus MIT0801
+Unresolved gene mentions (9):
+  - SAM-dependent cytosine methyltransferase  [lookup_miss]  strain=Prochlorococcus MIT9301  ids=['EC.2.1.1.199']
+  - 3-deoxy-7-phosphoheptulonate synthase (DAHP synthetase)  [descriptive_only]  strain=all
+  - hli  [lookup_miss]  strain=Prochlorococcus MIT0801  ids=['hli']
   - arginase  [descriptive_only]  strain=all
   - glutamine synthase (GS)  [descriptive_only]  strain=all
   - glutamine oxoglutarate aminotransferase (GOGAT)  [descriptive_only]  strain=all
   - glutamic acid dehydrogenase (GDH)  [descriptive_only]  strain=Prochlorococcus MIT9313
+  - shared transaminase  [descriptive_only]  strain=all
   - thymidine kinase  [descriptive_only]  strain=all
-  - methionine salvage pathway  [descriptive_only]  strain=Prochlorococcus MIT9313
 
 Unresolved pathway mentions (2):
-  - GS-GOGAT pathway  (raw id=—)
-  - GDH pathway  (raw id=—)
+  - Polyamine metabolism  (raw id=—)
+  - Sulfolipid synthesis  (raw id=—)

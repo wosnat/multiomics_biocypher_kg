@@ -6,143 +6,130 @@
       "Prochlorococcus MIT9313",
       "Prochlorococcus MIT9303"
     ],
-    "model": "gpt-4.1",
+    "model": "gpt-6.2-sol",
+    "n_chunks": 1,
+    "chunk_pages": 15,
     "self_assessment": "high",
-    "assessment_notes": "All genes and pathways included are explicitly named and discussed in the main text and figures. No locus tags or protein IDs are given in the main text.",
     "uncaptured_identifiers": "some",
-    "uncaptured_identifiers_note": "Figure 1 and Dataset S1 list gene clusters and possibly locus tags for many strains, but these are not cited in the narrative text.",
-    "extracted_at": "2026-06-04T10:21:34.122035",
-    "input_tokens": 28179,
-    "output_tokens": 1724
+    "uncaptured_identifiers_note": "Reference 6 on p. 10 prints Pro1404 outside the narrative; the cited supplementary datasets were not supplied for identifier review.",
+    "extracted_at": "2026-11-29T09:59:03.887447",
+    "input_tokens": 42437,
+    "output_tokens": 1939
   },
   "genes": [
     {
-      "surface_form": "ChiA/ChiA-like chitinases",
-      "gene_name": "chiA",
+      "surface_form": "ChiA",
+      "gene_name": "ChiA",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9303",
+      "prominence": "central",
+      "evidence": "\u201cChiA/ChiA-like chitinases that perform the first hydrolysis step in the pathway\u201d (Results and Discussion, p. 2; strain attribution in Fig. 1C)"
+    },
+    {
+      "surface_form": "ChiA-like",
+      "gene_name": "ChiA-like",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9303",
+      "prominence": "central",
+      "evidence": "\u201cChiA-like is a homolog of the substrate-binding domain of ChiA and annotated as a putative chitin-binding domain protein\u201d (Fig. 1 caption, p. 2; strain attribution in Fig. 1C)"
+    },
+    {
+      "surface_form": "UgpA",
+      "gene_name": "UgpA",
       "identifiers": [],
       "strain": "all",
       "prominence": "central",
-      "evidence": "ChiA/ChiA-like chitinases that perform the first hydrolysis step in the pathway... These genes occur at about half the frequency of downstream genes in the pathway (p2, Results and Discussion)"
+      "evidence": "\u201csubunits of the putative chitobiose transporter UgpBAE are also nested within a broader diversity of cyanobacterial proteins\u201d (Results and Discussion, p. 6; subunits in Fig. 1C)"
+    },
+    {
+      "surface_form": "UgpB",
+      "gene_name": "UgpB",
+      "identifiers": [],
+      "strain": "all",
+      "prominence": "central",
+      "evidence": "\u201cSubunits of the putative chitobiose transporter UgpBAE also occur at high frequency\u201d (Results and Discussion, p. 2; individual subunit and strain attribution in Fig. 1C)"
+    },
+    {
+      "surface_form": "UgpE",
+      "gene_name": "UgpE",
+      "identifiers": [],
+      "strain": "all",
+      "prominence": "central",
+      "evidence": "\u201cPhylogenies of NagZ, NagA, NagB, UgpA, and UgpE are found in SI Appendix, Fig. S8.\u201d (Fig. 6 caption, p. 6; transporter discussed on p. 6)"
     },
     {
       "surface_form": "NagK",
-      "gene_name": "nagK",
+      "gene_name": "NagK",
       "identifiers": [],
       "strain": "all",
       "prominence": "central",
-      "evidence": "ChiA and NagK, without which chitin utilization cannot proceed, are nearly absent in LLVII Prochlorococcus genomes in our sample (p2, Results and Discussion)"
-    },
-    {
-      "surface_form": "UgpBAE (putative chitobiose transporter)",
-      "gene_name": "",
-      "identifiers": [],
-      "strain": "all",
-      "prominence": "central",
-      "evidence": "Subunits of the putative chitobiose transporter UgpBAE also occur at high frequency within low-light-adapted VII (LLVII) Prochlorococcus (p2, Results and Discussion)"
-    },
-    {
-      "surface_form": "NagB",
-      "gene_name": "nagB",
-      "identifiers": [],
-      "strain": "all",
-      "prominence": "central",
-      "evidence": "expression of two genes involved in peptidoglycan recycling (NagB, MepM), one of which is also involved in chitin utilization (NagB), significantly increased (p4, Results and Discussion)"
-    },
-    {
-      "surface_form": "NagA",
-      "gene_name": "nagA",
-      "identifiers": [],
-      "strain": "all",
-      "prominence": "central",
-      "evidence": "Picocyanobacterial sequences encoding NagZ, NagA, and NagB\u2014each of which are involved in both chitin utilization and peptidoglycan recycling (Fig. 1)\u2014are nested within a broader diversity of cyanobacterial proteins in phylogenetic analyses (p5, Results and Discussion)"
+      "evidence": "\u201cNagK fortifies peptidoglycan recycling by completing a secondary metabolic pathway involved in metabolizing GlcNAc, but is obligately required for chitin utilization\u201d (Results, p. 6)"
     },
     {
       "surface_form": "NagZ",
-      "gene_name": "nagZ",
+      "gene_name": "NagZ",
       "identifiers": [],
       "strain": "all",
       "prominence": "central",
-      "evidence": "Picocyanobacterial sequences encoding NagZ, NagA, and NagB\u2014each of which are involved in both chitin utilization and peptidoglycan recycling (Fig. 1)\u2014are nested within a broader diversity of cyanobacterial proteins in phylogenetic analyses (p5, Results and Discussion)"
+      "evidence": "\u201cNagZ, NagA, and NagB\u2014each of which are involved in both chitin utilization and peptidoglycan recycling\u201d (Results and Discussion, p. 5)"
+    },
+    {
+      "surface_form": "NagA",
+      "gene_name": "NagA",
+      "identifiers": [],
+      "strain": "all",
+      "prominence": "central",
+      "evidence": "\u201cNagZ, NagA, and NagB\u2014each of which are involved in both chitin utilization and peptidoglycan recycling\u201d (Results and Discussion, p. 5)"
+    },
+    {
+      "surface_form": "NagB",
+      "gene_name": "NagB",
+      "identifiers": [],
+      "strain": "all",
+      "prominence": "central",
+      "evidence": "\u201cNagZ, NagA, and NagB\u2014each of which are involved in both chitin utilization and peptidoglycan recycling\u201d (Results and Discussion, p. 5; MIT9313-specific induction on p. 4)"
     },
     {
       "surface_form": "MepM",
-      "gene_name": "mepM",
+      "gene_name": "MepM",
       "identifiers": [],
       "strain": "Prochlorococcus MIT9313",
-      "prominence": "peripheral",
-      "evidence": "expression of two genes involved in peptidoglycan recycling (NagB, MepM), one of which is also involved in chitin utilization (NagB), significantly increased (p4, Results and Discussion)"
+      "prominence": "central",
+      "evidence": "\u201cin one strain, MIT9313 (secondary degrader), the expression of two genes involved in peptidoglycan recycling (NagB, MepM)\u201d (Results and Discussion, p. 4)"
     },
     {
       "surface_form": "CP12",
-      "gene_name": "cp12",
+      "gene_name": "CP12",
       "identifiers": [],
       "strain": "Prochlorococcus MIT9303",
       "prominence": "peripheral",
-      "evidence": "Transcripts for CP12, which inhibits carbon fixation (26), were enriched in the presence of chitosan in MIT9303, a primary degrader of chitin (Figs. 1 and 3B, p4, Results and Discussion)"
-    },
-    {
-      "surface_form": "rnpB",
-      "gene_name": "rnpB",
-      "identifiers": [],
-      "strain": "Prochlorococcus MIT9303",
-      "prominence": "peripheral",
-      "evidence": "Expression (measured by qPCR) of all the chitin-related genes in MIT9303 (primary degrader) in relation to the housekeeping gene, rnpB (Fig. 5A, p5)"
-    },
-    {
-      "surface_form": "CbbX RuBisCO",
-      "gene_name": "cbbX",
-      "identifiers": [],
-      "strain": "Prochlorococcus MIT9313",
-      "prominence": "peripheral",
-      "evidence": "Transcripts of several genes involved in photosynthesis and carbon fixation were enriched in the presence of chitosan in MIT9313, a secondary degrader of chitin (p4, Results and Discussion; Fig. 5B)"
-    },
-    {
-      "surface_form": "CsoS1 RuBisCO",
-      "gene_name": "csoS1",
-      "identifiers": [],
-      "strain": "Prochlorococcus MIT9313",
-      "prominence": "peripheral",
-      "evidence": "Transcripts of several genes involved in photosynthesis and carbon fixation were enriched in the presence of chitosan in MIT9313, a secondary degrader of chitin (p4, Results and Discussion; Fig. 5B)"
-    },
-    {
-      "surface_form": "PsbH",
-      "gene_name": "psbH",
-      "identifiers": [],
-      "strain": "Prochlorococcus MIT9313",
-      "prominence": "peripheral",
-      "evidence": "Transcripts of several genes involved in photosynthesis and carbon fixation were enriched in the presence of chitosan in MIT9313, a secondary degrader of chitin (p4, Results and Discussion; Fig. 5B)"
+      "evidence": "\u201cTranscripts for CP12, which inhibits carbon fixation (26), were enriched in the presence of chitosan in MIT9303\u201d (Results and Discussion, p. 4)"
     }
   ],
   "pathways": [
     {
       "surface_form": "chitin degradation pathway",
-      "kegg_pathway_id": "",
+      "kegg_pathway_id": "map00520",
       "prominence": "central",
-      "evidence": "we found the widespread occurrence of genes for breaking down chitin, an abundant source of organic carbon that exists primarily as particles. We show that cells that encode a chitin degradation pathway display chitin degradation activity (Abstract, p1)"
+      "evidence": "\u201ccells that encode a chitin degradation pathway display chitin degradation activity\u201d (Abstract, p. 1)"
     },
     {
       "surface_form": "peptidoglycan recycling",
       "kegg_pathway_id": "",
       "prominence": "central",
-      "evidence": "This comparison is complicated by the significant overlap in gene content between pathways for chitin utilization and peptidoglycan recycling (Fig. 1, p1-2)"
+      "evidence": "\u201cpeptidoglycan recycling is ancestral to marine SynPro, and provided a preadaptation to chitin utilization\u201d (Results and Discussion, p. 6)"
     },
     {
       "surface_form": "photosynthesis",
-      "kegg_pathway_id": "ko00195",
+      "kegg_pathway_id": "map00195",
       "prominence": "peripheral",
-      "evidence": "Transcripts of several genes involved in photosynthesis and carbon fixation were enriched in the presence of chitosan in MIT9313 (p4, Results and Discussion; Fig. 5B)"
+      "evidence": "\u201cseveral genes involved in photosynthesis and carbon fixation were enriched in the presence of chitosan in MIT9313\u201d (Results and Discussion, p. 4)"
     },
     {
       "surface_form": "carbon fixation",
-      "kegg_pathway_id": "ko00710",
+      "kegg_pathway_id": "map00710",
       "prominence": "peripheral",
-      "evidence": "Transcripts of several genes involved in photosynthesis and carbon fixation were enriched in the presence of chitosan in MIT9313 (p4, Results and Discussion; Fig. 5B)"
-    },
-    {
-      "surface_form": "core carbohydrate metabolism",
-      "kegg_pathway_id": "",
-      "prominence": "peripheral",
-      "evidence": "the concentration of some intermediates of core carbohydrate metabolism changed in the presence of chitosan (SI Appendix, Fig. S7, p4)"
+      "evidence": "\u201cseveral genes involved in photosynthesis and carbon fixation were enriched in the presence of chitosan in MIT9313\u201d (Results and Discussion, p. 4)"
     }
   ]
 }

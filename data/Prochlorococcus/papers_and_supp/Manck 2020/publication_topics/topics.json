@@ -5,40 +5,40 @@
     "strains": [
       "Alteromonas macleodii ATCC27126"
     ],
-    "model": "gpt-5.4",
+    "model": "gpt-6.2-sol",
     "n_chunks": 1,
     "chunk_pages": 15,
-    "self_assessment": "medium",
+    "self_assessment": "high",
     "uncaptured_identifiers": "some",
-    "uncaptured_identifiers_note": "Figure 4 and text mention locus ranges and unnamed genes within siderophore biosynthetic and PepSY-associated neighborhoods; some individual IDs for those discussed classes are not fully printed in prose.",
-    "extracted_at": "2026-10-28T23:47:04.748020",
-    "input_tokens": 22912,
-    "output_tokens": 5140
+    "uncaptured_identifiers_note": "Table 1 and Fig. 4 print additional TBDT loci not individually named in the narrative; the referenced supplemental data sets were not supplied.",
+    "extracted_at": "2026-11-29T10:20:32.068009",
+    "input_tokens": 32200,
+    "output_tokens": 7657
   },
   "genes": [
     {
       "surface_form": "TonB",
       "gene_name": "tonB",
       "identifiers": [],
-      "strain": "Alteromonas macleodii ATCC27126",
-      "prominence": "central",
-      "evidence": "\u201cuses distinct sets of TonB-dependent transporters for the acquisition of iron and carbon\u201d (Abstract, p1)"
+      "strain": "unspecified",
+      "prominence": "peripheral",
+      "evidence": "\u201cthrough the TonB complex (TonB, ExbB, and ExbD)\u201d (Introduction, p2)"
     },
     {
       "surface_form": "ExbB",
       "gene_name": "exbB",
       "identifiers": [],
-      "strain": "Alteromonas macleodii ATCC27126",
+      "strain": "unspecified",
       "prominence": "peripheral",
-      "evidence": "\u201cthe TonB complex (TonB, ExbB, and ExbD)\u201d (Introduction, p2)"
+      "evidence": "\u201cthrough the TonB complex (TonB, ExbB, and ExbD)\u201d (Introduction, p2)"
     },
     {
       "surface_form": "ExbD",
       "gene_name": "exbD",
       "identifiers": [],
-      "strain": "Alteromonas macleodii ATCC27126",
+      "strain": "unspecified",
       "prominence": "peripheral",
-      "evidence": "\u201cthe TonB complex (TonB, ExbB, and ExbD)\u201d (Introduction, p2)"
+      "evidence": "\u201cthrough the TonB complex (TonB, ExbB, and ExbD)\u201d (Introduction, p2)"
     },
     {
       "surface_form": "MASE_02825",
@@ -48,7 +48,7 @@
       ],
       "strain": "Alteromonas macleodii ATCC27126",
       "prominence": "peripheral",
-      "evidence": "\u201cThe remaining 2 protein-coding genes (MASE_02825 and MASE_13640)\u201d (Results, p3)"
+      "evidence": "\u201cTranscripts for the remaining 2 protein-coding genes (MASE_02825 and MASE_13640) were absent from only one replicate each.\u201d (Results, p3)"
     },
     {
       "surface_form": "MASE_13640",
@@ -58,41 +58,41 @@
       ],
       "strain": "Alteromonas macleodii ATCC27126",
       "prominence": "peripheral",
-      "evidence": "\u201cThe remaining 2 protein-coding genes (MASE_02825 and MASE_13640)\u201d (Results, p3)"
+      "evidence": "\u201cTranscripts for the remaining 2 protein-coding genes (MASE_02825 and MASE_13640) were absent from only one replicate each.\u201d (Results, p3)"
     },
     {
-      "surface_form": "MASE_18235",
+      "surface_form": "cytoplasmic siderophore-interacting protein",
       "gene_name": "",
       "identifiers": [
         "MASE_18235"
       ],
       "strain": "Alteromonas macleodii ATCC27126",
-      "prominence": "central",
-      "evidence": "\u201ccytoplasmic siderophore-interacting protein (MASE_18235) was enriched 18-fold\u201d (Results, p4)"
+      "prominence": "peripheral",
+      "evidence": "\u201cthe transcript encoding a cytoplasmic siderophore-interacting protein (MASE_18235) was enriched 18-fold under iron limitation\u201d (Results, p4)"
     },
     {
-      "surface_form": "SUF Fe-S cluster assembly system",
-      "gene_name": "suf",
+      "surface_form": "sulfur mobilization (SUF) Fe-S cluster assembly system",
+      "gene_name": "",
       "identifiers": [
         "MASE_12855",
         "MASE_12895"
       ],
       "strain": "Alteromonas macleodii ATCC27126",
-      "prominence": "central",
+      "prominence": "peripheral",
       "evidence": "\u201cA sulfur mobilization (SUF) Fe-S cluster assembly system (MASE_12855 to MASE_12895)\u201d (Results, p4)"
     },
     {
-      "surface_form": "Fur",
+      "surface_form": "ferric uptake repressor protein (Fur)",
       "gene_name": "fur",
       "identifiers": [
         "MASE_08050"
       ],
       "strain": "Alteromonas macleodii ATCC27126",
       "prominence": "central",
-      "evidence": "\u201cferric uptake repressor protein (Fur) (MASE_08050)\u201d (Results, p4)"
+      "evidence": "\u201cTranscripts depleted under iron limitation include the ferric uptake repressor protein (Fur) (MASE_08050)\u201d (Results, p4)"
     },
     {
-      "surface_form": "bacterioferritin homolog",
+      "surface_form": "bacterioferritin homolog subunit",
       "gene_name": "",
       "identifiers": [
         "MASE_09805",
@@ -100,7 +100,7 @@
       ],
       "strain": "Alteromonas macleodii ATCC27126",
       "prominence": "peripheral",
-      "evidence": "\u201ctwo subunits of a bacterioferritin homolog (MASE_09805 and MASE_09810)\u201d (Results, p4)"
+      "evidence": "\u201ctranscripts encoding two subunits of a bacterioferritin homolog (MASE_09805 and MASE_09810)\u201d (Results, p4)"
     },
     {
       "surface_form": "isocitrate lyase",
@@ -110,7 +110,7 @@
       ],
       "strain": "Alteromonas macleodii ATCC27126",
       "prominence": "central",
-      "evidence": "\u201cenrichment in transcripts for isocitrate lyase (MASE_13040)\u201d (Results, p4)"
+      "evidence": "\u201can enrichment in transcripts for isocitrate lyase (MASE_13040) and malate synthase (MASE_13050)\u201d (Results, p4)"
     },
     {
       "surface_form": "malate synthase",
@@ -120,7 +120,7 @@
       ],
       "strain": "Alteromonas macleodii ATCC27126",
       "prominence": "central",
-      "evidence": "\u201cand malate synthase (MASE_13050)\u201d (Results, p4)"
+      "evidence": "\u201can enrichment in transcripts for isocitrate lyase (MASE_13040) and malate synthase (MASE_13050)\u201d (Results, p4)"
     },
     {
       "surface_form": "fumarase C",
@@ -130,32 +130,40 @@
       ],
       "strain": "Alteromonas macleodii ATCC27126",
       "prominence": "central",
-      "evidence": "\u201cmarked 20-fold increase in the expression of fumarase C (MASE_14985)\u201d (Results, p4)"
+      "evidence": "\u201ca marked 20-fold increase in the expression of fumarase C (MASE_14985), the only non-iron containing version of this enzyme\u201d (Results, p4)"
     },
     {
-      "surface_form": "NADH-ubiquinone reductase",
+      "surface_form": "NADH-ubiquinone reductase subunits",
       "gene_name": "",
       "identifiers": [
         "MASE_16205",
         "MASE_16230"
       ],
       "strain": "Alteromonas macleodii ATCC27126",
-      "prominence": "peripheral",
-      "evidence": "\u201cfor NADH-ubiquinone reductase, MASE_16205 to MASE_16230\u201d (Results, p4-5)"
+      "prominence": "central",
+      "evidence": "\u201cNADH-ubiquinone reductase, MASE_16205 to MASE_16230\u201d (Results, pp4\u20135)"
     },
     {
-      "surface_form": "ubiquinol-cytochrome c reductase",
+      "surface_form": "ubiquinol-cytochrome c reductase subunits",
       "gene_name": "",
       "identifiers": [
         "MASE_03300",
         "MASE_03310"
       ],
       "strain": "Alteromonas macleodii ATCC27126",
-      "prominence": "peripheral",
-      "evidence": "\u201cfor ubiquinol-cytochrome c reductase, MASE_03300 to MASE_03310\u201d (Results, p4-5)"
+      "prominence": "central",
+      "evidence": "\u201cubiquinol-cytochrome c reductase, MASE_03300 to MASE_03310\u201d (Results, p5)"
     },
     {
-      "surface_form": "Entner-Doudoroff glycolysis pathway",
+      "surface_form": "cytochrome oxidase complexes",
+      "gene_name": "",
+      "identifiers": [],
+      "strain": "Alteromonas macleodii ATCC27126",
+      "prominence": "peripheral",
+      "evidence": "\u201cmultiple cytochrome oxidase complexes) were significantly depleted under iron limitation between 2- and 6-fold\u201d (Results, p5)"
+    },
+    {
+      "surface_form": "Entner-Doudoroff (ED) glycolysis pathway genes",
       "gene_name": "",
       "identifiers": [
         "MASE_11170",
@@ -163,14 +171,14 @@
       ],
       "strain": "Alteromonas macleodii ATCC27126",
       "prominence": "central",
-      "evidence": "\u201cEntner-Doudoroff (ED) glycolysis pathway (MASE_11170 to MASE_11190)\u201d (Results, p5)"
+      "evidence": "\u201cA decrease in the transcript abundance of the Entner-Doudoroff (ED) glycolysis pathway (MASE_11170 to MASE_11190) was also observed.\u201d (Results, p5)"
     },
     {
       "surface_form": "6-phosphogluconate dehydratase",
       "gene_name": "",
       "identifiers": [],
       "strain": "Alteromonas macleodii ATCC27126",
-      "prominence": "peripheral",
+      "prominence": "central",
       "evidence": "\u201c6-phosphogluconate dehydratase of the ED pathway is an iron-containing metalloprotein\u201d (Results, p5)"
     },
     {
@@ -181,7 +189,7 @@
       ],
       "strain": "Alteromonas macleodii ATCC27126",
       "prominence": "central",
-      "evidence": "\u201ca nickel-containing superoxide dismutase (MASE_02360) was significantly enriched\u201d (Results, p5)"
+      "evidence": "\u201ca nickel-containing superoxide dismutase (MASE_02360) was significantly enriched under iron limitation\u201d (Results, p5)"
     },
     {
       "surface_form": "MASE_02310",
@@ -190,8 +198,8 @@
         "MASE_02310"
       ],
       "strain": "Alteromonas macleodii ATCC27126",
-      "prominence": "peripheral",
-      "evidence": "\u201cfatty acid oxidation (MASE_02310, MASE_02315, MASE_03100, and MASE_10260)\u201d (Results, p5)"
+      "prominence": "central",
+      "evidence": "\u201cTranscripts required for fatty acid oxidation (MASE_02310, MASE_02315, MASE_03100, and MASE_10260) were upregulated under carbon limitation up to 3-fold\u201d (Results, p5)"
     },
     {
       "surface_form": "MASE_02315",
@@ -200,8 +208,8 @@
         "MASE_02315"
       ],
       "strain": "Alteromonas macleodii ATCC27126",
-      "prominence": "peripheral",
-      "evidence": "\u201cfatty acid oxidation (MASE_02310, MASE_02315, MASE_03100, and MASE_10260)\u201d (Results, p5)"
+      "prominence": "central",
+      "evidence": "\u201cTranscripts required for fatty acid oxidation (MASE_02310, MASE_02315, MASE_03100, and MASE_10260) were upregulated under carbon limitation up to 3-fold\u201d (Results, p5)"
     },
     {
       "surface_form": "MASE_03100",
@@ -210,8 +218,8 @@
         "MASE_03100"
       ],
       "strain": "Alteromonas macleodii ATCC27126",
-      "prominence": "peripheral",
-      "evidence": "\u201cfatty acid oxidation (MASE_02310, MASE_02315, MASE_03100, and MASE_10260)\u201d (Results, p5)"
+      "prominence": "central",
+      "evidence": "\u201cTranscripts required for fatty acid oxidation (MASE_02310, MASE_02315, MASE_03100, and MASE_10260) were upregulated under carbon limitation up to 3-fold\u201d (Results, p5)"
     },
     {
       "surface_form": "MASE_10260",
@@ -220,8 +228,16 @@
         "MASE_10260"
       ],
       "strain": "Alteromonas macleodii ATCC27126",
-      "prominence": "peripheral",
-      "evidence": "\u201cfatty acid oxidation (MASE_02310, MASE_02315, MASE_03100, and MASE_10260)\u201d (Results, p5)"
+      "prominence": "central",
+      "evidence": "\u201cTranscripts required for fatty acid oxidation (MASE_02310, MASE_02315, MASE_03100, and MASE_10260) were upregulated under carbon limitation up to 3-fold\u201d (Results, p5)"
+    },
+    {
+      "surface_form": "PepSY inner membrane permeases",
+      "gene_name": "",
+      "identifiers": [],
+      "strain": "Alteromonas macleodii ATCC27126",
+      "prominence": "central",
+      "evidence": "\u201cWe have detected 6 putative inner membrane permeases with a PepSY domain\u201d (Discussion, p11)"
     },
     {
       "surface_form": "MASE_09745",
@@ -231,27 +247,18 @@
       ],
       "strain": "Alteromonas macleodii ATCC27126",
       "prominence": "central",
-      "evidence": "\u201cAn additional gene with this conserved domain... (MASE_09745) is found within the siderophore biosynthetic gene cluster\u201d (Results, p7)"
+      "evidence": "\u201cthis conserved domain and predicted topology (MASE_09745) is found within the siderophore biosynthetic gene cluster of ATCC 27126\u201d (Results, pp6\u20137)"
     },
     {
-      "surface_form": "MASE_18660",
+      "surface_form": "FecIR regulatory system homologs",
       "gene_name": "",
       "identifiers": [
-        "MASE_18660"
-      ],
-      "strain": "Alteromonas macleodii ATCC27126",
-      "prominence": "central",
-      "evidence": "\u201cMASE_18660 and MASE_18665 show homology to the FecIR regulatory system\u201d (Results, p8)"
-    },
-    {
-      "surface_form": "MASE_18665",
-      "gene_name": "",
-      "identifiers": [
+        "MASE_18660",
         "MASE_18665"
       ],
       "strain": "Alteromonas macleodii ATCC27126",
       "prominence": "central",
-      "evidence": "\u201cMASE_18660 and MASE_18665 show homology to the FecIR regulatory system\u201d (Results, p8)"
+      "evidence": "\u201cMASE_18660 and MASE_18665 show homology to the FecIR regulatory system for the transport of ferric citrate\u201d (Results, p8)"
     },
     {
       "surface_form": "MASE_18655",
@@ -264,19 +271,10 @@
       "evidence": "\u201cthe associated TBDT (MASE_18655) is responsible for the transport of ferric citrate\u201d (Results, p8)"
     },
     {
-      "surface_form": "MASE_17915",
+      "surface_form": "pfeRS regulatory system homologs",
       "gene_name": "",
       "identifiers": [
-        "MASE_17915"
-      ],
-      "strain": "Alteromonas macleodii ATCC27126",
-      "prominence": "central",
-      "evidence": "\u201cMASE_17915 and MASE_17920 show homology to the pfeRS regulatory system\u201d (Results, p8)"
-    },
-    {
-      "surface_form": "MASE_17920",
-      "gene_name": "",
-      "identifiers": [
+        "MASE_17915",
         "MASE_17920"
       ],
       "strain": "Alteromonas macleodii ATCC27126",
@@ -291,7 +289,7 @@
       ],
       "strain": "Alteromonas macleodii ATCC27126",
       "prominence": "central",
-      "evidence": "\u201cMASE_17930 may be responsible for the transport of the endogenous siderophore\u201d (Results, p8)"
+      "evidence": "\u201cMASE_17930 may be responsible for the transport of the endogenous siderophore produced by ATCC 27126.\u201d (Results, p8)"
     },
     {
       "surface_form": "MASE_17430",
@@ -300,8 +298,8 @@
         "MASE_17430"
       ],
       "strain": "Alteromonas macleodii ATCC27126",
-      "prominence": "peripheral",
-      "evidence": "\u201cenriched under iron limitation (MASE_17430, MASE_17435, MASE_18630, and MASE_18640)\u201d (Results, p8)"
+      "prominence": "central",
+      "evidence": "\u201cenriched under iron limitation (MASE_17430, MASE_17435, MASE_18630, and MASE_18640)\u201d (Results, p8, DUF-containing gene pairs)"
     },
     {
       "surface_form": "MASE_17435",
@@ -310,8 +308,8 @@
         "MASE_17435"
       ],
       "strain": "Alteromonas macleodii ATCC27126",
-      "prominence": "peripheral",
-      "evidence": "\u201cenriched under iron limitation (MASE_17430, MASE_17435, MASE_18630, and MASE_18640)\u201d (Results, p8)"
+      "prominence": "central",
+      "evidence": "\u201cDUF2271 is found at the C-terminal ends of MASE_17435 and MASE_18630\u201d (Results, p9)"
     },
     {
       "surface_form": "MASE_18630",
@@ -320,8 +318,8 @@
         "MASE_18630"
       ],
       "strain": "Alteromonas macleodii ATCC27126",
-      "prominence": "peripheral",
-      "evidence": "\u201cenriched under iron limitation (MASE_17430, MASE_17435, MASE_18630, and MASE_18640)\u201d (Results, p8)"
+      "prominence": "central",
+      "evidence": "\u201cDUF2271 is found at the C-terminal ends of MASE_17435 and MASE_18630\u201d (Results, p9)"
     },
     {
       "surface_form": "MASE_18640",
@@ -330,8 +328,8 @@
         "MASE_18640"
       ],
       "strain": "Alteromonas macleodii ATCC27126",
-      "prominence": "peripheral",
-      "evidence": "\u201cenriched under iron limitation (MASE_17430, MASE_17435, MASE_18630, and MASE_18640)\u201d (Results, p8)"
+      "prominence": "central",
+      "evidence": "\u201cenriched under iron limitation (MASE_17430, MASE_17435, MASE_18630, and MASE_18640)\u201d (Results, p8, DUF-containing gene pairs)"
     },
     {
       "surface_form": "MASE_00400",
@@ -341,197 +339,27 @@
       ],
       "strain": "Alteromonas macleodii ATCC27126",
       "prominence": "central",
-      "evidence": "\u201cMASE_00400 ... fall within the core group of TBDTs\u201d (Results, p9-10)"
+      "evidence": "\u201cMASE_18610, MASE_18645, MASE_18655, and MASE_00400 fall within the core group of TBDTs that are widely distributed across the Alteromonas genus.\u201d (Results, p10)"
     },
     {
-      "surface_form": "MASE_03260",
+      "surface_form": "MASE_18610",
       "gene_name": "",
       "identifiers": [
-        "MASE_03260"
+        "MASE_18610"
       ],
       "strain": "Alteromonas macleodii ATCC27126",
       "prominence": "central",
-      "evidence": "\u201cMASE_03260 ... Predicted substrate: Exogenous siderophore\u201d (Table 1, p9)"
+      "evidence": "\u201cMASE_18610, MASE_18645, MASE_18655, and MASE_00400 fall within the core group of TBDTs that are widely distributed across the Alteromonas genus.\u201d (Results, p10)"
     },
     {
-      "surface_form": "MASE_08200",
+      "surface_form": "MASE_18645",
       "gene_name": "",
       "identifiers": [
-        "MASE_08200"
+        "MASE_18645"
       ],
       "strain": "Alteromonas macleodii ATCC27126",
       "prominence": "central",
-      "evidence": "\u201cMASE_08200 ... Predicted substrate: Exogenous siderophore\u201d (Table 1, p9)"
-    },
-    {
-      "surface_form": "MASE_15245",
-      "gene_name": "",
-      "identifiers": [
-        "MASE_15245"
-      ],
-      "strain": "Alteromonas macleodii ATCC27126",
-      "prominence": "central",
-      "evidence": "\u201cMASE_15245 ... Predicted substrate: Exogenous siderophore\u201d (Table 1, p9)"
-    },
-    {
-      "surface_form": "MASE_17080",
-      "gene_name": "",
-      "identifiers": [
-        "MASE_17080"
-      ],
-      "strain": "Alteromonas macleodii ATCC27126",
-      "prominence": "central",
-      "evidence": "\u201cMASE_17080 ... Predicted substrate: Exogenous siderophore\u201d (Table 1, p9)"
-    },
-    {
-      "surface_form": "MASE_17485",
-      "gene_name": "",
-      "identifiers": [
-        "MASE_17485"
-      ],
-      "strain": "Alteromonas macleodii ATCC27126",
-      "prominence": "central",
-      "evidence": "\u201cMASE_17485 ... Predicted substrate: Exogenous siderophore\u201d (Table 1, p9)"
-    },
-    {
-      "surface_form": "MASE_17500",
-      "gene_name": "",
-      "identifiers": [
-        "MASE_17500"
-      ],
-      "strain": "Alteromonas macleodii ATCC27126",
-      "prominence": "central",
-      "evidence": "\u201cMASE_17500 ... Predicted substrate: Exogenous siderophore\u201d (Table 1, p9)"
-    },
-    {
-      "surface_form": "MASE_00935",
-      "gene_name": "",
-      "identifiers": [
-        "MASE_00935"
-      ],
-      "strain": "Alteromonas macleodii ATCC27126",
-      "prominence": "central",
-      "evidence": "\u201cMASE_00935 ... Predicted substrate: Galactolipids\u201d (Table 1, p9)"
-    },
-    {
-      "surface_form": "MASE_03530",
-      "gene_name": "",
-      "identifiers": [
-        "MASE_03530"
-      ],
-      "strain": "Alteromonas macleodii ATCC27126",
-      "prominence": "central",
-      "evidence": "\u201cMASE_03530 ... Predicted substrate: Peptide\u201d (Table 1, p9)"
-    },
-    {
-      "surface_form": "MASE_04115",
-      "gene_name": "",
-      "identifiers": [
-        "MASE_04115"
-      ],
-      "strain": "Alteromonas macleodii ATCC27126",
-      "prominence": "central",
-      "evidence": "\u201cMASE_04115\u201d listed among C-responsive TBDTs (Table 1, p9)"
-    },
-    {
-      "surface_form": "MASE_05185",
-      "gene_name": "",
-      "identifiers": [
-        "MASE_05185"
-      ],
-      "strain": "Alteromonas macleodii ATCC27126",
-      "prominence": "central",
-      "evidence": "\u201cMASE_05185\u201d listed among C-responsive TBDTs (Table 1, p9)"
-    },
-    {
-      "surface_form": "MASE_05565",
-      "gene_name": "",
-      "identifiers": [
-        "MASE_05565"
-      ],
-      "strain": "Alteromonas macleodii ATCC27126",
-      "prominence": "central",
-      "evidence": "\u201cMASE_05565\u201d listed among C-responsive TBDTs (Table 1, p9)"
-    },
-    {
-      "surface_form": "MASE_06600",
-      "gene_name": "",
-      "identifiers": [
-        "MASE_06600"
-      ],
-      "strain": "Alteromonas macleodii ATCC27126",
-      "prominence": "central",
-      "evidence": "\u201cMASE_06600 ... Predicted substrate: Polyhydroxybutyrate\u201d (Table 1, p9)"
-    },
-    {
-      "surface_form": "MASE_08095",
-      "gene_name": "",
-      "identifiers": [
-        "MASE_08095"
-      ],
-      "strain": "Alteromonas macleodii ATCC27126",
-      "prominence": "central",
-      "evidence": "\u201cMASE_08095\u201d listed among C-responsive TBDTs (Table 1, p9)"
-    },
-    {
-      "surface_form": "MASE_10030",
-      "gene_name": "",
-      "identifiers": [
-        "MASE_10030"
-      ],
-      "strain": "Alteromonas macleodii ATCC27126",
-      "prominence": "central",
-      "evidence": "\u201cMASE_10030 ... Predicted substrate: Peptide\u201d (Table 1, p9)"
-    },
-    {
-      "surface_form": "MASE_12160",
-      "gene_name": "",
-      "identifiers": [
-        "MASE_12160"
-      ],
-      "strain": "Alteromonas macleodii ATCC27126",
-      "prominence": "central",
-      "evidence": "\u201cMASE_12160 ... Predicted substrate: Peptide\u201d (Table 1, p9)"
-    },
-    {
-      "surface_form": "MASE_13325",
-      "gene_name": "",
-      "identifiers": [
-        "MASE_13325"
-      ],
-      "strain": "Alteromonas macleodii ATCC27126",
-      "prominence": "central",
-      "evidence": "\u201cMASE_13325 ... Predicted substrate: \u03b1-Glucans\u201d (Table 1, p9)"
-    },
-    {
-      "surface_form": "MASE_13870",
-      "gene_name": "",
-      "identifiers": [
-        "MASE_13870"
-      ],
-      "strain": "Alteromonas macleodii ATCC27126",
-      "prominence": "central",
-      "evidence": "\u201cMASE_13870 ... Predicted substrate: N-Acetyl-\u03b2-D-glucosaminides\u201d (Table 1, p9)"
-    },
-    {
-      "surface_form": "MASE_15330",
-      "gene_name": "",
-      "identifiers": [
-        "MASE_15330"
-      ],
-      "strain": "Alteromonas macleodii ATCC27126",
-      "prominence": "central",
-      "evidence": "\u201cMASE_15330\u201d listed among C-responsive TBDTs (Table 1, p9)"
-    },
-    {
-      "surface_form": "MASE_18035",
-      "gene_name": "",
-      "identifiers": [
-        "MASE_18035"
-      ],
-      "strain": "Alteromonas macleodii ATCC27126",
-      "prominence": "central",
-      "evidence": "\u201cMASE_18035 ... Predicted substrate: Xyloglucans\u201d (Table 1, p9)"
+      "evidence": "\u201cMASE_18610, MASE_18645, MASE_18655, and MASE_00400 fall within the core group of TBDTs that are widely distributed across the Alteromonas genus.\u201d (Results, p10)"
     },
     {
       "surface_form": "MASE_19120",
@@ -541,7 +369,7 @@
       ],
       "strain": "Alteromonas macleodii ATCC27126",
       "prominence": "central",
-      "evidence": "\u201cMASE_19120 ... Predicted substrate: \u03b1-Arabinosides\u201d (Table 1, p9)"
+      "evidence": "\u201c\u03b2-glucosidase (MASE_19120 and MASE_19670)\u201d and \u201c\u03b1-N-arabinofuranosidase (MASE_19120)\u201d (Results, p9, TBDT neighborhoods)"
     },
     {
       "surface_form": "MASE_19670",
@@ -551,7 +379,161 @@
       ],
       "strain": "Alteromonas macleodii ATCC27126",
       "prominence": "central",
-      "evidence": "\u201cMASE_19670 ... Predicted substrate: \u03b2-Glucans\u201d (Table 1, p9)"
+      "evidence": "\u201cAdjacent catabolic genes include predicted \u03b2-glucosidase (MASE_19120 and MASE_19670)\u201d (Results, p9, TBDT neighborhoods)"
+    },
+    {
+      "surface_form": "MASE_13325",
+      "gene_name": "",
+      "identifiers": [
+        "MASE_13325"
+      ],
+      "strain": "Alteromonas macleodii ATCC27126",
+      "prominence": "central",
+      "evidence": "\u201c\u03b1-glucosidase (MASE_13325)\u201d (Results, p9, TBDT neighborhoods)"
+    },
+    {
+      "surface_form": "MASE_00935",
+      "gene_name": "",
+      "identifiers": [
+        "MASE_00935"
+      ],
+      "strain": "Alteromonas macleodii ATCC27126",
+      "prominence": "central",
+      "evidence": "\u201c\u03b1-galactosidase (MASE_00935)\u201d (Results, p9, TBDT neighborhoods)"
+    },
+    {
+      "surface_form": "MASE_18035",
+      "gene_name": "",
+      "identifiers": [
+        "MASE_18035"
+      ],
+      "strain": "Alteromonas macleodii ATCC27126",
+      "prominence": "central",
+      "evidence": "\u201cfour C-responsive TBCTs (MASE_10030, MASE_13870, MASE_15330, and MASE_18035) are found outside this group\u201d (Results, p10)"
+    },
+    {
+      "surface_form": "MASE_13870",
+      "gene_name": "",
+      "identifiers": [
+        "MASE_13870"
+      ],
+      "strain": "Alteromonas macleodii ATCC27126",
+      "prominence": "central",
+      "evidence": "\u201cfour C-responsive TBCTs (MASE_10030, MASE_13870, MASE_15330, and MASE_18035) are found outside this group\u201d (Results, p10)"
+    },
+    {
+      "surface_form": "MASE_06600",
+      "gene_name": "",
+      "identifiers": [
+        "MASE_06600"
+      ],
+      "strain": "Alteromonas macleodii ATCC27126",
+      "prominence": "central",
+      "evidence": "\u201cpolyhydroxybutyrate (PHB) depolymerase (MASE_06600)\u201d (Results, p9, TBDT neighborhoods)"
+    },
+    {
+      "surface_form": "MASE_03530",
+      "gene_name": "",
+      "identifiers": [
+        "MASE_03530"
+      ],
+      "strain": "Alteromonas macleodii ATCC27126",
+      "prominence": "central",
+      "evidence": "\u201cpeptidases (MASE_03530, MASE_10030, and MASE_12160)\u201d (Results, p9, TBDT neighborhoods)"
+    },
+    {
+      "surface_form": "MASE_10030",
+      "gene_name": "",
+      "identifiers": [
+        "MASE_10030"
+      ],
+      "strain": "Alteromonas macleodii ATCC27126",
+      "prominence": "central",
+      "evidence": "\u201cfour C-responsive TBCTs (MASE_10030, MASE_13870, MASE_15330, and MASE_18035) are found outside this group\u201d (Results, p10)"
+    },
+    {
+      "surface_form": "MASE_12160",
+      "gene_name": "",
+      "identifiers": [
+        "MASE_12160"
+      ],
+      "strain": "Alteromonas macleodii ATCC27126",
+      "prominence": "central",
+      "evidence": "\u201cpeptidases (MASE_03530, MASE_10030, and MASE_12160)\u201d (Results, p9, TBDT neighborhoods)"
+    },
+    {
+      "surface_form": "MASE_15330",
+      "gene_name": "",
+      "identifiers": [
+        "MASE_15330"
+      ],
+      "strain": "Alteromonas macleodii ATCC27126",
+      "prominence": "central",
+      "evidence": "\u201cfour C-responsive TBCTs (MASE_10030, MASE_13870, MASE_15330, and MASE_18035) are found outside this group\u201d (Results, p10)"
+    },
+    {
+      "surface_form": "\u03b2-glucosidase",
+      "gene_name": "",
+      "identifiers": [],
+      "strain": "Alteromonas macleodii ATCC27126",
+      "prominence": "central",
+      "evidence": "\u201cAdjacent catabolic genes include predicted \u03b2-glucosidase\u201d (Results, p9)"
+    },
+    {
+      "surface_form": "\u03b1-glucosidase",
+      "gene_name": "",
+      "identifiers": [],
+      "strain": "Alteromonas macleodii ATCC27126",
+      "prominence": "central",
+      "evidence": "\u201c\u03b1-glucosidase (MASE_13325)\u201d (Results, p9, catabolic gene in the cited TBDT neighborhood)"
+    },
+    {
+      "surface_form": "\u03b1-galactosidase",
+      "gene_name": "",
+      "identifiers": [],
+      "strain": "Alteromonas macleodii ATCC27126",
+      "prominence": "central",
+      "evidence": "\u201c\u03b1-galactosidase (MASE_00935)\u201d (Results, p9, catabolic gene in the cited TBDT neighborhood)"
+    },
+    {
+      "surface_form": "\u03b1-xylosidase",
+      "gene_name": "",
+      "identifiers": [],
+      "strain": "Alteromonas macleodii ATCC27126",
+      "prominence": "central",
+      "evidence": "\u201c\u03b1-xylosidase (MASE_18035)\u201d (Results, p9, catabolic gene in the cited TBDT neighborhood)"
+    },
+    {
+      "surface_form": "\u03b1-N-arabinofuranosidase",
+      "gene_name": "",
+      "identifiers": [],
+      "strain": "Alteromonas macleodii ATCC27126",
+      "prominence": "central",
+      "evidence": "\u201c\u03b1-N-arabinofuranosidase (MASE_19120)\u201d (Results, p9, catabolic gene in the cited TBDT neighborhood)"
+    },
+    {
+      "surface_form": "\u03b2-N-acetylhexosaminidase",
+      "gene_name": "",
+      "identifiers": [],
+      "strain": "Alteromonas macleodii ATCC27126",
+      "prominence": "central",
+      "evidence": "\u201c\u03b2-N-acetylhexosaminidase (MASE_13870)\u201d (Results, p9, catabolic gene in the cited TBDT neighborhood)"
+    },
+    {
+      "surface_form": "polyhydroxybutyrate (PHB) depolymerase",
+      "gene_name": "",
+      "identifiers": [],
+      "strain": "Alteromonas macleodii ATCC27126",
+      "prominence": "central",
+      "evidence": "\u201cpolyhydroxybutyrate (PHB) depolymerase (MASE_06600)\u201d (Results, p9, catabolic gene in the cited TBDT neighborhood)"
+    },
+    {
+      "surface_form": "peptidases",
+      "gene_name": "",
+      "identifiers": [],
+      "strain": "Alteromonas macleodii ATCC27126",
+      "prominence": "central",
+      "evidence": "\u201cpeptidases (MASE_03530, MASE_10030, and MASE_12160)\u201d (Results, p9, catabolic genes in the cited TBDT neighborhoods)"
     },
     {
       "surface_form": "csrA",
@@ -559,7 +541,7 @@
       "identifiers": [],
       "strain": "Alteromonas macleodii ATCC27126",
       "prominence": "peripheral",
-      "evidence": "\u201cwe did not observe differential expression of either csrA or fliA\u201d (Discussion, p11)"
+      "evidence": "\u201cIn the current study, we did not observe differential expression of either csrA or fliA\u201d (Discussion, p11)"
     },
     {
       "surface_form": "fliA",
@@ -567,119 +549,105 @@
       "identifiers": [],
       "strain": "Alteromonas macleodii ATCC27126",
       "prominence": "peripheral",
-      "evidence": "\u201cwe did not observe differential expression of either csrA or fliA\u201d (Discussion, p11)"
-    },
-    {
-      "surface_form": "Ni-SOD",
-      "gene_name": "",
-      "identifiers": [],
-      "strain": "Alteromonas macleodii ATCC27126",
-      "prominence": "peripheral",
-      "evidence": "\u201cupregulation of Fe-lacking metabolic replacements (nickel superoxide dismutase [Ni-SOD] and fumarase C)\u201d (Discussion, p10)"
+      "evidence": "\u201cIn the current study, we did not observe differential expression of either csrA or fliA\u201d (Discussion, p11)"
     }
   ],
   "pathways": [
     {
-      "surface_form": "TonB-dependent transport",
-      "kegg_pathway_id": "",
-      "prominence": "central",
-      "evidence": "\u201cuses distinct sets of TonB-dependent transporters for the acquisition of iron and carbon\u201d (Abstract, p1)"
-    },
-    {
       "surface_form": "ABC transporters",
       "kegg_pathway_id": "map02010",
-      "prominence": "peripheral",
-      "evidence": "\u201cSubsequent transport across the inner membrane is often accomplished via an associated ATP-binding cassette transporter\u201d (Introduction, p2)"
+      "prominence": "central",
+      "evidence": "\u201cSubsequent transport across the inner membrane is often accomplished via an associated ATP-binding cassette transporter (ABCT).\u201d (Introduction, p2)"
     },
     {
-      "surface_form": "carbon metabolism",
+      "surface_form": "Siderophore biosynthesis",
+      "kegg_pathway_id": "",
+      "prominence": "central",
+      "evidence": "\u201cSiderophore biosynthesis by ATCC 27126 was confirmed with a chrome azurol S (CAS) assay\u201d (Results, p4)"
+    },
+    {
+      "surface_form": "Carbon metabolism",
       "kegg_pathway_id": "map01200",
       "prominence": "central",
-      "evidence": "\u201cCarbon metabolism... were significantly affected by iron limitation\u201d (Results, p4)"
+      "evidence": "\u201cCarbon metabolism, oxidative phosphorylation, and the citric acid cycle were significantly affected by iron limitation\u201d (Results, p4)"
     },
     {
-      "surface_form": "oxidative phosphorylation",
+      "surface_form": "Oxidative phosphorylation",
       "kegg_pathway_id": "map00190",
       "prominence": "central",
-      "evidence": "\u201coxidative phosphorylation... were significantly affected by iron limitation\u201d (Results, p4)"
+      "evidence": "\u201cCarbon metabolism, oxidative phosphorylation, and the citric acid cycle were significantly affected by iron limitation\u201d (Results, p4)"
     },
     {
-      "surface_form": "citric acid cycle",
+      "surface_form": "Citrate cycle (TCA cycle)",
       "kegg_pathway_id": "map00020",
       "prominence": "central",
-      "evidence": "\u201cthe citric acid cycle were significantly affected by iron limitation\u201d (Results, p4)"
+      "evidence": "\u201cA majority of the enzymes that make up the CAC were depleted under iron limitation\u201d (Results, p4)"
     },
     {
-      "surface_form": "glyoxylate cycle",
+      "surface_form": "Glyoxylate and dicarboxylate metabolism (glyoxylate cycle)",
+      "kegg_pathway_id": "map00630",
+      "prominence": "central",
+      "evidence": "\u201ca distinct shift toward the glyoxylate cycle as an alternative pathway to the citric acid cycle (CAC) was observed\u201d (Results, p4)"
+    },
+    {
+      "surface_form": "Entner-Doudoroff pathway",
       "kegg_pathway_id": "",
       "prominence": "central",
-      "evidence": "\u201ca distinct shift toward the glyoxylate cycle as an alternative pathway to the citric acid cycle\u201d (Results, p4)"
+      "evidence": "\u201cA decrease in the transcript abundance of the Entner-Doudoroff (ED) glycolysis pathway (MASE_11170 to MASE_11190) was also observed.\u201d (Results, p5)"
     },
     {
-      "surface_form": "Entner-Doudoroff glycolysis pathway",
-      "kegg_pathway_id": "",
-      "prominence": "central",
-      "evidence": "\u201cA decrease in the transcript abundance of the Entner-Doudoroff (ED) glycolysis pathway\u201d (Results, p5)"
-    },
-    {
-      "surface_form": "tryptophan biosynthetic pathway",
+      "surface_form": "Phenylalanine, tyrosine and tryptophan biosynthesis (tryptophan branch)",
       "kegg_pathway_id": "map00400",
       "prominence": "peripheral",
-      "evidence": "\u201cenrichment of the tryptophan... biosynthetic pathways\u201d (Results, p5)"
+      "evidence": "\u201cMetabolic pathways that were uniquely affected by iron limitation included enrichment of the tryptophan, biotin, and thiamine biosynthetic pathways\u201d (Results, p5)"
     },
     {
-      "surface_form": "biotin metabolism",
+      "surface_form": "Biotin metabolism (biosynthesis)",
       "kegg_pathway_id": "map00780",
       "prominence": "peripheral",
-      "evidence": "\u201cenrichment of the... biotin... biosynthetic pathways\u201d (Results, p5)"
+      "evidence": "\u201cMetabolic pathways that were uniquely affected by iron limitation included enrichment of the tryptophan, biotin, and thiamine biosynthetic pathways\u201d (Results, p5)"
     },
     {
-      "surface_form": "thiamine metabolism",
+      "surface_form": "Thiamine metabolism (biosynthesis)",
       "kegg_pathway_id": "map00730",
       "prominence": "peripheral",
-      "evidence": "\u201cenrichment of the... thiamine biosynthetic pathways\u201d (Results, p5)"
+      "evidence": "\u201cMetabolic pathways that were uniquely affected by iron limitation included enrichment of the tryptophan, biotin, and thiamine biosynthetic pathways\u201d (Results, p5)"
     },
     {
-      "surface_form": "fatty acid degradation",
+      "surface_form": "Fatty acid degradation",
       "kegg_pathway_id": "map00071",
       "prominence": "central",
       "evidence": "\u201cFatty acid degradation was uniquely affected by carbon limitation\u201d (Results, p5)"
     },
     {
-      "surface_form": "chemotaxis",
+      "surface_form": "Bacterial chemotaxis",
       "kegg_pathway_id": "map02030",
       "prominence": "central",
-      "evidence": "\u201csignificant enrichment of chemotactic response systems\u201d (Results, p5)"
+      "evidence": "\u201ca dramatic upregulation of chemotactic response systems as well as flagellar biosynthesis and agglutinin production\u201d (Discussion, p11)"
     },
     {
-      "surface_form": "flagellar biosynthesis",
+      "surface_form": "Flagellar assembly",
       "kegg_pathway_id": "map02040",
       "prominence": "central",
-      "evidence": "\u201csignificant enrichment of... flagellar biosynthesis\u201d (Results, p5)"
+      "evidence": "\u201ca dramatic upregulation of chemotactic response systems as well as flagellar biosynthesis and agglutinin production\u201d (Discussion, p11)"
     },
     {
-      "surface_form": "fatty acid biosynthesis",
+      "surface_form": "Fatty acid biosynthesis",
       "kegg_pathway_id": "map00061",
       "prominence": "peripheral",
-      "evidence": "\u201ctranscripts involved in fatty acid biosynthesis... were all significantly depleted\u201d (Results, p5)"
+      "evidence": "\u201ctranscripts involved in fatty acid biosynthesis, nitrogen metabolism, and ribosome production were all significantly depleted under both iron and carbon limitation\u201d (Results, p5)"
     },
     {
-      "surface_form": "nitrogen metabolism",
+      "surface_form": "Nitrogen metabolism",
       "kegg_pathway_id": "map00910",
       "prominence": "peripheral",
-      "evidence": "\u201cnitrogen metabolism... were all significantly depleted under both iron and carbon limitation\u201d (Results, p5)"
+      "evidence": "\u201ctranscripts involved in fatty acid biosynthesis, nitrogen metabolism, and ribosome production were all significantly depleted under both iron and carbon limitation\u201d (Results, p5)"
     },
     {
-      "surface_form": "ribosome",
+      "surface_form": "Ribosome",
       "kegg_pathway_id": "map03010",
       "prominence": "peripheral",
-      "evidence": "\u201cribosome production were all significantly depleted under both iron and carbon limitation\u201d (Results, p5)"
-    },
-    {
-      "surface_form": "amino acid biosynthesis",
-      "kegg_pathway_id": "map01230",
-      "prominence": "peripheral",
-      "evidence": "\u201cAmino Acid Biosynthesis\u201d shown among selected KEGG pathways (Fig. 2, p5)"
+      "evidence": "\u201ctranscripts involved in fatty acid biosynthesis, nitrogen metabolism, and ribosome production were all significantly depleted under both iron and carbon limitation\u201d (Results, p5; Fig. 2 labels this set Ribosome)"
     }
   ]
 }

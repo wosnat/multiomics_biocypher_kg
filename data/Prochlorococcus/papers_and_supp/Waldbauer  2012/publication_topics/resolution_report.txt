@@ -1,13 +1,19 @@
 Topics resolution report: Waldbauer 2012
 Strains: ['Prochlorococcus MED4']
 
-Genes:    23/23 resolved (100.0%)
-  methods: multi:v=23
-Pathways: 2/2 resolved (100.0%)
-  methods: id=2
+Genes:    12/15 resolved (80.0%)
+  methods: multi:v=9, multi_ci:v=3, unresolved=2, unspecified_strain=1
+Pathways: 5/5 resolved (100.0%)
+  methods: id=5
 
 Captured identifiers: 0  (truncated/bare-number: 0)
-Unresolved gene reasons: {}
+Unresolved gene reasons: {'lookup_miss': 2, 'unspecified_strain': 1}
     descriptive_only = function/enzyme phrase, no symbol or id (paper style)
     truncated_id_only = bare locus number, recoverable via strain prefix
     lookup_miss       = had a name/full id but no mapping match
+    unspecified_strain = no strain attribution and no strain-specific id
+
+Unresolved gene mentions (3):
+  - CP12  [lookup_miss]  strain=Prochlorococcus MED4
+  - kaiA  [lookup_miss]  strain=all
+  - RNase III  [unspecified_strain]  strain=unspecified

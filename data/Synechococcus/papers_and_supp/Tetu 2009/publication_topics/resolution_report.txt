@@ -1,29 +1,27 @@
 Topics resolution report: Tetu 2009
 Strains: ['Synechococcus WH8102']
 
-Genes:    60/71 resolved (84.5%)
-  methods: locus_tag:v=53, multi:v=7, unresolved=11
-Pathways: 7/8 resolved (87.5%)
-  methods: id=7, unresolved=1
+Genes:    56/67 resolved (83.6%)
+  methods: locus_tag:v=55, multi_ci:v=1, unspecified_strain=11
+Pathways: 9/9 resolved (100.0%)
+  methods: id=9
 
-Captured identifiers: 53  (truncated/bare-number: 0)
-Unresolved gene reasons: {'lookup_miss': 11}
+Captured identifiers: 65  (truncated/bare-number: 2, e.g. ['0947', '0948'])
+Unresolved gene reasons: {'unspecified_strain': 11}
     descriptive_only = function/enzyme phrase, no symbol or id (paper style)
     truncated_id_only = bare locus number, recoverable via strain prefix
     lookup_miss       = had a name/full id but no mapping match
+    unspecified_strain = no strain attribution and no strain-specific id
 
 Unresolved gene mentions (11):
-  - sphS  [lookup_miss]  strain=all
-  - sphR  [lookup_miss]  strain=all
-  - phoA  [lookup_miss]  strain=all
-  - pst1  [lookup_miss]  strain=all
-  - pst2  [lookup_miss]  strain=all
-  - nucH  [lookup_miss]  strain=all
-  - somA  [lookup_miss]  strain=all
-  - somB  [lookup_miss]  strain=all
-  - pstS  [lookup_miss]  strain=Synechococcus WH8102
-  - gap1  [lookup_miss]  strain=all
-  - cysR  [lookup_miss]  strain=all
-
-Unresolved pathway mentions (1):
-  - Pho regulon  (raw id=—)
+  - sphS  [unspecified_strain]  strain=unspecified
+  - sphR  [unspecified_strain]  strain=unspecified
+  - sphX  [unspecified_strain]  strain=unspecified
+  - phoA  [unspecified_strain]  strain=unspecified  ids=['sll0654']
+  - nucH  [unspecified_strain]  strain=unspecified
+  - somA  [unspecified_strain]  strain=unspecified
+  - somB  [unspecified_strain]  strain=unspecified
+  - Atypical alkaline phosphatase with a phytase-like insertion in Synechococcus WH7803  [unspecified_strain]  strain=unspecified  ids=['SynWH7803_0111']
+  - gap1  [unspecified_strain]  strain=unspecified
+  - cysR  [unspecified_strain]  strain=unspecified
+  - ntcA  [unspecified_strain]  strain=unspecified

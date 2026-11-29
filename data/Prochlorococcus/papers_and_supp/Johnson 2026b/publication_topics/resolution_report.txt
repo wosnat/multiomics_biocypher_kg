@@ -1,51 +1,31 @@
 Topics resolution report: Johnson 2026b
 Strains: ['Prochlorococcus MED4']
 
-Genes:    79/108 resolved (73.1%)
-  methods: locus_tag:v=15, multi:v=57, multi_ci:v=5, multi_named:v=2, unresolved=29
-Pathways: 11/16 resolved (68.8%)
-  methods: id=10, name=1, unresolved=5
+Genes:    72/87 resolved (82.8%)
+  methods: locus_tag:v=11, multi:v=50, multi_ci:v=9, multi_named:v=2, unresolved=13, unspecified_strain=2
+Pathways: 13/13 resolved (100.0%)
+  methods: id=13
 
-Captured identifiers: 15  (truncated/bare-number: 0)
-Unresolved gene reasons: {'lookup_miss': 29}
+Captured identifiers: 85  (truncated/bare-number: 0)
+Unresolved gene reasons: {'lookup_miss': 9, 'unspecified_strain': 2, 'descriptive_only': 4}
     descriptive_only = function/enzyme phrase, no symbol or id (paper style)
     truncated_id_only = bare locus number, recoverable via strain prefix
     lookup_miss       = had a name/full id but no mapping match
+    unspecified_strain = no strain attribution and no strain-specific id
 
-Unresolved gene mentions (29):
-  - rre1  [lookup_miss]  strain=Prochlorococcus MED4
-  - psbD2  [lookup_miss]  strain=Prochlorococcus MED4
-  - hepB  [lookup_miss]  strain=Prochlorococcus MED4
+Unresolved gene mentions (15):
+  - Rre1  [lookup_miss]  strain=Prochlorococcus MED4  ids=['Rre1']
+  - nrtABCDS  [lookup_miss]  strain=Prochlorococcus MED4  ids=['nrtABCDS', 'NrtABCDS']
+  - urtABC  [lookup_miss]  strain=Prochlorococcus MED4  ids=['urtABC', 'UrtABC']
+  - tatA  [lookup_miss]  strain=Prochlorococcus MED4  ids=['tatA', 'TatA']
+  - sphR  [unspecified_strain]  strain=unspecified  ids=['SphR', 'sphR']
+  - KaiABC oscillator  [unspecified_strain]  strain=unspecified  ids=['KaiABC', 'KaiA']
+  - ndhD  [lookup_miss]  strain=Prochlorococcus MED4  ids=['ndhD']
   - rpoD3  [lookup_miss]  strain=Prochlorococcus MED4
-  - hli17  [lookup_miss]  strain=Prochlorococcus MED4
-  - dnaK2  [lookup_miss]  strain=Prochlorococcus MED4
-  - groEL1  [lookup_miss]  strain=Prochlorococcus MED4
-  - nrtABCDS  [lookup_miss]  strain=Prochlorococcus MED4
-  - urtABC  [lookup_miss]  strain=Prochlorococcus MED4
-  - tatA  [lookup_miss]  strain=Prochlorococcus MED4
-  - kaiABC  [lookup_miss]  strain=Prochlorococcus MED4
-  - kaiA  [lookup_miss]  strain=Prochlorococcus MED4
-  - ndhD  [lookup_miss]  strain=Prochlorococcus MED4
-  - hemEJ  [lookup_miss]  strain=Prochlorococcus MED4
-  - chlLNP  [lookup_miss]  strain=Prochlorococcus MED4
-  - psbIMN  [lookup_miss]  strain=Prochlorococcus MED4
-  - slr0320  [lookup_miss]  strain=unspecified
+  - hemEJ  [descriptive_only]  strain=Prochlorococcus MED4
+  - chlLNP  [descriptive_only]  strain=Prochlorococcus MED4
   - flvB  [lookup_miss]  strain=Prochlorococcus MED4
   - gst1  [lookup_miss]  strain=Prochlorococcus MED4
-  - cbbLS  [lookup_miss]  strain=Prochlorococcus MED4
-  - rbcLS  [lookup_miss]  strain=unspecified
-  - csoS2-3  [lookup_miss]  strain=Prochlorococcus MED4
-  - RpoD5  [lookup_miss]  strain=unspecified
-  - SigC  [lookup_miss]  strain=unspecified
-  - RpoD2  [lookup_miss]  strain=unspecified
-  - SigB  [lookup_miss]  strain=unspecified
-  - ctaABCDE  [lookup_miss]  strain=Prochlorococcus MED4
-  - Pcbs  [lookup_miss]  strain=Prochlorococcus MED4
-  - SphR  [lookup_miss]  strain=unspecified
-
-Unresolved pathway mentions (5):
-  - nitrogen assimilation  (raw id=—)
-  - phosphorus assimilation  (raw id=—)
-  - carbon concentrating mechanism  (raw id=—)
-  - F-type ATPase  (raw id=M00157)
-  - Calvin-Benson Cycle  (raw id=—)
+  - high-light inducible (HLI) proteins  [descriptive_only]  strain=Prochlorococcus MED4
+  - cbbLS  [descriptive_only]  strain=Prochlorococcus MED4
+  - pcbA  [lookup_miss]  strain=Prochlorococcus MED4

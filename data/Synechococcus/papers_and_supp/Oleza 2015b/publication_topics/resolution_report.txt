@@ -1,34 +1,39 @@
 Topics resolution report: Oleza 2015b
-Strains: ['Synechococcus sp. BL107', 'Synechococcus CC9311', 'Synechococcus RS9916', 'Synechococcus RS9917', 'Synechococcus WH5701', 'Synechococcus WH7803', 'Synechococcus WH7805', 'Synechococcus WH8102', 'Ruegeria pomeroyi DSS-3', 'Phage']
+Strains: ['Synechococcus sp. BL107', 'Synechococcus CC9311', 'Synechococcus RS9916', 'Synechococcus RS9917', 'Synechococcus WH5701', 'Synechococcus WH7803', 'Synechococcus WH7805', 'Synechococcus WH8102', 'Ruegeria pomeroyi DSS-3', 'Synechococcus phage S-RSM4']
 
-Genes:    44/54 resolved (81.5%)
-  methods: heuristic_multi:v=1, multi:v=33, multi_ci:v=10, unresolved=10
-Pathways: 4/11 resolved (36.4%)
-  methods: id=4, unresolved=7
+Genes:    30/53 resolved (56.6%)
+  methods: heuristic_multi:v=1, multi:v=28, multi_ci:v=1, unresolved=14, unspecified_strain=9
+Pathways: 7/7 resolved (100.0%)
+  methods: id=7
 
 Captured identifiers: 29  (truncated/bare-number: 0)
-Unresolved gene reasons: {'lookup_miss': 3, 'descriptive_only': 7}
+Unresolved gene reasons: {'unspecified_strain': 9, 'descriptive_only': 14}
     descriptive_only = function/enzyme phrase, no symbol or id (paper style)
     truncated_id_only = bare locus number, recoverable via strain prefix
     lookup_miss       = had a name/full id but no mapping match
+    unspecified_strain = no strain attribution and no strain-specific id
 
-Unresolved gene mentions (10):
-  - sec  [lookup_miss]  strain=all
-  - tat  [lookup_miss]  strain=all
-  - substrate binding protein of the iron ABC transporter  [descriptive_only]  strain=all
-  - phosphonate ABC transport protein  [descriptive_only]  strain=all
-  - C-P lyase  [descriptive_only]  strain=all
-  - sod  [lookup_miss]  strain=all
-  - thioredoxin peroxidase  [descriptive_only]  strain=all
+Unresolved gene mentions (23):
+  - PhoX  [unspecified_strain]  strain=unspecified
+  - alpha chain of class I C-phycoerythrin  [unspecified_strain]  strain=unspecified
+  - beta chain of class I C-phycoerythrin  [unspecified_strain]  strain=unspecified
+  - alpha chain of class II C-phycoerythrin  [unspecified_strain]  strain=unspecified
+  - beta chain of class II C-phycoerythrin  [unspecified_strain]  strain=unspecified
+  - substrate binding protein of the iron ABC transporter  [descriptive_only]  strain=Synechococcus RS9916
+  - substrate binding protein of the iron ABC transporter  [descriptive_only]  strain=Synechococcus RS9917
+  - substrate binding protein of the phosphate ABC transporter  [descriptive_only]  strain=Synechococcus WH7803
+  - isoforms of the phosphate binding protein  [descriptive_only]  strain=Synechococcus WH5701
+  - isoforms of the phosphate binding protein  [descriptive_only]  strain=Synechococcus WH7805
+  - potential component of a phosphonate ABC transport protein  [descriptive_only]  strain=Synechococcus RS9917
+  - potential component of a phosphonate ABC transport protein  [descriptive_only]  strain=Synechococcus WH5701
+  - potential component of a phosphonate ABC transport protein  [descriptive_only]  strain=Synechococcus WH7805
+  - ABC transporter for iron  [descriptive_only]  strain=Synechococcus WH8102
+  - iron-containing superoxide dismutase  [unspecified_strain]  strain=unspecified
+  - Cu/Zn superoxide dismutase  [descriptive_only]  strain=Synechococcus CC9311
+  - Ni superoxide dismutase  [descriptive_only]  strain=Synechococcus WH8102
+  - thioredoxin peroxidase isoforms  [unspecified_strain]  strain=unspecified
   - rubrerythrin-like protein  [descriptive_only]  strain=Synechococcus WH8102
-  - protein phosphatase 2C  [descriptive_only]  strain=all
-  - β-N-acetylglucosaminidase  [descriptive_only]  strain=all
-
-Unresolved pathway mentions (7):
-  - Sec pathway  (raw id=—)
-  - Tat pathway  (raw id=—)
-  - type I secretion system  (raw id=—)
-  - type III secretion system  (raw id=—)
-  - type IV secretion system  (raw id=—)
-  - phosphonate transport  (raw id=—)
-  - oxidative stress detoxification  (raw id=—)
+  - potential protein phosphatase 2C  [unspecified_strain]  strain=unspecified
+  - type II chitinase  [descriptive_only]  strain=Synechococcus RS9916
+  - type II chitinase  [descriptive_only]  strain=Synechococcus WH7803
+  - β-N-acetylglucosaminidase  [unspecified_strain]  strain=unspecified

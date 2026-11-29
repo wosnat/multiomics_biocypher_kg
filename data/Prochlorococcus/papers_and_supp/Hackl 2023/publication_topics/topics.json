@@ -3,124 +3,131 @@
     "paper": "Hackl 2023",
     "doi": "10.1016/j.cell.2022.12.006",
     "strains": [
-      "Prochlorococcus MIT0604"
+      "Prochlorococcus MIT0604",
+      "Prochlorococcus MED4",
+      "Prochlorococcus AS9601",
+      "Prochlorococcus MIT9301",
+      "Prochlorococcus MIT9312",
+      "Prochlorococcus MIT9313",
+      "Prochlorococcus MIT9303",
+      "Prochlorococcus NATL1A",
+      "Prochlorococcus NATL2A",
+      "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
+      "Prochlorococcus MIT1314",
+      "Prochlorococcus RSP50"
     ],
-    "model": "gpt-5.4",
+    "model": "gpt-6.2-sol",
     "n_chunks": 1,
     "chunk_pages": 15,
     "self_assessment": "medium",
     "uncaptured_identifiers": "some",
-    "uncaptured_identifiers_note": "Figure labels and tables likely contain additional abbreviated gene/profile labels and element IDs not fully captured from the parsed text/images.",
-    "extracted_at": "2026-08-19T08:38:04.574023",
-    "input_tokens": 22418,
-    "output_tokens": 1273
+    "uncaptured_identifiers_note": "Figures 1, 4, and 5 print full and abbreviated locus-style labels beside element diagrams that are not unambiguously tied to the prose mentions; supplementary Tables S3\u2013S4 were not supplied.",
+    "extracted_at": "2026-11-29T10:14:56.882813",
+    "input_tokens": 35293,
+    "output_tokens": 3606
   },
   "genes": [
     {
-      "surface_form": "nitrate assimilation cassette",
+      "surface_form": "tRNA-proline (TGG)",
+      "gene_name": "",
+      "identifiers": [
+        "Ptgg",
+        "Protgg"
+      ],
+      "strain": "all",
+      "prominence": "central",
+      "evidence": "\u201cproline\u209c\ufffd\ufffd\u0261, serine\u209c\u0261\u2090\u201d (Results, p. 48; tRNA labels in Figs. 6\u20137)"
+    },
+    {
+      "surface_form": "tRNA-serine (TGA)",
+      "gene_name": "",
+      "identifiers": [
+        "Stga",
+        "Sertga"
+      ],
+      "strain": "all",
+      "prominence": "central",
+      "evidence": "\u201ctRNA-serineTGA\u201d (Fig. 1 caption, p. 49; identified among the seven island-adjacent RNA genes in Results, p. 48)"
+    },
+    {
+      "surface_form": "tRNA-alanine (GGC)",
+      "gene_name": "",
+      "identifiers": [
+        "Aggc",
+        "Alaggc"
+      ],
+      "strain": "all",
+      "prominence": "central",
+      "evidence": "\u201can excess of partial, integrase-targeted tRNAs of more than 10-fold (Aggc, Rtct)\u201d (Fig. 6 caption, p. 54)"
+    },
+    {
+      "surface_form": "tRNA-threonine (GGT)",
+      "gene_name": "",
+      "identifiers": [
+        "Tggt",
+        "Thrggt"
+      ],
+      "strain": "all",
+      "prominence": "central",
+      "evidence": "\u201cmost Prochlorococcus islands we identified are directly adjacent to 7 tRNA genes\u201d (Results, p. 48; list includes threonine GGT)"
+    },
+    {
+      "surface_form": "tRNA-arginine (TCT)",
+      "gene_name": "",
+      "identifiers": [
+        "Rtct",
+        "Argtct"
+      ],
+      "strain": "all",
+      "prominence": "central",
+      "evidence": "\u201can excess of partial, integrase-targeted tRNAs of more than 10-fold (Aggc, Rtct)\u201d (Fig. 6 caption, p. 54)"
+    },
+    {
+      "surface_form": "tRNA-methionine (CAT), one of three copies",
+      "gene_name": "",
+      "identifiers": [
+        "Mcat",
+        "Metcat"
+      ],
+      "strain": "all",
+      "prominence": "central",
+      "evidence": "\u201cone of three methionines\u201d (Results, p. 48; the selected CAT class is labeled in Figs. 6\u20137)"
+    },
+    {
+      "surface_form": "tmRNA gene",
       "gene_name": "",
       "identifiers": [],
-      "strain": "Prochlorococcus MIT0604",
+      "strain": "all",
       "prominence": "central",
-      "evidence": "nitrate assimilation cassette were dynamically gained and lost (Summary, p2)"
+      "evidence": "\u201cthe tmRNA gene\u2014a bifunctional transfer-messenger RNA important for releasing stalled ribosomes\u201d (Results, p. 48)"
     },
     {
       "surface_form": "site-specific tyrosine recombinase",
       "gene_name": "",
-      "identifiers": [],
-      "strain": "all",
-      "prominence": "central",
-      "evidence": "including a deep-branching site-specific tyrosine recombinase (Summary, p2)"
-    },
-    {
-      "surface_form": "integrase",
-      "gene_name": "",
-      "identifiers": [],
-      "strain": "all",
-      "prominence": "central",
-      "evidence": "coded for a large serine recombinase integrase-type protein common in MGEs (Results, p3)"
-    },
-    {
-      "surface_form": "MerR-like transcriptional regulator",
-      "gene_name": "",
-      "identifiers": [],
-      "strain": "all",
-      "prominence": "peripheral",
-      "evidence": "identified a putative transcriptional regulator MerR-like (Results, p3)"
-    },
-    {
-      "surface_form": "major capsid protein",
-      "gene_name": "",
-      "identifiers": [],
-      "strain": "all",
-      "prominence": "central",
-      "evidence": "a putative major capsid protein HK97-fold (Results, p3)"
-    },
-    {
-      "surface_form": "DnaB-like replicative helicase",
-      "gene_name": "",
-      "identifiers": [],
-      "strain": "all",
-      "prominence": "central",
-      "evidence": "a replicative helicase DnaB-like (Results, p3)"
-    },
-    {
-      "surface_form": "excisionase",
-      "gene_name": "xis",
-      "identifiers": [],
-      "strain": "all",
-      "prominence": "central",
-      "evidence": "encoding the integrase and sometimes an excisionase (Results, p5)"
-    },
-    {
-      "surface_form": "polymerases",
-      "gene_name": "",
-      "identifiers": [],
-      "strain": "all",
-      "prominence": "peripheral",
-      "evidence": "carry genes associated with replication 2\u20134 kb modules with polymerases, primases, and or helicases (Results, p5)"
-    },
-    {
-      "surface_form": "primases",
-      "gene_name": "pri",
-      "identifiers": [],
-      "strain": "all",
-      "prominence": "peripheral",
-      "evidence": "carry genes associated with replication 2\u20134 kb modules with polymerases, primases, and or helicases (Results, p5)"
-    },
-    {
-      "surface_form": "helicases",
-      "gene_name": "hel",
-      "identifiers": [],
-      "strain": "all",
-      "prominence": "central",
-      "evidence": "carry genes associated with replication 2\u20134 kb modules with polymerases, primases, and or helicases (Results, p5)"
-    },
-    {
-      "surface_form": "PrimPol",
-      "gene_name": "",
       "identifiers": [
-        "cd04859"
+        "YR",
+        "YR3",
+        "YR-1",
+        "YR-2",
+        "YR-3",
+        "YR-4",
+        "YR-5",
+        "YR-6",
+        "YR-7",
+        "YR-8",
+        "YR-9",
+        "YR-P",
+        "YR-R",
+        "YR-tm",
+        "YR-T1",
+        "YR-T2",
+        "YR-A",
+        "YR-S",
+        "YR-M"
       ],
-      "strain": "all",
-      "prominence": "peripheral",
-      "evidence": "15% of the tycheposons also carry a putative multifunctional primase-polymerase domain PrimPol, cd04859 (Results, p5)"
-    },
-    {
-      "surface_form": "MCP",
-      "gene_name": "",
-      "identifiers": [],
-      "strain": "all",
+      "strain": "unspecified",
       "prominence": "central",
-      "evidence": "carry either a predicted major capsid protein ... Figure 1B (Results, p6)"
-    },
-    {
-      "surface_form": "terS",
-      "gene_name": "",
-      "identifiers": [],
-      "strain": "all",
-      "prominence": "central",
-      "evidence": "or a small terminase subunit ... Figure 1B (Results, p6)"
+      "evidence": "\u201cmost often a site-specific tyrosine recombinase belonging to a lineage unique to tycheposons\u201d (Results, p. 48; profile labels in Figs. 1\u20133)"
     },
     {
       "surface_form": "integrase associated with a cargo-carrying tycheposon",
@@ -128,67 +135,173 @@
       "identifiers": [],
       "strain": "Prochlorococcus MIT0604",
       "prominence": "central",
-      "evidence": "measured the transcriptional response of an integrase associated with a cargo-carrying tycheposon in MIT0604 (Results, p7)"
+      "evidence": "\u201cwe measured the transcriptional response of an integrase associated with a cargo-carrying tycheposon in MIT0604\u201d (Results, p. 52)"
     },
     {
-      "surface_form": "putative excisionases",
+      "surface_form": "large serine recombinase",
+      "gene_name": "",
+      "identifiers": [
+        "LSR"
+      ],
+      "strain": "unspecified",
+      "prominence": "central",
+      "evidence": "\u201cThis region coded for a large serine recombinase\u201d (Results, p. 48; LSR defined in Fig. 5)"
+    },
+    {
+      "surface_form": "excisionase",
       "gene_name": "xis",
-      "identifiers": [],
-      "strain": "Prochlorococcus MIT0604",
-      "prominence": "peripheral",
-      "evidence": "most integrases, putative excisionases, and replication genes all had elevated transcripts (Results, p8)"
+      "identifiers": [
+        "xis",
+        "xis1"
+      ],
+      "strain": "unspecified",
+      "prominence": "central",
+      "evidence": "\u201cThe directionality of this reversible cut-and-paste transposition mechanism is often regulated by an excisionase\u201d (Results, p. 49)"
     },
     {
-      "surface_form": "replication genes",
+      "surface_form": "putative transcriptional regulator (MerR-like)",
+      "gene_name": "",
+      "identifiers": [
+        "reg"
+      ],
+      "strain": "unspecified",
+      "prominence": "peripheral",
+      "evidence": "\u201ca putative transcriptional regulator (MerR-like)\u201d (Results, p. 48; generic regulator label defined in Fig. 1)"
+    },
+    {
+      "surface_form": "major capsid protein (HK97-fold)",
+      "gene_name": "",
+      "identifiers": [
+        "MCP",
+        "MCPHK97"
+      ],
+      "strain": "unspecified",
+      "prominence": "central",
+      "evidence": "\u201ca putative major capsid protein (HK97-fold)\u201d (Results, p. 48; satellite tycheposon genes discussed on p. 51)"
+    },
+    {
+      "surface_form": "small terminase subunit",
+      "gene_name": "terS",
+      "identifiers": [
+        "terS"
+      ],
+      "strain": "Prochlorococcus MIT0604",
+      "prominence": "central",
+      "evidence": "\u201cor a small terminase subunit, a part of the protein complex that pumps phage DNA into newly formed phage capsids\u201d (Results, p. 51; MIT0604 example in Fig. 1B)"
+    },
+    {
+      "surface_form": "replicative helicase (DnaB-like)",
+      "gene_name": "",
+      "identifiers": [
+        "helDnaB",
+        "cd00984"
+      ],
+      "strain": "unspecified",
+      "prominence": "central",
+      "evidence": "\u201ca replicative helicase (DnaB-like)\u201d (Results, p. 48; domain accession on p. 50)"
+    },
+    {
+      "surface_form": "replicative helicase (RecA-fold)",
+      "gene_name": "",
+      "identifiers": [
+        "cd01125"
+      ],
+      "strain": "unspecified",
+      "prominence": "central",
+      "evidence": "\u201cmost common types belonging to helicase superfamily 4 (RecA-fold, cd01125\u201d (Results, p. 50)"
+    },
+    {
+      "surface_form": "replicative helicase (VirE-like)",
+      "gene_name": "",
+      "identifiers": [
+        "helVirE",
+        "PF05272"
+      ],
+      "strain": "unspecified",
+      "prominence": "central",
+      "evidence": "\u201csuperfamily 3 (VirE-like, PF05272)\u201d (Results, p. 50)"
+    },
+    {
+      "surface_form": "replicative helicase (MCM-like)",
+      "gene_name": "",
+      "identifiers": [
+        "COG1241"
+      ],
+      "strain": "unspecified",
+      "prominence": "peripheral",
+      "evidence": "\u201cWe also observed some members of helicase superfamily 6 (MCM-like, COG1241).\u201d (Results, p. 50)"
+    },
+    {
+      "surface_form": "multifunctional primase-polymerase (PrimPol)",
+      "gene_name": "",
+      "identifiers": [
+        "PrimPol",
+        "cd04859",
+        "priPrim-Pol"
+      ],
+      "strain": "unspecified",
+      "prominence": "central",
+      "evidence": "\u201ca putative multifunctional primase-polymerase domain (PrimPol, cd04859)\u201d (Results, p. 50)"
+    },
+    {
+      "surface_form": "transposases",
       "gene_name": "",
       "identifiers": [],
-      "strain": "Prochlorococcus MIT0604",
+      "strain": "unspecified",
       "prominence": "peripheral",
-      "evidence": "most integrases, putative excisionases, and replication genes all had elevated transcripts (Results, p8)"
+      "evidence": "\u201ctransposases that typically lack site-selectivity and enable integration at different locations within the same genome\u201d (Results, p. 49; comparison with IS-like transposons)"
+    },
+    {
+      "surface_form": "protein-primed type B DNA polymerase",
+      "gene_name": "",
+      "identifiers": [],
+      "strain": "unspecified",
+      "prominence": "peripheral",
+      "evidence": "\u201ccasposons, which encode a protein-primed type B DNA polymerase\u201d (Results, p. 51; comparative example)"
     }
   ],
   "pathways": [
     {
-      "surface_form": "nitrate assimilation",
-      "kegg_pathway_id": "",
+      "surface_form": "Nitrogen metabolism \u2014 assimilatory nitrate reduction",
+      "kegg_pathway_id": "map00910",
       "prominence": "central",
-      "evidence": "harboring a nitrate assimilation cassette were dynamically gained and lost (Summary, p2)"
+      "evidence": "\u201cthe cargo metabolic function\u2014nitrate assimilation\u2014has become an independent\u201d (Results, p. 52; MIT0604 selection experiment)"
     },
     {
-      "surface_form": "phosphate assimilation",
+      "surface_form": "Phosphate assimilation",
       "kegg_pathway_id": "",
       "prominence": "central",
-      "evidence": "Cargo modules were annotated with roles in nitrate assimilation ... phosphate assimilation (Figure 1 legend, p4)"
+      "evidence": "\u201cwe found complete multigene assimilation pathways for nitrate, phosphate, phosphite, and siderophore-mediated iron uptake\u201d (Results, p. 51)"
     },
     {
-      "surface_form": "phosphite assimilation",
+      "surface_form": "Phosphite assimilation",
       "kegg_pathway_id": "",
       "prominence": "central",
-      "evidence": "Cargo modules were annotated with roles in ... phosphite assimilation (Figure 1 legend, p4)"
+      "evidence": "\u201cwe found complete multigene assimilation pathways for nitrate, phosphate, phosphite, and siderophore-mediated iron uptake\u201d (Results, p. 51)"
     },
     {
-      "surface_form": "siderophore-mediated iron uptake",
+      "surface_form": "Siderophore-mediated iron uptake",
       "kegg_pathway_id": "",
       "prominence": "central",
-      "evidence": "complete multigene assimilation pathways for nitrate, phosphate, phosphite, and siderophore-mediated iron uptake (Results, p6)"
+      "evidence": "\u201cwe found complete multigene assimilation pathways for nitrate, phosphate, phosphite, and siderophore-mediated iron uptake\u201d (Results, p. 51)"
     },
     {
-      "surface_form": "photosynthesis",
+      "surface_form": "DNA replication",
+      "kegg_pathway_id": "map03030",
+      "prominence": "central",
+      "evidence": "\u201cmany tycheposons carry genes associated with replication\u201d (Results, p. 50)"
+    },
+    {
+      "surface_form": "Homologous recombination",
+      "kegg_pathway_id": "map03440",
+      "prominence": "central",
+      "evidence": "\u201chomologous recombination likely plays a role in maintaining within-island variability\u201d (Results, p. 54)"
+    },
+    {
+      "surface_form": "Photosynthesis",
       "kegg_pathway_id": "map00195",
       "prominence": "peripheral",
-      "evidence": "gene exchange with cyanophages has been observed for genes involved in photosynthesis (Introduction, p2)"
-    },
-    {
-      "surface_form": "phage defense",
-      "kegg_pathway_id": "",
-      "prominence": "peripheral",
-      "evidence": "genomic islands that have been linked to niche differentiation and phage defense (Introduction, p2)"
-    },
-    {
-      "surface_form": "zinc homeostasis",
-      "kegg_pathway_id": "",
-      "prominence": "peripheral",
-      "evidence": "Cargo modules were annotated with roles in ... zinc homeostasis (Figure 1 legend, p4)"
+      "evidence": "\u201cIsland diversification via gene exchange with cyanophages has been observed for genes involved in photosynthesis\u201d (Introduction, p. 47)"
     }
   ]
 }

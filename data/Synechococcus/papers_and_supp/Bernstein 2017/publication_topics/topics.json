@@ -6,130 +6,215 @@
       "Thermosynechococcus vestitus BP-1",
       "Meiothermus ruber"
     ],
-    "model": "gpt-4.1",
+    "model": "gpt-6.2-sol",
+    "n_chunks": 1,
+    "chunk_pages": 15,
     "self_assessment": "high",
-    "assessment_notes": "Gene and pathway mentions were explicit and locus tags were provided. Some gene clusters (e.g., for M. ruber) were not extracted as focus is on T. elongatus.",
-    "uncaptured_identifiers": "some",
-    "uncaptured_identifiers_note": "Supplementary tables (S1, S2) and figures may list additional gene IDs, especially for M. ruber, not captured here.",
-    "extracted_at": "2026-06-04T10:13:58.491027",
-    "input_tokens": 23360,
-    "output_tokens": 4271
+    "uncaptured_identifiers": "none",
+    "uncaptured_identifiers_note": "",
+    "extracted_at": "2026-11-29T11:13:20.228870",
+    "input_tokens": 33770,
+    "output_tokens": 9344
   },
   "genes": [
     {
-      "surface_form": "psbV, psbX, psbV2",
+      "surface_form": "16S rRNA gene",
       "gene_name": "",
+      "identifiers": [],
+      "strain": "Meiothermus ruber",
+      "prominence": "peripheral",
+      "evidence": "\u201cshares 98.6% nucleotide identity to the 16S rRNA gene of a closely related strain\u201d (Introduction, p2)"
+    },
+    {
+      "surface_form": "psbV",
+      "gene_name": "psbV",
       "identifiers": [
-        "psbV",
-        "psbX",
-        "psbV2",
-        "tll1285",
-        "tsr2013",
+        "tll1285"
+      ],
+      "strain": "Thermosynechococcus vestitus BP-1",
+      "prominence": "central",
+      "evidence": "\u201cphotosystem II (PS II) (psbV, psbX, and psbV2; tll1285, tsr2013, and tll1284)\u201d (Results, p4)"
+    },
+    {
+      "surface_form": "psbX",
+      "gene_name": "psbX",
+      "identifiers": [
+        "tsr2013"
+      ],
+      "strain": "Thermosynechococcus vestitus BP-1",
+      "prominence": "central",
+      "evidence": "\u201cpsbV, psbX, and psbV2; tll1285, tsr2013, and tll1284\u201d (Results, p4)"
+    },
+    {
+      "surface_form": "psbV2",
+      "gene_name": "psbV2",
+      "identifiers": [
         "tll1284"
       ],
       "strain": "Thermosynechococcus vestitus BP-1",
       "prominence": "central",
-      "evidence": "Genes whose transcripts were shown to be responsive by increasing with irradiance included those associated with photosystem II (PS II) (psbV, psbX, and psbV2; tll1285, tsr2013, and tll1284) (Results, p4)"
+      "evidence": "\u201cpsbV, psbX, and psbV2; tll1285, tsr2013, and tll1284\u201d (Results, p4)"
     },
     {
-      "surface_form": "ccmK1 and ccmL",
-      "gene_name": "",
+      "surface_form": "ccmK1",
+      "gene_name": "ccmK1",
       "identifiers": [
-        "ccmK1",
-        "ccmL",
-        "tll0946",
+        "tll0946"
+      ],
+      "strain": "Thermosynechococcus vestitus BP-1",
+      "prominence": "central",
+      "evidence": "\u201c\u03b2-carboxysome (ccmK1 and ccmL; tll0946 and tll0945) functions\u201d (Results, p4)"
+    },
+    {
+      "surface_form": "ccmL",
+      "gene_name": "ccmL",
+      "identifiers": [
         "tll0945"
       ],
       "strain": "Thermosynechococcus vestitus BP-1",
       "prominence": "central",
-      "evidence": "and \u03b2-carboxysome (ccmK1 and ccmL; tll0946 and tll0945) functions (Results, p4)"
+      "evidence": "\u201c\u03b2-carboxysome (ccmK1 and ccmL; tll0946 and tll0945) functions\u201d (Results, p4)"
     },
     {
-      "surface_form": "pdhB and pdhA",
-      "gene_name": "",
+      "surface_form": "pdhB",
+      "gene_name": "pdhB",
       "identifiers": [
-        "pdhB",
-        "pdhA",
-        "tll0204",
+        "tll0204"
+      ],
+      "strain": "Thermosynechococcus vestitus BP-1",
+      "prominence": "peripheral",
+      "evidence": "\u201cpyruvate metabolism (pdhB and pdhA; tll0204 and tlr1169)\u201d (Results, p4)"
+    },
+    {
+      "surface_form": "pdhA",
+      "gene_name": "pdhA",
+      "identifiers": [
         "tlr1169"
       ],
       "strain": "Thermosynechococcus vestitus BP-1",
       "prominence": "peripheral",
-      "evidence": "T. elongatus genes encoding significantly enriched functions related to pyruvate metabolism (pdhB and pdhA; tll0204 and tlr1169) (Results, p4)"
+      "evidence": "\u201cpyruvate metabolism (pdhB and pdhA; tll0204 and tlr1169)\u201d (Results, p4)"
     },
     {
-      "surface_form": "cysE and metE",
-      "gene_name": "",
+      "surface_form": "cysE",
+      "gene_name": "cysE",
       "identifiers": [
-        "cysE",
-        "metE",
-        "tlr0851",
-        "tlr1190"
+        "tlr0851"
+      ],
+      "strain": "Thermosynechococcus vestitus BP-1",
+      "prominence": "central",
+      "evidence": "\u201cserine O-acetyltransferases (cysE; tlr0851 and SY28_RS05065)\u201d (Results, p9)"
+    },
+    {
+      "surface_form": "metE",
+      "gene_name": "metE",
+      "identifiers": [
+        "tlr1190",
+        "tlr1090"
+      ],
+      "strain": "Thermosynechococcus vestitus BP-1",
+      "prominence": "central",
+      "evidence": "\u201cmetE) transcripts which grouped into clusters D and E compared to clusters B and G for tlr1090 and SY28_RS06495, respectively\u201d (Results, p8; also p4)"
+    },
+    {
+      "surface_form": "coaX",
+      "gene_name": "coaX",
+      "identifiers": [
+        "tll1149"
       ],
       "strain": "Thermosynechococcus vestitus BP-1",
       "prominence": "peripheral",
-      "evidence": "and metabolism of the amino acids cysteine and methionine (cysE and metE; tlr0851 and tlr1190) (Results, p4)"
+      "evidence": "\u201ccoaX and panC-cmk; tll1149 and tll2450\u201d (Results, p4)"
     },
     {
-      "surface_form": "coaX and panC-cmk",
-      "gene_name": "",
+      "surface_form": "panC-cmk",
+      "gene_name": "panC-cmk",
       "identifiers": [
-        "coaX",
-        "panC-cmk",
-        "tll1149",
         "tll2450"
       ],
       "strain": "Thermosynechococcus vestitus BP-1",
       "prominence": "peripheral",
-      "evidence": "coaX and panC-cmk; tll1149 and tll2450 were light responsive (Results, p4)"
+      "evidence": "\u201ccoaX and panC-cmk; tll1149 and tll2450\u201d (Results, p4)"
     },
     {
-      "surface_form": "hliC and hliA",
-      "gene_name": "",
+      "surface_form": "hliA",
+      "gene_name": "hliA",
       "identifiers": [
-        "hliC",
-        "hliA",
-        "tsr0446",
         "tsl2208"
       ],
       "strain": "Thermosynechococcus vestitus BP-1",
       "prominence": "central",
-      "evidence": "photosystem-stabilizing genes hliC and hliA (tsr0446 and tsl2208) (Results, p4)"
+      "evidence": "\u201cphotosystem-stabilizing genes hliC and hliA (tsr0446 and tsl2208)\u201d (Results, p4)"
     },
     {
-      "surface_form": "sufD and iscU",
+      "surface_form": "hliC",
+      "gene_name": "hliC",
+      "identifiers": [
+        "tsr0446"
+      ],
+      "strain": "Thermosynechococcus vestitus BP-1",
+      "prominence": "central",
+      "evidence": "\u201cphotosystem-stabilizing genes hliC and hliA (tsr0446 and tsl2208)\u201d (Results, p4)"
+    },
+    {
+      "surface_form": "hliACD",
+      "gene_name": "hliD",
+      "identifiers": [
+        "tsr1916"
+      ],
+      "strain": "Thermosynechococcus vestitus BP-1",
+      "prominence": "central",
+      "evidence": "\u201chliACD (tsl2208, tsr0446, and tsr1916)\u201d (Discussion, p10)"
+    },
+    {
+      "surface_form": "tsl0063",
       "gene_name": "",
       "identifiers": [
-        "sufD",
-        "iscU",
-        "tlr1905",
+        "tsl0063"
+      ],
+      "strain": "Thermosynechococcus vestitus BP-1",
+      "prominence": "central",
+      "evidence": "\u201ctsl0063, annotated as a member of the CAB/ELIP/HLIP protein family\u201d (Discussion, p10)"
+    },
+    {
+      "surface_form": "sufD",
+      "gene_name": "sufD",
+      "identifiers": [
+        "tlr1905"
+      ],
+      "strain": "Thermosynechococcus vestitus BP-1",
+      "prominence": "peripheral",
+      "evidence": "\u201ciron sulfur genes sufD and iscU (tlr1905 and tll1093)\u201d (Results, p4)"
+    },
+    {
+      "surface_form": "iscU",
+      "gene_name": "iscU",
+      "identifiers": [
         "tll1093"
       ],
       "strain": "Thermosynechococcus vestitus BP-1",
       "prominence": "peripheral",
-      "evidence": "iron sulfur genes sufD and iscU (tlr1905 and tll1093) (Results, p4)"
+      "evidence": "\u201ciron sulfur genes sufD and iscU (tlr1905 and tll1093)\u201d (Results, p4)"
     },
     {
-      "surface_form": "grxD and tll1454",
+      "surface_form": "grxD",
+      "gene_name": "grxD",
+      "identifiers": [
+        "tll0874"
+      ],
+      "strain": "Thermosynechococcus vestitus BP-1",
+      "prominence": "central",
+      "evidence": "\u201cperoxide detoxification genes grxD (tll0874) and tll1454\u201d (Results, p4)"
+    },
+    {
+      "surface_form": "tll1454",
       "gene_name": "",
       "identifiers": [
-        "grxD",
         "tll1454"
       ],
       "strain": "Thermosynechococcus vestitus BP-1",
-      "prominence": "peripheral",
-      "evidence": "peroxide detoxification genes grxD (tll0874) and tll1454 (Results, p4)"
-    },
-    {
-      "surface_form": "argJ",
-      "gene_name": "argJ",
-      "identifiers": [
-        "argJ",
-        "tll1911"
-      ],
-      "strain": "Thermosynechococcus vestitus BP-1",
-      "prominence": "peripheral",
-      "evidence": "ornithine biosynthesis gene argJ (tll1911) were enriched only under axenic conditions (Results, p4)"
+      "prominence": "central",
+      "evidence": "\u201c2-Cys family peroxiredoxins (tll1454 and tlr1289)\u201d (Results, p9)"
     },
     {
       "surface_form": "tll1944",
@@ -139,18 +224,27 @@
       ],
       "strain": "Thermosynechococcus vestitus BP-1",
       "prominence": "peripheral",
-      "evidence": "type II restriction modification system gene tll1944 ... enriched only under axenic conditions (Results, p4)"
+      "evidence": "\u201ctype II restriction modification system gene tll1944\u201d (Results, p4)"
     },
     {
-      "surface_form": "ahpD",
+      "surface_form": "argJ",
+      "gene_name": "argJ",
+      "identifiers": [
+        "tll1911"
+      ],
+      "strain": "Thermosynechococcus vestitus BP-1",
+      "prominence": "peripheral",
+      "evidence": "\u201cornithine biosynthesis gene argJ (tll1911)\u201d (Results, p4)"
+    },
+    {
+      "surface_form": "alkylhydroperoxidase ahpD family gene",
       "gene_name": "ahpD",
       "identifiers": [
-        "ahpD",
         "tll0893"
       ],
       "strain": "Thermosynechococcus vestitus BP-1",
       "prominence": "central",
-      "evidence": "putative alkylhydroperoxidase ahpD family gene (tll0893) (Fig. 5, Results, p6)"
+      "evidence": "\u201ca putative alkylhydroperoxidase ahpD family gene (tll0893)\u201d (Results, Fig. 5 caption, p6)"
     },
     {
       "surface_form": "BCP-A family peroxiredoxin",
@@ -160,18 +254,17 @@
       ],
       "strain": "Thermosynechococcus vestitus BP-1",
       "prominence": "central",
-      "evidence": "a BCP-A family peroxiredoxin (tlr1198) (Fig. 5, Results, p6)"
+      "evidence": "\u201ca BCP-A family peroxiredoxin (tlr1198)\u201d (Results, Fig. 5 caption, p6)"
     },
     {
       "surface_form": "sodB",
       "gene_name": "sodB",
       "identifiers": [
-        "sodB",
         "tll1519"
       ],
       "strain": "Thermosynechococcus vestitus BP-1",
       "prominence": "central",
-      "evidence": "an Mn-superoxide dismutase (sodB; tll1519) (Fig. 5, Results, p6)"
+      "evidence": "\u201can Mn-superoxide dismutase (sodB; tll1519)\u201d (Results, p9)"
     },
     {
       "surface_form": "2-Cys family peroxiredoxin",
@@ -181,296 +274,784 @@
       ],
       "strain": "Thermosynechococcus vestitus BP-1",
       "prominence": "central",
-      "evidence": "a 2-Cys family peroxiredoxin (tlr1289) (Fig. 5, Results, p6)"
+      "evidence": "\u201ca 2-Cys family peroxiredoxin (tlr1289)\u201d (Results, Fig. 5 caption, p6)"
     },
     {
       "surface_form": "acs",
       "gene_name": "acs",
       "identifiers": [
-        "acs",
         "tll0887"
       ],
       "strain": "Thermosynechococcus vestitus BP-1",
-      "prominence": "peripheral",
-      "evidence": "acetyl coenzyme A (CoA) synthetase (acs; tll0887) (Results, p7)"
+      "prominence": "central",
+      "evidence": "\u201cacetyl coenzyme A (CoA) synthetase (acs; tll0887)\u201d (Results, p7)"
     },
     {
       "surface_form": "ackA",
       "gene_name": "ackA",
       "identifiers": [
-        "ackA",
         "tlr2340"
       ],
       "strain": "Thermosynechococcus vestitus BP-1",
-      "prominence": "peripheral",
-      "evidence": "acetate kinase (ackA; tlr2340) (Results, p7)"
+      "prominence": "central",
+      "evidence": "\u201cacetate kinase (ackA; tlr2340)\u201d (Results, p7)"
     },
     {
       "surface_form": "ldhA",
       "gene_name": "ldhA",
       "identifiers": [
-        "ldhA",
         "tlr0711"
       ],
       "strain": "Thermosynechococcus vestitus BP-1",
-      "prominence": "peripheral",
-      "evidence": "lactate dehydrogenase (ldhA; tlr0711) (Results, p7)"
+      "prominence": "central",
+      "evidence": "\u201clactate dehydrogenase (ldhA; tlr0711)\u201d (Results, p7)"
     },
     {
       "surface_form": "gltA",
       "gene_name": "gltA",
       "identifiers": [
-        "gltA",
         "tlr2393"
       ],
       "strain": "Thermosynechococcus vestitus BP-1",
-      "prominence": "peripheral",
-      "evidence": "citrate synthase (gltA; tlr2393) (Results, p7)"
+      "prominence": "central",
+      "evidence": "\u201ccitrate synthase (gltA; tlr2393)\u201d (Results, p7)"
     },
     {
       "surface_form": "exoD",
       "gene_name": "exoD",
       "identifiers": [
-        "exoD",
         "tll2077"
       ],
       "strain": "Thermosynechococcus vestitus BP-1",
-      "prominence": "peripheral",
-      "evidence": "putative exopolysaccharide synthesis gene (exoD; tll2077) (Results, p7)"
+      "prominence": "central",
+      "evidence": "\u201ca putative exopolysaccharide synthesis gene (exoD; tll2077)\u201d (Results, p7)"
     },
     {
       "surface_form": "spsA",
       "gene_name": "spsA",
       "identifiers": [
-        "spsA",
         "tlr1047"
       ],
       "strain": "Thermosynechococcus vestitus BP-1",
-      "prominence": "peripheral",
-      "evidence": "sucrose synthase (spsA; tlr1047) (Results, p7)"
+      "prominence": "central",
+      "evidence": "\u201csucrose synthase (spsA; tlr1047)\u201d (Results, p7)"
     },
     {
       "surface_form": "sps",
       "gene_name": "sps",
       "identifiers": [
-        "sps",
         "tlr0582"
       ],
       "strain": "Thermosynechococcus vestitus BP-1",
+      "prominence": "central",
+      "evidence": "\u201ca sucrose degradation enzyme (sps; tlr0582)\u201d (Results, p7)"
+    },
+    {
+      "surface_form": "acs",
+      "gene_name": "acs",
+      "identifiers": [
+        "SY28_RS04760",
+        "SY28_RS00910"
+      ],
+      "strain": "Meiothermus ruber",
+      "prominence": "central",
+      "evidence": "\u201cputative acetyl-CoA synthetase (acs; SY28_RS04760 and SY28_RS00910)\u201d (Results, p8)"
+    },
+    {
+      "surface_form": "coxB",
+      "gene_name": "coxB",
+      "identifiers": [
+        "SY28_RS11630"
+      ],
+      "strain": "Meiothermus ruber",
       "prominence": "peripheral",
-      "evidence": "sucrose degradation enzyme (sps; tlr0582) (Results, p7)"
+      "evidence": "\u201ccytochrome c oxidase (coxB; SY28_RS11630)\u201d (Results, p8)"
+    },
+    {
+      "surface_form": "frcA",
+      "gene_name": "frcA",
+      "identifiers": [
+        "SY28_RS03690"
+      ],
+      "strain": "Meiothermus ruber",
+      "prominence": "central",
+      "evidence": "\u201cmonosaccharide uptake systems (frcA and gtsAB; SY28_RS03690, SY28_RS04315, and SY28_RS04260)\u201d (Results, p8)"
+    },
+    {
+      "surface_form": "gtsAB",
+      "gene_name": "gtsA",
+      "identifiers": [
+        "SY28_RS04315"
+      ],
+      "strain": "Meiothermus ruber",
+      "prominence": "central",
+      "evidence": "\u201cmonosaccharide uptake systems (frcA and gtsAB; SY28_RS03690, SY28_RS04315, and SY28_RS04260)\u201d (Results, p8; Fig. 6, p7)"
+    },
+    {
+      "surface_form": "gtsAB",
+      "gene_name": "gtsB",
+      "identifiers": [
+        "SY28_RS04260"
+      ],
+      "strain": "Meiothermus ruber",
+      "prominence": "central",
+      "evidence": "\u201cmonosaccharide uptake systems (frcA and gtsAB; SY28_RS03690, SY28_RS04315, and SY28_RS04260)\u201d (Results, p8)"
+    },
+    {
+      "surface_form": "xylA",
+      "gene_name": "xylA",
+      "identifiers": [
+        "SY28_RS02810"
+      ],
+      "strain": "Meiothermus ruber",
+      "prominence": "central",
+      "evidence": "\u201cxylose isomerase (xylA; SY28_RS02810)\u201d (Results, p8)"
+    },
+    {
+      "surface_form": "xylB",
+      "gene_name": "xylB",
+      "identifiers": [
+        "SY28_RS03685"
+      ],
+      "strain": "Meiothermus ruber",
+      "prominence": "central",
+      "evidence": "\u201cxylulokinase (xylB; SY28_RS03685)\u201d (Results, p8)"
+    },
+    {
+      "surface_form": "ABC-type multisugar uptake system",
+      "gene_name": "",
+      "identifiers": [
+        "SY28_RS06965"
+      ],
+      "strain": "Meiothermus ruber",
+      "prominence": "central",
+      "evidence": "\u201can ABC-type multisugar uptake system (SY28_RS06965)\u201d (Results, p8)"
+    },
+    {
+      "surface_form": "livGH",
+      "gene_name": "livG",
+      "identifiers": [
+        "SY28_RS00360"
+      ],
+      "strain": "Meiothermus ruber",
+      "prominence": "central",
+      "evidence": "\u201cbranched-chain amino acid uptake (livGH; SY28_RS00360 and SY28_RS00370)\u201d (Results, p8; Fig. 6, p7)"
+    },
+    {
+      "surface_form": "livGH",
+      "gene_name": "livH",
+      "identifiers": [
+        "SY28_RS00370"
+      ],
+      "strain": "Meiothermus ruber",
+      "prominence": "central",
+      "evidence": "\u201cbranched-chain amino acid uptake (livGH; SY28_RS00360 and SY28_RS00370)\u201d (Results, p8; Fig. 6, p7)"
     },
     {
       "surface_form": "nrtABD",
-      "gene_name": "nrtABD",
+      "gene_name": "nrtA",
       "identifiers": [
-        "nrtABD",
-        "tlr1350",
-        "tlr1351",
+        "tlr1350"
+      ],
+      "strain": "Thermosynechococcus vestitus BP-1",
+      "prominence": "central",
+      "evidence": "\u201cnitrate uptake system from nrtABD (tlr1350, tlr1351, and tlr1354)\u201d (Results, p8; Fig. 6, p7)"
+    },
+    {
+      "surface_form": "nrtABD",
+      "gene_name": "nrtB",
+      "identifiers": [
+        "tlr1351"
+      ],
+      "strain": "Thermosynechococcus vestitus BP-1",
+      "prominence": "central",
+      "evidence": "\u201cnitrate uptake system from nrtABD (tlr1350, tlr1351, and tlr1354)\u201d (Results, p8; Fig. 6, p7)"
+    },
+    {
+      "surface_form": "nrtABD",
+      "gene_name": "nrtD",
+      "identifiers": [
         "tlr1354"
       ],
       "strain": "Thermosynechococcus vestitus BP-1",
       "prominence": "central",
-      "evidence": "T. elongatus nitrate uptake system from nrtABD (tlr1350, tlr1351, and tlr1354) (Results, p8)"
+      "evidence": "\u201cnitrate uptake system from nrtABD (tlr1350, tlr1351, and tlr1354)\u201d (Results, p8; Fig. 6, p7)"
     },
     {
       "surface_form": "glnA",
       "gene_name": "glnA",
       "identifiers": [
-        "glnA",
         "tll1588"
       ],
       "strain": "Thermosynechococcus vestitus BP-1",
       "prominence": "central",
-      "evidence": "glutamine synthetase gene glnA (tll1588) (Results, p8)"
+      "evidence": "\u201cglutamine synthetase gene glnA (tll1588)\u201d (Results, p8)"
     },
     {
       "surface_form": "glnB",
       "gene_name": "glnB",
       "identifiers": [
-        "glnB",
         "tll0591"
       ],
       "strain": "Thermosynechococcus vestitus BP-1",
-      "prominence": "peripheral",
-      "evidence": "nitrogen regulatory protein gene (glnB; tll0591) (Results, p8)"
+      "prominence": "central",
+      "evidence": "\u201ca nitrogen regulatory protein gene (glnB; tll0591)\u201d (Results, p8)"
     },
     {
       "surface_form": "nirA",
       "gene_name": "nirA",
       "identifiers": [
-        "nirA",
         "tlr1349"
       ],
       "strain": "Thermosynechococcus vestitus BP-1",
-      "prominence": "peripheral",
-      "evidence": "assimilatory ferredoxin-nitrate reductase gene (nirA; tlr1349) (Results, p8)"
+      "prominence": "central",
+      "evidence": "\u201can assimilatory ferredoxin-nitrate reductase gene (nirA; tlr1349)\u201d (Results, p8)"
     },
     {
       "surface_form": "gltS",
       "gene_name": "gltS",
       "identifiers": [
-        "gltS",
         "tlr1046"
       ],
       "strain": "Thermosynechococcus vestitus BP-1",
+      "prominence": "central",
+      "evidence": "\u201ca glutamate symporter gene (gltS; tlr1046)\u201d (Results, p8)"
+    },
+    {
+      "surface_form": "gdhA",
+      "gene_name": "gdhA",
+      "identifiers": [
+        "SY28_RS07480",
+        "SY28_RS07475"
+      ],
+      "strain": "Meiothermus ruber",
+      "prominence": "central",
+      "evidence": "\u201ca glutamate dehydrogenase gene (gdhA; SY28_RS07480 and SY28_RS07475)\u201d (Results, p8)"
+    },
+    {
+      "surface_form": "amino acid uptake system genes",
+      "gene_name": "",
+      "identifiers": [
+        "SY28_RS09865",
+        "SY28_RS06725"
+      ],
+      "strain": "Meiothermus ruber",
+      "prominence": "central",
+      "evidence": "\u201camino acid uptake system genes (SY28_RS09865 and SY28_RS06725)\u201d (Results, p8)"
+    },
+    {
+      "surface_form": "glnA",
+      "gene_name": "glnA",
+      "identifiers": [
+        "SY28_RS02395"
+      ],
+      "strain": "Meiothermus ruber",
+      "prominence": "central",
+      "evidence": "\u201cThese include glnA (SY28_RS02395) and the large subunit of glutamate synthase\u201d (Results, p8)"
+    },
+    {
+      "surface_form": "gltB",
+      "gene_name": "gltB",
+      "identifiers": [
+        "SY28_RS09480"
+      ],
+      "strain": "Meiothermus ruber",
+      "prominence": "central",
+      "evidence": "\u201cthe large subunit of glutamate synthase (gltB; SY28_RS09480)\u201d (Results, p8)"
+    },
+    {
+      "surface_form": "prpBCDF",
+      "gene_name": "",
+      "identifiers": [
+        "prpBCDF"
+      ],
+      "strain": "Meiothermus ruber",
       "prominence": "peripheral",
-      "evidence": "glutamate symporter gene (gltS; tlr1046) (Results, p8)"
+      "evidence": "\u201cabsence of a complete B12 synthesis pathway and a B12-independent methylcitrate pathway (prpBCDF)\u201d (Results, p8)"
+    },
+    {
+      "surface_form": "mcmA1",
+      "gene_name": "mcmA1",
+      "identifiers": [
+        "SY28_RS14080"
+      ],
+      "strain": "Meiothermus ruber",
+      "prominence": "central",
+      "evidence": "\u201cmethylmalonyl-CoA mutase subunits (mcmA1 and -A2; SY28_RS14080 and SY28_RS02560)\u201d (Results, p8)"
+    },
+    {
+      "surface_form": "-A2",
+      "gene_name": "mcmA2",
+      "identifiers": [
+        "SY28_RS02560"
+      ],
+      "strain": "Meiothermus ruber",
+      "prominence": "central",
+      "evidence": "\u201cmethylmalonyl-CoA mutase subunits (mcmA1 and -A2; SY28_RS14080 and SY28_RS02560)\u201d (Results, p8; Fig. 6, p7)"
+    },
+    {
+      "surface_form": "btuCD",
+      "gene_name": "btuC",
+      "identifiers": [
+        "SY28_RS12150"
+      ],
+      "strain": "Meiothermus ruber",
+      "prominence": "central",
+      "evidence": "\u201cuptake/scavenging gene products in M. ruber (btuCD; SY28_RS12150 and SY28_RS12155)\u201d (Results, p8; Fig. 6, p7)"
+    },
+    {
+      "surface_form": "btuCD",
+      "gene_name": "btuD",
+      "identifiers": [
+        "SY28_RS12155"
+      ],
+      "strain": "Meiothermus ruber",
+      "prominence": "central",
+      "evidence": "\u201cuptake/scavenging gene products in M. ruber (btuCD; SY28_RS12150 and SY28_RS12155)\u201d (Results, p8; Fig. 6, p7)"
+    },
+    {
+      "surface_form": "cobWNT",
+      "gene_name": "cobW",
+      "identifiers": [
+        "tll1624"
+      ],
+      "strain": "Thermosynechococcus vestitus BP-1",
+      "prominence": "central",
+      "evidence": "\u201cinsertion of cobalt (cobWNT; tll1624, tlr0900, and tll2306)\u201d (Results, p8; Fig. 6, p7)"
+    },
+    {
+      "surface_form": "cobWNT",
+      "gene_name": "cobN",
+      "identifiers": [
+        "tlr0900"
+      ],
+      "strain": "Thermosynechococcus vestitus BP-1",
+      "prominence": "central",
+      "evidence": "\u201cinsertion of cobalt (cobWNT; tll1624, tlr0900, and tll2306)\u201d (Results, p8; Fig. 6, p7)"
+    },
+    {
+      "surface_form": "cobWNT",
+      "gene_name": "cobT",
+      "identifiers": [
+        "tll2306"
+      ],
+      "strain": "Thermosynechococcus vestitus BP-1",
+      "prominence": "central",
+      "evidence": "\u201cinsertion of cobalt (cobWNT; tll1624, tlr0900, and tll2306)\u201d (Results, p8; Fig. 6, p7)"
+    },
+    {
+      "surface_form": "cobOQDPC",
+      "gene_name": "cobO",
+      "identifiers": [
+        "tlr0265"
+      ],
+      "strain": "Thermosynechococcus vestitus BP-1",
+      "prominence": "central",
+      "evidence": "\u201cvitamin B12 coenzyme from cobOQDPC (tlr0265, tll1716, tll2266, tll1104, and tll0390)\u201d (Results, p8; Fig. 6, p7)"
+    },
+    {
+      "surface_form": "cobOQDPC",
+      "gene_name": "cobQ",
+      "identifiers": [
+        "tll1716"
+      ],
+      "strain": "Thermosynechococcus vestitus BP-1",
+      "prominence": "central",
+      "evidence": "\u201cvitamin B12 coenzyme from cobOQDPC (tlr0265, tll1716, tll2266, tll1104, and tll0390)\u201d (Results, p8; Fig. 6, p7)"
+    },
+    {
+      "surface_form": "cobOQDPC",
+      "gene_name": "cobD",
+      "identifiers": [
+        "tll2266"
+      ],
+      "strain": "Thermosynechococcus vestitus BP-1",
+      "prominence": "central",
+      "evidence": "\u201cvitamin B12 coenzyme from cobOQDPC (tlr0265, tll1716, tll2266, tll1104, and tll0390)\u201d (Results, p8; Fig. 6, p7)"
+    },
+    {
+      "surface_form": "cobOQDPC",
+      "gene_name": "cobP",
+      "identifiers": [
+        "tll1104"
+      ],
+      "strain": "Thermosynechococcus vestitus BP-1",
+      "prominence": "central",
+      "evidence": "\u201cvitamin B12 coenzyme from cobOQDPC (tlr0265, tll1716, tll2266, tll1104, and tll0390)\u201d (Results, p8; Fig. 6, p7)"
+    },
+    {
+      "surface_form": "cobOQDPC",
+      "gene_name": "cobC",
+      "identifiers": [
+        "tll0390"
+      ],
+      "strain": "Thermosynechococcus vestitus BP-1",
+      "prominence": "central",
+      "evidence": "\u201cvitamin B12 coenzyme from cobOQDPC (tlr0265, tll1716, tll2266, tll1104, and tll0390)\u201d (Results, p8; Fig. 6, p7)"
     },
     {
       "surface_form": "metH",
       "gene_name": "metH",
       "identifiers": [
-        "metH",
         "tll1027"
       ],
       "strain": "Thermosynechococcus vestitus BP-1",
-      "prominence": "peripheral",
-      "evidence": "vitamin B12-dependent homocysteine methyltransferase (metH) ... grouped across Ii and pO2 treatments into opposing clusters D (tll1027) (Results, p8)"
+      "prominence": "central",
+      "evidence": "\u201chomocysteine methyltransferase (metH) but were negatively correlated and grouped across Ii and pO2 treatments into opposing clusters D (tll1027) and C (SY28_RS08890)\u201d (Results, p8)"
+    },
+    {
+      "surface_form": "metH",
+      "gene_name": "metH",
+      "identifiers": [
+        "SY28_RS08890"
+      ],
+      "strain": "Meiothermus ruber",
+      "prominence": "central",
+      "evidence": "\u201chomocysteine methyltransferase (metH) but were negatively correlated and grouped across Ii and pO2 treatments into opposing clusters D (tll1027) and C (SY28_RS08890)\u201d (Results, p8)"
     },
     {
       "surface_form": "metE",
       "gene_name": "metE",
       "identifiers": [
-        "metE",
-        "tlr1090"
+        "SY28_RS06495"
       ],
-      "strain": "Thermosynechococcus vestitus BP-1",
-      "prominence": "peripheral",
-      "evidence": "vitamin B12-independent homocysteine methyltransferase (metE) ... clusters D and E for tlr1090 (Results, p8)"
+      "strain": "Meiothermus ruber",
+      "prominence": "central",
+      "evidence": "\u201cmetE) transcripts which grouped into clusters D and E compared to clusters B and G for tlr1090 and SY28_RS06495, respectively\u201d (Results, p8)"
     },
     {
-      "surface_form": "ahcY, metK, mtaP, and mtnA",
-      "gene_name": "",
+      "surface_form": "ahcY",
+      "gene_name": "ahcY",
       "identifiers": [
-        "ahcY",
-        "tll2390",
-        "metK",
-        "tll0978",
-        "mtaP",
-        "tlr1281",
-        "mtnA",
+        "tll2390"
+      ],
+      "strain": "Thermosynechococcus vestitus BP-1",
+      "prominence": "central",
+      "evidence": "\u201cdegradation and salvage of methionine (ahcY, metK, mtaP, and mtnA; tll2390, tll0978, tlr1281, and tll1061)\u201d (Results, p8)"
+    },
+    {
+      "surface_form": "metK",
+      "gene_name": "metK",
+      "identifiers": [
+        "tll0978"
+      ],
+      "strain": "Thermosynechococcus vestitus BP-1",
+      "prominence": "central",
+      "evidence": "\u201cdegradation and salvage of methionine (ahcY, metK, mtaP, and mtnA; tll2390, tll0978, tlr1281, and tll1061)\u201d (Results, p8)"
+    },
+    {
+      "surface_form": "mtaP",
+      "gene_name": "mtaP",
+      "identifiers": [
+        "tlr1281"
+      ],
+      "strain": "Thermosynechococcus vestitus BP-1",
+      "prominence": "central",
+      "evidence": "\u201cdegradation and salvage of methionine (ahcY, metK, mtaP, and mtnA; tll2390, tll0978, tlr1281, and tll1061)\u201d (Results, p8)"
+    },
+    {
+      "surface_form": "mtnA",
+      "gene_name": "mtnA",
+      "identifiers": [
         "tll1061"
       ],
       "strain": "Thermosynechococcus vestitus BP-1",
-      "prominence": "peripheral",
-      "evidence": "T. elongatus transcripts encoding the degradation and salvage of methionine (ahcY, metK, mtaP, and mtnA; tll2390, tll0978, tlr1281, and tll1061) (Results, p8)"
+      "prominence": "central",
+      "evidence": "\u201cdegradation and salvage of methionine (ahcY, metK, mtaP, and mtnA; tll2390, tll0978, tlr1281, and tll1061)\u201d (Results, p8)"
+    },
+    {
+      "surface_form": "metK",
+      "gene_name": "metK",
+      "identifiers": [
+        "SY28_RS00415"
+      ],
+      "strain": "Meiothermus ruber",
+      "prominence": "central",
+      "evidence": "\u201cmetK (SY28_RS00415; clusters B and G) and mtnA (SY28_RS03185; cluster E)\u201d (Results, p8)"
+    },
+    {
+      "surface_form": "mtnA",
+      "gene_name": "mtnA",
+      "identifiers": [
+        "SY28_RS03185"
+      ],
+      "strain": "Meiothermus ruber",
+      "prominence": "central",
+      "evidence": "\u201cmetK (SY28_RS00415; clusters B and G) and mtnA (SY28_RS03185; cluster E)\u201d (Results, p8)"
+    },
+    {
+      "surface_form": "metHX",
+      "gene_name": "metX",
+      "identifiers": [
+        "SY28_RS05725"
+      ],
+      "strain": "Meiothermus ruber",
+      "prominence": "central",
+      "evidence": "\u201cincluding metHX (SY28_RS08890 and SY28_RS05725)\u201d (Results, p8; Fig. 6, p7)"
     },
     {
       "surface_form": "cysK",
       "gene_name": "cysK",
       "identifiers": [
-        "cysK",
         "tlr0504"
       ],
       "strain": "Thermosynechococcus vestitus BP-1",
-      "prominence": "peripheral",
-      "evidence": "cysteine synthases (cysK; tlr0504 ...), which cogrouped into clusters D and A (Results, p9)"
+      "prominence": "central",
+      "evidence": "\u201ccysteine synthases (cysK; tlr0504 and SY28_RS03805)\u201d (Results, p9)"
+    },
+    {
+      "surface_form": "cysK",
+      "gene_name": "cysK",
+      "identifiers": [
+        "SY28_RS03805"
+      ],
+      "strain": "Meiothermus ruber",
+      "prominence": "central",
+      "evidence": "\u201ccysteine synthases (cysK; tlr0504 and SY28_RS03805)\u201d (Results, p9)"
     },
     {
       "surface_form": "cysE",
       "gene_name": "cysE",
       "identifiers": [
-        "cysE",
-        "tlr0851"
+        "SY28_RS05065"
       ],
-      "strain": "Thermosynechococcus vestitus BP-1",
-      "prominence": "peripheral",
-      "evidence": "serine O-acetyltransferases (cysE; tlr0851 ...) (Results, p9)"
+      "strain": "Meiothermus ruber",
+      "prominence": "central",
+      "evidence": "\u201cserine O-acetyltransferases (cysE; tlr0851 and SY28_RS05065)\u201d (Results, p9)"
     },
     {
       "surface_form": "flv4",
       "gene_name": "flv4",
       "identifiers": [
-        "flv4",
         "tlr1088"
       ],
       "strain": "Thermosynechococcus vestitus BP-1",
-      "prominence": "peripheral",
-      "evidence": "NAD(P)H-oxygen oxidoreductase (flv4; tlr1088) (Results, p9)"
-    },
-    {
-      "surface_form": "2-Cys family peroxiredoxins",
-      "gene_name": "",
-      "identifiers": [
-        "tll1454",
-        "tlr1289"
-      ],
-      "strain": "Thermosynechococcus vestitus BP-1",
       "prominence": "central",
-      "evidence": "2-Cys family peroxiredoxins (tll1454 and tlr1289) (Results, p9)"
+      "evidence": "\u201can NAD(P)H-oxygen oxidoreductase (flv4; tlr1088)\u201d (Results, p9)"
     },
     {
       "surface_form": "prxQ-B2",
       "gene_name": "prxQ-B2",
       "identifiers": [
-        "prxQ-B2",
         "tlr1194"
       ],
       "strain": "Thermosynechococcus vestitus BP-1",
-      "prominence": "peripheral",
-      "evidence": "periplasmic peroxiredoxin (prxQ-B2; tlr1194) (Results, p9)"
+      "prominence": "central",
+      "evidence": "\u201ca periplasmic peroxiredoxin (prxQ-B2; tlr1194)\u201d (Results, p9)"
     },
     {
-      "surface_form": "sodB",
-      "gene_name": "sodB",
+      "surface_form": "oxyR",
+      "gene_name": "oxyR",
       "identifiers": [
-        "sodB",
-        "tll1519"
+        "SY28_RS10615"
+      ],
+      "strain": "Meiothermus ruber",
+      "prominence": "central",
+      "evidence": "\u201cresponsive transcriptional regulator (oxyR; SY28_RS10615), which grouped into clusters D and G\u201d (Results, p9)"
+    },
+    {
+      "surface_form": "putative manganese catalase",
+      "gene_name": "",
+      "identifiers": [
+        "SY28_RS10610"
+      ],
+      "strain": "Meiothermus ruber",
+      "prominence": "peripheral",
+      "evidence": "\u201clocated adjacent to a putative manganese catalase (SY28_RS10610)\u201d (Results, p9)"
+    },
+    {
+      "surface_form": "bcp",
+      "gene_name": "bcp",
+      "identifiers": [
+        "SY28_RS05545",
+        "SY28_RS06010",
+        "SY28_RS06015"
+      ],
+      "strain": "Meiothermus ruber",
+      "prominence": "central",
+      "evidence": "\u201cM. ruber peroxidase (bcp; SY28_RS05545, SY28_RS06010, and SY28_RS06015)\u201d (Results, p9)"
+    },
+    {
+      "surface_form": "sod2",
+      "gene_name": "sod2",
+      "identifiers": [
+        "SY28_RS13295"
+      ],
+      "strain": "Meiothermus ruber",
+      "prominence": "central",
+      "evidence": "\u201csuperoxide dismutase (sod2; SY28_RS13295) genes responded differently\u201d (Results, p9)"
+    },
+    {
+      "surface_form": "fixAB",
+      "gene_name": "fixA",
+      "identifiers": [
+        "SY28_RS10190"
+      ],
+      "strain": "Meiothermus ruber",
+      "prominence": "central",
+      "evidence": "\u201celectron transfer flavoprotein (fixAB; SY28_RS10190 and SY28_RS10195)\u201d (Results, p9; Fig. 6, p7)"
+    },
+    {
+      "surface_form": "fixAB",
+      "gene_name": "fixB",
+      "identifiers": [
+        "SY28_RS10195"
+      ],
+      "strain": "Meiothermus ruber",
+      "prominence": "central",
+      "evidence": "\u201celectron transfer flavoprotein (fixAB; SY28_RS10190 and SY28_RS10195)\u201d (Results, p9; Fig. 6, p7)"
+    },
+    {
+      "surface_form": "NADH-dehydrogenase",
+      "gene_name": "",
+      "identifiers": [
+        "SY28_RS04385"
+      ],
+      "strain": "Meiothermus ruber",
+      "prominence": "central",
+      "evidence": "\u201cNADH-dehydrogenase (SY28_RS04385)\u201d (Results, p9)"
+    },
+    {
+      "surface_form": "nuoDFGHIJKN",
+      "gene_name": "nuoD",
+      "identifiers": [
+        "SY28_RS13910"
+      ],
+      "strain": "Meiothermus ruber",
+      "prominence": "central",
+      "evidence": "\u201cprincipal components of the NADH-quinone oxidoreductase (nuoDFGHIJKN)\u201d (Results, p9); \u201cSY28_RS13910: nuoD\u201d (Fig. 6, p7)"
+    },
+    {
+      "surface_form": "nuoDFGHIJKN",
+      "gene_name": "",
+      "identifiers": [
+        "nuoDFGHIJKN"
+      ],
+      "strain": "Meiothermus ruber",
+      "prominence": "central",
+      "evidence": "\u201cprincipal components of the NADH-quinone oxidoreductase (nuoDFGHIJKN)\u201d (Results, p9)"
+    },
+    {
+      "surface_form": "RuBisCO",
+      "gene_name": "",
+      "identifiers": [],
+      "strain": "Thermosynechococcus vestitus BP-1",
+      "prominence": "peripheral",
+      "evidence": "\u201cphotorespiration (RuBisCO oxygenase activity)\u201d (Discussion, p9)"
+    },
+    {
+      "surface_form": "F1/F0 ATPase AtpABCDEFGH",
+      "gene_name": "",
+      "identifiers": [
+        "AtpABCDEFGH"
       ],
       "strain": "Thermosynechococcus vestitus BP-1",
-      "prominence": "central",
-      "evidence": "Mn-superoxide dismutase (sodB; tll1519) (Results, p9)"
+      "prominence": "peripheral",
+      "evidence": "\u201cF1/F0 ATPase AtpABCDEFGH\u201d (Results, Fig. 3A, p5); \u201cNAD(P)H-dehydrogenase, and ATPase\u201d (Discussion, p11)"
     }
   ],
   "pathways": [
     {
-      "surface_form": "photosynthesis",
-      "kegg_pathway_id": "ko00195",
+      "surface_form": "Photosynthesis",
+      "kegg_pathway_id": "map00195",
       "prominence": "central",
-      "evidence": "altering expression of core genes involved with photosynthesis, carbon uptake/fixation, vitamin synthesis, and scavenging of reactive oxygen species (ROS) (Abstract, p1)"
+      "evidence": "\u201ca greater number of PS II genes showed elevated transcript abundance during heterotrophic partnership\u201d (Results, p4)"
     },
     {
-      "surface_form": "carbon fixation",
-      "kegg_pathway_id": "ko00710",
+      "surface_form": "Carbon fixation in photosynthetic organisms",
+      "kegg_pathway_id": "map00710",
       "prominence": "central",
-      "evidence": "altering expression of core genes involved with photosynthesis, carbon uptake/fixation, vitamin synthesis, and scavenging of reactive oxygen species (ROS) (Abstract, p1)"
+      "evidence": "\u201caltering expression of core genes involved with photosynthesis, carbon uptake/fixation, vitamin synthesis\u201d (Abstract, p1)"
     },
     {
-      "surface_form": "cysteine and methionine metabolism",
-      "kegg_pathway_id": "ko00270",
+      "surface_form": "Glycolysis / Gluconeogenesis",
+      "kegg_pathway_id": "map00010",
       "prominence": "peripheral",
-      "evidence": "metabolism of the amino acids cysteine and methionine ... were light responsive (Results, p4)"
+      "evidence": "\u201cincluding genes for glycolysis, tricarboxylic acid cycle, oxidative pentose phosphate, Entner-Doudoroff, and aerobic respiratory electron transfer pathways\u201d (Introduction, p2)"
     },
     {
-      "surface_form": "nitrate/nitrite uptake system",
-      "kegg_pathway_id": "",
+      "surface_form": "Citrate cycle (TCA cycle)",
+      "kegg_pathway_id": "map00020",
+      "prominence": "peripheral",
+      "evidence": "\u201cincluding genes for glycolysis, tricarboxylic acid cycle, oxidative pentose phosphate\u201d (Introduction, p2)"
+    },
+    {
+      "surface_form": "Pentose phosphate pathway, including the Entner-Doudoroff branch",
+      "kegg_pathway_id": "map00030",
+      "prominence": "peripheral",
+      "evidence": "\u201coxidative pentose phosphate, Entner-Doudoroff, and aerobic respiratory electron transfer pathways\u201d (Introduction, p2)"
+    },
+    {
+      "surface_form": "Oxidative phosphorylation",
+      "kegg_pathway_id": "map00190",
       "prominence": "central",
-      "evidence": "T. elongatus nitrate uptake system from nrtABD ... increased with Ii, decreased with pO2 (Results, p8)"
+      "evidence": "\u201ccarbon concentration, carboxysome synthesis, PS II, oxidative phosphorylation, methionine metabolism, and Fe-S cluster biogenesis\u201d (Discussion, p11)"
     },
     {
-      "surface_form": "methionine metabolism",
-      "kegg_pathway_id": "ko00270",
-      "prominence": "peripheral",
-      "evidence": "methionine and glutamate biosynthesis genes clustered into groups that increased with \u03bc (clusters D and G) (Discussion, p10)"
+      "surface_form": "Pyruvate metabolism",
+      "kegg_pathway_id": "map00620",
+      "prominence": "central",
+      "evidence": "\u201csignificantly enriched functions related to pyruvate metabolism (pdhB and pdhA; tll0204 and tlr1169)\u201d (Results, p4)"
     },
     {
-      "surface_form": "Fe-S cluster biogenesis",
-      "kegg_pathway_id": "",
-      "prominence": "peripheral",
-      "evidence": "carbon concentration, carboxysome synthesis, PS II, oxidative phosphorylation, methionine metabolism, and Fe-S cluster biogenesis (Discussion, p11)"
+      "surface_form": "Cysteine and methionine metabolism",
+      "kegg_pathway_id": "map00270",
+      "prominence": "central",
+      "evidence": "\u201cmetabolism of the amino acids cysteine and methionine\u201d (Results, p4); \u201cdegradation and salvage of methionine\u201d (Results, p8)"
     },
     {
-      "surface_form": "oxidative phosphorylation",
-      "kegg_pathway_id": "ko00190",
+      "surface_form": "Arginine biosynthesis (ornithine biosynthesis branch)",
+      "kegg_pathway_id": "map00220",
       "prominence": "peripheral",
-      "evidence": "carbon concentration, carboxysome synthesis, PS II, oxidative phosphorylation, methionine metabolism, and Fe-S cluster biogenesis (Discussion, p11)"
+      "evidence": "\u201cornithine biosynthesis gene argJ (tll1911) were enriched only under axenic conditions\u201d (Results, p4)"
     },
     {
-      "surface_form": "vitamin B12 biosynthesis",
-      "kegg_pathway_id": "ko00860",
+      "surface_form": "Starch and sucrose metabolism (sucrose synthesis and degradation)",
+      "kegg_pathway_id": "map00500",
+      "prominence": "central",
+      "evidence": "\u201csucrose synthase (spsA; tlr1047), and a sucrose degradation enzyme (sps; tlr0582)\u201d (Results, p7)"
+    },
+    {
+      "surface_form": "ABC transporters",
+      "kegg_pathway_id": "map02010",
+      "prominence": "central",
+      "evidence": "\u201can ABC-type multisugar uptake system (SY28_RS06965)\u201d (Results, p8)"
+    },
+    {
+      "surface_form": "Nitrogen metabolism",
+      "kegg_pathway_id": "map00910",
+      "prominence": "central",
+      "evidence": "\u201cstrain A lacks an assimilatory nitrate reduction pathway\u201d (Introduction, p2); \u201cOther T. elongatus nitrogen metabolism genes found in these clusters\u201d (Results, p8)"
+    },
+    {
+      "surface_form": "Alanine, aspartate and glutamate metabolism (glutamine and glutamate metabolism)",
+      "kegg_pathway_id": "map00250",
+      "prominence": "central",
+      "evidence": "\u201csuggest the potential for direct exchange of glutamine and glutamate from T. elongatus\u201d (Results, p8)"
+    },
+    {
+      "surface_form": "Porphyrin metabolism (cobalamin biosynthesis and salvage)",
+      "kegg_pathway_id": "map00860",
+      "prominence": "central",
+      "evidence": "\u201cthe presence of a complete vitamin B12 biosynthesis pathway in the genome\u201d (Results, p8); \u201cvitamin B12 salvage and T. elongatus vitamin B12 synthesis genes\u201d (Discussion, p10)"
+    },
+    {
+      "surface_form": "Propanoate metabolism (methylcitrate pathway)",
+      "kegg_pathway_id": "map00640",
       "prominence": "peripheral",
-      "evidence": "presence of a complete vitamin B12 biosynthesis pathway in the genome (Results, p8)"
+      "evidence": "\u201ca B12-independent methylcitrate pathway (prpBCDF) required for conversion of propionyl-CoA to succinyl-CoA\u201d (Results, p8)"
+    },
+    {
+      "surface_form": "Biosynthesis of amino acids",
+      "kegg_pathway_id": "map01230",
+      "prominence": "peripheral",
+      "evidence": "\u201cThese include amino acid biosynthesis, cofactor biosynthesis, PS II, NAD(P)H-dehydrogenase, and ATPase\u201d (Discussion, p11)"
+    },
+    {
+      "surface_form": "Biosynthesis of cofactors",
+      "kegg_pathway_id": "map01240",
+      "prominence": "peripheral",
+      "evidence": "\u201cThese include amino acid biosynthesis, cofactor biosynthesis, PS II, NAD(P)H-dehydrogenase, and ATPase\u201d (Discussion, p11)"
     }
   ]
 }

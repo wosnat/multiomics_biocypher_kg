@@ -1,21 +1,22 @@
 Topics resolution report: Anjur-Dietrich 2026
 Strains: ['Prochlorococcus MIT9301']
 
-Genes:    5/8 resolved (62.5%)
-  methods: multi:v=5, unresolved=3
-Pathways: 3/4 resolved (75.0%)
-  methods: id=3, unresolved=1
+Genes:    4/7 resolved (57.1%)
+  methods: multi:v=4, unresolved=2, unspecified_strain=1
+Pathways: 4/5 resolved (80.0%)
+  methods: id=4, unresolved=1
 
-Captured identifiers: 1  (truncated/bare-number: 0)
-Unresolved gene reasons: {'descriptive_only': 1, 'lookup_miss': 2}
+Captured identifiers: 0  (truncated/bare-number: 0)
+Unresolved gene reasons: {'lookup_miss': 2, 'unspecified_strain': 1}
     descriptive_only = function/enzyme phrase, no symbol or id (paper style)
     truncated_id_only = bare locus number, recoverable via strain prefix
     lookup_miss       = had a name/full id but no mapping match
+    unspecified_strain = no strain attribution and no strain-specific id
 
 Unresolved gene mentions (3):
-  - rubisco  [descriptive_only]  strain=Prochlorococcus MIT9301
+  - pstS  [lookup_miss]  strain=Prochlorococcus MIT9301
   - ebfG  [lookup_miss]  strain=Prochlorococcus MIT9301
-  - pteB  [lookup_miss]  strain=Prochlorococcus MIT9301
+  - pilB  [unspecified_strain]  strain=unspecified
 
 Unresolved pathway mentions (1):
-  - inorganic phosphate uptake / phosphate transport  (raw id=—)
+  - Bacterial biofilm formation pathways  (raw id=—)

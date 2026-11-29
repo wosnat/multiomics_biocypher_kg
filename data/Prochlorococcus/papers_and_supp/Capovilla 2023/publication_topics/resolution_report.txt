@@ -1,27 +1,27 @@
 Topics resolution report: Capovilla 2023
 Strains: ['Prochlorococcus MIT9313', 'Prochlorococcus MIT9303']
 
-Genes:    7/14 resolved (50.0%)
-  methods: multi:v=7, unresolved=7
-Pathways: 2/5 resolved (40.0%)
-  methods: id=2, unresolved=3
+Genes:    4/13 resolved (30.8%)
+  methods: multi_ci:v=4, unresolved=9
+Pathways: 3/4 resolved (75.0%)
+  methods: id=3, unresolved=1
 
 Captured identifiers: 0  (truncated/bare-number: 0)
-Unresolved gene reasons: {'lookup_miss': 6, 'descriptive_only': 1}
+Unresolved gene reasons: {'lookup_miss': 9}
     descriptive_only = function/enzyme phrase, no symbol or id (paper style)
     truncated_id_only = bare locus number, recoverable via strain prefix
     lookup_miss       = had a name/full id but no mapping match
 
-Unresolved gene mentions (7):
-  - chiA  [lookup_miss]  strain=all
-  - nagK  [lookup_miss]  strain=all
-  - UgpBAE (putative chitobiose transporter)  [descriptive_only]  strain=all
-  - nagZ  [lookup_miss]  strain=all
-  - mepM  [lookup_miss]  strain=Prochlorococcus MIT9313
-  - rnpB  [lookup_miss]  strain=Prochlorococcus MIT9303
-  - csoS1  [lookup_miss]  strain=Prochlorococcus MIT9313
+Unresolved gene mentions (9):
+  - ChiA  [lookup_miss]  strain=Prochlorococcus MIT9303
+  - ChiA-like  [lookup_miss]  strain=Prochlorococcus MIT9303
+  - UgpA  [lookup_miss]  strain=all
+  - UgpB  [lookup_miss]  strain=all
+  - UgpE  [lookup_miss]  strain=all
+  - NagK  [lookup_miss]  strain=all
+  - NagZ  [lookup_miss]  strain=all
+  - MepM  [lookup_miss]  strain=Prochlorococcus MIT9313
+  - CP12  [lookup_miss]  strain=Prochlorococcus MIT9303
 
-Unresolved pathway mentions (3):
-  - chitin degradation pathway  (raw id=—)
+Unresolved pathway mentions (1):
   - peptidoglycan recycling  (raw id=—)
-  - core carbohydrate metabolism  (raw id=—)

@@ -1,0 +1,20 @@
+Topics resolution report: Dominguez-Martin 2017
+Strains: ['Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)']
+
+Genes:    14/19 resolved (73.7%)
+  methods: multi:v=9, tier1:v=5, unresolved=5
+Pathways: 15/15 resolved (100.0%)
+  methods: id=15
+
+Captured identifiers: 19  (truncated/bare-number: 0)
+Unresolved gene reasons: {'lookup_miss': 5}
+    descriptive_only = function/enzyme phrase, no symbol or id (paper style)
+    truncated_id_only = bare locus number, recoverable via strain prefix
+    lookup_miss       = had a name/full id but no mapping match
+
+Unresolved gene mentions (5):
+  - ATP synthase subunit α  [lookup_miss]  strain=Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)  ids=['ATP6_PROMA']
+  - Photosystem II reaction center L protein  [lookup_miss]  strain=Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)  ids=['PSBL_PROMA']
+  - Subunit 4 of cytochrome b6f  [lookup_miss]  strain=Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)  ids=['PETD_PROMA']
+  - Cytochrome b559 α subunit  [lookup_miss]  strain=Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)  ids=['PSBE_PROMA']
+  - Cytochrome b559 β subunit  [lookup_miss]  strain=Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)  ids=['PSBF_PROMA']

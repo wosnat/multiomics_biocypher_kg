@@ -6,40 +6,74 @@
       "Ruegeria pomeroyi DSS-3",
       "Thalassiosira pseudonana"
     ],
-    "model": "gpt-5.4",
+    "model": "gpt-6.2-sol",
     "n_chunks": 1,
     "chunk_pages": 15,
-    "self_assessment": "medium",
-    "uncaptured_identifiers": "some",
-    "uncaptured_identifiers_note": "Figure 3 prints multiple locus tags, including R. pomeroyi identifiers such as SPO0981 and SPO0594, but these are discussed mainly in phylogeny/figure context and were not all attached above.",
-    "extracted_at": "2026-10-28T23:48:12.903630",
-    "input_tokens": 15953,
-    "output_tokens": 1631
+    "self_assessment": "high",
+    "uncaptured_identifiers": "many",
+    "uncaptured_identifiers_note": "Figure 3 prints numerous locus tags for comparative HpsN sequences, including SPO0981, an uncharacterized DSS-3 paralog distinct from SPO0594.",
+    "extracted_at": "2026-11-29T10:22:35.916626",
+    "input_tokens": 24830,
+    "output_tokens": 2825
   },
   "genes": [
     {
-      "surface_form": "metH",
+      "surface_form": "methionine synthase gene (metH)",
       "gene_name": "metH",
       "identifiers": [],
       "strain": "Thalassiosira pseudonana",
       "prominence": "peripheral",
-      "evidence": "T. pseudonana harbors the B12-requiring version of the methionine synthase gene metH (Introduction, p1)"
+      "evidence": "\u201cT. pseudonana harbors the B12-requiring version of the methionine synthase gene (metH)\u201d (Introduction, p. 453)"
     },
     {
       "surface_form": "hpsKLM",
-      "gene_name": "hpsKLM",
+      "gene_name": "hpsK",
       "identifiers": [],
       "strain": "Ruegeria pomeroyi DSS-3",
       "prominence": "central",
-      "evidence": "included DHPS TRAP transporter components hpsKLM (Results, p1-2)"
+      "evidence": "\u201cDHPS TRAP transporter components hpsKLM\u201d (Results, p. 453)"
     },
     {
-      "surface_form": "hpsNOP",
-      "gene_name": "hpsNOP",
+      "surface_form": "hpsKLM",
+      "gene_name": "hpsL",
       "identifiers": [],
       "strain": "Ruegeria pomeroyi DSS-3",
       "prominence": "central",
-      "evidence": "dehydrogenases hpsNOP for converting DHPS to R-sulfolactate (Results, p1-2)"
+      "evidence": "\u201cDHPS TRAP transporter components hpsKLM\u201d (Results, p. 453)"
+    },
+    {
+      "surface_form": "hpsKLM",
+      "gene_name": "hpsM",
+      "identifiers": [],
+      "strain": "Ruegeria pomeroyi DSS-3",
+      "prominence": "central",
+      "evidence": "\u201cDHPS TRAP transporter components hpsKLM\u201d (Results, p. 453)"
+    },
+    {
+      "surface_form": "hpsN",
+      "gene_name": "hpsN",
+      "identifiers": [
+        "SPO0594"
+      ],
+      "strain": "Ruegeria pomeroyi DSS-3",
+      "prominence": "central",
+      "evidence": "\u201chpsN, the gene encoding dihydroxypropanesulfonate-3-dehydrogenase\u201d (Results, p. 454; locus tag in Fig. 3, p. 455)"
+    },
+    {
+      "surface_form": "hpsO",
+      "gene_name": "hpsO",
+      "identifiers": [],
+      "strain": "Ruegeria pomeroyi DSS-3",
+      "prominence": "central",
+      "evidence": "\u201cdehydrogenases hpsNOP for converting DHPS to (R)-sulfolactate\u201d (Results, p. 453; hpsO named separately on p. 455)"
+    },
+    {
+      "surface_form": "hpsP",
+      "gene_name": "hpsP",
+      "identifiers": [],
+      "strain": "Ruegeria pomeroyi DSS-3",
+      "prominence": "central",
+      "evidence": "\u201cdehydrogenases hpsNOP for converting DHPS to (R)-sulfolactate\u201d (Results, p. 453; hpsP named separately on p. 455)"
     },
     {
       "surface_form": "slcD",
@@ -47,7 +81,7 @@
       "identifiers": [],
       "strain": "Ruegeria pomeroyi DSS-3",
       "prominence": "central",
-      "evidence": "and slcD for converting sulfolactate to sulfopyruvate (Results, p1-2)"
+      "evidence": "\u201cslcD for converting sulfolactate to sulfopyruvate\u201d (Results, p. 453)"
     },
     {
       "surface_form": "cuyA",
@@ -55,31 +89,23 @@
       "identifiers": [],
       "strain": "Ruegeria pomeroyi DSS-3",
       "prominence": "central",
-      "evidence": "including cuyA, which mediates conversion of cysteate to pyruvate and ammonium (Results, p2)"
+      "evidence": "\u201ccuyA, which mediates conversion of cysteate to pyruvate and ammonium\u201d (Results, pp. 453\u2013454)"
     },
     {
-      "surface_form": "cuyZ",
+      "surface_form": "bisulfite exporter cuyZ",
       "gene_name": "cuyZ",
       "identifiers": [],
       "strain": "Ruegeria pomeroyi DSS-3",
-      "prominence": "peripheral",
-      "evidence": "and the bisulfite exporter cuyZ (Results, p2)"
-    },
-    {
-      "surface_form": "hpsN",
-      "gene_name": "hpsN",
-      "identifiers": [],
-      "strain": "Ruegeria pomeroyi DSS-3",
       "prominence": "central",
-      "evidence": "RT-qPCR of hpsN, the gene encoding dihydroxypropanesulfonate-3-dehydrogenase (Results, p2)"
+      "evidence": "\u201cthe bisulfite exporter cuyZ\u201d (Results, p. 454)"
     },
     {
-      "surface_form": "CBA1",
+      "surface_form": "cobalamin acquisition protein 1 (CBA1)",
       "gene_name": "CBA1",
       "identifiers": [],
       "strain": "Thalassiosira pseudonana",
       "prominence": "central",
-      "evidence": "the gene encoding the B12-binding cobalamin acquisition protein 1 CBA1 was one of the most highly up-regulated diatom genes (Results, p2)"
+      "evidence": "\u201cthe gene encoding the B12-binding cobalamin acquisition protein 1 (CBA1) (13) was one of the most highly up-regulated diatom genes (11-fold)\u201d (Results, p. 454)"
     },
     {
       "surface_form": "sqdB",
@@ -89,7 +115,7 @@
       ],
       "strain": "Thalassiosira pseudonana",
       "prominence": "central",
-      "evidence": "including sqdB, which mediates the first committed step in biosynthesis of the sulfolipid SQDG Tp269393 sixfold (Results, p2)"
+      "evidence": "\u201cincluding sqdB, which mediates the first committed step in biosynthesis of the sulfolipid sulfoquinovosyl diacylglycercol (SQDG) (Tp269393; sixfold; Fig. S2)\u201d (Results, p. 454)"
     },
     {
       "surface_form": "Tp7093",
@@ -99,7 +125,7 @@
       ],
       "strain": "Thalassiosira pseudonana",
       "prominence": "peripheral",
-      "evidence": "two genes involved in the synthesis of diacylglycerol precursors for SQDG biosynthesis Tp7093 and Tp263660 fourfold (Results, p2)"
+      "evidence": "\u201ctwo genes involved in the synthesis of diacylglycerol precursors for SQDG biosynthesis (Tp7093 and Tp263660; fourfold)\u201d (Results, p. 454)"
     },
     {
       "surface_form": "Tp263660",
@@ -109,97 +135,65 @@
       ],
       "strain": "Thalassiosira pseudonana",
       "prominence": "peripheral",
-      "evidence": "two genes involved in the synthesis of diacylglycerol precursors for SQDG biosynthesis Tp7093 and Tp263660 fourfold (Results, p2)"
+      "evidence": "\u201ctwo genes involved in the synthesis of diacylglycerol precursors for SQDG biosynthesis (Tp7093 and Tp263660; fourfold)\u201d (Results, p. 454)"
     },
     {
-      "surface_form": "Tp261147",
+      "surface_form": "sulfate transporter (Tp261147)",
       "gene_name": "",
       "identifiers": [
         "Tp261147"
       ],
       "strain": "Thalassiosira pseudonana",
       "prominence": "peripheral",
-      "evidence": "and a gene annotated as a sulfate transporter Tp261147 fourfold (Results, p2)"
+      "evidence": "\u201ca gene annotated as a sulfate transporter (Tp261147; fourfold)\u201d (Results, p. 454)"
     },
     {
-      "surface_form": "coa",
-      "gene_name": "coa",
-      "identifiers": [],
-      "strain": "Ruegeria pomeroyi DSS-3",
-      "prominence": "peripheral",
-      "evidence": "Genes mediating metabolism of sulfopyruvate to cysteate coa and gdh were not differentially expressed (Fig. 2 legend, p2)"
-    },
-    {
-      "surface_form": "gdh",
-      "gene_name": "gdh",
-      "identifiers": [],
-      "strain": "Ruegeria pomeroyi DSS-3",
-      "prominence": "peripheral",
-      "evidence": "Genes mediating metabolism of sulfopyruvate to cysteate coa and gdh were not differentially expressed (Fig. 2 legend, p2)"
-    },
-    {
-      "surface_form": "suyAB",
+      "surface_form": "SuyAB",
       "gene_name": "suyAB",
       "identifiers": [],
-      "strain": "all",
+      "strain": "unspecified",
       "prominence": "peripheral",
-      "evidence": "carry out desulfonation via different enzymes CuyA, SuyAB, or Xsc (Results, p3)"
+      "evidence": "\u201cdesulfonation via different enzymes (CuyA, SuyAB, or Xsc; Fig. 2 and Table S3)\u201d (Discussion, p. 455)"
     },
     {
-      "surface_form": "xsc",
+      "surface_form": "Xsc",
       "gene_name": "xsc",
       "identifiers": [],
-      "strain": "all",
+      "strain": "Ruegeria pomeroyi DSS-3",
       "prominence": "peripheral",
-      "evidence": "carry out desulfonation via different enzymes CuyA, SuyAB, or Xsc (Results, p3)"
-    },
-    {
-      "surface_form": "hpsO",
-      "gene_name": "hpsO",
-      "identifiers": [],
-      "strain": "all",
-      "prominence": "peripheral",
-      "evidence": "the SAR11 genomes lack orthologs to metabolically upstream genes hpsO and hpsP (Results, p3)"
-    },
-    {
-      "surface_form": "hpsP",
-      "gene_name": "hpsP",
-      "identifiers": [],
-      "strain": "all",
-      "prominence": "peripheral",
-      "evidence": "the SAR11 genomes lack orthologs to metabolically upstream genes hpsO and hpsP (Results, p3)"
+      "evidence": "\u201cdesulfonation via different enzymes (CuyA, SuyAB, or Xsc; Fig. 2 and Table S3)\u201d (Discussion, p. 455; strain indicated by blue label in Fig. 2)"
     }
   ],
   "pathways": [
     {
-      "surface_form": "vitamin B12 biosynthesis",
-      "kegg_pathway_id": "map00860",
-      "prominence": "central",
-      "evidence": "The >50 sequenced members of the Roseobacter lineage all carry genes for B12 biosynthesis (Introduction, p1)"
-    },
-    {
-      "surface_form": "DHPS transport and catabolism",
+      "surface_form": "2,3-Dihydroxypropane-1-sulfonate (DHPS) degradation",
       "kegg_pathway_id": "",
       "prominence": "central",
-      "evidence": "the most highly up-regulated genes encoded proteins for the transport and catabolism of 2,3-dihydroxypropane-1-sulfonate DHPS (Abstract and Results, p1-2)"
+      "evidence": "\u201cThe three known routes of bacterial DHPS degradation share an initial oxidation step mediated by HpsN\u201d (Discussion, p. 455)"
+    },
+    {
+      "surface_form": "Sulfur metabolism",
+      "kegg_pathway_id": "map00920",
+      "prominence": "central",
+      "evidence": "\u201cThese changes in gene expression suggest shifts in sulfur metabolism by the diatom in the presence of R. pomeroyi.\u201d (Results, p. 454)"
+    },
+    {
+      "surface_form": "Vitamin B12 (cobalamin) biosynthesis",
+      "kegg_pathway_id": "map00860",
+      "prominence": "central",
+      "evidence": "\u201cthere was also no evidence of differential regulation of B12 pathway genes in R. pomeroyi DSS-3 during growth with the diatom\u201d (Discussion, p. 455)"
     },
     {
       "surface_form": "N-acetyltaurine transport and catabolism",
       "kegg_pathway_id": "",
       "prominence": "peripheral",
-      "evidence": "six colocated genes involved in transport and catabolism of C2-sulfonate N-acetyltaurine were also up-regulated (Results, p2)"
+      "evidence": "\u201csix colocated genes involved in transport and catabolism of C2-sulfonate N-acetyltaurine were also up-regulated\u201d (Results, p. 454)"
     },
     {
-      "surface_form": "sulfoquinovosyl diacylglycerol biosynthesis",
+      "surface_form": "Sulfoquinovosyl diacylglycerol (SQDG) biosynthesis",
       "kegg_pathway_id": "",
-      "prominence": "central",
-      "evidence": "sqdB mediates the first committed step in biosynthesis of the sulfolipid sulfoquinovosyl diacylglycercol SQDG (Results, p2)"
-    },
-    {
-      "surface_form": "sulfur metabolism",
-      "kegg_pathway_id": "map00920",
-      "prominence": "central",
-      "evidence": "These changes in gene expression suggest shifts in sulfur metabolism by the diatom (Results, p2)"
+      "prominence": "peripheral",
+      "evidence": "\u201csqdB, which mediates the first committed step in biosynthesis of the sulfolipid sulfoquinovosyl diacylglycercol (SQDG)\u201d (Results, p. 454)"
     }
   ]
 }

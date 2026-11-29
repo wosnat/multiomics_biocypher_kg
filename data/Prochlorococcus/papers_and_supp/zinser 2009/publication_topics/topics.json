@@ -5,15 +5,15 @@
     "strains": [
       "Prochlorococcus MED4"
     ],
-    "model": "gpt-4.1",
+    "model": "gpt-6.2-sol",
     "n_chunks": 2,
     "chunk_pages": 15,
-    "self_assessment": "high",
+    "self_assessment": "low",
     "uncaptured_identifiers": "many",
-    "uncaptured_identifiers_note": "Numerous gene identifiers (PMM####, PMMIG..., PMM_...) are listed in supplementary tables referenced here, but not discussed in the narrative text.",
-    "extracted_at": "2026-06-04T15:56:12.005298",
-    "input_tokens": 2926,
-    "output_tokens": 189
+    "uncaptured_identifiers_note": "Supplementary Table S1 is described as listing all MED4 probe sets, including ORF locus tags; the supplementary gene-level rows are not included in the supplied excerpt.; The Figure S3 caption prints rnpB; the supplementary table description shows only generic identifier patterns, not individual locus tags.",
+    "extracted_at": "2026-11-29T10:01:01.202540",
+    "input_tokens": 49379,
+    "output_tokens": 8972
   },
   "genes": [
     {
@@ -22,8 +22,919 @@
       "identifiers": [],
       "strain": "Prochlorococcus MED4",
       "prominence": "peripheral",
-      "evidence": "expression of the aperiodic gene rnpB (Figure S3 caption, p1)"
+      "evidence": "\u201cgenes such as rnpB, ffs and ssrA\u201d (Results and Discussion, p. 3)"
+    },
+    {
+      "surface_form": "ffs",
+      "gene_name": "ffs",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "peripheral",
+      "evidence": "\u201cgenes such as rnpB, ffs and ssrA\u201d (Results and Discussion, p. 3)"
+    },
+    {
+      "surface_form": "ssrA",
+      "gene_name": "ssrA",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "peripheral",
+      "evidence": "\u201cgenes such as rnpB, ffs and ssrA\u201d (Results and Discussion, p. 3)"
+    },
+    {
+      "surface_form": "ftsZ",
+      "gene_name": "ftsZ",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cthe cytoplasmic septal Z ring, peaked 4 hours before sunset\u201d (Results and Discussion, p. 4)"
+    },
+    {
+      "surface_form": "minC",
+      "gene_name": "minC",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "peripheral",
+      "evidence": "\u201cThe pattern for minC was also periodic, though not as strong\u201d (Results and Discussion, p. 4)"
+    },
+    {
+      "surface_form": "minD",
+      "gene_name": "minD",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201ctranscript abundance for minD (Table S2) and minE (Figure 2C and Table S2) exhibited strong periodicity\u201d (Results and Discussion, p. 4)"
+    },
+    {
+      "surface_form": "minE",
+      "gene_name": "minE",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201ctranscript abundance for minD (Table S2) and minE (Figure 2C and Table S2) exhibited strong periodicity\u201d (Results and Discussion, p. 4)"
+    },
+    {
+      "surface_form": "ftsI",
+      "gene_name": "ftsI",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cExpression of ftsI and ftsW, which together synthesize the septal peptidoglycan\u201d (Results and Discussion, p. 4)"
+    },
+    {
+      "surface_form": "ftsW",
+      "gene_name": "ftsW",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cExpression of ftsI and ftsW, which together synthesize the septal peptidoglycan\u201d (Results and Discussion, p. 4)"
+    },
+    {
+      "surface_form": "pbp2",
+      "gene_name": "pbp2",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "peripheral",
+      "evidence": "\u201cpbp2 and rodA respectively, were expressed aperiodically\u201d (Results and Discussion, p. 4)"
+    },
+    {
+      "surface_form": "rodA",
+      "gene_name": "rodA",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "peripheral",
+      "evidence": "\u201cpbp2 and rodA respectively, were expressed aperiodically\u201d (Results and Discussion, p. 4)"
+    },
+    {
+      "surface_form": "mraW",
+      "gene_name": "mraW",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "peripheral",
+      "evidence": "\u201cpredicted members of the cell division apparatus, mraW and amiC\u201d (Results and Discussion, p. 4)"
+    },
+    {
+      "surface_form": "amiC",
+      "gene_name": "amiC",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "peripheral",
+      "evidence": "\u201cpredicted members of the cell division apparatus, mraW and amiC\u201d (Results and Discussion, p. 4)"
+    },
+    {
+      "surface_form": "DnaA",
+      "gene_name": "dnaA",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cInitiation of chromosomal replication involves proteins DnaA and DnaB (helicase)\u201d (Results and Discussion, p. 4)"
+    },
+    {
+      "surface_form": "DnaB",
+      "gene_name": "dnaB",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cInitiation of chromosomal replication involves proteins DnaA and DnaB (helicase)\u201d (Results and Discussion, p. 4; gene symbol in Fig. 2D)"
+    },
+    {
+      "surface_form": "dnaE",
+      "gene_name": "dnaE",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201c5 genes encoding DNA polymerase III (e.g. dnaE, Figure 2D)\u201d (Results and Discussion, p. 4)"
+    },
+    {
+      "surface_form": "gyrA",
+      "gene_name": "gyrA",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "peripheral",
+      "evidence": "\u201cthose that encode gyrase (gyrA, gyrB), primase (dnaG), ligase (ligA), and the single-stranded binding protein (ssb)\u201d (Results and Discussion, p. 4)"
+    },
+    {
+      "surface_form": "gyrB",
+      "gene_name": "gyrB",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "peripheral",
+      "evidence": "\u201cthose that encode gyrase (gyrA, gyrB), primase (dnaG), ligase (ligA), and the single-stranded binding protein (ssb)\u201d (Results and Discussion, p. 4)"
+    },
+    {
+      "surface_form": "dnaG",
+      "gene_name": "dnaG",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "peripheral",
+      "evidence": "\u201cgyrase (gyrA, gyrB), primase (dnaG), ligase (ligA), and the single-stranded binding protein (ssb)\u201d (Results and Discussion, p. 4)"
+    },
+    {
+      "surface_form": "ligA",
+      "gene_name": "ligA",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "peripheral",
+      "evidence": "\u201cprimase (dnaG), ligase (ligA), and the single-stranded binding protein (ssb)\u201d (Results and Discussion, p. 4)"
+    },
+    {
+      "surface_form": "ssb",
+      "gene_name": "ssb",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "peripheral",
+      "evidence": "\u201cthe single-stranded binding protein (ssb)\u201d (Results and Discussion, p. 4)"
+    },
+    {
+      "surface_form": "polA",
+      "gene_name": "polA",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cpolA, encoding DNA polymerase I, was the key exception, as it showed weak diel periodicity with a night-time maximum\u201d (Results and Discussion, p. 4)"
+    },
+    {
+      "surface_form": "psbA",
+      "gene_name": "psbA",
+      "identifiers": [
+        "D1"
+      ],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cpsbA, appears to be under a different regulatory regime as they directly track light intensity, peaking at noon\u201d (General conclusions, p. 13)"
+    },
+    {
+      "surface_form": "psbD",
+      "gene_name": "psbD",
+      "identifiers": [
+        "D2"
+      ],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cpsbA and psbD (encoding D1 and D2 respectively), as well as psbC (CP43) and psbF, co-varied with light intensity\u201d (Results and Discussion, p. 6)"
+    },
+    {
+      "surface_form": "psbC",
+      "gene_name": "psbC",
+      "identifiers": [
+        "CP43"
+      ],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cpsbC (CP43) and psbF, co-varied with light intensity, with maxima at mid-day\u201d (Results and Discussion, p. 6)"
+    },
+    {
+      "surface_form": "psbF",
+      "gene_name": "psbF",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cpsbC (CP43) and psbF, co-varied with light intensity, with maxima at mid-day\u201d (Results and Discussion, p. 6)"
+    },
+    {
+      "surface_form": "psbK",
+      "gene_name": "psbK",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201ccomponents of the reaction center (psbK, psbO and psbH) peaked earlier in the day\u201d (Results and Discussion, pp. 6\u20137)"
+    },
+    {
+      "surface_form": "psbO",
+      "gene_name": "psbO",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201ccomponents of the reaction center (psbK, psbO and psbH) peaked earlier in the day\u201d (Results and Discussion, pp. 6\u20137)"
+    },
+    {
+      "surface_form": "psbH",
+      "gene_name": "psbH",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cOne of them (hli1) has the same expression pattern (Figure 4E) as psbH\u201d (Results and Discussion, p. 7)"
+    },
+    {
+      "surface_form": "psaA",
+      "gene_name": "psaA",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cexcept for psaA and psaB (both PSI core proteins) which display a very low amplitude of expression, with a peak in mid-afternoon\u201d (Results and Discussion, p. 7)"
+    },
+    {
+      "surface_form": "psaB",
+      "gene_name": "psaB",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cexcept for psaA and psaB (both PSI core proteins) which display a very low amplitude of expression, with a peak in mid-afternoon\u201d (Results and Discussion, p. 7)"
+    },
+    {
+      "surface_form": "isiB",
+      "gene_name": "isiB",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cthe photosynthetic electron transport chain (PETC) including isiB (encoding flavodoxin)\u201d (Results and Discussion, p. 7)"
+    },
+    {
+      "surface_form": "petA",
+      "gene_name": "petA",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cpetA, petB, petD, and petN (encoding subunits of the cytochrome b6f complex) have maxima just prior to or during the period of maximum light intensity\u201d (Results and Discussion, p. 7)"
+    },
+    {
+      "surface_form": "petB",
+      "gene_name": "petB",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cpetA, petB, petD, and petN (encoding subunits of the cytochrome b6f complex) have maxima just prior to or during the period of maximum light intensity\u201d (Results and Discussion, p. 7)"
+    },
+    {
+      "surface_form": "petD",
+      "gene_name": "petD",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cpetA, petB, petD, and petN (encoding subunits of the cytochrome b6f complex) have maxima just prior to or during the period of maximum light intensity\u201d (Results and Discussion, p. 7)"
+    },
+    {
+      "surface_form": "petN",
+      "gene_name": "petN",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cpetA, petB, petD, and petN (encoding subunits of the cytochrome b6f complex) have maxima just prior to or during the period of maximum light intensity\u201d (Results and Discussion, p. 7)"
+    },
+    {
+      "surface_form": "petE",
+      "gene_name": "petE",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "peripheral",
+      "evidence": "\u201cdid not exhibit strong diel periodicity, including genes encoding plastocyanin (petE)\u201d (Results and Discussion, p. 7)"
+    },
+    {
+      "surface_form": "petH",
+      "gene_name": "petH",
+      "identifiers": [
+        "fnr"
+      ],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "peripheral",
+      "evidence": "\u201cplastocyanin (petE) and ferredoxin NADP oxidoreductase (petH)\u201d (Results and Discussion, p. 7; fnr in Fig. 4 caption, p. 6)"
+    },
+    {
+      "surface_form": "pcbA, or pcb in strain MED4",
+      "gene_name": "pcb",
+      "identifiers": [
+        "pcbA"
+      ],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cthe major light-harvesting complex (pcbA, or pcb in strain MED4)\u201d (Introduction, p. 2)"
+    },
+    {
+      "surface_form": "hli1",
+      "gene_name": "hli1",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cOne of them (hli1) has the same expression pattern (Figure 4E) as psbH\u201d (Results and Discussion, p. 7)"
+    },
+    {
+      "surface_form": "hli2",
+      "gene_name": "hli2",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cand many even at night (e.g. hli2 and hli4)\u201d (Results and Discussion, p. 7)"
+    },
+    {
+      "surface_form": "hli3",
+      "gene_name": "hli3",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cpeaking at sunrise (hli1), sunset (hli3 and hli11)\u201d (Results and Discussion, p. 7)"
+    },
+    {
+      "surface_form": "hli4",
+      "gene_name": "hli4",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cand many even at night (e.g. hli2 and hli4)\u201d (Results and Discussion, p. 7)"
+    },
+    {
+      "surface_form": "hli10",
+      "gene_name": "hli10",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cExpression of both single copy (hli20) and multi-copy (hli10) genes co-varied with Pcellmax\u201d (Results and Discussion, p. 7)"
+    },
+    {
+      "surface_form": "hli11",
+      "gene_name": "hli11",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cpeaking at sunrise (hli1), sunset (hli3 and hli11)\u201d (Results and Discussion, p. 7)"
+    },
+    {
+      "surface_form": "hli20",
+      "gene_name": "hli20",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cExpression of both single copy (hli20) and multi-copy (hli10) genes co-varied with Pcellmax\u201d (Results and Discussion, p. 7)"
+    },
+    {
+      "surface_form": "rbcL",
+      "gene_name": "rbcL",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cCalvin cycle genes, such as rbcL, had peak expression levels at dawn\u201d (Results and Discussion, p. 9)"
+    },
+    {
+      "surface_form": "rbcLS",
+      "gene_name": "",
+      "identifiers": [
+        "rbcLS"
+      ],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cdown-regulation of rbcLS in the afternoon may help limit the amount of photorespiration\u201d (Results and Discussion, p. 9)"
+    },
+    {
+      "surface_form": "csoS3",
+      "gene_name": "csoS3",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cconverted, by carbonic anhydrase (csoS3), to carbon dioxide in the carboxysome\u201d (Results and Discussion, p. 7)"
+    },
+    {
+      "surface_form": "glgA",
+      "gene_name": "glgA",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cbiosynthesis of the carbon and energy storage molecule glycogen (via glgA, glgB, and glgC)\u201d (Results and Discussion, p. 7)"
+    },
+    {
+      "surface_form": "glgB",
+      "gene_name": "glgB",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cbiosynthesis of the carbon and energy storage molecule glycogen (via glgA, glgB, and glgC)\u201d (Results and Discussion, p. 7)"
+    },
+    {
+      "surface_form": "glgC",
+      "gene_name": "glgC",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cbiosynthesis of the carbon and energy storage molecule glycogen (via glgA, glgB, and glgC)\u201d (Results and Discussion, p. 7)"
+    },
+    {
+      "surface_form": "glgP",
+      "gene_name": "glgP",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cGenes for glycogen degradation (e.g. glycogen phosphorylase, glgP) and the oxidative pentose phosphate pathway in MED4 had peak expression at sunset\u201d (Results and Discussion, p. 8)"
+    },
+    {
+      "surface_form": "NAD(P)H dehydrogenase type II",
+      "gene_name": "",
+      "identifiers": [
+        "NDH-II"
+      ],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "peripheral",
+      "evidence": "\u201cone of the canonical type I (NDH-I) and one of type II (NDH-II)\u201d (Results and Discussion, p. 8; the text reports no detectable NDH-II expression)"
+    },
+    {
+      "surface_form": "ndhD paralog PMM0150",
+      "gene_name": "ndhD",
+      "identifiers": [
+        "PMM0150",
+        "PMM0594"
+      ],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cPMM0150 peaked at sunset, consistent with a role in respiration\u201d (Results and Discussion, p. 8)"
+    },
+    {
+      "surface_form": "rpiA",
+      "gene_name": "rpiA",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cribulose-5-P isomerase (rpiA), ribulose-5-P epimerase (rpe), and both transketolase (tktA) reactions\u201d (Results and Discussion, p. 9)"
+    },
+    {
+      "surface_form": "rpe",
+      "gene_name": "rpe",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cribulose-5-P isomerase (rpiA), ribulose-5-P epimerase (rpe), and both transketolase (tktA) reactions\u201d (Results and Discussion, p. 9)"
+    },
+    {
+      "surface_form": "tktA",
+      "gene_name": "tktA",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cribulose-5-P epimerase (rpe), and both transketolase (tktA) reactions\u201d (Results and Discussion, p. 9)"
+    },
+    {
+      "surface_form": "CP12",
+      "gene_name": "",
+      "identifiers": [
+        "CP12",
+        "PMM0220"
+      ],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cthe gene encoding CP12 (PMM0220) is maximally expressed in the evening\u201d (Results and Discussion, p. 9)"
+    },
+    {
+      "surface_form": "OpcA",
+      "gene_name": "",
+      "identifiers": [
+        "OpcA"
+      ],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cOpcA appears to redirect carbon flow through the pentose phosphate pathway\u201d (Results and Discussion, p. 9)"
+    },
+    {
+      "surface_form": "prk",
+      "gene_name": "prk",
+      "identifiers": [
+        "PRK"
+      ],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cCalvin cycle enzymes phosphoribulokinase (PRK, prk), and glyceraldehyde-3-P dehydrogenase (GAPDH, gap2)\u201d (Results and Discussion, p. 9)"
+    },
+    {
+      "surface_form": "gap2",
+      "gene_name": "gap2",
+      "identifiers": [
+        "GAPDH"
+      ],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201ctrigger CP12 to bind and deactivate the Calvin cycle enzymes phosphoribulokinase (PRK, prk), and glyceraldehyde-3-P dehydrogenase (GAPDH, gap2)\u201d (Results and Discussion, p. 9)"
+    },
+    {
+      "surface_form": "zwf",
+      "gene_name": "zwf",
+      "identifiers": [
+        "G6PDH"
+      ],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201can allosteric effector of the first enzyme of the oxidative pentose phosphate pathway, glucose-6-P dehydrogenase (G6PDH, zwf)\u201d (Results and Discussion, p. 9)"
+    },
+    {
+      "surface_form": "sbtA",
+      "gene_name": "sbtA",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cMED4 contains homologs to two sodium-bicarbonate symporters, sbtA and bicA\u201d (Results and Discussion, p. 10)"
+    },
+    {
+      "surface_form": "bicA",
+      "gene_name": "bicA",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cMED4 contains homologs to two sodium-bicarbonate symporters, sbtA and bicA\u201d (Results and Discussion, p. 10)"
+    },
+    {
+      "surface_form": "pstCAB operon",
+      "gene_name": "",
+      "identifiers": [
+        "pstCAB"
+      ],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cthe trans-membrane and ATP-binding cassette components of the ABC-type phosphate transporter (together the pstCAB operon)\u201d (Results and Discussion, p. 10)"
+    },
+    {
+      "surface_form": "pstS",
+      "gene_name": "pstS",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201chigh transcript levels with very weak periodicity with a late-night maximum\u201d (Results and Discussion, p. 10, pstS paragraph)"
+    },
+    {
+      "surface_form": "phoA",
+      "gene_name": "phoA",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cphoA displayed periodicity similar to that of phosphate uptake genes, with peak expression just after dark\u201d (Results and Discussion, p. 10)"
+    },
+    {
+      "surface_form": "dedA",
+      "gene_name": "dedA",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cwe observed measurable dedA expression with a maximum in the mid-afternoon\u201d (Results and Discussion, p. 10)"
+    },
+    {
+      "surface_form": "amt1",
+      "gene_name": "amt1",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cTranscription of the ammonium transport gene (amt1) peaked in the evening, near sunset\u201d (Results and Discussion, p. 10)"
+    },
+    {
+      "surface_form": "glnA",
+      "gene_name": "glnA",
+      "identifiers": [
+        "GS"
+      ],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cglutamine synthetase (GS) \u2013 glutamate synthase (GOGAT) pathway (encoded by glnA and glsF respectively)\u201d (Results and Discussion, p. 11)"
+    },
+    {
+      "surface_form": "glsF",
+      "gene_name": "glsF",
+      "identifiers": [
+        "GOGAT"
+      ],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cglutamine synthetase (GS) \u2013 glutamate synthase (GOGAT) pathway (encoded by glnA and glsF respectively)\u201d (Results and Discussion, p. 11)"
+    },
+    {
+      "surface_form": "icd",
+      "gene_name": "icd",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201c2-OG is produced from isocitrate by isocitrate dehydrogenase (icd) which was also maximally transcribed in the evening\u201d (Results and Discussion, p. 11)"
+    },
+    {
+      "surface_form": "urtAB",
+      "gene_name": "",
+      "identifiers": [
+        "urtAB"
+      ],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201ctheir transporters (urtAB and cynA) were expressed with a complex pattern of transcription with maxima soon after sunrise and a secondary peak at night\u201d (Results and Discussion, p. 11)"
+    },
+    {
+      "surface_form": "cynA",
+      "gene_name": "cynA",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201ctheir transporters (urtAB and cynA) were expressed with a complex pattern of transcription with maxima soon after sunrise and a secondary peak at night\u201d (Results and Discussion, p. 11)"
+    },
+    {
+      "surface_form": "predicted oligopeptide permease gene (PMM1049)",
+      "gene_name": "",
+      "identifiers": [
+        "PMM1049"
+      ],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cthe predicted oligopeptide permease gene (PMM1049)\u201d (Results and Discussion, p. 11)"
+    },
+    {
+      "surface_form": "PMM1403",
+      "gene_name": "",
+      "identifiers": [
+        "PMM1403"
+      ],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "peripheral",
+      "evidence": "\u201cPMM1403 and PMM0721, genes of unknown function which are upregulated during P-starvation\u201d (Results and Discussion, p. 11)"
+    },
+    {
+      "surface_form": "PMM0721",
+      "gene_name": "",
+      "identifiers": [
+        "PMM0721"
+      ],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "peripheral",
+      "evidence": "\u201cPMM1403 and PMM0721, genes of unknown function which are upregulated during P-starvation\u201d (Results and Discussion, p. 11)"
+    },
+    {
+      "surface_form": "ntcA",
+      "gene_name": "ntcA",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "peripheral",
+      "evidence": "\u201cthe nitrogen transcriptional activator ntcA\u201d (Results and Discussion, p. 11)"
+    },
+    {
+      "surface_form": "PMM0958",
+      "gene_name": "",
+      "identifiers": [
+        "PMM0958"
+      ],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "peripheral",
+      "evidence": "\u201cPMM0958 a gene of unknown function which is the most highly upregulated gene during N-deprivation\u201d (Results and Discussion, p. 11)"
+    },
+    {
+      "surface_form": "kaiA",
+      "gene_name": "kaiA",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cProchlorococcus lacks key components of the cyanobacterial clock, such as kaiA and cikA\u201d (Results and Discussion, p. 11)"
+    },
+    {
+      "surface_form": "cikA",
+      "gene_name": "cikA",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cProchlorococcus lacks key components of the cyanobacterial clock, such as kaiA and cikA\u201d (Results and Discussion, p. 11)"
+    },
+    {
+      "surface_form": "kaiB",
+      "gene_name": "kaiB",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cThe kaiB clock gene of MED4 exhibited strong diel periodicity in our experiment, with a maximum at dawn and a minimum at sunset\u201d (Results and Discussion, p. 11)"
+    },
+    {
+      "surface_form": "kaiC",
+      "gene_name": "kaiC",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201ckaiC showed low, albeit significant diel periodicity, peaking near the onset of darkness\u201d (Results and Discussion, p. 11)"
+    },
+    {
+      "surface_form": "sasA",
+      "gene_name": "sasA",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cTranscripts of the sasA homolog oscillate in a pattern almost identical to kaiC in our experiment\u201d (Results and Discussion, p. 11)"
+    },
+    {
+      "surface_form": "rpaA",
+      "gene_name": "rpaA",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cthe rpaA homolog peaks twice per 24-hour period, at 10:00 and 12 hours later at 22:00\u201d (Results and Discussion, p. 11)"
+    },
+    {
+      "surface_form": "cpmA",
+      "gene_name": "cpmA",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201ccpmA is also involved in clock output\u201d (Results and Discussion, p. 11)"
+    },
+    {
+      "surface_form": "rpoD, PMM0496",
+      "gene_name": "rpoD",
+      "identifiers": [
+        "PMM0496"
+      ],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201c(rpoD, PMM0496) peaks two hours after the onset of darkness\u201d (Results and Discussion, p. 11)"
+    },
+    {
+      "surface_form": "PMM0577",
+      "gene_name": "",
+      "identifiers": [
+        "PMM0577"
+      ],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cPMM0577 and PMM1697 with a 2 hour offset\u201d (Results and Discussion, p. 11)"
+    },
+    {
+      "surface_form": "PMM1289",
+      "gene_name": "",
+      "identifiers": [
+        "PMM1289"
+      ],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cPMM1289 begins to accumulate in early morning, peaks at mid-day\u201d (Results and Discussion, p. 11)"
+    },
+    {
+      "surface_form": "PMM1629",
+      "gene_name": "",
+      "identifiers": [
+        "PMM1629"
+      ],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cthe final sigma factor (PMM1629) peaks at dawn. PMM1629 has the same phasing as kaiB\u201d (Results and Discussion, p. 11)"
+    },
+    {
+      "surface_form": "PMM1697",
+      "gene_name": "",
+      "identifiers": [
+        "PMM1697"
+      ],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cPMM0577 and PMM1697 with a 2 hour offset\u201d (Results and Discussion, p. 11)"
+    },
+    {
+      "surface_form": "PMM0147 (cbbR homolog)",
+      "gene_name": "cbbR",
+      "identifiers": [
+        "PMM0147"
+      ],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cThis is a homolog of the regulatory protein gene cbbR\u201d (Results and Discussion, p. 12, PMM0147 paragraph; labeled cbbR in Fig. 8C)"
+    },
+    {
+      "surface_form": "pipX",
+      "gene_name": "pipX",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cThe pipX gene in MED4 displayed maximal expression at sunset\u201d (Results and Discussion, p. 12)"
+    },
+    {
+      "surface_form": "GroEL",
+      "gene_name": "",
+      "identifiers": [
+        "GroEL"
+      ],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "peripheral",
+      "evidence": "\u201cand five heat shock proteins, including GroEL/GroES\u201d (Results and Discussion, p. 12)"
+    },
+    {
+      "surface_form": "GroES",
+      "gene_name": "",
+      "identifiers": [
+        "GroES"
+      ],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "peripheral",
+      "evidence": "\u201cand five heat shock proteins, including GroEL/GroES\u201d (Results and Discussion, p. 12)"
     }
   ],
-  "pathways": []
+  "pathways": [
+    {
+      "surface_form": "Photosynthesis",
+      "kegg_pathway_id": "map00195",
+      "prominence": "central",
+      "evidence": "\u201cPeriodicity patterns of photosynthesis genes fell into 4 clusters\u201d (Results and Discussion, p. 6)"
+    },
+    {
+      "surface_form": "Carbon fixation by Calvin cycle",
+      "kegg_pathway_id": "map00710",
+      "prominence": "central",
+      "evidence": "\u201cCalvin cycle genes, such as rbcL, had peak expression levels at dawn\u201d (Results and Discussion, p. 9)"
+    },
+    {
+      "surface_form": "Pentose phosphate pathway",
+      "kegg_pathway_id": "map00030",
+      "prominence": "central",
+      "evidence": "\u201cNotably, the pentose phosphate pathway shares several reactions with the Calvin cycle.\u201d (Results and Discussion, p. 8)"
+    },
+    {
+      "surface_form": "Starch and sucrose metabolism: glycogen biosynthesis and degradation",
+      "kegg_pathway_id": "map00500",
+      "prominence": "central",
+      "evidence": "\u201cGenes for glycogen degradation (e.g. glycogen phosphorylase, glgP) and the oxidative pentose phosphate pathway in MED4 had peak expression at sunset\u201d (Results and Discussion, p. 8)"
+    },
+    {
+      "surface_form": "Oxidative phosphorylation: respiratory electron transport and ATP synthesis",
+      "kegg_pathway_id": "map00190",
+      "prominence": "central",
+      "evidence": "\u201cATPase couples the proton gradient, created by electron transport, to ATP synthesis.\u201d (Results and Discussion, p. 8)"
+    },
+    {
+      "surface_form": "Carbon metabolism",
+      "kegg_pathway_id": "map01200",
+      "prominence": "central",
+      "evidence": "\u201cTranscripts of genes involved in carbon fixation and storage, carbon catabolism, and respiratory electron transport all show marked diel oscillations\u201d (Results and Discussion, p. 7)"
+    },
+    {
+      "surface_form": "DNA replication",
+      "kegg_pathway_id": "map03030",
+      "prominence": "central",
+      "evidence": "\u201cGenes involved in initiation as well as elongation phases of DNA polymerization were likewise maximally abundant during the S phase.\u201d (Results and Discussion, p. 4)"
+    },
+    {
+      "surface_form": "Peptidoglycan biosynthesis",
+      "kegg_pathway_id": "map00550",
+      "prominence": "peripheral",
+      "evidence": "\u201cExpression of ftsI and ftsW, which together synthesize the septal peptidoglycan\u201d (Results and Discussion, p. 4)"
+    },
+    {
+      "surface_form": "ABC transporters",
+      "kegg_pathway_id": "map02010",
+      "prominence": "central",
+      "evidence": "\u201cthe trans-membrane and ATP-binding cassette components of the ABC-type phosphate transporter\u201d (Results and Discussion, p. 10)"
+    },
+    {
+      "surface_form": "Nitrogen metabolism: ammonium assimilation via GS\u2013GOGAT",
+      "kegg_pathway_id": "map00910",
+      "prominence": "central",
+      "evidence": "\u201cAmmonium is assimilated into organic compounds via the glutamine synthetase (GS) \u2013 glutamate synthase (GOGAT) pathway\u201d (Results and Discussion, p. 11)"
+    },
+    {
+      "surface_form": "Two-component system: SasA\u2013RpaA",
+      "kegg_pathway_id": "map02020",
+      "prominence": "central",
+      "evidence": "\u201cthrough the SasA-RpaA two-component regulatory system\u201d (Introduction, p. 2)"
+    },
+    {
+      "surface_form": "Cyanobacterial circadian clock",
+      "kegg_pathway_id": "",
+      "prominence": "central",
+      "evidence": "\u201cProchlorococcus lacks key components of the cyanobacterial clock, such as kaiA and cikA\u201d (Results and Discussion, p. 11)"
+    },
+    {
+      "surface_form": "Biosynthesis of amino acids",
+      "kegg_pathway_id": "map01230",
+      "prominence": "peripheral",
+      "evidence": "\u201cAmino acid synthesis genes show bimodal patterns of expression (Table S1) with peaks at sunrise and sunset\u201d (Results and Discussion, p. 10)"
+    },
+    {
+      "surface_form": "Ribosome",
+      "kegg_pathway_id": "map03010",
+      "prominence": "peripheral",
+      "evidence": "\u201cexpression of ribosomal (protein) genes is highest throughout the night\u201d (Results and Discussion, p. 10)"
+    },
+    {
+      "surface_form": "Nucleotide metabolism: nucleotide biosynthesis",
+      "kegg_pathway_id": "map01232",
+      "prominence": "peripheral",
+      "evidence": "\u201cthe period of DNA replication (Figure 2D), high total mRNA accumulation (Figure 1), and peak expression of the nucleotide biosynthesis genes\u201d (Results and Discussion, p. 10)"
+    }
+  ]
 }

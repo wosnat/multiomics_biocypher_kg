@@ -5,61 +5,54 @@
     "strains": [
       "Synechococcus elongatus PCC 7942"
     ],
-    "model": "gpt-5.4",
+    "model": "gpt-6.2-sol",
     "n_chunks": 1,
     "chunk_pages": 15,
-    "self_assessment": "medium",
+    "self_assessment": "high",
     "uncaptured_identifiers": "some",
-    "uncaptured_identifiers_note": "Supplementary datasets and tables are referenced repeatedly Dataset S3-S6, Table S2-S3 and likely print additional locus identifiers not fully visible in the main text.",
-    "extracted_at": "2026-10-28T23:46:51.605496",
-    "input_tokens": 32385,
-    "output_tokens": 4466,
+    "uncaptured_identifiers_note": "Fig. 1 prints figure-only loci, including 1523, 1524, and 1525, and Fig. 4D prints locus tags for genes not named in the prose; referenced supplementary tables and datasets were not supplied.",
+    "extracted_at": "2026-11-29T11:19:11.056711",
+    "input_tokens": 49791,
+    "output_tokens": 5599,
     "resolution": {
-      "gene_records": 40,
-      "genes_resolved": 34,
+      "gene_records": 39,
+      "genes_resolved": 30,
       "gene_methods": {
-        "unresolved": 6,
-        "tier1_ci:v": 34
+        "tier1_ci:v": 30,
+        "unresolved": 7,
+        "unspecified_strain": 2
       },
-      "pathway_records": 9,
-      "pathways_resolved": 8,
+      "pathway_records": 11,
+      "pathways_resolved": 10,
       "pathway_methods": {
-        "id": 8,
+        "id": 10,
         "unresolved": 1
       },
       "paper_strains": [
         "Synechococcus elongatus PCC 7942"
       ],
-      "captured_identifiers": 41,
-      "truncated_identifiers": 0,
-      "truncated_examples": [],
+      "captured_identifiers": 43,
+      "truncated_identifiers": 2,
+      "truncated_examples": [
+        "413",
+        "414"
+      ],
       "unresolved_reasons": {
-        "descriptive_only": 2,
-        "lookup_miss": 4
+        "lookup_miss": 6,
+        "descriptive_only": 1,
+        "unspecified_strain": 2
       }
     }
   },
   "genes": [
     {
-      "surface_form": "tRNALeu",
-      "gene_name": "",
-      "identifiers": [],
-      "prominence": "central",
-      "evidence": "group I intron located in tRNALeu ... was shown here to be essential for the survival of S. elongatus (Abstract, p1)",
-      "mention_strain": "Synechococcus elongatus PCC 7942",
-      "strain": "Synechococcus elongatus PCC 7942",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "tal",
+      "surface_form": "transaldolase",
       "gene_name": "tal",
       "identifiers": [
         "SynPCC7942_2297"
       ],
       "prominence": "central",
-      "evidence": "transaldolase tal SynPCC7942_2297 acts in the nonoxidative phase ... we regenerated an insertion mutant ... not required (Results, p4)",
+      "evidence": "\u201cwe regenerated an insertion mutant in the tal gene to show that it is not required for growth under standard laboratory conditions\u201d (Results, p4)",
       "mention_strain": "Synechococcus elongatus PCC 7942",
       "strain": "Synechococcus elongatus PCC 7942",
       "locus_tag": "H6G84_01430",
@@ -67,13 +60,13 @@
       "resolution_method": "tier1_ci:v"
     },
     {
-      "surface_form": "pgl",
+      "surface_form": "6-phosphogluconolactonase",
       "gene_name": "pgl",
       "identifiers": [
         "SynPCC7942_0529"
       ],
       "prominence": "central",
-      "evidence": "three disagreements ... 6-phosphogluconolactonase pgl SynPCC7942_0529 (Results, p4)",
+      "evidence": "\u201c6-phosphogluconolactonase (pgl; SynPCC7942_0529)\u201d (Results, p4, nonessential pentose phosphate pathway genes)",
       "mention_strain": "Synechococcus elongatus PCC 7942",
       "strain": "Synechococcus elongatus PCC 7942",
       "locus_tag": "H6G84_05115",
@@ -81,13 +74,13 @@
       "resolution_method": "tier1_ci:v"
     },
     {
-      "surface_form": "zwf",
+      "surface_form": "glucose-6-phosphate 1-dehydrogenase",
       "gene_name": "zwf",
       "identifiers": [
         "SynPCC7942_2334"
       ],
       "prominence": "central",
-      "evidence": "glucose-6-phosphate 1-dehydrogenase zwf SynPCC7942_2334 ... both zwf and gnd mutants are viable (Results, p4)",
+      "evidence": "\u201cboth zwf and gnd mutants are viable\u201d (Results, p4)",
       "mention_strain": "Synechococcus elongatus PCC 7942",
       "strain": "Synechococcus elongatus PCC 7942",
       "locus_tag": "H6G84_01240",
@@ -95,13 +88,13 @@
       "resolution_method": "tier1_ci:v"
     },
     {
-      "surface_form": "gnd",
+      "surface_form": "6-phosphogluconate dehydrogenase",
       "gene_name": "gnd",
       "identifiers": [
         "SynPCC7942_0039"
       ],
       "prominence": "central",
-      "evidence": "6-phosphogluconate dehydrogenase gnd SynPCC7942_0039 ... both zwf and gnd mutants are viable (Results, p4)",
+      "evidence": "\u201cboth zwf and gnd mutants are viable\u201d (Results, p4)",
       "mention_strain": "Synechococcus elongatus PCC 7942",
       "strain": "Synechococcus elongatus PCC 7942",
       "locus_tag": "H6G84_07630",
@@ -109,13 +102,13 @@
       "resolution_method": "tier1_ci:v"
     },
     {
-      "surface_form": "fumC",
+      "surface_form": "fumarate hydratase",
       "gene_name": "fumC",
       "identifiers": [
         "SynPCC7942_1007"
       ],
       "prominence": "central",
-      "evidence": "The only other nonredundant member ... not essential is fumarate hydratase fumC SynPCC7942_1007 (Results, p4)",
+      "evidence": "\u201cThe only other nonredundant member of central metabolism that is conserved but not essential is fumarate hydratase (fumC; SynPCC7942_1007).\u201d (Results, p4)",
       "mention_strain": "Synechococcus elongatus PCC 7942",
       "strain": "Synechococcus elongatus PCC 7942",
       "locus_tag": "H6G84_09985",
@@ -123,13 +116,13 @@
       "resolution_method": "tier1_ci:v"
     },
     {
-      "surface_form": "sdhB",
+      "surface_form": "succinate dehydrogenase",
       "gene_name": "sdhB",
       "identifiers": [
         "SynPCC7942_1533"
       ],
       "prominence": "central",
-      "evidence": "the nonconserved enzyme directly upstream of fumC, succinate dehydrogenase sdhB SynPCC7942_1533, is also nonessential (Results, p4)",
+      "evidence": "\u201cthe TCA cycle enzymes sdhB and fumC are nonessential in S. elongatus.\u201d (Discussion, p7)",
       "mention_strain": "Synechococcus elongatus PCC 7942",
       "strain": "Synechococcus elongatus PCC 7942",
       "locus_tag": "H6G84_11315",
@@ -137,7 +130,21 @@
       "resolution_method": "tier1_ci:v"
     },
     {
-      "surface_form": "psbA",
+      "surface_form": "phosphoenolpyruvate carboxylase",
+      "gene_name": "ppc",
+      "identifiers": [
+        "SynPCC7942_2252"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cphosphoenolpyruvate carboxylase (ppc; SynPCC7942_2252), shown here to be essential.\u201d (Discussion, p7)",
+      "mention_strain": "Synechococcus elongatus PCC 7942",
+      "strain": "Synechococcus elongatus PCC 7942",
+      "locus_tag": "H6G84_01660",
+      "resolved_from": "SynPCC7942_2252",
+      "resolution_method": "tier1_ci:v"
+    },
+    {
+      "surface_form": "psbA genes",
       "gene_name": "psbA",
       "identifiers": [
         "SynPCC7942_0424",
@@ -145,7 +152,7 @@
         "SynPCC7942_1389"
       ],
       "prominence": "central",
-      "evidence": "paralogous psbA SynPCC7942_0424, SynPCC7942_0893, and SynPCC7942_1389 genes complicated transposon mapping (Results, p4)",
+      "evidence": "\u201cthe high sequence identity within the paralogous psbA (SynPCC7942_0424, SynPCC7942_0893, and SynPCC7942_1389)\u201d (Results, p4, limits on insertion mapping)",
       "mention_strain": "Synechococcus elongatus PCC 7942",
       "strain": "Synechococcus elongatus PCC 7942",
       "locus_tag": "H6G84_05650",
@@ -156,11 +163,24 @@
       "surface_form": "psbD",
       "gene_name": "psbD",
       "identifiers": [
-        "SynPCC7942_0655",
+        "SynPCC7942_0655"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cpsbD (SynPCC7942_0655 and SynPCC7942_1637) genes complicated transposon mapping\u201d (Results, p4)",
+      "mention_strain": "Synechococcus elongatus PCC 7942",
+      "strain": "Synechococcus elongatus PCC 7942",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "psbDII",
+      "gene_name": "psbDII",
+      "identifiers": [
         "SynPCC7942_1637"
       ],
       "prominence": "central",
-      "evidence": "paralogous psbD SynPCC7942_0655 and SynPCC7942_1637 genes complicated transposon mapping (Results, p4)",
+      "evidence": "\u201cthe psbA genes and psbDII (SynPCC7942_1637) are not individually necessary\u201d (Results, p4)",
       "mention_strain": "Synechococcus elongatus PCC 7942",
       "strain": "Synechococcus elongatus PCC 7942",
       "locus_tag": null,
@@ -174,7 +194,7 @@
         "SynPCC7942_1177"
       ],
       "prominence": "central",
-      "evidence": "psbE SynPCC7942_1177 and psbF SynPCC7942_1176 ... were all classified as essential (Results, p5)",
+      "evidence": "\u201cpsbE (SynPCC7942_1177) and psbF (SynPCC7942_1176)\u201d (Results, pp4\u20135, essential cytochrome b559 genes)",
       "mention_strain": "Synechococcus elongatus PCC 7942",
       "strain": "Synechococcus elongatus PCC 7942",
       "locus_tag": "H6G84_09110",
@@ -188,7 +208,7 @@
         "SynPCC7942_1176"
       ],
       "prominence": "central",
-      "evidence": "psbE SynPCC7942_1177 and psbF SynPCC7942_1176 ... were all classified as essential (Results, p5)",
+      "evidence": "\u201cpsbE (SynPCC7942_1177) and psbF (SynPCC7942_1176)\u201d (Results, pp4\u20135, essential cytochrome b559 genes)",
       "mention_strain": "Synechococcus elongatus PCC 7942",
       "strain": "Synechococcus elongatus PCC 7942",
       "locus_tag": "H6G84_09115",
@@ -202,7 +222,7 @@
         "SynPCC7942_0697"
       ],
       "prominence": "central",
-      "evidence": "the internal antenna proteins, psbB SynPCC7942_0697 and psbC SynPCC7942_0656 ... were all classified as essential (Results, p5)",
+      "evidence": "\u201cpsbB (SynPCC7942_0697) and psbC (SynPCC7942_0656), of photosystem II were all classified as essential.\u201d (Results, pp4\u20135)",
       "mention_strain": "Synechococcus elongatus PCC 7942",
       "strain": "Synechococcus elongatus PCC 7942",
       "locus_tag": "H6G84_12930",
@@ -216,7 +236,7 @@
         "SynPCC7942_0656"
       ],
       "prominence": "central",
-      "evidence": "the internal antenna proteins, psbB SynPCC7942_0697 and psbC SynPCC7942_0656 ... were all classified as essential (Results, p5)",
+      "evidence": "\u201cpsbB (SynPCC7942_0697) and psbC (SynPCC7942_0656), of photosystem II were all classified as essential.\u201d (Results, pp4\u20135)",
       "mention_strain": "Synechococcus elongatus PCC 7942",
       "strain": "Synechococcus elongatus PCC 7942",
       "locus_tag": "H6G84_13140",
@@ -229,8 +249,8 @@
       "identifiers": [
         "SynPCC7942_0225"
       ],
-      "prominence": "peripheral",
-      "evidence": "only 4 psbH SynPCC7942_0225, psbM SynPCC7942_0699, psbL SynPCC7942_1175, and psbV SynPCC7942_2010 were classified as essential (Results, p5)",
+      "prominence": "central",
+      "evidence": "\u201conly 4 [psbH (SynPCC7942_0225), psbM (synPCC7942_0699), psbL (SynPCC7942_1175), and psbV (SynPCC7942_2010)] were classified as essential.\u201d (Results, p5)",
       "mention_strain": "Synechococcus elongatus PCC 7942",
       "strain": "Synechococcus elongatus PCC 7942",
       "locus_tag": "H6G84_06675",
@@ -243,8 +263,8 @@
       "identifiers": [
         "synPCC7942_0699"
       ],
-      "prominence": "peripheral",
-      "evidence": "only 4 psbH SynPCC7942_0225, psbM synPCC7942_0699, psbL SynPCC7942_1175, and psbV SynPCC7942_2010 were classified as essential (Results, p5)",
+      "prominence": "central",
+      "evidence": "\u201conly 4 [psbH (SynPCC7942_0225), psbM (synPCC7942_0699), psbL (SynPCC7942_1175), and psbV (SynPCC7942_2010)] were classified as essential.\u201d (Results, p5)",
       "mention_strain": "Synechococcus elongatus PCC 7942",
       "strain": "Synechococcus elongatus PCC 7942",
       "locus_tag": "H6G84_12920",
@@ -257,8 +277,8 @@
       "identifiers": [
         "SynPCC7942_1175"
       ],
-      "prominence": "peripheral",
-      "evidence": "only 4 psbH SynPCC7942_0225, psbM synPCC7942_0699, psbL SynPCC7942_1175, and psbV SynPCC7942_2010 were classified as essential (Results, p5)",
+      "prominence": "central",
+      "evidence": "\u201conly 4 [psbH (SynPCC7942_0225), psbM (synPCC7942_0699), psbL (SynPCC7942_1175), and psbV (SynPCC7942_2010)] were classified as essential.\u201d (Results, p5)",
       "mention_strain": "Synechococcus elongatus PCC 7942",
       "strain": "Synechococcus elongatus PCC 7942",
       "locus_tag": "H6G84_09120",
@@ -271,8 +291,8 @@
       "identifiers": [
         "SynPCC7942_2010"
       ],
-      "prominence": "peripheral",
-      "evidence": "only 4 psbH SynPCC7942_0225, psbM synPCC7942_0699, psbL SynPCC7942_1175, and psbV SynPCC7942_2010 were classified as essential (Results, p5)",
+      "prominence": "central",
+      "evidence": "\u201conly 4 [psbH (SynPCC7942_0225), psbM (synPCC7942_0699), psbL (SynPCC7942_1175), and psbV (SynPCC7942_2010)] were classified as essential.\u201d (Results, p5)",
       "mention_strain": "Synechococcus elongatus PCC 7942",
       "strain": "Synechococcus elongatus PCC 7942",
       "locus_tag": "H6G84_02920",
@@ -286,7 +306,7 @@
         "SynPCC7942_1231"
       ],
       "prominence": "central",
-      "evidence": "petA SynPCC7942_1231, petB SynPCC7942_2331, petC SynPCC7942_1232, and petD SynPCC7942_2332 were all called as essential (Results, p5)",
+      "evidence": "\u201c[petA (SynPCC7942_1231), petB (SynPCC7942_2331), petC (SynPCC7942_1232), and petD (SynPCC7942_2332)] were all called as essential.\u201d (Results, p5)",
       "mention_strain": "Synechococcus elongatus PCC 7942",
       "strain": "Synechococcus elongatus PCC 7942",
       "locus_tag": "H6G84_08830",
@@ -300,7 +320,7 @@
         "SynPCC7942_2331"
       ],
       "prominence": "central",
-      "evidence": "petA SynPCC7942_1231, petB SynPCC7942_2331, petC SynPCC7942_1232, and petD SynPCC7942_2332 were all called as essential (Results, p5)",
+      "evidence": "\u201c[petA (SynPCC7942_1231), petB (SynPCC7942_2331), petC (SynPCC7942_1232), and petD (SynPCC7942_2332)] were all called as essential.\u201d (Results, p5)",
       "mention_strain": "Synechococcus elongatus PCC 7942",
       "strain": "Synechococcus elongatus PCC 7942",
       "locus_tag": "H6G84_01255",
@@ -314,7 +334,7 @@
         "SynPCC7942_1232"
       ],
       "prominence": "central",
-      "evidence": "petA SynPCC7942_1231, petB SynPCC7942_2331, petC SynPCC7942_1232, and petD SynPCC7942_2332 were all called as essential (Results, p5)",
+      "evidence": "\u201c[petA (SynPCC7942_1231), petB (SynPCC7942_2331), petC (SynPCC7942_1232), and petD (SynPCC7942_2332)] were all called as essential.\u201d (Results, p5)",
       "mention_strain": "Synechococcus elongatus PCC 7942",
       "strain": "Synechococcus elongatus PCC 7942",
       "locus_tag": "H6G84_08825",
@@ -328,7 +348,7 @@
         "SynPCC7942_2332"
       ],
       "prominence": "central",
-      "evidence": "petA SynPCC7942_1231, petB SynPCC7942_2331, petC SynPCC7942_1232, and petD SynPCC7942_2332 were all called as essential (Results, p5)",
+      "evidence": "\u201c[petA (SynPCC7942_1231), petB (SynPCC7942_2331), petC (SynPCC7942_1232), and petD (SynPCC7942_2332)] were all called as essential.\u201d (Results, p5)",
       "mention_strain": "Synechococcus elongatus PCC 7942",
       "strain": "Synechococcus elongatus PCC 7942",
       "locus_tag": "H6G84_01250",
@@ -341,8 +361,8 @@
       "identifiers": [
         "SynPCC7942_1479"
       ],
-      "prominence": "peripheral",
-      "evidence": "the smaller subunits petG SynPCC7942_1479 and petN SynPCC7942_0475 were classified as essential (Results, p5)",
+      "prominence": "central",
+      "evidence": "\u201cthe smaller subunits petG (SynPCC7942_1479) and petN (SynPCC7942_0475) were classified as essential\u201d (Results, p5)",
       "mention_strain": "Synechococcus elongatus PCC 7942",
       "strain": "Synechococcus elongatus PCC 7942",
       "locus_tag": "H6G84_11035",
@@ -355,8 +375,8 @@
       "identifiers": [
         "SynPCC7942_0475"
       ],
-      "prominence": "peripheral",
-      "evidence": "the smaller subunits petG SynPCC7942_1479 and petN SynPCC7942_0475 were classified as essential (Results, p5)",
+      "prominence": "central",
+      "evidence": "\u201cthe smaller subunits petG (SynPCC7942_1479) and petN (SynPCC7942_0475) were classified as essential\u201d (Results, p5)",
       "mention_strain": "Synechococcus elongatus PCC 7942",
       "strain": "Synechococcus elongatus PCC 7942",
       "locus_tag": "H6G84_05385",
@@ -369,8 +389,8 @@
       "identifiers": [
         "SynPCC7942_2426"
       ],
-      "prominence": "peripheral",
-      "evidence": "whereas petM SynPCC7942_2426 was ambiguous (Results, p5)",
+      "prominence": "central",
+      "evidence": "\u201cwhereas petM (SynPCC7942_2426) was ambiguous.\u201d (Results, p5)",
       "mention_strain": "Synechococcus elongatus PCC 7942",
       "strain": "Synechococcus elongatus PCC 7942",
       "locus_tag": "H6G84_00770",
@@ -384,7 +404,7 @@
         "SynPCC7942_2049"
       ],
       "prominence": "central",
-      "evidence": "In photosystem I, the core genes, psaA SynPCC7942_2049 and psaB SynPCC7942_2048, were classified as essential (Results, p5)",
+      "evidence": "\u201cthe core genes, psaA (SynPCC7942_2049) and psaB (SynPCC7942_2048), were classified as essential\u201d (Results, p5)",
       "mention_strain": "Synechococcus elongatus PCC 7942",
       "strain": "Synechococcus elongatus PCC 7942",
       "locus_tag": "H6G84_02720",
@@ -398,7 +418,7 @@
         "SynPCC7942_2048"
       ],
       "prominence": "central",
-      "evidence": "In photosystem I, the core genes, psaA SynPCC7942_2049 and psaB SynPCC7942_2048, were classified as essential (Results, p5)",
+      "evidence": "\u201cthe core genes, psaA (SynPCC7942_2049) and psaB (SynPCC7942_2048), were classified as essential\u201d (Results, p5)",
       "mention_strain": "Synechococcus elongatus PCC 7942",
       "strain": "Synechococcus elongatus PCC 7942",
       "locus_tag": "H6G84_02725",
@@ -411,8 +431,8 @@
       "identifiers": [
         "SynPCC7942_0535"
       ],
-      "prominence": "peripheral",
-      "evidence": "two of three proteins that make the docking site for ferredoxin: psaC SynPCC7942_0535 and psaD SynPCC7942_1002 (Results, p5)",
+      "prominence": "central",
+      "evidence": "\u201ctwo of three proteins that make the docking site for ferredoxin: psaC (SynPCC7942_0535) and psaD (SynPCC7942_1002).\u201d (Results, p5)",
       "mention_strain": "Synechococcus elongatus PCC 7942",
       "strain": "Synechococcus elongatus PCC 7942",
       "locus_tag": "H6G84_05085",
@@ -425,8 +445,8 @@
       "identifiers": [
         "SynPCC7942_1002"
       ],
-      "prominence": "peripheral",
-      "evidence": "two of three proteins that make the docking site for ferredoxin: psaC SynPCC7942_0535 and psaD SynPCC7942_1002 (Results, p5)",
+      "prominence": "central",
+      "evidence": "\u201ctwo of three proteins that make the docking site for ferredoxin: psaC (SynPCC7942_0535) and psaD (SynPCC7942_1002).\u201d (Results, p5)",
       "mention_strain": "Synechococcus elongatus PCC 7942",
       "strain": "Synechococcus elongatus PCC 7942",
       "locus_tag": "H6G84_10010",
@@ -439,8 +459,8 @@
       "identifiers": [
         "SynPCC7942_1249"
       ],
-      "prominence": "peripheral",
-      "evidence": "Only one of five remaining supporting genes, psaJ SynPCC7942_1249, was called as essential (Results, p5)",
+      "prominence": "central",
+      "evidence": "\u201cOnly one of five remaining supporting genes, psaJ (SynPCC7942_1249), was called as essential.\u201d (Results, p5)",
       "mention_strain": "Synechococcus elongatus PCC 7942",
       "strain": "Synechococcus elongatus PCC 7942",
       "locus_tag": "H6G84_08735",
@@ -454,7 +474,7 @@
         "SynPCC7942_R0017"
       ],
       "prominence": "central",
-      "evidence": "widely conserved ncRNAs are ssrA SynPCC7942_R0017 ... We classified all three of these ncRNAs as essential (Results, p5)",
+      "evidence": "\u201cssrA (SynPCC7942_R0017), which mediates tagging of polypeptides for degradation\u201d (Results, p5, essential ncRNAs)",
       "mention_strain": "Synechococcus elongatus PCC 7942",
       "strain": "Synechococcus elongatus PCC 7942",
       "locus_tag": null,
@@ -468,7 +488,7 @@
         "SynPCC7942_R0036"
       ],
       "prominence": "central",
-      "evidence": "rnpB SynPCC7942_R0036 ... We classified all three of these ncRNAs as essential in S. elongatus (Results, p5)",
+      "evidence": "\u201crnpB (SynPCC7942_R0036), a member of the RNase P complex involved in tRNA processing\u201d (Results, p5, essential ncRNAs)",
       "mention_strain": "Synechococcus elongatus PCC 7942",
       "strain": "Synechococcus elongatus PCC 7942",
       "locus_tag": null,
@@ -482,7 +502,7 @@
         "SynPCC7942_R0047"
       ],
       "prominence": "central",
-      "evidence": "ffs SynPCC7942_R0047 ... We classified all three of these ncRNAs as essential in S. elongatus (Results, p5)",
+      "evidence": "\u201cffs (SynPCC7942_R0047), the RNA component of the signal recognition particle\u201d (Results, p5, essential ncRNAs)",
       "mention_strain": "Synechococcus elongatus PCC 7942",
       "strain": "Synechococcus elongatus PCC 7942",
       "locus_tag": null,
@@ -492,9 +512,24 @@
     {
       "surface_form": "ncRNA136",
       "gene_name": "",
+      "identifiers": [
+        "ncRNA136",
+        "nc136"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cOne of the likely essential ncRNAs, ncRNA136, was identified as a putative group I intron\u201d (Results, p6)",
+      "mention_strain": "Synechococcus elongatus PCC 7942",
+      "strain": "Synechococcus elongatus PCC 7942",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "tRNALeu (UAA)",
+      "gene_name": "",
       "identifiers": [],
       "prominence": "central",
-      "evidence": "One of the likely essential ncRNAs, ncRNA136, was identified as a putative group I intron (Results, p6)",
+      "evidence": "\u201cIn S. elongatus, ncRNA136 interrupts tRNALeu (UAA).\u201d (Results, p6)",
       "mention_strain": "Synechococcus elongatus PCC 7942",
       "strain": "Synechococcus elongatus PCC 7942",
       "locus_tag": null,
@@ -505,10 +540,11 @@
       "surface_form": "SynPCC7942_0413",
       "gene_name": "",
       "identifiers": [
-        "SynPCC7942_0413"
+        "SynPCC7942_0413",
+        "413"
       ],
       "prominence": "peripheral",
-      "evidence": "successful generation of mutants for both surrounding genes ... SynPCC7942_0413 (Fig. 5C, Results, p6)",
+      "evidence": "\u201cthe gene that flanks the ncRNA136 on the left, SynPCC7942_0413\u201d (Results, p6, Fig. 5C)",
       "mention_strain": "Synechococcus elongatus PCC 7942",
       "strain": "Synechococcus elongatus PCC 7942",
       "locus_tag": "H6G84_05705",
@@ -519,10 +555,11 @@
       "surface_form": "SynPCC7942_0414",
       "gene_name": "",
       "identifiers": [
-        "SynPCC7942_0414"
+        "SynPCC7942_0414",
+        "414"
       ],
       "prominence": "peripheral",
-      "evidence": "successful generation of mutants for both surrounding genes ... SynPCC7942_0414 (Fig. 5C, Results, p6)",
+      "evidence": "\u201cthe gene that flanks the ncRNA136 on the right, SynPCC7942_0414\u201d (Results, p6, Fig. 5C)",
       "mention_strain": "Synechococcus elongatus PCC 7942",
       "strain": "Synechococcus elongatus PCC 7942",
       "locus_tag": "H6G84_05700",
@@ -530,118 +567,85 @@
       "resolution_method": "tier1_ci:v"
     },
     {
-      "surface_form": "acnB",
-      "gene_name": "acnB",
+      "surface_form": "yrf1 (nc549)",
+      "gene_name": "yrf1",
       "identifiers": [
-        "SynPCC7942_0903"
+        "nc549"
       ],
-      "prominence": "central",
-      "evidence": "For enzymes that are present in S. elongatus, their names are shown: acnB SynPCC7942_0903 (Fig. 4D, Results, p5)",
-      "mention_strain": "Synechococcus elongatus PCC 7942",
-      "strain": "Synechococcus elongatus PCC 7942",
-      "locus_tag": "H6G84_10520",
-      "resolved_from": "SynPCC7942_0903",
-      "resolution_method": "tier1_ci:v"
+      "prominence": "peripheral",
+      "evidence": "\u201cMutants of yrf1 (nc549) have been shown to be sensitive to several stresses in the closely related S. elongatus PCC 6301\u201d (Discussion, p8)",
+      "mention_strain": "unspecified",
+      "strain": "unspecified",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unspecified_strain"
     },
     {
-      "surface_form": "icd",
-      "gene_name": "icd",
+      "surface_form": "IsrR (nc468)",
+      "gene_name": "IsrR",
       "identifiers": [
-        "SynPCC7942_1719"
+        "nc468"
       ],
-      "prominence": "central",
-      "evidence": "For enzymes that are present in S. elongatus, their names are shown: ... icd SynPCC7942_1719 (Fig. 4D, Results, p5)",
-      "mention_strain": "Synechococcus elongatus PCC 7942",
-      "strain": "Synechococcus elongatus PCC 7942",
-      "locus_tag": "H6G84_04400",
-      "resolved_from": "SynPCC7942_1719",
-      "resolution_method": "tier1_ci:v"
-    },
-    {
-      "surface_form": "gltA",
-      "gene_name": "gltA",
-      "identifiers": [
-        "SynPCC7942_0612"
-      ],
-      "prominence": "central",
-      "evidence": "For enzymes that are present in S. elongatus, their names are shown: ... gltA SynPCC7942_0612 (Fig. 4D, Results, p5)",
-      "mention_strain": "Synechococcus elongatus PCC 7942",
-      "strain": "Synechococcus elongatus PCC 7942",
-      "locus_tag": "H6G84_13280",
-      "resolved_from": "SynPCC7942_0612",
-      "resolution_method": "tier1_ci:v"
-    },
-    {
-      "surface_form": "maeA",
-      "gene_name": "maeA",
-      "identifiers": [
-        "SynPCC7942_1297"
-      ],
-      "prominence": "central",
-      "evidence": "For enzymes that are present in S. elongatus, their names are shown: ... maeA SynPCC7942_1297 (Fig. 4D, Results, p5)",
-      "mention_strain": "Synechococcus elongatus PCC 7942",
-      "strain": "Synechococcus elongatus PCC 7942",
-      "locus_tag": "H6G84_08495",
-      "resolved_from": "SynPCC7942_1297",
-      "resolution_method": "tier1_ci:v"
-    },
-    {
-      "surface_form": "ppc",
-      "gene_name": "ppc",
-      "identifiers": [
-        "SynPCC7942_2252"
-      ],
-      "prominence": "central",
-      "evidence": "phosphoenolpyruvate carboxylase ppc SynPCC7942_2252, shown here to be essential (Discussion, p7)",
-      "mention_strain": "Synechococcus elongatus PCC 7942",
-      "strain": "Synechococcus elongatus PCC 7942",
-      "locus_tag": "H6G84_01660",
-      "resolved_from": "SynPCC7942_2252",
-      "resolution_method": "tier1_ci:v"
+      "prominence": "peripheral",
+      "evidence": "\u201cAnother iron stress-dependent ncRNA, IsrR (nc468), regulates photosynthesis in Synechocystis sp. PCC 6803\u201d (Discussion, p8)",
+      "mention_strain": "unspecified",
+      "strain": "unspecified",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unspecified_strain"
     }
   ],
   "pathways": [
     {
-      "surface_form": "TCA cycle",
+      "surface_form": "Carbon metabolism",
+      "kegg_pathway_id_raw": "map01200",
+      "prominence": "central",
+      "evidence": "\u201cwe examined central carbon metabolism.\u201d (Results, p4)",
+      "pathway_id": "ko01200",
+      "pathway_name": "carbon metabolism",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "Citrate cycle (TCA cycle)",
       "kegg_pathway_id_raw": "map00020",
       "prominence": "central",
-      "evidence": "genes in a large portion of the TCA cycle are dispensable, suggesting that S. elongatus does not require a cyclic TCA process (Abstract, p1)",
+      "evidence": "\u201cThe dispensability of these enzymes suggests that a complete TCA cycle is not required in S. elongatus under standard laboratory conditions.\u201d (Results, p4)",
       "pathway_id": "ko00020",
       "pathway_name": "citrate cycle (tca cycle)",
       "resolution_method": "id"
     },
     {
-      "surface_form": "pentose phosphate pathway",
+      "surface_form": "Pentose phosphate pathway",
       "kegg_pathway_id_raw": "map00030",
       "prominence": "central",
-      "evidence": "We first examined genes in the following pathways ... the pentose phosphate pathway (Results, p4)",
+      "evidence": "\u201cthe cell relies on the oxidative branch of the pentose phosphate pathway for reducing equivalents when cells are in the dark and photosynthesis is inactive\u201d (Results, p4)",
       "pathway_id": "ko00030",
       "pathway_name": "pentose phosphate pathway",
       "resolution_method": "id"
     },
     {
-      "surface_form": "glycolysis",
+      "surface_form": "Glycolysis",
       "kegg_pathway_id_raw": "map00010",
       "prominence": "central",
-      "evidence": "We first examined genes in the following pathways ... glycolysis (Results, p4)",
+      "evidence": "\u201cthe pentose phosphate pathway, glycolysis, the Calvin\u2013Benson cycle, and the TCA cycle.\u201d (Results, p4, pathways examined for gene essentiality)",
       "pathway_id": "ko00010",
       "pathway_name": "glycolysis / gluconeogenesis",
       "resolution_method": "id"
     },
     {
-      "surface_form": "Calvin-Benson cycle",
+      "surface_form": "Carbon fixation in photosynthetic organisms (Calvin\u2013Benson cycle)",
       "kegg_pathway_id_raw": "map00710",
       "prominence": "central",
-      "evidence": "We first examined genes in the following pathways ... the Calvin-Benson cycle (Results, p4)",
+      "evidence": "\u201cthe pentose phosphate pathway, glycolysis, the Calvin\u2013Benson cycle, and the TCA cycle.\u201d (Results, p4, pathways examined for gene essentiality)",
       "pathway_id": "ko00710",
       "pathway_name": "carbon fixation by calvin cycle",
       "resolution_method": "id"
     },
     {
-      "surface_form": "photosynthesis",
+      "surface_form": "Photosynthesis",
       "kegg_pathway_id_raw": "map00195",
       "prominence": "central",
-      "evidence": "Because S. elongatus serves as a model for photosynthesis, we examined the essentiality of some of the central components (Results, p4)",
+      "evidence": "\u201cthe genes at the core of the photosynthetic light reactions were largely classified as essential\u201d (Results, p5)",
       "pathway_id": "ko00195",
       "pathway_name": "photosynthesis",
       "resolution_method": "id"
@@ -650,34 +654,43 @@
       "surface_form": "2-oxoglutarate decarboxylase pathway",
       "kegg_pathway_id_raw": "",
       "prominence": "peripheral",
-      "evidence": "More recent research, however, has closed the cyanobacterial TCA cycle with ... the 2-oxoglutarate decarboxylase pathway (Discussion, p7)",
+      "evidence": "\u201cthe 2-oxoglutarate decarboxylase bypass seems to be absent\u201d (Discussion, p7)",
       "pathway_id": null,
       "pathway_name": null,
       "resolution_method": "unresolved"
     },
     {
-      "surface_form": "GABA shunt",
-      "kegg_pathway_id_raw": "map00410",
+      "surface_form": "GABA shunt (butanoate metabolism)",
+      "kegg_pathway_id_raw": "map00650",
       "prominence": "peripheral",
-      "evidence": "closed the cyanobacterial TCA cycle with ... the GABA shunt (Discussion, p7)",
-      "pathway_id": "ko00410",
-      "pathway_name": "beta-alanine metabolism",
+      "evidence": "\u201cthe GABA shunt\u201d (Discussion, p7, previously described cyanobacterial TCA bypasses)",
+      "pathway_id": "ko00650",
+      "pathway_name": "butanoate metabolism",
       "resolution_method": "id"
     },
     {
-      "surface_form": "glyoxylate cycle",
+      "surface_form": "Glyoxylate cycle (glyoxylate and dicarboxylate metabolism)",
       "kegg_pathway_id_raw": "map00630",
       "prominence": "peripheral",
-      "evidence": "closed the cyanobacterial TCA cycle with ... the glyoxylate cycle (Discussion, p7)",
+      "evidence": "\u201cthe glyoxylate cycle\u201d (Discussion, p7, previously described cyanobacterial TCA bypasses)",
       "pathway_id": "ko00630",
       "pathway_name": "glyoxylate and dicarboxylate metabolism",
       "resolution_method": "id"
     },
     {
-      "surface_form": "heme biosynthesis",
+      "surface_form": "Aspartate biosynthesis (alanine, aspartate and glutamate metabolism)",
+      "kegg_pathway_id_raw": "map00250",
+      "prominence": "peripheral",
+      "evidence": "\u201cOxaloacetate is required for aspartate biosynthesis but can be produced without cyclic flux through the TCA cycle\u201d (Discussion, p7)",
+      "pathway_id": "ko00250",
+      "pathway_name": "alanine, aspartate and glutamate metabolism",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "Heme biosynthesis (porphyrin metabolism)",
       "kegg_pathway_id_raw": "map00860",
       "prominence": "peripheral",
-      "evidence": "the succinyl-CoA-independent pathway for heme biosynthesis in photosynthetic organisms (Discussion, p7)",
+      "evidence": "\u201cthe succinyl-CoA\u2013independent pathway for heme biosynthesis in photosynthetic organisms\u201d (Discussion, p7)",
       "pathway_id": "ko00860",
       "pathway_name": "porphyrin metabolism",
       "resolution_method": "id"
