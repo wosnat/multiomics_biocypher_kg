@@ -325,8 +325,19 @@ the committed caches, not taken from the log. Ordered by proposed priority.
         papers' `metabolite_aliases.yaml` with reasons; re-run step 6 after any change.
       - *Semantics.*
         - `names._GEOMETRIC` also strips ring cis/trans (relative configuration, i.e. diastereomers),
-          so e.g. `C04314` cis-1,2-dihydronaphthalene-1,2-diol → `C06205` lost its stereo link;
-          restrict the geometric rule to double-bond descriptors.
+          so e.g. `C04314` cis-1,2-dihydronaphthalene-1,2-diol → `C06205` lost its stereo link.
+          **Measured 2026-11-29:** of the ChEBI pairs (with KEGG xrefs, touching a KG compound)
+          that the name rule calls geometric, 38 differ only in the InChI `/b` layer (double bond,
+          correct), 3 differ in `/t` (wrong; all hydroxyproline: C03440/C03651, C01157/C01015 ×2),
+          plus C04314/C06205, which the scan misses because CHEBI:15561 has no InChI (its sibling
+          CHEBI:44343 does, with a `/t` layer). Names cannot separate the cases; structure can.
+          Fix: keep the name test but call a pair geometric only when the two nodes' terms do not
+          differ in the `/t` layer. Needs a `/t` field in `chebi_metabolite_xrefs.json` (raw
+          `chebi.obo` carries `chemrof:inchi_string` for 190K terms; the cache keeps only the
+          key), the three call sites in `stereo.py` (`is_geometric_pair`, `stereo_distinct_kegg`,
+          `kegg_stereo_forms`), tests, and `--steps 6 --force` with a diff of the stereo edges.
+          Measurement script: rebuild from this note (parse obo, group by InChI main layers,
+          compare `/b` vs `/t|/m|/s`).
         - ~20 abstract KEGG compounds with no formula and no ChEBI class term (`C00028` Acceptor,
           Quinone, …) are `structure_kind = defined` by default; consider a curated list or a
           KEGG-name rule.
