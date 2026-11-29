@@ -295,6 +295,75 @@ def enrich_pfam_fields(gene: dict, pfam_data: PfamData) -> list[str]:
     return unresolved
 
 
+# ─── Curated gene-name overrides (config/gene_name_overrides.yaml) ───────────
+
+_NAME_FIELDS = ("gene_synonyms", "gene_name_synonyms")
+
+
+def load_gene_name_overrides(path) -> dict[str, list[dict]]:
+    """Load and validate the curated numbered-family overrides.
+
+    Returns ``{strain_name: [{"pattern": compiled, "members": {locus_tag: symbol}}, ...]}``.
+    Raises ValueError when a member symbol does not match its family pattern or one
+    symbol is given to two genes (the table must assign each number to exactly one gene).
+    """
+    import yaml
+
+    with open(path, encoding="utf-8") as fh:
+        raw = yaml.safe_load(fh) or {}
+    out: dict[str, list[dict]] = {}
+    for strain, families in raw.items():
+        parsed = []
+        for fam in families or []:
+            for key in ("pattern", "members", "source", "reason"):
+                if not fam.get(key):
+                    raise ValueError(f"{path}: {strain} family missing '{key}'")
+            rx = re.compile(fam["pattern"], re.IGNORECASE)
+            members = {str(k): str(v) for k, v in fam["members"].items()}
+            seen: dict[str, str] = {}
+            for lt, sym in members.items():
+                if not rx.fullmatch(sym):
+                    raise ValueError(f"{path}: {strain} {lt} symbol {sym!r} does not match "
+                                     f"pattern {fam['pattern']!r}")
+                if sym.lower() in seen:
+                    raise ValueError(f"{path}: {strain} symbol {sym!r} given to more than one gene "
+                                     f"({seen[sym.lower()]}, {lt})")
+                seen[sym.lower()] = lt
+            parsed.append({"pattern": rx, "members": members})
+        out[str(strain)] = parsed
+    return out
+
+
+def apply_gene_name_overrides(result: dict, families: list[dict],
+                              locus_tag: str | None = None) -> None:
+    """Pin each numbered family symbol to the one gene the curated table assigns it to.
+
+    Every token matching a family pattern is removed from gene_name / gene_synonyms /
+    gene_name_synonyms unless it is this gene's member symbol, which is added to both
+    synonym lists. A gene_name matching the pattern becomes the member symbol (or None
+    for a non-member). Patterns are full-match, case-insensitive.
+    """
+    locus_tag = locus_tag or result.get("locus_tag", "")
+    for fam in families:
+        rx = fam["pattern"]
+        if isinstance(rx, str):
+            rx = re.compile(rx, re.IGNORECASE)
+        own = fam["members"].get(locus_tag)
+        for field in _NAME_FIELDS:
+            toks = [t for t in (result.get(field) or [])
+                    if not rx.fullmatch(t) or (own is not None and t == own)]
+            if own is not None and own not in toks:
+                toks.append(own)
+            if toks:
+                result[field] = toks
+            else:
+                result.pop(field, None)
+        name = result.get("gene_name")
+        if name and rx.fullmatch(name) and name != own:
+            result["gene_name"] = own
+            result["gene_name_source"] = "curated"
+
+
 # ─── TIGR role inference from equivalog NCBIfam hits (spec §3.5 / §3.6) ──────
 
 _TIGR_INFERRED_LABEL = "[tigr_role_inferred]"
@@ -727,6 +796,7 @@ def _compute_contributing_sources(gene: dict) -> list[str]:
 # ─── paths ────────────────────────────────────────────────────────────────────
 
 DEFAULT_CONFIG = PROJECT_ROOT / "config/gene_annotations_config.yaml"
+GENE_NAME_OVERRIDES = PROJECT_ROOT / "config/gene_name_overrides.yaml"
 
 
 # ─── data loaders ─────────────────────────────────────────────────────────────
@@ -1319,8 +1389,12 @@ class AnnotationBuilder:
         sp: dict | None = None,
         ipr: dict | None = None, tcd: dict | None = None,
         mer: dict | None = None,
+        name_overrides: list[dict] | None = None,
     ) -> dict:
-        """Apply merge rules → canonical field set."""
+        """Apply merge rules → canonical field set.
+
+        ``name_overrides`` are this strain's curated numbered-family entries from
+        config/gene_name_overrides.yaml (see apply_gene_name_overrides)."""
         ps = ps or {}
         sp = sp or {}
         ipr = ipr or {}
@@ -1368,6 +1442,9 @@ class AnnotationBuilder:
                     else:
                         expanded.append(tok)
                 result[field] = list(dict.fromkeys(expanded))  # dedupe, preserve order
+
+        if name_overrides:
+            apply_gene_name_overrides(result, name_overrides, locus_tag)
 
         # Remove canonical gene_name from synonym lists to avoid duplication
         gene_name = result.get("gene_name", "")
@@ -1559,6 +1636,7 @@ def process_strain(
     ncbifam_ref: dict | None = None,
     tigr_roles: dict | None = None,
     tcdb_ref: dict | None = None,
+    gene_name_overrides: dict[str, list[dict]] | None = None,
 ) -> None:
     strain_name = row["strain_name"]
     preferred_name = (row.get("preferred_name") or "").strip() or strain_name
@@ -1610,6 +1688,13 @@ def process_strain(
     print(f"  merops_diamond: {len(mer_data):>4} entries (keyed by RefSeq)")
 
     builder = AnnotationBuilder(config)
+    name_families = (gene_name_overrides or {}).get(strain_name, [])
+    for fam in name_families:
+        missing = sorted(set(fam["members"]) - set(gm_data))
+        if missing:
+            logger.warning(f"[{strain_name}] gene_name_overrides: {len(missing)} member locus "
+                           f"tag(s) not in gene_mapping.csv: {missing}")
+        print(f"  gene_name_overrides: {fam['pattern'].pattern} over {len(fam['members'])} genes")
 
     wide_out: dict[str, dict] = {}
     merged_out: dict[str, dict] = {}
@@ -1636,7 +1721,8 @@ def process_strain(
         wide_out[locus_tag] = builder.build_wide(gm_row, eg_row, up_row, ps_row, sp_row, ipr_row, tcd_row, mer_row)
         merged = builder.build_merged(gm_row, eg_row, up_row, ps_row,
                                       organism_name=preferred_name, sp=sp_row, ipr=ipr_row,
-                                      tcd=tcd_row, mer=mer_row)
+                                      tcd=tcd_row, mer=mer_row,
+                                      name_overrides=name_families)
         # Layer B: promote InterPro/NCBIfam entry xrefs into go/ec/cazy/pfam +
         # naming recovery (before the pfam enrichment loop, so InterPro's direct
         # PF* hits get re-keyed too).
@@ -1807,11 +1893,14 @@ def main() -> None:
         print("WARNING: TCDB/KEGG step-6 caches missing - [tcdb_best_hit] description "
               "lines disabled. Run prepare_data.sh --steps 6, then --steps 2 --force.")
 
+    gene_name_overrides = load_gene_name_overrides(GENE_NAME_OVERRIDES)
+
     print(f"Processing {len(rows)} strain(s) with config: {args.config}")
     for row in rows:
         process_strain(row, config, force=args.force, pfam_data=pfam_data,
                        interpro_ref=interpro_ref, ncbifam_ref=ncbifam_ref,
-                       tigr_roles=tigr_roles, tcdb_ref=tcdb_ref)
+                       tigr_roles=tigr_roles, tcdb_ref=tcdb_ref,
+                       gene_name_overrides=gene_name_overrides)
 
     if args.llm_summary:
         print("\nLLM summary generation (Step 1C) not yet implemented.")

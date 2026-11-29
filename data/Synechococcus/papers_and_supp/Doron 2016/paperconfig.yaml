@@ -35,7 +35,12 @@ publication:
         BH q is below 0.05 (supplementary methods); those q-values are not in the GEO table. The KG calls 2-5 min
         to 3 h on 2-fold change alone and 4 h on 2-fold change plus the limma omnibus series FDR. At 2-5 min the
         KG marks 13 up and 0 down, where abs log2FC above 0.5 alone gives 75 up and 21 down.
-      data_caveats_reviewed_on: "2026-11-19"
+        From 30 min on, 97-99% of host genes have a negative log2FC. This is the result the paper reports, not a
+        normalization shift: host transcripts of the vast majority of genes (over 90%) decline within 0.5-1 h of
+        infection (main text), confirmed by qRT-PCR on total RNA with host rnpB stable in infected and control
+        cultures (Suppl. Fig. S1, S2C). The genes that rise or stay unchanged against that decline (Suppl. Tables
+        S11, S12) are the host-response genes of the paper, so rank within a time point rather than read the sign alone.
+      data_caveats_reviewed_on: "2026-11-30"
 
     syn9_infection_wh8102:
       name: "WH8102 cyanophage Syn9 infection time course (microarray)"
@@ -67,7 +72,12 @@ publication:
         BH q is below 0.05 (supplementary methods); those q-values are not in the GEO table. The KG calls 2-5 min
         to 3 h on 2-fold change alone and 4 h on 2-fold change plus the limma omnibus series FDR. At 2-5 min the
         KG marks 12 up and 37 down, where abs log2FC above 0.5 alone gives 57 up and 89 down.
-      data_caveats_reviewed_on: "2026-11-19"
+        From 30 min on, 97-99% of host genes have a negative log2FC. This is the result the paper reports, not a
+        normalization shift: host transcripts of the vast majority of genes (over 90%) decline within 0.5-1 h of
+        infection (main text), confirmed by qRT-PCR on total RNA with host rnpB stable in infected and control
+        cultures (Suppl. Fig. S1, S2C). The genes that rise or stay unchanged against that decline (Suppl. Tables
+        S11, S12) are the host-response genes of the paper, so rank within a time point rather than read the sign alone.
+      data_caveats_reviewed_on: "2026-11-30"
 
     syn9_infection_wh8109:
       name: "WH8109 cyanophage Syn9 infection time course (microarray)"
@@ -99,7 +109,12 @@ publication:
         BH q is below 0.05 (supplementary methods); those q-values are not in the GEO table. The KG calls 2-5 min
         to 3 h on 2-fold change alone and 4 h on 2-fold change plus the limma omnibus series FDR. At 2-5 min the
         KG marks 22 up and 18 down, where abs log2FC above 0.5 alone gives 59 up and 114 down.
-      data_caveats_reviewed_on: "2026-11-19"
+        From 30 min on, 97-99% of host genes have a negative log2FC. This is the result the paper reports, not a
+        normalization shift: host transcripts of the vast majority of genes (over 90%) decline within 0.5-1 h of
+        infection (main text), confirmed by qRT-PCR on total RNA with host rnpB stable in infected and control
+        cultures (Suppl. Fig. S1, S2C). The genes that rise or stay unchanged against that decline (Suppl. Tables
+        S11, S12) are the host-response genes of the paper, so rank within a time point rather than read the sign alone.
+      data_caveats_reviewed_on: "2026-11-30"
 
   supplementary_materials:
     # Derived from GSE63690_Processed_data_WH7803.txt.gz by

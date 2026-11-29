@@ -17,6 +17,11 @@ publication:
       temperature: "24C"
       light_condition: "14:10 light:dark cycle"
       light_intensity: "232 umol quanta m-2 s-1 peak PAR"
+      data_notes: >-
+        No differential-expression table: the paper publishes RMA expression values at 50 time points and a
+        Fourier periodicity test, not a treatment-versus-control contrast, so this experiment has no expression
+        edges. Its genes are reached through the 18 Mfuzz clusters of Table S1 (ClusteringAnalysis
+        med4_diel_clusters).
 
   # No statistical_analyses: the data are RMA-normalized expression values,
   # not differential-expression fold-changes or p-values.

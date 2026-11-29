@@ -16,12 +16,10 @@
     "output_tokens": 5934,
     "resolution": {
       "gene_records": 51,
-      "genes_resolved": 47,
+      "genes_resolved": 51,
       "gene_methods": {
         "locus_tag:v": 27,
-        "multi:v": 19,
-        "unresolved": 4,
-        "multi_named:v": 1
+        "multi:v": 24
       },
       "pathway_records": 5,
       "pathways_resolved": 5,
@@ -34,9 +32,7 @@
       "captured_identifiers": 35,
       "truncated_identifiers": 0,
       "truncated_examples": [],
-      "unresolved_reasons": {
-        "lookup_miss": 4
-      }
+      "unresolved_reasons": {}
     }
   },
   "genes": [
@@ -281,9 +277,9 @@
       "evidence": "\u201cThe same expression pattern was apparent for hli4, hli5, hli14, and hli21\u201d (Results and Discussion, p. 7802)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
+      "locus_tag": "PMM1118",
+      "resolved_from": "hli4",
+      "resolution_method": "multi:v"
     },
     {
       "surface_form": "hli5",
@@ -307,9 +303,9 @@
       "evidence": "\u201cAmong these, hli6, hli7, hli8, and hli9 form an operon\u201d (Results and Discussion, p. 7802)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1317",
+      "locus_tag": "PMM1399",
       "resolved_from": "hli6",
-      "resolution_method": "multi_named:v"
+      "resolution_method": "multi:v"
     },
     {
       "surface_form": "hli7",
@@ -319,9 +315,9 @@
       "evidence": "\u201cAmong these, hli6, hli7, hli8, and hli9 form an operon\u201d (Results and Discussion, p. 7802)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
+      "locus_tag": "PMM1398",
+      "resolved_from": "hli7",
+      "resolution_method": "multi:v"
     },
     {
       "surface_form": "hli8",
@@ -383,9 +379,9 @@
       "evidence": "\u201conly modest to minor changes were detectable for hli11, hli12, hli22, hli3, and hli15\u201d (Results and Discussion, p. 7802)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
+      "locus_tag": "PMM1384",
+      "resolved_from": "hli12",
+      "resolution_method": "multi:v"
     },
     {
       "surface_form": "hli13",
@@ -461,9 +457,9 @@
       "evidence": "\u201chas been duplicated (hli16, hli17, hli18, and hli19) in this strain\u201d (Results and Discussion, p. 7802)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
+      "locus_tag": "PMM0816",
+      "resolved_from": "hli18",
+      "resolution_method": "multi:v"
     },
     {
       "surface_form": "hli19",

@@ -1,24 +1,23 @@
 Topics resolution report: Zinser 2009
 Strains: ['Prochlorococcus MED4']
 
-Genes:    84/97 resolved (86.6%)
-  methods: locus_tag:v=13, multi:v=68, multi_ci:v=3, unresolved=13
+Genes:    85/97 resolved (87.6%)
+  methods: locus_tag:v=13, multi:v=69, multi_ci:v=3, unresolved=12
 Pathways: 14/15 resolved (93.3%)
   methods: id=14, unresolved=1
 
 Captured identifiers: 31  (truncated/bare-number: 0)
-Unresolved gene reasons: {'lookup_miss': 13}
+Unresolved gene reasons: {'lookup_miss': 12}
     descriptive_only = function/enzyme phrase, no symbol or id (paper style)
     truncated_id_only = bare locus number, recoverable via strain prefix
     lookup_miss       = had a name/full id but no mapping match
 
-Unresolved gene mentions (13):
+Unresolved gene mentions (12):
   - rnpB  [lookup_miss]  strain=Prochlorococcus MED4
   - ffs  [lookup_miss]  strain=Prochlorococcus MED4
   - ssrA  [lookup_miss]  strain=Prochlorococcus MED4
   - pbp2  [lookup_miss]  strain=Prochlorococcus MED4
   - mraW  [lookup_miss]  strain=Prochlorococcus MED4
-  - hli4  [lookup_miss]  strain=Prochlorococcus MED4
   - rbcLS  [lookup_miss]  strain=Prochlorococcus MED4  ids=['rbcLS']
   - NAD(P)H dehydrogenase type II  [lookup_miss]  strain=Prochlorococcus MED4  ids=['NDH-II']
   - bicA  [lookup_miss]  strain=Prochlorococcus MED4

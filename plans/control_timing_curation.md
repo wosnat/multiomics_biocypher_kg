@@ -10,7 +10,9 @@ per-paper evidence in `plans/control_timing_curation/batch_{A..H}.md` and `fixes
 
 Applied: **R1** keep growth-state matching, renamed `time_matched` → **`matched`**, matching notes
 added (Beliaev ×6, Fuszard ×3, Barreto cyanobacteria ×3). **D0** Weissberg MED4 coculture vs axenic →
-`matched` with note. **D1** accepted. **D2** confirmed (author: the four proteomics experiments are
+`matched` with note; **revised 2026-11-30 to `mixed`** (spock re-check): day 11 pairs two
+exponential arms, but day 18 pairs nutrient-limited coculture with the dying axenic day-14 control
+(D3 set that arm to `death`), so day 18 is not matched by growth state. **D1** accepted. **D2** confirmed (author: the four proteomics experiments are
 one model; notes updated). **D3** confirmed. **D4** accepted (two fits). **D5 / D5b / D7 / D8 / D9
 moot**: `statistical_model_id` dropped entirely (mostly unreported, so a guess); model / fit sentences
 removed from every `design_notes` (2026-10-18), keeping what each table compares. **D6** (round 2): Thompson 2011

@@ -818,10 +818,10 @@ def test_control_timing_spot_checks(run_query):
                 "rpom_dss3_exoproteome_sw", "rpom_dss3_exoproteome_asw"]:
         assert find(key)["ct"] == "baseline", key  # Kaur 2018: vs day 1
 
-    # Weissberg 2025: day 11 vs axenic day 7 and day 18 vs axenic day 14 — matched by
-    # growth state, not sampling day (curation review D0).
+    # Weissberg 2025: day 11 vs axenic day 7 is matched by growth state (both exponential);
+    # day 18 vs axenic day 14 is not (nutrient limited vs death) -> mixed (D0, revised 2026-11-30).
     weissberg = "10.1101/2025.11.24.690089"
-    assert find("coculture_alteromonas_hot1a3_med4_rnaseq", weissberg)["ct"] == "matched"
+    assert find("coculture_alteromonas_hot1a3_med4_rnaseq", weissberg)["ct"] == "mixed"
     assert find("coculture_prochlorococcus_med4_hot1a3_rnaseq", weissberg)["ct"] == "matched"
 
 

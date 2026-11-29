@@ -170,7 +170,7 @@ publication:
       organism: Prochlorococcus MED4
       treatment_condition: Coculture with Alteromonas HOT1A3
       control_condition: Axenic
-      experimental_context: Log exponential day 11 and day 18 in PRO99-lowN at 24C under continuous light
+      experimental_context: Exponential day 11 and nutrient-limited day 18 in PRO99-lowN at 24C under continuous light
       omics_type: RNASEQ
       test_type: DESeq2
       treatment_type: [coculture]
@@ -183,12 +183,12 @@ publication:
       treatment_taxid: 28108
       treatment_assembly_accession: GCF_001578515.1
       table_scope: all_detected_genes
-      control_timing: matched
+      control_timing: mixed
       design_notes: >-
-        Matched by growth state, not by sampling day: the axenic MED4 control came from a separate
-        repeat experiment sampled on days 7 and 14 to match axenic MED4 growth dynamics (Methods p. 14).
-        day 11: coculture day 11 vs axenic day 7 (both exponential). day 18: coculture day 18 vs axenic
-        day 14 (death, axenic MED4 lost viability around day 11).
+        The axenic MED4 control came from a separate repeat experiment sampled on days 7 and 14 to match
+        axenic MED4 growth dynamics (Methods p. 14). day 11 is matched by growth state: coculture day 11 vs
+        axenic day 7, both exponential. day 18 is not: coculture day 18 (nutrient limited) vs axenic day 14
+        (death, axenic MED4 lost viability around day 11), so it compares a living culture with a dying one.
       data_caveats: []
       data_caveats_reviewed_on: "2026-11-19"
     growth_state_pro99lown_nutrient_starvation_med4_proteomics_axenic:

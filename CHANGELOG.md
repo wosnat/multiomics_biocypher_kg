@@ -87,6 +87,34 @@ tag with nothing logged.
 
 ### Data
 
+- MED4 hli genes carry the paper numbering hli1–hli22, each number on one gene. The numbers come
+  from the original MED4 annotation (Tolonen 2006 master gene table and BioCyc, which agree on
+  every gene both list) through the new curated `config/gene_name_overrides.yaml`. Before this,
+  twin copies that encode one identical protein each carried both numbers (PMM0816 and PMM1397
+  both read hli8 and hli18), and Cyanorak named PMM1317 `hli6` when it is hli13. As a result,
+  narrative "hli6" in Steglich 2006 and Thompson 2016 linked to PMM1317, and hli4, hli7, hli12,
+  hli17 and hli18 did not resolve. PMM1317 `gene_name` is now `hli13`; 12 genes changed.
+  Steglich 2006 gene mentions now resolve 51 of 51 (was 47), Thompson 2016 22 of 45 (was 20).
+- Zinser 2009 diel clusters: the peak times from Table 1 are clock hours (h = 0 is midnight,
+  4 h after the onset of dark; dawn 06:00, dusk 20:00). The cluster text called them "hours after
+  onset of dark", 4 h off, and several day-part labels were wrong (cluster 13, 03:24, read
+  "early morning"; cluster 9, 22:24, "late night"). All 16 periodic clusters now carry their
+  Table 1 peak time; six of them had none. Cluster 1 named psbA, psbD and psaA as members, but
+  per Table S1 psbA and psbD are in cluster 3 and psaA in cluster 4. Cluster 1 holds psbO,
+  psbH, psaC, psaD and psaE. The Zinser experiment gets a `data_notes` line saying it has no DE
+  table and is reached through its clusters.
+- Weissberg 2025 MED4 coculture vs axenic RNA-seq: `control_timing` `matched` -> `mixed`. Day 11
+  compares two exponential arms, but day 18 compares a nutrient-limited coculture with the axenic
+  day-14 control, which was dying.
+- Three pairs of experiments that shared one `name` now have distinct names: Hennon 2017 EZ55
+  (coculture / axenic), Aharonovich 2016 MIT9313 (5x10^6 / 0.5x10^6 inoculum), Biller 2018
+  NATL2A (axenic / coculture). Ids are unchanged.
+- DE tables reviewed for a one-sided sign split (spock): Doron 2016 syn9 WH7803 / WH8102 /
+  WH8109, Hennon 2017 axenic EZ55, Barreto 2022 axenic EZ55 pCO2. No caveat applies; each gets a
+  `data_notes` line saying why. Doron's 97–99% negative host genes from 30 min are the host
+  transcript decline the paper reports and confirms by qRT-PCR. The two EZ55 tables list only
+  significant genes, and both papers report the response as mostly down.
+
 - Publication "discusses" edges re-extracted for 59 of 60 papers with gpt-6.2-sol (was gpt-4.1 /
   gpt-5.4), and extracted for the first time for Alonso-Saez 2023 and Dominguez-Martin 2017.
   `Publication_discusses_gene` 2,145 -> 2,342 edges, `Publication_discusses_kegg_pathway`
