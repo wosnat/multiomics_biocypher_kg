@@ -3,6 +3,7 @@ import sys
 from pathlib import Path
 
 import pandas as pd
+import pytest
 
 sys.path.insert(0, str(Path(__file__).parent.parent / "scripts"))
 
@@ -198,6 +199,17 @@ def test_stated_significant_count_far_from_table_prompts(tmp_path):
 
 def test_stated_significant_count_close_to_table_no_prompt(tmp_path):
     assert not _stated_prompt(tmp_path, "2 significant genes")
+
+
+@pytest.mark.parametrize("detail", [
+    "Only MIT1002 genes significantly up",              # digits ending a strain name
+    "Table S1 lists only differentially expressed genes",  # digits ending a table name
+    "|log2FC| >= 1 differentially expressed",           # threshold, not a count
+    "log2FC \u2265 1 significant",
+    "0.5 significant",                                  # decimal
+])
+def test_stated_count_ignores_numbers_that_are_not_counts(tmp_path, detail):
+    assert not _stated_prompt(tmp_path, detail)
 
 
 def test_unknown_fold_change_provenance_value():

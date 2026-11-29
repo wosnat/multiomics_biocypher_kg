@@ -110,6 +110,18 @@ tag with nothing logged.
   factor, peptide count and a final ProQuant re-analysis; the KG applies only absolute
   log2FC >= 0.322 and p < 0.05 to the collapsed values, and marks 6 (HL vs LL) and 10 (ML vs LL).
   No edge or call changes.
+- Paperconfig text corrections (no edge or call changes):
+  - Ma 2022 (UTEX 2973 coculture with *E. coli*): the proteomics experiment's `table_scope` is now
+    `filtered_subset` (was `significant_only`). Table S4 holds 39 of the paper's 251 DE proteins,
+    the ones the authors link to cross-feeding, so it is not every significant protein. The RNA-seq
+    `table_scope_detail` now records both of the paper's cutoffs: Results and Fig. 2 give
+    log2FC > 1 with p < 0.05, while Methods give FC > 1.5 with padj <= 0.05. The KG applies the
+    Results cutoff.
+  - He 2022 (MED4 / NATL1A low salinity): `statistical_test` is now `edgeR` (was `DESeq`). The KG
+    loads the GEO GSE195946 tables, which are edgeR output, although the paper's Methods say DESeq.
+  - Lindell 2007 (MED4 P-SSP7 infection): the transcription-group `ClusteringAnalysis` no longer
+    lists `axenic` in `background_factors`. It now reads `[light]`, the same as its experiment and
+    every other phage-infection entry.
 - Low-signal level columns declared in ten papers, so `low_signal_reason` /
   `low_signal_basis` / `time_point_low_signal_count` are filled there:
   - Per-arm rule (`condition_at_column_minimum`, the arm has zero reads):
@@ -261,6 +273,10 @@ tag with nothing logged.
 
 ### Fixed
 
+- `validate_paperconfig.py` no longer reads a strain or table name ("MIT1002", "Table S1"), a
+  decimal, or a threshold ("|log2FC| >= 1") in `table_scope_detail` as a stated significant-gene
+  count. Before this fix, 6 of the 8 counts it found across the corpus were wrong (MIT1002 read
+  as 1002). The check prints a curator prompt and never fails validation.
 - Step 4 enforces one row per gene in a DE table (`enforce_one_row_per_gene`). When two rows
   resolve to one gene and one names it more directly (its own locus tag > a Tier-1 alias > an
   accession > a unique symbol > an ambiguous symbol settled by `gene_name`), the weaker row moves

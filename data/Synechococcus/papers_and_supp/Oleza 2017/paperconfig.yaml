@@ -163,7 +163,7 @@ publication:
           name_col: "Other reference"
           logfc_col: "Fold change Axenic vs Co-culture"
           fold_change_type: signed_linear   # +3 = 3-fold up, -3 = 3-fold down
-          logfc_threshold: 0   # p/q only: t-test P<0.05 (Fig. 2 legend), no fold cutoff
+          logfc_threshold: 0   # p only: the table's ANOVA p < 0.05 (Progenesis QI quantification), no fold cutoff
           adjusted_p_value_col: "Anova (p)"
           pvalue_threshold: 0.05
           timepoint: "10 days"

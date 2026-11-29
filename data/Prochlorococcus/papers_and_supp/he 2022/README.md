@@ -54,5 +54,6 @@ Auto-generated `*_resolved.txt` / `*_resolved_report.txt` are produced by prepar
 - One known duplicate resolution: `gene-RNA_41` → PMM0521 (frr), a
   pre-existing MED4 mapping quirk (5S-rRNA rrf/frr name collision), benign
   here (not_significant edge); filed in `plans/backlog.md`.
-- The paper's Methods say DESeq while the GEO tables carry edgeR's `logCPM`
-  signature; the config follows the paper (`test_type: DESeq`).
+- The paper's Methods say DESeq while the GEO tables carry edgeR's column set
+  (`logFC`, `logCPM`, `PValue`, `FDR`). The KG loads the GEO tables, so the config
+  records the method that produced them (`test_type: edgeR`, changed 2026-11-29).

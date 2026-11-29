@@ -25,6 +25,17 @@ up — this file is the index, not the plan.
       Processing, which `config/kegg_pathway_exclusions.yaml` keeps (as it already keeps Endocytosis,
       Peroxisome, Autophagy - animal, Lysosome biogenesis). Decide whether to exclude subcategory
       "Transport and catabolism" eukaryotic maps by id, then rebuild step 6.
+      **Measured 2026-11-29:** the problem is wider. ~60 eukaryotic signalling / cell-death /
+      organelle maps survive the category rule, and several are reached by many bacterial genes
+      through shared KOs (HIF-1 722, Peroxisome 631, Necroptosis 617, Peroxisome - yeast 600,
+      ISR 573, Phosphatidylinositol 471; ~6K gene→pathway memberships in all). **Do not pick the
+      maps by name.** KEGG's organism-specific lists (`/list/pathway/<org>`) are taxonomy-filtered:
+      MED4 (`pmm`) has HIF-1 / Necroptosis / AMPK KOs, but KEGG does not draw those maps for it.
+      They also overturn the name-based picks. Peroxisome 04146 and ISR 04156 *are* drawn for
+      `pmm` and `eco`, while Cell cycle - Caulobacter 04112 is not. Candidate rule: keep a map only
+      if KEGG draws it for ≥ 1 KG organism (or a KEGG genome in the KG's genera). Needs an id-level
+      exclusion key in `kegg_pathway_exclusions.yaml` (only category names are accepted today) and
+      a `### Breaking` entry.
 
 - [ ] **Migrate CB0101 to GCF_000179235.2 (2026-11-18).** The registry pins the 2010
       contig-level `GCF_000179235.1`; NCBI's current record is `.2` (Complete Genome, 2019, PacBio,
@@ -492,17 +503,14 @@ papers. Zero-count fold-change magnitudes stay under KG semantics.
         responses); Al-Hosani 2015 two significant `#NAME?` (-Inf) rows dropped.
       - *Gene ID*: Thompson 2016 repeated rows (PMM0817, PMM1399 at 0.5 h; PMM0870 rpmG vs rpsR
         at 8.5 h) — see "Two table rows → one gene" above. (Domínguez 2017 / Coe 2024: fixed 2026-11-25.)
-      - *Paperconfig text to check*: Ma 2022 RNA-seq table_scope_detail says FC > 1.5 / padj 0.05
-        but the paper uses log2 > 1 / p 0.05; Ma 2022 proteomics table_scope significant_only →
-        filtered_subset (39 selected of 251); Lindell 2007 background_factors [light] vs cluster entry
-        [axenic, light]; Moreno 2023 design_notes say unpaired t-test (cyano) vs paired (heterotroph),
-        and the heterotroph blocks use 3 of up to 6 raw runs undocumented; Oleza 2017 s5a comment
-        says t-test but the column is Anova (p); Johnson 2026b threshold comment "(reproduces
-        897 / 121)" is true only for the intersection of the two time points; barreto 2022 analysis
-        ids say vs_axenic but the tables are partner minus mean of partners; Thompson 2016 key
-        `light_stress_constant_dark_med4_rnaseq_dark` is the uninfected experiment; He 2022 test is
-        edgeR (GEO) not DESeq; directory "Tal 2009" is Tai 2009. Stale READMEs: barreto 2022,
-        Al-Hosani 2015, Hennon 2017, Moreno 2023 (growth_phase), Read 2017 (adjusted p confirmed).
+      - *Paperconfig text to check* (Ma 2022, Lindell 2007, Oleza 2017, Johnson 2026b and He 2022
+        fixed 2026-11-29): Moreno 2023 design_notes say unpaired t-test (cyano) vs paired
+        (heterotroph), and the heterotroph blocks use 3 of up to 6 raw runs undocumented; barreto
+        2022 analysis ids say vs_axenic but the tables are partner minus mean of partners (renaming
+        changes edge ids); Thompson 2016 key `light_stress_constant_dark_med4_rnaseq_dark` is the
+        uninfected experiment (renaming changes the Experiment id); directory "Tal 2009" is Tai 2009
+        (a path rename across configs). Stale READMEs: barreto 2022, Al-Hosani 2015, Hennon 2017,
+        Moreno 2023 (growth_phase), Read 2017 (adjusted p confirmed).
       - *Borderline calls to revisit*: Moreno 2023 Alteromonas MED4 light/dark 5 mM and SS120 light
         5 mM (shifted but summed signal < 1.9x, untagged); Kratzl S. elongatus proteomics tagged on a
         9% gap; Tai 2009 tagged on the authors words only; He 2022 headline counts (525/277) are raw
@@ -510,8 +518,8 @@ papers. Zero-count fold-change magnitudes stay under KG semantics.
         axenic 48 h median -3.0 from library collapse, tagged only as low-count inflation;
         Aharonovich `inoc_05e6` (median -0.36) untagged; Weissberg 2025 HOT1A3 day 89 vs 11
         (median -0.36) untagged.
-      - *Validator QA prompt false positives*: the stated-count parser reads "MIT1002" as 1002 and
-        the 1 in "|log2FC| >= 1" as a count; extend the significance-word anchor.
+      - *Validator QA stated-count parser* (name / decimal / threshold false positives fixed
+        2026-11-29): "516 down and 645 up significant" still reads only the last number (Ostrowski 2010).
 - [ ] **Microarray probe-level features** (removed from the DE-table-quality spec 2026-11-19,
       §10): `Experiment.array_design`, shared-probe paralog twins (edge `shares_probe_with` +
       caveat), and the per-design gene universe (which genes a significant-only array table could

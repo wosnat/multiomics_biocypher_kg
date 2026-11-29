@@ -11,7 +11,7 @@ publication:
       experimental_context: Axenic Prochlorococcus NATL1A in Pro99 medium at 21C under continuous light (10 uE m-2 s-1), acclimated
         through five rounds of transfer
       omics_type: RNASEQ
-      test_type: DESeq
+      test_type: edgeR   # the loaded GEO GSE195946 tables are edgeR output (logFC/logCPM/PValue/FDR); the paper Methods say DESeq
       treatment_type: [salt]
       background_factors: [axenic, light]
       medium: Pro99 natural seawater medium with reduced salinity
@@ -29,7 +29,7 @@ publication:
       experimental_context: Axenic Prochlorococcus MED4 in Pro99 medium at 21C under continuous light (10 uE m-2 s-1), acclimated
         through five rounds of transfer
       omics_type: RNASEQ
-      test_type: DESeq
+      test_type: edgeR   # the loaded GEO GSE195946 tables are edgeR output (logFC/logCPM/PValue/FDR); the paper Methods say DESeq
       treatment_type: [salt]
       background_factors: [axenic, light]
       medium: Pro99 natural seawater medium with reduced salinity

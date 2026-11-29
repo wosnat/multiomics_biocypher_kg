@@ -21,7 +21,7 @@ publication:
       treatment_organism: "Escherichia coli"
       treatment_taxid: 562
       table_scope: significant_only
-      table_scope_detail: "Tables S1 and S2 list only significantly DE genes (fold change > 1.5, padj < 0.05), split by direction"
+      table_scope_detail: "Tables S1 and S2 list only the 133 significantly DE genes (78 up / 55 down), split by direction. Results and Fig. 2 give the cutoff as log2 fold change > 1 and p < 0.05; Methods say fold change > 1.5 and padj <= 0.05. The KG applies the Results rule"
 
       design_notes: >-
         Methods do not state the RNA sampling day; the axenic control was collected "meanwhile" in the
@@ -45,8 +45,8 @@ publication:
       light_intensity: "100 umol photons m-2 s-1"
       treatment_organism: "Escherichia coli"
       treatment_taxid: 562
-      table_scope: significant_only
-      table_scope_detail: "Table S4 lists selected DE proteins (fold change > 1.2, P < 0.05 by t-test of 9 pairwise comparisons)"
+      table_scope: filtered_subset
+      table_scope_detail: "Table S4 lists 39 selected DE proteins (fold change > 1.2, P < 0.05 by t-test of 9 pairwise comparisons), the ones of the paper 251 that the authors associate with cross-feeding and metabolite exchange"
       data_caveats: []
       data_caveats_reviewed_on: "2026-11-19"
 
@@ -113,7 +113,7 @@ publication:
           name_col: "Protein"
           logfc_col: "log2_fold_change"
           prefiltered: true
-          table_scope: significant_only
+          table_scope: filtered_subset
           timepoint: "4 days"
           timepoint_hours: 96
           growth_phase: exponential

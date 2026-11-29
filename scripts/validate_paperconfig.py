@@ -2374,6 +2374,9 @@ _LEVEL_COLUMN_HINT = re.compile(
 
 
 _STATED_SIGNIFICANT = re.compile(
+    # The number must stand alone: not the tail of a name ("MIT1002", "Table S1"), not a
+    # decimal, and not the right side of a comparison ("|log2FC| >= 1 ...").
+    r"(?<![\w.])(?<![<>=\u2264\u2265]\s)(?<![<>=\u2264\u2265])"
     r"(\d[\d,]*)\s+(?:\w+\s+){0,2}(?:significant|significantly|differentially|DE\b)",
     re.IGNORECASE)
 
