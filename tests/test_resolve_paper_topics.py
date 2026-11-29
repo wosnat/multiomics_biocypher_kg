@@ -76,6 +76,15 @@ def test_match_strain():
     assert _match_strain("prochlorococcus med4", strains) == "Prochlorococcus MED4"  # ci
     assert _match_strain("all", strains) is None
     assert _match_strain("", strains) is None
+    assert _match_strain("unspecified", strains) is None
+    assert _match_strain("MED4", strains) == "Prochlorococcus MED4"  # unique substring
+    assert _match_strain("Prochlorococcus", strains) is None        # ambiguous substring
+
+
+def test_match_strain_retired_phage_label():
+    """topics.json written before the generic Phage organism was retired."""
+    strains = ["Prochlorococcus MED4", "Prochlorococcus phage P-HM2"]
+    assert _match_strain("Phage", strains) == "Prochlorococcus phage P-HM2"
 
 
 # ── Gene mention resolution (strain-aware) ──
@@ -184,3 +193,65 @@ def test_gene_all_unresolved_yields_one_audit_record(med4_mapping, mit9313_mappi
     assert len(recs) == 1
     assert recs[0]["locus_tag"] is None
     assert recs[0]["strain"] == "all"
+
+
+def test_gene_phage_mention_never_lands_on_host(med4_mapping):
+    """A phage-attributed psbA must not resolve to the host's psbA (PMM0223)."""
+    cache = {"Prochlorococcus MED4": med4_mapping}
+    recs = resolve_gene_mention(
+        {"surface_form": "psbA", "gene_name": "psbA", "identifiers": [],
+         "strain": "Phage", "prominence": "central"},
+        ["Prochlorococcus MED4", "Prochlorococcus phage P-SSP7"], cache)
+    assert len(recs) == 1
+    assert recs[0]["locus_tag"] is None
+    assert recs[0]["strain"] == "Prochlorococcus phage P-SSP7"
+    assert recs[0]["resolution_method"] == "no_mapping"
+
+
+def test_gene_stale_strain_not_fanned_out(med4_mapping, mit9313_mapping):
+    """A specific label matching no paper strain stays unresolved, not generic."""
+    cache = {"Prochlorococcus MED4": med4_mapping,
+             "Prochlorococcus MIT9313": mit9313_mapping}
+    recs = resolve_gene_mention(
+        {"surface_form": "ntcA", "gene_name": "ntcA", "identifiers": [],
+         "strain": "Synechococcus WH8102", "prominence": "central"},
+        ["Prochlorococcus MED4", "Prochlorococcus MIT9313"], cache)
+    assert len(recs) == 1
+    assert recs[0]["locus_tag"] is None
+    assert recs[0]["resolution_method"] == "stale_strain"
+
+
+def test_gene_stale_strain_resolves_by_strain_specific_id(med4_mapping, mit9313_mapping):
+    """A misattributed locus tag still names its own genome's gene."""
+    cache = {"Prochlorococcus MED4": med4_mapping,
+             "Prochlorococcus MIT9313": mit9313_mapping}
+    recs = resolve_gene_mention(
+        {"surface_form": "ntcA", "gene_name": "ntcA", "identifiers": ["PMT0956"],
+         "strain": "Synechococcus WH8102", "prominence": "central"},
+        ["Prochlorococcus MED4", "Prochlorococcus MIT9313"], cache)
+    assert [(r["strain"], r["locus_tag"]) for r in recs] == [
+        ("Prochlorococcus MIT9313", "PMT0956")]
+
+
+def test_gene_unspecified_symbol_not_fanned_out(med4_mapping, mit9313_mapping):
+    """'unspecified' = the LLM could not tell: a bare symbol stays unresolved."""
+    cache = {"Prochlorococcus MED4": med4_mapping,
+             "Prochlorococcus MIT9313": mit9313_mapping}
+    recs = resolve_gene_mention(
+        {"surface_form": "ntcA", "gene_name": "ntcA", "identifiers": [],
+         "strain": "unspecified", "prominence": "central"},
+        ["Prochlorococcus MED4", "Prochlorococcus MIT9313"], cache)
+    assert len(recs) == 1
+    assert recs[0]["locus_tag"] is None
+    assert recs[0]["resolution_method"] == "unspecified_strain"
+
+
+def test_gene_unspecified_resolves_by_locus_tag(med4_mapping, mit9313_mapping):
+    cache = {"Prochlorococcus MED4": med4_mapping,
+             "Prochlorococcus MIT9313": mit9313_mapping}
+    recs = resolve_gene_mention(
+        {"surface_form": "PMM0552", "gene_name": "", "identifiers": ["PMM0552"],
+         "strain": "unspecified", "prominence": "peripheral"},
+        ["Prochlorococcus MED4", "Prochlorococcus MIT9313"], cache)
+    assert [(r["strain"], r["locus_tag"]) for r in recs] == [
+        ("Prochlorococcus MED4", "PMM0552")]

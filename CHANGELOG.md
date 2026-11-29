@@ -87,6 +87,15 @@ tag with nothing logged.
 
 ### Data
 
+- Publication "discusses" edges re-extracted for 59 of 60 papers with gpt-6.2-sol (was gpt-4.1 /
+  gpt-5.4), and extracted for the first time for Alonso-Saez 2023 and Dominguez-Martin 2017.
+  `Publication_discusses_gene` 2,145 -> 2,342 edges, `Publication_discusses_kegg_pathway`
+  232 -> 514. The new extraction keeps to genes the prose names: genes printed only in a
+  main-text table or figure are no longer linked (e.g. Tai 2009 Table 4, Koch 2019 Fig. 3), and
+  group mentions ("Calvin cycle enzymes") no longer expand to every member. Ford 2021 keeps its
+  previous extraction: the new one names most binding proteins by Cyanorak cluster id, which
+  does not resolve to genes.
+
 - Barreto 2022 (10.1038/s43705-022-00197-2, EZ55 RNA-seq): the three 800 ppm partner experiments
   (Tables S12–S14) were described as each partner's deviation from the mean coculture response at
   800 ppm. They are the partner x pCO2 interaction: how much more (or less) an EZ55 gene responds
@@ -261,6 +270,10 @@ tag with nothing logged.
 
 ### Changed
 
+- `/extract-discussed-topics` defaults to gpt-6.2-sol (`reasoning.effort` medium; GPT-6 takes no
+  `temperature` and no flex tier). The prompt attributes a gene a phage carries to the phage,
+  even when the host has a homolog.
+
 - `/interproscan-run` runs InterProScan 6 (the `ebi-pf-team/interproscan6` 6.0.3.0 Nextflow
   pipeline, Docker profile, `--interpro 111.0`, data under `$INTERPROSCAN_DATA_DIR/v6/data`)
   instead of the InterProScan 5 Docker image, which has no build past InterPro 109. The parser
@@ -272,6 +285,13 @@ tag with nothing logged.
   `alpha-deploy` release container) and `--baseline PATH` for a non-committed baseline file.
 
 ### Fixed
+
+- Publication "discusses" edges: a gene mention whose strain is `unspecified`, or names a strain
+  the paper does not list, no longer fans out to every paper strain by gene symbol. It resolves
+  only through strain-specific identifiers (locus tags, protein accessions). After the generic
+  `Phage` organism was retired, phage genes such as psbA, hli and phoH had been linked to the
+  host gene of the same name. `all` still fans out. Mentions of a retired strain label are
+  reported as `stale_strain` in `resolution_report.txt`.
 
 - `validate_paperconfig.py` no longer reads a strain or table name ("MIT1002", "Table S1"), a
   decimal, or a threshold ("|log2FC| >= 1") in `table_scope_detail` as a stated significant-gene
