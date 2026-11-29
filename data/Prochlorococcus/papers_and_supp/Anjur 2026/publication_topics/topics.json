@@ -5,27 +5,24 @@
     "strains": [
       "Prochlorococcus MIT9301"
     ],
-    "model": "gpt-5.4",
+    "model": "gpt-6.2-sol",
     "n_chunks": 1,
     "chunk_pages": 15,
-    "self_assessment": "medium",
+    "self_assessment": "high",
     "uncaptured_identifiers": "none",
     "uncaptured_identifiers_note": "",
-    "extracted_at": "2026-10-18T10:26:37.936143",
-    "input_tokens": 25034,
-    "output_tokens": 952,
-    "curation_note": "2026-10-18 manual review: removed pilB gene + type IV pilus pathway (the Introduction cites them for the Synechococcus elongatus PCC7942 mutant, not Prochlorococcus; strain unspecified would have resolved them onto MIT9301). Added pstS identifier WP_041484704.1 from Supplementary Information Fig. 5 (PstS alignment), which pins the paralog to the DE copy P9301_12391."
+    "extracted_at": "2026-11-29T09:37:01.169720",
+    "input_tokens": 36119,
+    "output_tokens": 1506
   },
   "genes": [
     {
       "surface_form": "pstS",
       "gene_name": "pstS",
-      "identifiers": [
-        "WP_041484704.1"
-      ],
+      "identifiers": [],
       "strain": "Prochlorococcus MIT9301",
       "prominence": "central",
-      "evidence": "“the inorganic phosphate uptake genes pstS, A, B, C were significantly more expressed in biofilm forming cells” (Results, p4-5)"
+      "evidence": "\u201cThe inorganic phosphate uptake genes pstS, pstA, pstB, and pstC were more expressed in biofilm-forming cells\u201d (Results, Fig. 3B caption, p5)"
     },
     {
       "surface_form": "pstA",
@@ -33,7 +30,7 @@
       "identifiers": [],
       "strain": "Prochlorococcus MIT9301",
       "prominence": "central",
-      "evidence": "“the inorganic phosphate uptake genes pstS, A, B, C were significantly more expressed in biofilm forming cells” (Results, p4-5)"
+      "evidence": "\u201cThe inorganic phosphate uptake genes pstS, pstA, pstB, and pstC were more expressed in biofilm-forming cells\u201d (Results, Fig. 3B caption, p5)"
     },
     {
       "surface_form": "pstB",
@@ -41,7 +38,7 @@
       "identifiers": [],
       "strain": "Prochlorococcus MIT9301",
       "prominence": "central",
-      "evidence": "“the inorganic phosphate uptake genes pstS, A, B, C were significantly more expressed in biofilm forming cells” (Results, p4-5)"
+      "evidence": "\u201cThe inorganic phosphate uptake genes pstS, pstA, pstB, and pstC were more expressed in biofilm-forming cells\u201d (Results, Fig. 3B caption, p5)"
     },
     {
       "surface_form": "pstC",
@@ -49,7 +46,7 @@
       "identifiers": [],
       "strain": "Prochlorococcus MIT9301",
       "prominence": "central",
-      "evidence": "“the inorganic phosphate uptake genes pstS, A, B, C were significantly more expressed in biofilm forming cells” (Results, p4-5)"
+      "evidence": "\u201cThe inorganic phosphate uptake genes pstS, pstA, pstB, and pstC were more expressed in biofilm-forming cells\u201d (Results, Fig. 3B caption, p5)"
     },
     {
       "surface_form": "phoR",
@@ -57,57 +54,55 @@
       "identifiers": [],
       "strain": "Prochlorococcus MIT9301",
       "prominence": "central",
-      "evidence": "“while phoR, a negative regulator of the pst genes, was more expressed in planktonic cells” (Results, p4-5)"
+      "evidence": "\u201cphoR, a negative regulator of the pst genes, was more expressed in planktonic cells\u201d (Results, p4)"
     },
     {
-      "surface_form": "rubisco",
-      "gene_name": "",
-      "identifiers": [],
-      "strain": "Prochlorococcus MIT9301",
-      "prominence": "central",
-      "evidence": "“photosynthesis-related genes, including those related to rubisco and chlorophyll synthesis, were expressed significantly more in planktonic cells” (Results, p5)"
-    },
-    {
-      "surface_form": "ebfG",
+      "surface_form": "homologue of ebfG",
       "gene_name": "ebfG",
       "identifiers": [],
       "strain": "Prochlorococcus MIT9301",
       "prominence": "central",
-      "evidence": "“we identified a homologue of ebfG... that was also expressed significantly more in adherent cells” (Results, p5)"
+      "evidence": "\u201cwe identified a homologue of ebfG, a small secreted protein required for biofilm formation in Synechococcus elongatus\u201d (Results, p5)"
     },
     {
-      "surface_form": "pteB",
-      "gene_name": "pteB",
+      "surface_form": "pilB",
+      "gene_name": "pilB",
       "identifiers": [],
-      "strain": "Prochlorococcus MIT9301",
+      "strain": "unspecified",
       "prominence": "peripheral",
-      "evidence": "“For identification of pteB, an HMMsearch of all proteins in a given strain...” (Methods, p11)"
+      "evidence": "\u201crequires inactivation of a type IV pilus gene pilB\u201d (Introduction, p1; Synechococcus elongatus comparison)"
     }
   ],
   "pathways": [
     {
-      "surface_form": "inorganic phosphate uptake / phosphate transport",
-      "kegg_pathway_id": "",
+      "surface_form": "Phosphate transport pathway (ABC transporters)",
+      "kegg_pathway_id": "map02010",
       "prominence": "central",
-      "evidence": "“the inorganic phosphate uptake genes pstS, A, B, C were significantly more expressed in biofilm forming cells” (Results, p4-5)"
+      "evidence": "\u201cBlue points correspond to genes in the phosphate transport pathway\u201d (Results, Fig. 3A caption, p5)"
     },
     {
-      "surface_form": "photosynthesis",
+      "surface_form": "Photosynthesis",
       "kegg_pathway_id": "map00195",
       "prominence": "central",
-      "evidence": "“all light-dependent photosystem genes and several additional photosynthesis-related genes... were expressed significantly more in planktonic cells” (Results, p5)"
+      "evidence": "\u201call light-dependent photosystem genes and several additional photosynthesis-related genes\u201d (Results, p5)"
     },
     {
-      "surface_form": "carbon fixation in photosynthetic organisms",
+      "surface_form": "Photosynthetic carbon fixation",
       "kegg_pathway_id": "map00710",
       "prominence": "central",
-      "evidence": "“photosynthesis-related genes, including those related to rubisco... were expressed significantly more in planktonic cells” (Results, p5)"
+      "evidence": "\u201cthe excess carbon fixed by these cells must either be released or respired\u201d (Results, p4)"
     },
     {
-      "surface_form": "chlorophyll synthesis",
+      "surface_form": "Chlorophyll synthesis (porphyrin metabolism)",
       "kegg_pathway_id": "map00860",
       "prominence": "central",
-      "evidence": "“photosynthesis-related genes, including those related to rubisco and chlorophyll synthesis” (Results, p5)"
+      "evidence": "\u201cincluding those related to rubisco and chlorophyll synthesis, were expressed significantly more in planktonic cells\u201d (Results, p5)"
+    },
+    {
+      "surface_form": "Bacterial biofilm formation pathways",
+      "kegg_pathway_id": "",
+      "prominence": "central",
+      "evidence": "\u201cthese results suggest that Prochlorococcus may use common bacterial biofilm formation pathways\u201d (Results, p5)"
     }
   ]
 }

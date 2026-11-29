@@ -7,74 +7,80 @@
       "Synechococcus WH7803",
       "Synechococcus WH8102"
     ],
-    "model": "gpt-4.1",
+    "model": "gpt-6.2-sol",
+    "n_chunks": 1,
+    "chunk_pages": 15,
     "self_assessment": "high",
-    "assessment_notes": "All genes discussed in the main text with explicit identifiers were captured. No KEGG pathways were explicitly named.",
     "uncaptured_identifiers": "some",
-    "uncaptured_identifiers_note": "Supporting Information Tables and Figure 1 may contain additional locus tags or abbreviated IDs not discussed in the main text.",
-    "extracted_at": "2026-06-04T10:12:47.662590",
-    "input_tokens": 15069,
-    "output_tokens": 1252,
+    "uncaptured_identifiers_note": "Fig. 1 prints YP_165167.1 and YP_167397.1 without naming them individually in the prose; \u00a73.2.2 prints YP_168655.1 for the out-of-scope D. shibae DFL-12 flagellin. Supporting tables were not supplied.",
+    "extracted_at": "2026-11-29T10:32:02.755623",
+    "input_tokens": 20890,
+    "output_tokens": 1756,
     "resolution": {
-      "gene_records": 10,
-      "genes_resolved": 7,
+      "gene_records": 12,
+      "genes_resolved": 6,
       "gene_methods": {
-        "multi:v": 7,
-        "unresolved": 3
+        "unresolved": 4,
+        "multi:v": 6,
+        "unspecified_strain": 2
       },
-      "pathway_records": 0,
-      "pathways_resolved": 0,
-      "pathway_methods": {},
+      "pathway_records": 1,
+      "pathways_resolved": 1,
+      "pathway_methods": {
+        "id": 1
+      },
       "paper_strains": [
         "Ruegeria pomeroyi DSS-3",
         "Synechococcus WH7803",
         "Synechococcus WH8102"
       ],
-      "captured_identifiers": 10,
+      "captured_identifiers": 9,
       "truncated_identifiers": 0,
       "truncated_examples": [],
       "unresolved_reasons": {
-        "lookup_miss": 3
+        "lookup_miss": 3,
+        "unspecified_strain": 2,
+        "descriptive_only": 1
       }
     }
   },
   "genes": [
     {
-      "surface_form": "YP_165722.1",
+      "surface_form": "RTX-like serralysin peptidase YP_165625.1",
       "gene_name": "",
       "identifiers": [
-        "YP_165722.1"
+        "YP_165625.1"
       ],
       "prominence": "central",
-      "evidence": "Two potential polysaccharide hydrolases YP_165722.1 and YP_167436.1 were previously detected in natural seawater experiments (see [15]) (Results, p4)",
+      "evidence": "\u201cTwo of the peptidase proteins, YP_165625.1 and YP_167620.1, are RTX-like toxins\u201d (Results and discussion, \u00a73.1.2, p4)",
       "mention_strain": "Ruegeria pomeroyi DSS-3",
       "strain": "Ruegeria pomeroyi DSS-3",
-      "locus_tag": "SPO0459",
-      "resolved_from": "YP_165722.1",
-      "resolution_method": "multi:v"
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
     },
     {
-      "surface_form": "YP_167436.1",
+      "surface_form": "RTX-like serralysin peptidase YP_167620.1",
       "gene_name": "",
       "identifiers": [
-        "YP_167436.1"
+        "YP_167620.1"
       ],
       "prominence": "central",
-      "evidence": "Two potential polysaccharide hydrolases YP_165722.1 and YP_167436.1 were previously detected in natural seawater experiments (see [15]) (Results, p4)",
+      "evidence": "\u201cTwo of the peptidase proteins, YP_165625.1 and YP_167620.1, are RTX-like toxins\u201d (Results and discussion, \u00a73.1.2, p4)",
       "mention_strain": "Ruegeria pomeroyi DSS-3",
       "strain": "Ruegeria pomeroyi DSS-3",
-      "locus_tag": "SPO2210",
-      "resolved_from": "YP_167436.1",
-      "resolution_method": "multi:v"
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
     },
     {
-      "surface_form": "YP_165360.1",
+      "surface_form": "Imelysin peptidase",
       "gene_name": "",
       "identifiers": [
         "YP_165360.1"
       ],
       "prominence": "central",
-      "evidence": "The third identified peptidase, YP_165360.1, was detected in the presence of both Synechococcus strains but not in previous reports (Fig. 1) (Results, p4)",
+      "evidence": "\u201cThe third identified peptidase, YP_165360.1, was detected in the presence of both Synechococcus strains but not in previous reports\u201d (Results and discussion, \u00a73.1.2, p4)",
       "mention_strain": "Ruegeria pomeroyi DSS-3",
       "strain": "Ruegeria pomeroyi DSS-3",
       "locus_tag": "SPO0086",
@@ -82,41 +88,41 @@
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "YP_165625.1",
+      "surface_form": "pectin hydrolase",
       "gene_name": "",
       "identifiers": [
-        "YP_165625.1"
+        "YP_165722.1"
       ],
       "prominence": "central",
-      "evidence": "Two of the peptidase proteins, YP_165625.1 and YP_167620.1, are RTX-like toxins [32] and were commonly found in previous exoproteomic analyses (Results, p4)",
+      "evidence": "\u201cWhile the pectin hydrolase is highly conserved within the Roseobacter clade, the sialidase-like enzyme is strain-specific\u201d (Results and discussion, \u00a73.1.2, p4; ID matched in Fig. 1, p5)",
       "mention_strain": "Ruegeria pomeroyi DSS-3",
       "strain": "Ruegeria pomeroyi DSS-3",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
+      "locus_tag": "SPO0459",
+      "resolved_from": "YP_165722.1",
+      "resolution_method": "multi:v"
     },
     {
-      "surface_form": "YP_167620.1",
+      "surface_form": "sialidase-like enzyme",
       "gene_name": "",
       "identifiers": [
-        "YP_167620.1"
+        "YP_167436.1"
       ],
       "prominence": "central",
-      "evidence": "Two of the peptidase proteins, YP_165625.1 and YP_167620.1, are RTX-like toxins [32] and were commonly found in previous exoproteomic analyses (Results, p4)",
+      "evidence": "\u201cWhile the pectin hydrolase is highly conserved within the Roseobacter clade, the sialidase-like enzyme is strain-specific\u201d (Results and discussion, \u00a73.1.2, p4; ID matched in Fig. 1, p5)",
       "mention_strain": "Ruegeria pomeroyi DSS-3",
       "strain": "Ruegeria pomeroyi DSS-3",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
+      "locus_tag": "SPO2210",
+      "resolved_from": "YP_167436.1",
+      "resolution_method": "multi:v"
     },
     {
-      "surface_form": "YP_167457.1",
+      "surface_form": "Bactofilin",
       "gene_name": "",
       "identifiers": [
         "YP_167457.1"
       ],
-      "prominence": "central",
-      "evidence": "YP_167457.1 and YP_165745.1 are two proteins with a potential role in interactions. A conserved domain (pfam07484), named 'phage tail collar,' found in the latter protein (YP_165745.1)... (Results, p4)",
+      "prominence": "peripheral",
+      "evidence": "\u201cYP_167457.1 and YP_165745.1 are two proteins with a potential role in interactions.\u201d (Results and discussion, \u00a73.1.2, p4; protein label in Fig. 1, p5)",
       "mention_strain": "Ruegeria pomeroyi DSS-3",
       "strain": "Ruegeria pomeroyi DSS-3",
       "locus_tag": "SPO2231",
@@ -124,13 +130,13 @@
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "YP_165745.1",
+      "surface_form": "phage tail collar domain-containing interaction protein",
       "gene_name": "",
       "identifiers": [
         "YP_165745.1"
       ],
       "prominence": "central",
-      "evidence": "YP_167457.1 and YP_165745.1 are two proteins with a potential role in interactions. A conserved domain (pfam07484), named 'phage tail collar,' found in the latter protein (YP_165745.1)... (Results, p4)",
+      "evidence": "\u201cA conserved domain (pfam07484), named \u201cphage tail collar,\u201d found in the latter protein (YP_165745.1), is known to be involved in plant-microbe interactions\u201d (Results and discussion, \u00a73.1.2, p4)",
       "mention_strain": "Ruegeria pomeroyi DSS-3",
       "strain": "Ruegeria pomeroyi DSS-3",
       "locus_tag": "SPO0483",
@@ -138,13 +144,13 @@
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "YP_167486.1",
+      "surface_form": "major capsid protein",
       "gene_name": "",
       "identifiers": [
         "YP_167486.1"
       ],
       "prominence": "central",
-      "evidence": "the major capsid protein YP_167486.1 was also abundantly detected in the co-culture with Synechococcus sp. WH8102 (Results, p5)",
+      "evidence": "\u201cthe major capsid protein YP_167486.1 was also abundantly detected in the co-culture with Synechococcus sp. WH8102.\u201d (Results and discussion, \u00a73.1.3, p5)",
       "mention_strain": "Ruegeria pomeroyi DSS-3",
       "strain": "Ruegeria pomeroyi DSS-3",
       "locus_tag": "SPO2261",
@@ -152,13 +158,13 @@
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "PaxA (YP_165496.1)",
+      "surface_form": "PaxA",
       "gene_name": "PaxA",
       "identifiers": [
         "YP_165496.1"
       ],
       "prominence": "central",
-      "evidence": "Notable in the co-cultures was the complete absence of PaxA (YP_165496.1). This RTX-like toxin represents over 50% of the total exoproteome of R. pomeroyi DSS-3 when grown in optimal laboratory conditions (Results, p5)",
+      "evidence": "\u201cNotable in the co-cultures was the complete absence of PaxA (YP_165496.1).\u201d (Results and discussion, \u00a73.1.4, p5)",
       "mention_strain": "Ruegeria pomeroyi DSS-3",
       "strain": "Ruegeria pomeroyi DSS-3",
       "locus_tag": null,
@@ -166,19 +172,51 @@
       "resolution_method": "unresolved"
     },
     {
-      "surface_form": "YP_168655.1",
+      "surface_form": "superoxide dismutase",
       "gene_name": "",
-      "identifiers": [
-        "YP_168655.1"
-      ],
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201cIn our exoproteomic survey we detected superoxide dismutase and catalase/peroxidase\u201d (Results and discussion, \u00a73.2.4, p7)",
+      "mention_strain": "unspecified",
+      "strain": "unspecified",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unspecified_strain"
+    },
+    {
+      "surface_form": "catalase/peroxidase",
+      "gene_name": "",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201cIn our exoproteomic survey we detected superoxide dismutase and catalase/peroxidase\u201d (Results and discussion, \u00a73.2.4, p7)",
+      "mention_strain": "unspecified",
+      "strain": "unspecified",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unspecified_strain"
+    },
+    {
+      "surface_form": "secreted nucleotidase",
+      "gene_name": "",
+      "identifiers": [],
       "prominence": "central",
-      "evidence": "The flagellin protein YP_168655.1 represented 37.5% of the global proteome. These motility proteins had previously been shown to have an important role in the lifestyle of D. shibae DFL-12 [15] (Results, p7)",
-      "mention_strain": "Dinoroseobacter shibae DFL-12",
+      "evidence": "\u201conly one was detected in all three strains (a highly conserved secreted nucleotidase)\u201d (Results and discussion, \u00a73.2.4, p7)",
+      "mention_strain": "Ruegeria pomeroyi DSS-3",
       "strain": "Ruegeria pomeroyi DSS-3",
-      "locus_tag": "SPO3459",
-      "resolved_from": "YP_168655.1",
-      "resolution_method": "multi:v"
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
     }
   ],
-  "pathways": []
+  "pathways": [
+    {
+      "surface_form": "ABC transporters",
+      "kegg_pathway_id_raw": "map02010",
+      "prominence": "central",
+      "evidence": "\u201cActive ABC and TRAP transporters represented over 40% of the total abundance of exoproteins in the co-cultures\u201d (Results and discussion, \u00a73.1.1, p4)",
+      "pathway_id": "ko02010",
+      "pathway_name": "abc transporters",
+      "resolution_method": "id"
+    }
+  ]
 }

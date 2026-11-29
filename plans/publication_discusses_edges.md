@@ -143,8 +143,10 @@ per-strain), so each gene mention must resolve to a *specific* strain's Gene nod
   - identifier present → strain implied by the locus-tag prefix; resolve 1:1 in that
     strain (prefix mismatch with the attributed strain = logged, identifier wins).
   - gene_name + specific strain → resolve in that strain's `gene_id_mapping`.
-  - gene_name + `all`/`unspecified` → resolve in **each paper-strain** mapping; emit one
-    edge per strain that resolves. **Bounded to the paper's strains, never all 23** — a
+  - gene_name + `all` → resolve in **each paper-strain** mapping; emit one
+    edge per strain that resolves. (2026-11-29: `unspecified` no longer fans out — it
+    resolves only through a strain-specific identifier; a label matching no paper strain
+    is `stale_strain`, or resolves via its identifier, never via a symbol.) **Bounded to the paper's strains, never all 23** — a
     genus-level "ntcA" in a MED4+MIT9313 paper yields 2 edges, not 23.
 - Pathways are strain-agnostic (global `ko*`) — multi-strain does not affect them.
 - **v2 option (noted, not built):** genus-level concepts could instead link

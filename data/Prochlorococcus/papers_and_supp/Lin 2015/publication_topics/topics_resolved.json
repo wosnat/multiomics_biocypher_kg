@@ -1,40 +1,53 @@
 {
   "metadata": {
     "paper": "Lin 2015",
-    "doi": null,
+    "doi": "10.1111/1462-2920.13104",
     "strains": [
-      "Prochlorococcus NATL2A"
+      "Prochlorococcus NATL2A",
+      "Prochlorococcus phage P-SSM2"
     ],
-    "model": "gpt-4.1",
+    "model": "gpt-6.2-sol",
+    "n_chunks": 1,
+    "chunk_pages": 15,
     "self_assessment": "high",
-    "assessment_notes": "All genes and pathways are explicitly named in the main text and figures. Strain attribution is clear.",
     "uncaptured_identifiers": "some",
-    "uncaptured_identifiers_note": "Table S4 and S3 likely list additional locus tags and gene ids not included here; some abbreviated ids in figures.",
-    "extracted_at": "2026-06-04T10:03:53.780587",
-    "input_tokens": 21413,
-    "output_tokens": 3129,
+    "uncaptured_identifiers_note": "Figures 1C and 2A\u2013C show identifiers for genes not named in the narrative, and the Methods list g20 and g61; supplementary tables S2\u2013S5 were not supplied.",
+    "extracted_at": "2026-11-29T09:47:54.111074",
+    "input_tokens": 28740,
+    "output_tokens": 4582,
     "resolution": {
-      "gene_records": 26,
-      "genes_resolved": 19,
+      "gene_records": 35,
+      "genes_resolved": 23,
       "gene_methods": {
         "multi:v": 16,
-        "unresolved": 7,
+        "no_mapping": 5,
+        "unspecified_strain": 1,
+        "unresolved": 6,
+        "locus_tag:v": 4,
         "multi_named:v": 3
       },
-      "pathway_records": 5,
-      "pathways_resolved": 4,
+      "pathway_records": 9,
+      "pathways_resolved": 9,
       "pathway_methods": {
-        "id": 4,
-        "unresolved": 1
+        "id": 9
       },
       "paper_strains": [
-        "Prochlorococcus NATL2A"
+        "Prochlorococcus NATL2A",
+        "Prochlorococcus phage P-SSM2"
       ],
-      "captured_identifiers": 26,
-      "truncated_identifiers": 0,
-      "truncated_examples": [],
+      "captured_identifiers": 10,
+      "truncated_identifiers": 4,
+      "truncated_examples": [
+        "0438",
+        "0442",
+        "0453",
+        "1997"
+      ],
       "unresolved_reasons": {
-        "lookup_miss": 7
+        "no_mapping": 5,
+        "unspecified_strain": 1,
+        "lookup_miss": 5,
+        "descriptive_only": 1
       }
     }
   },
@@ -42,11 +55,9 @@
     {
       "surface_form": "pstS",
       "gene_name": "pstS",
-      "identifiers": [
-        "pstS"
-      ],
+      "identifiers": [],
       "prominence": "central",
-      "evidence": "Transcripts of the P-acquisition genes in the uninfected cells were enriched after P limitation, including the high-affinity phosphate-binding protein gene pstS. (Summary, p1)",
+      "evidence": "\u201cAfter infection, the host pstS transcript number decreased\u201d (Results and discussion, p. 455)",
       "mention_strain": "Prochlorococcus NATL2A",
       "strain": "Prochlorococcus NATL2A",
       "locus_tag": "PMN2A_0441",
@@ -54,27 +65,38 @@
       "resolution_method": "multi:v"
     },
     {
+      "surface_form": "pstS",
+      "gene_name": "pstS",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cg247 and pstS were the only two genes differentially expressed\u201d (Results and discussion, p. 454)",
+      "mention_strain": "Prochlorococcus phage P-SSM2",
+      "strain": "Prochlorococcus phage P-SSM2",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "no_mapping"
+    },
+    {
       "surface_form": "g247",
       "gene_name": "",
       "identifiers": [
-        "g247"
+        "g247",
+        "PhCOG173"
       ],
       "prominence": "central",
-      "evidence": "pstS and its adjacent gene g247 of unknown function were the only phage genes that were enriched under P-limited conditions. (Summary, p1)",
-      "mention_strain": "Prochlorococcus NATL2A",
-      "strain": "Prochlorococcus NATL2A",
+      "evidence": "\u201cg247 and pstS were the only two genes differentially expressed\u201d (Results and discussion, p. 454)",
+      "mention_strain": "Prochlorococcus phage P-SSM2",
+      "strain": "Prochlorococcus phage P-SSM2",
       "locus_tag": null,
       "resolved_from": "",
-      "resolution_method": "unresolved"
+      "resolution_method": "no_mapping"
     },
     {
       "surface_form": "phoB",
       "gene_name": "phoB",
-      "identifiers": [
-        "phoB"
-      ],
+      "identifiers": [],
       "prominence": "central",
-      "evidence": "many genes with enriched transcripts (phoB, phoR, pstB, pstS, phoA, phoE, ptrA, pstC and pstA) are related to P acquisition (pho regulon genes) (p3)",
+      "evidence": "\u201cthe host response regulator PhoB can bind to the conserved pho box sequences\u201d (Results and discussion, p. 454)",
       "mention_strain": "Prochlorococcus NATL2A",
       "strain": "Prochlorococcus NATL2A",
       "locus_tag": "PMN2A_0436",
@@ -84,11 +106,9 @@
     {
       "surface_form": "phoR",
       "gene_name": "phoR",
-      "identifiers": [
-        "phoR"
-      ],
+      "identifiers": [],
       "prominence": "central",
-      "evidence": "many genes with enriched transcripts (phoB, phoR, pstB, pstS, phoA, phoE, ptrA, pstC and pstA) are related to P acquisition (pho regulon genes) (p3)",
+      "evidence": "\u201cphoR (encoding a phosphate-sensing histidine kinase)\u201d (Results and discussion, p. 453)",
       "mention_strain": "Prochlorococcus NATL2A",
       "strain": "Prochlorococcus NATL2A",
       "locus_tag": "PMN2A_0437",
@@ -98,11 +118,9 @@
     {
       "surface_form": "pstB",
       "gene_name": "pstB",
-      "identifiers": [
-        "pstB"
-      ],
+      "identifiers": [],
       "prominence": "central",
-      "evidence": "many genes with enriched transcripts (phoB, phoR, pstB, pstS, phoA, phoE, ptrA, pstC and pstA) are related to P acquisition (pho regulon genes) (p3)",
+      "evidence": "\u201cits associated ABC transporter (encoded by genes pstA, pstB and pstC)\u201d (Results and discussion, p. 455)",
       "mention_strain": "Prochlorococcus NATL2A",
       "strain": "Prochlorococcus NATL2A",
       "locus_tag": "PMN2A_0309",
@@ -110,55 +128,11 @@
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "phoA",
-      "gene_name": "phoA",
-      "identifiers": [
-        "phoA"
-      ],
-      "prominence": "central",
-      "evidence": "many genes with enriched transcripts (phoB, phoR, pstB, pstS, phoA, phoE, ptrA, pstC and pstA) are related to P acquisition (pho regulon genes) (p3)",
-      "mention_strain": "Prochlorococcus NATL2A",
-      "strain": "Prochlorococcus NATL2A",
-      "locus_tag": "PMN2A_0439",
-      "resolved_from": "phoA",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "phoE",
-      "gene_name": "phoE",
-      "identifiers": [
-        "phoE"
-      ],
-      "prominence": "peripheral",
-      "evidence": "many genes with enriched transcripts (phoB, phoR, pstB, pstS, phoA, phoE, ptrA, pstC and pstA) are related to P acquisition (pho regulon genes) (p3)",
-      "mention_strain": "Prochlorococcus NATL2A",
-      "strain": "Prochlorococcus NATL2A",
-      "locus_tag": "PMN2A_0440",
-      "resolved_from": "phoE",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "ptrA",
-      "gene_name": "ptrA",
-      "identifiers": [
-        "ptrA"
-      ],
-      "prominence": "peripheral",
-      "evidence": "many genes with enriched transcripts (phoB, phoR, pstB, pstS, phoA, phoE, ptrA, pstC and pstA) are related to P acquisition (pho regulon genes) (p3)",
-      "mention_strain": "Prochlorococcus NATL2A",
-      "strain": "Prochlorococcus NATL2A",
-      "locus_tag": "PMN2A_0435",
-      "resolved_from": "ptrA",
-      "resolution_method": "multi:v"
-    },
-    {
       "surface_form": "pstC",
       "gene_name": "pstC",
-      "identifiers": [
-        "pstC"
-      ],
+      "identifiers": [],
       "prominence": "central",
-      "evidence": "many genes with enriched transcripts (phoB, phoR, pstB, pstS, phoA, phoE, ptrA, pstC and pstA) are related to P acquisition (pho regulon genes) (p3)",
+      "evidence": "\u201cits associated ABC transporter (encoded by genes pstA, pstB and pstC)\u201d (Results and discussion, p. 455)",
       "mention_strain": "Prochlorococcus NATL2A",
       "strain": "Prochlorococcus NATL2A",
       "locus_tag": "PMN2A_0311",
@@ -168,11 +142,9 @@
     {
       "surface_form": "pstA",
       "gene_name": "pstA",
-      "identifiers": [
-        "pstA"
-      ],
+      "identifiers": [],
       "prominence": "central",
-      "evidence": "many genes with enriched transcripts (phoB, phoR, pstB, pstS, phoA, phoE, ptrA, pstC and pstA) are related to P acquisition (pho regulon genes) (p3)",
+      "evidence": "\u201cits associated ABC transporter (encoded by genes pstA, pstB and pstC)\u201d (Results and discussion, p. 455)",
       "mention_strain": "Prochlorococcus NATL2A",
       "strain": "Prochlorococcus NATL2A",
       "locus_tag": "PMN2A_0310",
@@ -180,13 +152,59 @@
       "resolution_method": "multi:v"
     },
     {
+      "surface_form": "phoA",
+      "gene_name": "phoA",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cgenes with enriched transcripts (phoB, phoR, pstB, pstS, phoA, phoE, ptrA, pstC and pstA) are related to P acquisition\u201d (Results and discussion, p. 452)",
+      "mention_strain": "Prochlorococcus NATL2A",
+      "strain": "Prochlorococcus NATL2A",
+      "locus_tag": "PMN2A_0439",
+      "resolved_from": "phoA",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "phoA",
+      "gene_name": "phoA",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201cphage pstS and phoA genes were upregulated when infecting P-starved host cells\u201d (Introduction, p. 451)",
+      "mention_strain": "unspecified",
+      "strain": "unspecified",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unspecified_strain"
+    },
+    {
+      "surface_form": "phoE",
+      "gene_name": "phoE",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cgenes with enriched transcripts (phoB, phoR, pstB, pstS, phoA, phoE, ptrA, pstC and pstA) are related to P acquisition\u201d (Results and discussion, p. 452)",
+      "mention_strain": "Prochlorococcus NATL2A",
+      "strain": "Prochlorococcus NATL2A",
+      "locus_tag": "PMN2A_0440",
+      "resolved_from": "phoE",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "ptrA",
+      "gene_name": "ptrA",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cgenes with enriched transcripts (phoB, phoR, pstB, pstS, phoA, phoE, ptrA, pstC and pstA) are related to P acquisition\u201d (Results and discussion, p. 452)",
+      "mention_strain": "Prochlorococcus NATL2A",
+      "strain": "Prochlorococcus NATL2A",
+      "locus_tag": "PMN2A_0435",
+      "resolved_from": "ptrA",
+      "resolution_method": "multi:v"
+    },
+    {
       "surface_form": "gap1",
       "gene_name": "gap1",
-      "identifiers": [
-        "gap1"
-      ],
+      "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "Glyceraldehyde-3-phosphate dehydrogenase (gap1)...transcripts were enriched in the P-starved cultures (p3)",
+      "evidence": "\u201cGlyceraldehyde-3-phosphate dehydrogenase (gap1), mfs (a major facilitator superfamily transporter)\u201d (Results and discussion, p. 452)",
       "mention_strain": "Prochlorococcus NATL2A",
       "strain": "Prochlorococcus NATL2A",
       "locus_tag": null,
@@ -196,11 +214,9 @@
     {
       "surface_form": "mfs",
       "gene_name": "mfs",
-      "identifiers": [
-        "mfs"
-      ],
+      "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "mfs (a major facilitator superfamily transporter)...transcripts were enriched in the P-starved cultures (p3)",
+      "evidence": "\u201cmfs (a major facilitator superfamily transporter)\u201d (Results and discussion, p. 452)",
       "mention_strain": "Prochlorococcus NATL2A",
       "strain": "Prochlorococcus NATL2A",
       "locus_tag": "PMN2A_0444",
@@ -208,13 +224,83 @@
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "atpA",
-      "gene_name": "atpA",
+      "surface_form": "PMN2A_1997",
+      "gene_name": "",
       "identifiers": [
-        "atpA"
+        "PMN2A_1997",
+        "1997"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201cgenes of unknown function (PMN2A_1997, PMN2A_0442 and PMN2A_0438) are located adjacent to the P-acquisition genes\u201d (Results and discussion, p. 452)",
+      "mention_strain": "Prochlorococcus NATL2A",
+      "strain": "Prochlorococcus NATL2A",
+      "locus_tag": "PMN2A_1997",
+      "resolved_from": "PMN2A_1997",
+      "resolution_method": "locus_tag:v"
+    },
+    {
+      "surface_form": "PMN2A_0442",
+      "gene_name": "",
+      "identifiers": [
+        "PMN2A_0442",
+        "0442"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201cgenes of unknown function (PMN2A_1997, PMN2A_0442 and PMN2A_0438) are located adjacent to the P-acquisition genes\u201d (Results and discussion, p. 452)",
+      "mention_strain": "Prochlorococcus NATL2A",
+      "strain": "Prochlorococcus NATL2A",
+      "locus_tag": "PMN2A_0442",
+      "resolved_from": "PMN2A_0442",
+      "resolution_method": "locus_tag:v"
+    },
+    {
+      "surface_form": "PMN2A_0438",
+      "gene_name": "",
+      "identifiers": [
+        "PMN2A_0438",
+        "0438"
       ],
       "prominence": "central",
-      "evidence": "Most genes with depleted transcripts...belong to the ATP synthase operon (atpA, atpB, atpE, atpF, atpG, atpH and atpI) (p3)",
+      "evidence": "\u201cphoR asRNA seems to be from leaky transcription of PMN2A_0438\u201d (Results and discussion, p. 453)",
+      "mention_strain": "Prochlorococcus NATL2A",
+      "strain": "Prochlorococcus NATL2A",
+      "locus_tag": "PMN2A_0438",
+      "resolved_from": "PMN2A_0438",
+      "resolution_method": "locus_tag:v"
+    },
+    {
+      "surface_form": "chrA",
+      "gene_name": "chrA",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cwe found two asRNAs (antisense to phoR and chrA) with enriched transcripts in P-limited conditions\u201d (Results and discussion, p. 453)",
+      "mention_strain": "Prochlorococcus NATL2A",
+      "strain": "Prochlorococcus NATL2A",
+      "locus_tag": "PMN2A_0443",
+      "resolved_from": "chrA",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "PMN2A_0453",
+      "gene_name": "",
+      "identifiers": [
+        "PMN2A_0453",
+        "0453"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cone asRNA (antisense to PMN2A_0453) with depleted transcripts\u201d (Results and discussion, p. 453)",
+      "mention_strain": "Prochlorococcus NATL2A",
+      "strain": "Prochlorococcus NATL2A",
+      "locus_tag": "PMN2A_0453",
+      "resolved_from": "PMN2A_0453",
+      "resolution_method": "locus_tag:v"
+    },
+    {
+      "surface_form": "atpA",
+      "gene_name": "atpA",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cMost genes with depleted transcripts in the P-starved cultures (Fig. 2A, bottom panel) belong to the ATP synthase operon (atpA, atpB, atpE, atpF, atpG, atpH and atpI).\u201d (Results and discussion, p. 452)",
       "mention_strain": "Prochlorococcus NATL2A",
       "strain": "Prochlorococcus NATL2A",
       "locus_tag": "PMN2A_0981",
@@ -224,11 +310,9 @@
     {
       "surface_form": "atpB",
       "gene_name": "atpB",
-      "identifiers": [
-        "atpB"
-      ],
+      "identifiers": [],
       "prominence": "central",
-      "evidence": "Most genes with depleted transcripts...belong to the ATP synthase operon (atpA, atpB, atpE, atpF, atpG, atpH and atpI) (p3)",
+      "evidence": "\u201cthe pool size of AtpB is known to be correlated with growth rate in some cyanobacteria\u201d (Results and discussion, p. 452)",
       "mention_strain": "Prochlorococcus NATL2A",
       "strain": "Prochlorococcus NATL2A",
       "locus_tag": "PMN2A_0970",
@@ -238,11 +322,9 @@
     {
       "surface_form": "atpE",
       "gene_name": "atpE",
-      "identifiers": [
-        "atpE"
-      ],
+      "identifiers": [],
       "prominence": "central",
-      "evidence": "Most genes with depleted transcripts...belong to the ATP synthase operon (atpA, atpB, atpE, atpF, atpG, atpH and atpI) (p3)",
+      "evidence": "\u201cMost genes with depleted transcripts in the P-starved cultures (Fig. 2A, bottom panel) belong to the ATP synthase operon (atpA, atpB, atpE, atpF, atpG, atpH and atpI).\u201d (Results and discussion, p. 452)",
       "mention_strain": "Prochlorococcus NATL2A",
       "strain": "Prochlorococcus NATL2A",
       "locus_tag": "PMN2A_0971",
@@ -252,11 +334,9 @@
     {
       "surface_form": "atpF",
       "gene_name": "atpF",
-      "identifiers": [
-        "atpF"
-      ],
+      "identifiers": [],
       "prominence": "central",
-      "evidence": "Most genes with depleted transcripts...belong to the ATP synthase operon (atpA, atpB, atpE, atpF, atpG, atpH and atpI) (p3)",
+      "evidence": "\u201cMost genes with depleted transcripts in the P-starved cultures (Fig. 2A, bottom panel) belong to the ATP synthase operon (atpA, atpB, atpE, atpF, atpG, atpH and atpI).\u201d (Results and discussion, p. 452)",
       "mention_strain": "Prochlorococcus NATL2A",
       "strain": "Prochlorococcus NATL2A",
       "locus_tag": null,
@@ -266,11 +346,9 @@
     {
       "surface_form": "atpG",
       "gene_name": "atpG",
-      "identifiers": [
-        "atpG"
-      ],
+      "identifiers": [],
       "prominence": "central",
-      "evidence": "Most genes with depleted transcripts...belong to the ATP synthase operon (atpA, atpB, atpE, atpF, atpG, atpH and atpI) (p3)",
+      "evidence": "\u201cMost genes with depleted transcripts in the P-starved cultures (Fig. 2A, bottom panel) belong to the ATP synthase operon (atpA, atpB, atpE, atpF, atpG, atpH and atpI).\u201d (Results and discussion, p. 452)",
       "mention_strain": "Prochlorococcus NATL2A",
       "strain": "Prochlorococcus NATL2A",
       "locus_tag": null,
@@ -280,11 +358,9 @@
     {
       "surface_form": "atpH",
       "gene_name": "atpH",
-      "identifiers": [
-        "atpH"
-      ],
+      "identifiers": [],
       "prominence": "central",
-      "evidence": "Most genes with depleted transcripts...belong to the ATP synthase operon (atpA, atpB, atpE, atpF, atpG, atpH and atpI) (p3)",
+      "evidence": "\u201cthe ATP synthase (e.g. atpH, Fig. S3) and ribosomal protein genes, were enriched in the transcript pool\u201d (Results and discussion, p. 454)",
       "mention_strain": "Prochlorococcus NATL2A",
       "strain": "Prochlorococcus NATL2A",
       "locus_tag": "PMN2A_0985",
@@ -294,11 +370,9 @@
     {
       "surface_form": "atpI",
       "gene_name": "atpI",
-      "identifiers": [
-        "atpI"
-      ],
+      "identifiers": [],
       "prominence": "central",
-      "evidence": "Most genes with depleted transcripts...belong to the ATP synthase operon (atpA, atpB, atpE, atpF, atpG, atpH and atpI) (p3)",
+      "evidence": "\u201cMost genes with depleted transcripts in the P-starved cultures (Fig. 2A, bottom panel) belong to the ATP synthase operon (atpA, atpB, atpE, atpF, atpG, atpH and atpI).\u201d (Results and discussion, p. 452)",
       "mention_strain": "Prochlorococcus NATL2A",
       "strain": "Prochlorococcus NATL2A",
       "locus_tag": null,
@@ -308,11 +382,9 @@
     {
       "surface_form": "leuB",
       "gene_name": "leuB",
-      "identifiers": [
-        "leuB"
-      ],
+      "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "The transcripts of the leucine biosynthesis gene leuB...were also depleted in the P-starved cultures (p3-4)",
+      "evidence": "\u201cThe transcripts of the leucine biosynthesis gene leuB\u201d (Results and discussion, pp. 452\u2013453)",
       "mention_strain": "Prochlorococcus NATL2A",
       "strain": "Prochlorococcus NATL2A",
       "locus_tag": "PMN2A_0194",
@@ -322,11 +394,9 @@
     {
       "surface_form": "rplJ",
       "gene_name": "rplJ",
-      "identifiers": [
-        "rplJ"
-      ],
-      "prominence": "peripheral",
-      "evidence": "the ribosomal protein genes rplJ, rplL and rpsR were also depleted in the P-starved cultures (p4)",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cthe ribosomal protein genes rplJ, rplL and rpsR were also depleted in the P-starved cultures\u201d (Results and discussion, p. 453)",
       "mention_strain": "Prochlorococcus NATL2A",
       "strain": "Prochlorococcus NATL2A",
       "locus_tag": "PMN2A_1569",
@@ -336,11 +406,9 @@
     {
       "surface_form": "rplL",
       "gene_name": "rplL",
-      "identifiers": [
-        "rplL"
-      ],
-      "prominence": "peripheral",
-      "evidence": "the ribosomal protein genes rplJ, rplL and rpsR were also depleted in the P-starved cultures (p4)",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cthe ribosomal protein genes rplJ, rplL and rpsR were also depleted in the P-starved cultures\u201d (Results and discussion, p. 453)",
       "mention_strain": "Prochlorococcus NATL2A",
       "strain": "Prochlorococcus NATL2A",
       "locus_tag": "PMN2A_1568",
@@ -350,11 +418,9 @@
     {
       "surface_form": "rpsR",
       "gene_name": "rpsR",
-      "identifiers": [
-        "rpsR"
-      ],
-      "prominence": "peripheral",
-      "evidence": "the ribosomal protein genes rplJ, rplL and rpsR were also depleted in the P-starved cultures (p4)",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cthe ribosomal protein genes rplJ, rplL and rpsR were also depleted in the P-starved cultures\u201d (Results and discussion, p. 453)",
       "mention_strain": "Prochlorococcus NATL2A",
       "strain": "Prochlorococcus NATL2A",
       "locus_tag": "PMN2A_0340",
@@ -362,27 +428,47 @@
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "cp12",
-      "gene_name": "cp12",
-      "identifiers": [
-        "cp12"
-      ],
-      "prominence": "peripheral",
-      "evidence": "the presence of the Calvin cycle inhibitor gene cp12 suggested... (Introduction, p1)",
-      "mention_strain": "Prochlorococcus NATL2A",
-      "strain": "Prochlorococcus NATL2A",
-      "locus_tag": "PMN2A_1588",
-      "resolved_from": "cp12",
-      "resolution_method": "multi:v"
-    },
-    {
       "surface_form": "psbA",
       "gene_name": "psbA",
-      "identifiers": [
-        "psbA"
-      ],
+      "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "host-like metabolic genes psbA (photosystem II subunit)...were expressed as middle cluster genes (p2)",
+      "evidence": "\u201chost-like metabolic genes psbA (photosystem II subunit), talC (transaldolase), cp12 (Calvin cycle inhibitor) and pstS were expressed as middle cluster genes\u201d (Results and discussion, p. 451)",
+      "mention_strain": "Prochlorococcus phage P-SSM2",
+      "strain": "Prochlorococcus phage P-SSM2",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "no_mapping"
+    },
+    {
+      "surface_form": "talC",
+      "gene_name": "talC",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201chost-like metabolic genes psbA (photosystem II subunit), talC (transaldolase), cp12 (Calvin cycle inhibitor) and pstS were expressed as middle cluster genes\u201d (Results and discussion, p. 451)",
+      "mention_strain": "Prochlorococcus phage P-SSM2",
+      "strain": "Prochlorococcus phage P-SSM2",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "no_mapping"
+    },
+    {
+      "surface_form": "cp12",
+      "gene_name": "cp12",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201chost-like metabolic genes psbA (photosystem II subunit), talC (transaldolase), cp12 (Calvin cycle inhibitor) and pstS were expressed as middle cluster genes\u201d (Results and discussion, p. 451)",
+      "mention_strain": "Prochlorococcus phage P-SSM2",
+      "strain": "Prochlorococcus phage P-SSM2",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "no_mapping"
+    },
+    {
+      "surface_form": "rnpB",
+      "gene_name": "rnpB",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201cthe host rnpB gene (encoding RNA component of RNase P)\u201d (Results and discussion, p. 455)",
       "mention_strain": "Prochlorococcus NATL2A",
       "strain": "Prochlorococcus NATL2A",
       "locus_tag": null,
@@ -390,13 +476,11 @@
       "resolution_method": "unresolved"
     },
     {
-      "surface_form": "talC",
-      "gene_name": "talC",
-      "identifiers": [
-        "talC"
-      ],
+      "surface_form": "16S rRNA",
+      "gene_name": "",
+      "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "host-like metabolic genes psbA (photosystem II subunit), talC (transaldolase), cp12 (Calvin cycle inhibitor) and pstS were expressed as middle cluster genes (p2)",
+      "evidence": "\u201c2457 \u00b1 328 copies of 16S rRNA (Fig. S4A) per Prochlorococcus NATL2A cell\u201d (Results and discussion, p. 455)",
       "mention_strain": "Prochlorococcus NATL2A",
       "strain": "Prochlorococcus NATL2A",
       "locus_tag": null,
@@ -406,48 +490,84 @@
   ],
   "pathways": [
     {
-      "surface_form": "pentose phosphate pathway",
-      "kegg_pathway_id_raw": "ko00030",
-      "prominence": "peripheral",
-      "evidence": "pentose phosphate pathway and phosphate acquisition (Mann et al., 2005; Sullivan et al., 2005; 2010; Weigele et al., 2007; Clokie et al., 2010) (Introduction, p1)",
-      "pathway_id": "ko00030",
-      "pathway_name": "pentose phosphate pathway",
-      "resolution_method": "id"
-    },
-    {
-      "surface_form": "phosphate acquisition",
-      "kegg_pathway_id_raw": "",
+      "surface_form": "Two-component system (PhoR/PhoB phosphate sensing)",
+      "kegg_pathway_id_raw": "map02020",
       "prominence": "central",
-      "evidence": "pentose phosphate pathway and phosphate acquisition (Mann et al., 2005; Sullivan et al., 2005; 2010; Weigele et al., 2007; Clokie et al., 2010) (Introduction, p1)",
-      "pathway_id": null,
-      "pathway_name": null,
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "Calvin cycle",
-      "kegg_pathway_id_raw": "ko00710",
-      "prominence": "peripheral",
-      "evidence": "The complete absence of Calvin cycle genes in cyanomyovirus genomes and the presence of the Calvin cycle inhibitor gene cp12... (Introduction, p1)",
-      "pathway_id": "ko00710",
-      "pathway_name": "carbon fixation by calvin cycle",
+      "evidence": "\u201ccontrolled by the PhoR/PhoB two-component signal transduction system\u201d (Introduction, p. 451)",
+      "pathway_id": "ko02020",
+      "pathway_name": "two-component system",
       "resolution_method": "id"
     },
     {
-      "surface_form": "photosynthesis",
-      "kegg_pathway_id_raw": "ko00195",
-      "prominence": "peripheral",
-      "evidence": "These genes are involved in photosynthesis (Mann et al., 2003; Lindell et al., 2004; Millard et al., 2004; Sharon et al., 2009) (Introduction, p1)",
+      "surface_form": "ABC transporters (high-affinity phosphate uptake)",
+      "kegg_pathway_id_raw": "map02010",
+      "prominence": "central",
+      "evidence": "\u201cits associated ABC transporter (encoded by genes pstA, pstB and pstC) is the predominant P acquisition system in bacteria\u201d (Results and discussion, p. 455)",
+      "pathway_id": "ko02010",
+      "pathway_name": "abc transporters",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "Photosynthesis (light reactions and ATP synthesis)",
+      "kegg_pathway_id_raw": "map00195",
+      "prominence": "central",
+      "evidence": "\u201cThe proton gradient generated through the light reactions of photosynthesis is used by ATP synthase to produce ATP\u201d (Results and discussion, p. 452)",
       "pathway_id": "ko00195",
       "pathway_name": "photosynthesis",
       "resolution_method": "id"
     },
     {
-      "surface_form": "ATP synthase",
-      "kegg_pathway_id_raw": "ko00190",
+      "surface_form": "Ribosome",
+      "kegg_pathway_id_raw": "map03010",
       "prominence": "central",
-      "evidence": "transcripts of adenosine triphosphate (ATP) synthase and ribosomal protein genes were depleted in the uninfected cells after P limitation but were enriched during phage infection (Summary, p1)",
-      "pathway_id": "ko00190",
-      "pathway_name": "oxidative phosphorylation",
+      "evidence": "\u201cThe enriched transcripts of the ATP synthase and ribosomal protein genes may allow the infected host cells to maintain ATP production and protein synthesis\u201d (Results and discussion, p. 454)",
+      "pathway_id": "ko03010",
+      "pathway_name": "ribosome",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "Pentose phosphate pathway",
+      "kegg_pathway_id_raw": "map00030",
+      "prominence": "peripheral",
+      "evidence": "\u201cpentose phosphate pathway and phosphate acquisition\u201d (Introduction, p. 450)",
+      "pathway_id": "ko00030",
+      "pathway_name": "pentose phosphate pathway",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "Carbon fixation in photosynthetic organisms (Calvin cycle)",
+      "kegg_pathway_id_raw": "map00710",
+      "prominence": "peripheral",
+      "evidence": "\u201cThe complete absence of Calvin cycle genes in cyanomyovirus genomes and the presence of the Calvin cycle inhibitor gene cp12\u201d (Introduction, p. 450)",
+      "pathway_id": "ko00710",
+      "pathway_name": "carbon fixation by calvin cycle",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "Nucleotide metabolism",
+      "kegg_pathway_id_raw": "map01232",
+      "prominence": "peripheral",
+      "evidence": "\u201cpigment synthesis (Dammeyer et al., 2008; Busch et al., 2011), nucleotide metabolism\u201d (Introduction, p. 450)",
+      "pathway_id": "ko01232",
+      "pathway_name": "nucleotide metabolism",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "DNA replication",
+      "kegg_pathway_id_raw": "map03030",
+      "prominence": "peripheral",
+      "evidence": "\u201cthe middle cluster contained genes involved in DNA metabolism and replication\u201d (Results and discussion, p. 451)",
+      "pathway_id": "ko03030",
+      "pathway_name": "dna replication",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "Valine, leucine and isoleucine biosynthesis (leucine branch)",
+      "kegg_pathway_id_raw": "map00290",
+      "prominence": "peripheral",
+      "evidence": "\u201cThe transcripts of the leucine biosynthesis gene leuB\u201d (Results and discussion, pp. 452\u2013453)",
+      "pathway_id": "ko00290",
+      "pathway_name": "valine, leucine and isoleucine biosynthesis",
       "resolution_method": "id"
     }
   ]

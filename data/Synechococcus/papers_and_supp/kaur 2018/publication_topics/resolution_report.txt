@@ -1,19 +1,24 @@
 Topics resolution report: Kaur 2018
 Strains: ['Synechococcus WH7803', 'Ruegeria pomeroyi DSS-3']
 
-Genes:    21/22 resolved (95.5%)
-  methods: heuristic_multi:v=8, locus_tag:v=13, unresolved=1
-Pathways: 2/3 resolved (66.7%)
-  methods: id=2, unresolved=1
+Genes:    21/29 resolved (72.4%)
+  methods: heuristic_multi:v=8, locus_tag:v=13, unresolved=7, unspecified_strain=1
+Pathways: 5/5 resolved (100.0%)
+  methods: id=5
 
 Captured identifiers: 22  (truncated/bare-number: 0)
-Unresolved gene reasons: {'descriptive_only': 1}
+Unresolved gene reasons: {'descriptive_only': 6, 'lookup_miss': 1, 'unspecified_strain': 1}
     descriptive_only = function/enzyme phrase, no symbol or id (paper style)
     truncated_id_only = bare locus number, recoverable via strain prefix
     lookup_miss       = had a name/full id but no mapping match
+    unspecified_strain = no strain attribution and no strain-specific id
 
-Unresolved gene mentions (1):
-  - superoxide dismutase (SOD)  [descriptive_only]  strain=Synechococcus WH7803
-
-Unresolved pathway mentions (1):
-  - Reactive oxygen species (ROS) scavenging  (raw id=—)
+Unresolved gene mentions (8):
+  - Fe-containing SOD  [descriptive_only]  strain=Synechococcus WH7803
+  - isocitrate dehydrogenase  [descriptive_only]  strain=Ruegeria pomeroyi DSS-3
+  - hypothetical protein with high similarity to a phosphoenolpyruvate mutase  [descriptive_only]  strain=Ruegeria pomeroyi DSS-3
+  - imidazoleglycerol-phosphate dehydratase  [descriptive_only]  strain=Ruegeria pomeroyi DSS-3
+  - flagellin  [descriptive_only]  strain=Ruegeria pomeroyi DSS-3
+  - periplasmic component of the manganese ABC transporter  [descriptive_only]  strain=Ruegeria pomeroyi DSS-3
+  - PaxA  [lookup_miss]  strain=Ruegeria pomeroyi DSS-3
+  - PhoA  [unspecified_strain]  strain=unspecified

@@ -1,25 +1,29 @@
 Topics resolution report: Lin 2015
-Strains: ['Prochlorococcus NATL2A']
+Strains: ['Prochlorococcus NATL2A', 'Prochlorococcus phage P-SSM2']
 
-Genes:    19/26 resolved (73.1%)
-  methods: multi:v=16, multi_named:v=3, unresolved=7
-Pathways: 4/5 resolved (80.0%)
-  methods: id=4, unresolved=1
+Genes:    23/35 resolved (65.7%)
+  methods: locus_tag:v=4, multi:v=16, multi_named:v=3, no_mapping=5, unresolved=6, unspecified_strain=1
+Pathways: 9/9 resolved (100.0%)
+  methods: id=9
 
-Captured identifiers: 26  (truncated/bare-number: 0)
-Unresolved gene reasons: {'lookup_miss': 7}
+Captured identifiers: 10  (truncated/bare-number: 4, e.g. ['0438', '0442', '0453', '1997'])
+Unresolved gene reasons: {'no_mapping': 5, 'unspecified_strain': 1, 'lookup_miss': 5, 'descriptive_only': 1}
     descriptive_only = function/enzyme phrase, no symbol or id (paper style)
     truncated_id_only = bare locus number, recoverable via strain prefix
     lookup_miss       = had a name/full id but no mapping match
+    no_mapping        = attributed strain has no gene mapping (e.g. a phage)
+    unspecified_strain = no strain attribution and no strain-specific id
 
-Unresolved gene mentions (7):
-  - g247  [lookup_miss]  strain=Prochlorococcus NATL2A  ids=['g247']
-  - gap1  [lookup_miss]  strain=Prochlorococcus NATL2A  ids=['gap1']
-  - atpF  [lookup_miss]  strain=Prochlorococcus NATL2A  ids=['atpF']
-  - atpG  [lookup_miss]  strain=Prochlorococcus NATL2A  ids=['atpG']
-  - atpI  [lookup_miss]  strain=Prochlorococcus NATL2A  ids=['atpI']
-  - psbA  [lookup_miss]  strain=Prochlorococcus NATL2A  ids=['psbA']
-  - talC  [lookup_miss]  strain=Prochlorococcus NATL2A  ids=['talC']
-
-Unresolved pathway mentions (1):
-  - phosphate acquisition  (raw id=—)
+Unresolved gene mentions (12):
+  - pstS  [no_mapping]  strain=Prochlorococcus phage P-SSM2
+  - g247  [no_mapping]  strain=Prochlorococcus phage P-SSM2  ids=['g247', 'PhCOG173']
+  - phoA  [unspecified_strain]  strain=unspecified
+  - gap1  [lookup_miss]  strain=Prochlorococcus NATL2A
+  - atpF  [lookup_miss]  strain=Prochlorococcus NATL2A
+  - atpG  [lookup_miss]  strain=Prochlorococcus NATL2A
+  - atpI  [lookup_miss]  strain=Prochlorococcus NATL2A
+  - psbA  [no_mapping]  strain=Prochlorococcus phage P-SSM2
+  - talC  [no_mapping]  strain=Prochlorococcus phage P-SSM2
+  - cp12  [no_mapping]  strain=Prochlorococcus phage P-SSM2
+  - rnpB  [lookup_miss]  strain=Prochlorococcus NATL2A
+  - 16S rRNA  [descriptive_only]  strain=Prochlorococcus NATL2A

@@ -1,28 +1,42 @@
 Topics resolution report: Thompson 2016
-Strains: ['Prochlorococcus MED4', 'Phage']
+Strains: ['Prochlorococcus MED4', 'Prochlorococcus phage P-HM2']
 
-Genes:    16/26 resolved (61.5%)
-  methods: multi:v=15, multi_named:v=1, no_mapping=6, unresolved=4
-Pathways: 3/4 resolved (75.0%)
-  methods: id=3, unresolved=1
+Genes:    20/45 resolved (44.4%)
+  methods: multi:v=19, multi_named:v=1, no_mapping=9, unresolved=14, unspecified_strain=2
+Pathways: 5/5 resolved (100.0%)
+  methods: id=5
 
-Captured identifiers: 8  (truncated/bare-number: 0)
-Unresolved gene reasons: {'lookup_miss': 10}
+Captured identifiers: 12  (truncated/bare-number: 6, e.g. ['11', '14', '17', '19', '6', '7'])
+Unresolved gene reasons: {'no_mapping': 9, 'unspecified_strain': 2, 'descriptive_only': 7, 'lookup_miss': 7}
     descriptive_only = function/enzyme phrase, no symbol or id (paper style)
     truncated_id_only = bare locus number, recoverable via strain prefix
     lookup_miss       = had a name/full id but no mapping match
+    no_mapping        = attributed strain has no gene mapping (e.g. a phage)
+    unspecified_strain = no strain attribution and no strain-specific id
 
-Unresolved gene mentions (10):
-  - talC  [lookup_miss]  strain=Phage
-  - gnd  [lookup_miss]  strain=Phage
-  - zwf  [lookup_miss]  strain=Phage
-  - cp12  [lookup_miss]  strain=Phage
-  - nrdA  [lookup_miss]  strain=Phage
-  - nrdB  [lookup_miss]  strain=Phage
-  - COX  [lookup_miss]  strain=Prochlorococcus MED4
-  - FNR  [lookup_miss]  strain=Prochlorococcus MED4
+Unresolved gene mentions (25):
+  - cp12  [no_mapping]  strain=Prochlorococcus phage P-HM2
+  - talC  [no_mapping]  strain=Prochlorococcus phage P-HM2
+  - psbA  [no_mapping]  strain=Prochlorococcus phage P-HM2
+  - psbD  [no_mapping]  strain=Prochlorococcus phage P-HM2
+  - hli  [no_mapping]  strain=Prochlorococcus phage P-HM2
+  - nrdA  [no_mapping]  strain=Prochlorococcus phage P-HM2
+  - nrdB  [no_mapping]  strain=Prochlorococcus phage P-HM2
+  - g61  [no_mapping]  strain=Prochlorococcus phage P-HM2  ids=['g61']
+  - g43  [no_mapping]  strain=Prochlorococcus phage P-HM2  ids=['g43']
+  - gnd  [unspecified_strain]  strain=unspecified
+  - zwf  [unspecified_strain]  strain=unspecified
+  - ferredoxin–NADP+ reductase (FNR)  [descriptive_only]  strain=Prochlorococcus MED4
+  - COX subunit VIb-like  [descriptive_only]  strain=Prochlorococcus MED4
+  - hli7  [lookup_miss]  strain=Prochlorococcus MED4  ids=['7']
+  - hli17  [lookup_miss]  strain=Prochlorococcus MED4  ids=['17']
+  - copG  [lookup_miss]  strain=Prochlorococcus MED4  ids=['CyCOG 3686']
   - ftsK  [lookup_miss]  strain=Prochlorococcus MED4
-  - copG  [lookup_miss]  strain=Prochlorococcus MED4
-
-Unresolved pathway mentions (1):
-  - photosynthetic electron transport (PET)  (raw id=—)
+  - proline iminopeptidase  [descriptive_only]  strain=Prochlorococcus MED4
+  - som  [lookup_miss]  strain=Prochlorococcus MED4
+  - Crp family  [descriptive_only]  strain=Prochlorococcus MED4
+  - 5S RNA  [descriptive_only]  strain=Prochlorococcus MED4
+  - RNase III  [lookup_miss]  strain=Prochlorococcus MED4  ids=['COG1939']
+  - tRNA-Arg2  [lookup_miss]  strain=Prochlorococcus MED4  ids=['tRNA-Arg2', 'tRNA-Arg-CCG']
+  - ferredoxin (Fd)  [descriptive_only]  strain=Prochlorococcus MED4
+  - plastocyanin (PC)  [descriptive_only]  strain=Prochlorococcus MED4

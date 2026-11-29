@@ -6,53 +6,71 @@
       "Prochlorococcus MIT9312",
       "Prochlorococcus MIT9313"
     ],
-    "model": "gpt-4.1",
+    "model": "gpt-6.2-sol",
+    "n_chunks": 1,
+    "chunk_pages": 15,
     "self_assessment": "high",
-    "assessment_notes": "All gene mentions are directly from the narrative; no KEGG pathways are explicitly discussed.",
     "uncaptured_identifiers": "many",
-    "uncaptured_identifiers_note": "Supporting Tables S2\u2013S4 contain extensive lists of protein IDs not all included here, as only those discussed in the main text are extracted.",
-    "extracted_at": "2026-06-04T10:20:27.863931",
-    "input_tokens": 28997,
-    "output_tokens": 1347,
+    "uncaptured_identifiers_note": "Fig. 2A prints numerous protein labels and locus tags not named in the prose; the referenced supporting proteome tables S2\u2013S4 were not supplied.",
+    "extracted_at": "2026-11-29T09:43:30.185462",
+    "input_tokens": 33160,
+    "output_tokens": 2410,
     "resolution": {
-      "gene_records": 13,
-      "genes_resolved": 11,
+      "gene_records": 18,
+      "genes_resolved": 15,
       "gene_methods": {
         "locus_tag:v": 4,
+        "unresolved": 3,
         "tier1:v": 4,
-        "unresolved": 2,
-        "multi:v": 3
+        "multi_ci:v": 5,
+        "tier1_ci:v": 2
       },
-      "pathway_records": 0,
-      "pathways_resolved": 0,
-      "pathway_methods": {},
+      "pathway_records": 2,
+      "pathways_resolved": 2,
+      "pathway_methods": {
+        "id": 2
+      },
       "paper_strains": [
         "Prochlorococcus MIT9312",
         "Prochlorococcus MIT9313"
       ],
-      "captured_identifiers": 9,
+      "captured_identifiers": 16,
       "truncated_identifiers": 0,
       "truncated_examples": [],
       "unresolved_reasons": {
-        "lookup_miss": 2
+        "lookup_miss": 2,
+        "descriptive_only": 1
       }
     }
   },
   "genes": [
     {
-      "surface_form": "PMT9312_1131, Som",
+      "surface_form": "PMT9312_1131",
       "gene_name": "",
       "identifiers": [
-        "PMT9312_1131",
-        "Som"
+        "PMT9312_1131"
       ],
       "prominence": "peripheral",
-      "evidence": "both MIT9312 and MIT9313 vesicles contained putative porins and transporters (e.g. PMT9312_1131, Som) (p4, Results)",
+      "evidence": "\u201cputative porins and transporters (e.g. PMT9312_1131, Som)\u201d (Results and discussion, p. 423)",
       "mention_strain": "Prochlorococcus MIT9312",
       "strain": "Prochlorococcus MIT9312",
       "locus_tag": "PMT9312_1131",
       "resolved_from": "PMT9312_1131",
       "resolution_method": "locus_tag:v"
+    },
+    {
+      "surface_form": "Som",
+      "gene_name": "som",
+      "identifiers": [
+        "Som"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201cputative porins and transporters (e.g. PMT9312_1131, Som)\u201d (Results and discussion, p. 423; MIT9313 panel, Fig. 2A)",
+      "mention_strain": "Prochlorococcus MIT9313",
+      "strain": "Prochlorococcus MIT9313",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
     },
     {
       "surface_form": "PMT9312_0677",
@@ -61,7 +79,7 @@
         "PMT9312_0677"
       ],
       "prominence": "peripheral",
-      "evidence": "both MIT9312 and MIT9313 vesicles contained ... peptidases/hydrolases (e.g. PMT9312_0677, PMT_1636) (p4, Results)",
+      "evidence": "\u201cpeptidases/hydrolases (e.g. PMT9312_0677, PMT_1636)\u201d (Results and discussion, p. 423)",
       "mention_strain": "Prochlorococcus MIT9312",
       "strain": "Prochlorococcus MIT9312",
       "locus_tag": "PMT9312_0677",
@@ -75,7 +93,7 @@
         "PMT_1636"
       ],
       "prominence": "peripheral",
-      "evidence": "both MIT9312 and MIT9313 vesicles contained ... peptidases/hydrolases (e.g. PMT9312_0677, PMT_1636) (p4, Results)",
+      "evidence": "\u201cpeptidases/hydrolases (e.g. PMT9312_0677, PMT_1636)\u201d (Results and discussion, p. 423)",
       "mention_strain": "Prochlorococcus MIT9313",
       "strain": "Prochlorococcus MIT9313",
       "locus_tag": "PMT1636",
@@ -83,25 +101,71 @@
       "resolution_method": "tier1:v"
     },
     {
-      "surface_form": "DnaK and DnaJ",
+      "surface_form": "DnaK",
       "gene_name": "dnaK",
-      "identifiers": [],
+      "identifiers": [
+        "DnaK",
+        "DnaK2"
+      ],
       "prominence": "peripheral",
-      "evidence": "both MIT9312 and MIT9313 vesicles contained ... chaperones (e.g. DnaK and DnaJ) (p4, Results)",
+      "evidence": "\u201cchaperones (e.g. DnaK and DnaJ)\u201d (Results and discussion, p. 423; DnaK2 is labeled for MIT9313 in Fig. 2A)",
       "mention_strain": "all",
-      "strain": "all",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
+      "strain": "Prochlorococcus MIT9312",
+      "locus_tag": "PMT9312_0903",
+      "resolved_from": "DnaK2",
+      "resolution_method": "multi_ci:v"
     },
     {
-      "surface_form": "PMT9312_0858",
+      "surface_form": "DnaK",
+      "gene_name": "dnaK",
+      "identifiers": [
+        "DnaK",
+        "DnaK2"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201cchaperones (e.g. DnaK and DnaJ)\u201d (Results and discussion, p. 423; DnaK2 is labeled for MIT9313 in Fig. 2A)",
+      "mention_strain": "all",
+      "strain": "Prochlorococcus MIT9313",
+      "locus_tag": "PMT2255",
+      "resolved_from": "DnaK2",
+      "resolution_method": "tier1_ci:v"
+    },
+    {
+      "surface_form": "DnaJ",
+      "gene_name": "dnaJ",
+      "identifiers": [
+        "DnaJ"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201cchaperones (e.g. DnaK and DnaJ)\u201d (Results and discussion, p. 423)",
+      "mention_strain": "all",
+      "strain": "Prochlorococcus MIT9312",
+      "locus_tag": "PMT9312_0017",
+      "resolved_from": "DnaJ",
+      "resolution_method": "multi_ci:v"
+    },
+    {
+      "surface_form": "DnaJ",
+      "gene_name": "dnaJ",
+      "identifiers": [
+        "DnaJ"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201cchaperones (e.g. DnaK and DnaJ)\u201d (Results and discussion, p. 423)",
+      "mention_strain": "all",
+      "strain": "Prochlorococcus MIT9313",
+      "locus_tag": "PMT0022",
+      "resolved_from": "DnaJ",
+      "resolution_method": "tier1_ci:v"
+    },
+    {
+      "surface_form": "cAMP phosphodiesterase (PMT9312_0858)",
       "gene_name": "",
       "identifiers": [
         "PMT9312_0858"
       ],
       "prominence": "peripheral",
-      "evidence": "Proteins uniquely found in MIT9312 vesicles included a cAMP phosphodiesterase (PMT9312_0858) (p4, Results)",
+      "evidence": "\u201cProteins uniquely found in MIT9312 vesicles included a cAMP phosphodiesterase (PMT9312_0858)\u201d (Results and discussion, p. 423)",
       "mention_strain": "Prochlorococcus MIT9312",
       "strain": "Prochlorococcus MIT9312",
       "locus_tag": "PMT9312_0858",
@@ -109,13 +173,13 @@
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "PMT9312_1179",
+      "surface_form": "adhesin-like protein (PMT9312_1179)",
       "gene_name": "",
       "identifiers": [
         "PMT9312_1179"
       ],
       "prominence": "peripheral",
-      "evidence": "Proteins uniquely found in MIT9312 vesicles included ... an adhesin-like protein (PMT9312_1179) (p4, Results)",
+      "evidence": "\u201can adhesin-like protein (PMT9312_1179)\u201d (Results and discussion, p. 423)",
       "mention_strain": "Prochlorococcus MIT9312",
       "strain": "Prochlorococcus MIT9312",
       "locus_tag": "PMT9312_1179",
@@ -125,38 +189,44 @@
     {
       "surface_form": "PstB",
       "gene_name": "pstB",
-      "identifiers": [],
+      "identifiers": [
+        "PstB"
+      ],
       "prominence": "peripheral",
-      "evidence": "Proteins uniquely found in MIT9312 vesicles included ... a phosphate ABC transporter substrate-binding protein (PstB) (p4, Results)",
+      "evidence": "\u201ca phosphate ABC transporter substrate-binding protein (PstB)\u201d (Results and discussion, p. 423)",
       "mention_strain": "Prochlorococcus MIT9312",
       "strain": "Prochlorococcus MIT9312",
       "locus_tag": "PMT9312_0729",
-      "resolved_from": "pstB",
-      "resolution_method": "multi:v"
+      "resolved_from": "PstB",
+      "resolution_method": "multi_ci:v"
     },
     {
       "surface_form": "UrtA",
       "gene_name": "urtA",
-      "identifiers": [],
+      "identifiers": [
+        "UrtA"
+      ],
       "prominence": "peripheral",
-      "evidence": "Among those found uniquely in MIT9313 were multiple ABC transporter binding proteins (e.g. UrtA, FutA1, PMT_2203) (p4, Results)",
+      "evidence": "\u201cAmong those found uniquely in MIT9313 were multiple ABC transporter binding proteins (e.g. UrtA, FutA1, PMT_2203)\u201d (Results and discussion, p. 423)",
       "mention_strain": "Prochlorococcus MIT9313",
       "strain": "Prochlorococcus MIT9313",
       "locus_tag": "PMT2229",
-      "resolved_from": "urtA",
-      "resolution_method": "multi:v"
+      "resolved_from": "UrtA",
+      "resolution_method": "multi_ci:v"
     },
     {
       "surface_form": "FutA1",
       "gene_name": "futA1",
-      "identifiers": [],
+      "identifiers": [
+        "FutA1"
+      ],
       "prominence": "peripheral",
-      "evidence": "Among those found uniquely in MIT9313 were multiple ABC transporter binding proteins (e.g. UrtA, FutA1, PMT_2203) (p4, Results)",
+      "evidence": "\u201cAmong those found uniquely in MIT9313 were multiple ABC transporter binding proteins (e.g. UrtA, FutA1, PMT_2203)\u201d (Results and discussion, p. 423)",
       "mention_strain": "Prochlorococcus MIT9313",
       "strain": "Prochlorococcus MIT9313",
       "locus_tag": "PMT0287",
-      "resolved_from": "futA1",
-      "resolution_method": "multi:v"
+      "resolved_from": "FutA1",
+      "resolution_method": "multi_ci:v"
     },
     {
       "surface_form": "PMT_2203",
@@ -165,7 +235,7 @@
         "PMT_2203"
       ],
       "prominence": "peripheral",
-      "evidence": "Among those found uniquely in MIT9313 were multiple ABC transporter binding proteins (e.g. UrtA, FutA1, PMT_2203) (p4, Results)",
+      "evidence": "\u201cAmong those found uniquely in MIT9313 were multiple ABC transporter binding proteins (e.g. UrtA, FutA1, PMT_2203)\u201d (Results and discussion, p. 423)",
       "mention_strain": "Prochlorococcus MIT9313",
       "strain": "Prochlorococcus MIT9313",
       "locus_tag": "PMT2203",
@@ -173,13 +243,13 @@
       "resolution_method": "tier1:v"
     },
     {
-      "surface_form": "PMT_1515",
+      "surface_form": "sulfatase (PMT_1515)",
       "gene_name": "",
       "identifiers": [
         "PMT_1515"
       ],
-      "prominence": "peripheral",
-      "evidence": "Among those found uniquely in MIT9313 were ... a sulfatase (PMT_1515) (p4, Results)",
+      "prominence": "central",
+      "evidence": "\u201ca sulfatase (PMT_1515)\u201d (Results and discussion, p. 423); \u201cMIT9313 vesicles displayed measurable sulfatase activity, while intact cells did not\u201d (p. 427)",
       "mention_strain": "Prochlorococcus MIT9313",
       "strain": "Prochlorococcus MIT9313",
       "locus_tag": "PMT1515",
@@ -187,13 +257,13 @@
       "resolution_method": "tier1:v"
     },
     {
-      "surface_form": "PMT_1619",
+      "surface_form": "putative phosphatase (PMT_1619)",
       "gene_name": "",
       "identifiers": [
         "PMT_1619"
       ],
       "prominence": "peripheral",
-      "evidence": "Among those found uniquely in MIT9313 were ... a putative phosphatase (PMT_1619) (p4, Results)",
+      "evidence": "\u201ca putative phosphatase (PMT_1619)\u201d (Results and discussion, p. 423)",
       "mention_strain": "Prochlorococcus MIT9313",
       "strain": "Prochlorococcus MIT9313",
       "locus_tag": "PMT1619",
@@ -203,15 +273,48 @@
     {
       "surface_form": "prochlorosins, or ProcA peptides",
       "gene_name": "procA",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "identification of several prochlorosins, or ProcA peptides, within the vesicle proteome of MIT9313 (p5, Results)",
+      "identifiers": [
+        "ProcA"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cincluding 29 diverse procA genes in MIT9313\u201d (Results and discussion, pp. 424\u2013425)",
       "mention_strain": "Prochlorococcus MIT9313",
       "strain": "Prochlorococcus MIT9313",
       "locus_tag": null,
       "resolved_from": "",
       "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "catalase",
+      "gene_name": "",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201cProchlorococcus, which lacks enzymes typically used for detoxification of hydrogen peroxide such as catalase\u201d (Results and discussion, p. 429)",
+      "mention_strain": "all",
+      "strain": "all",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
     }
   ],
-  "pathways": []
+  "pathways": [
+    {
+      "surface_form": "ABC transporters",
+      "kegg_pathway_id_raw": "map02010",
+      "prominence": "central",
+      "evidence": "\u201cWe again identified putative substrate-binding proteins (many associated with ABC transporters) for urea, phosphate, and iron in the vesicles\u201d (Results and discussion, p. 426)",
+      "pathway_id": "ko02010",
+      "pathway_name": "abc transporters",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "quorum signalling",
+      "kegg_pathway_id_raw": "map02024",
+      "prominence": "peripheral",
+      "evidence": "\u201chorizontal gene transfer, signalling, pathogenesis, quorum signalling, biofilm development, nutrient exchange\u201d (Introduction, p. 420)",
+      "pathway_id": "ko02024",
+      "pathway_name": "quorum sensing",
+      "resolution_method": "id"
+    }
+  ]
 }

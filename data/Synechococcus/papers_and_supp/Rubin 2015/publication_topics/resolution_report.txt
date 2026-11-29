@@ -1,24 +1,28 @@
 Topics resolution report: Rubin 2015
 Strains: ['Synechococcus elongatus PCC 7942']
 
-Genes:    34/40 resolved (85.0%)
-  methods: tier1_ci:v=34, unresolved=6
-Pathways: 8/9 resolved (88.9%)
-  methods: id=8, unresolved=1
+Genes:    30/39 resolved (76.9%)
+  methods: tier1_ci:v=30, unresolved=7, unspecified_strain=2
+Pathways: 10/11 resolved (90.9%)
+  methods: id=10, unresolved=1
 
-Captured identifiers: 41  (truncated/bare-number: 0)
-Unresolved gene reasons: {'descriptive_only': 2, 'lookup_miss': 4}
+Captured identifiers: 43  (truncated/bare-number: 2, e.g. ['413', '414'])
+Unresolved gene reasons: {'lookup_miss': 6, 'descriptive_only': 1, 'unspecified_strain': 2}
     descriptive_only = function/enzyme phrase, no symbol or id (paper style)
     truncated_id_only = bare locus number, recoverable via strain prefix
     lookup_miss       = had a name/full id but no mapping match
+    unspecified_strain = no strain attribution and no strain-specific id
 
-Unresolved gene mentions (6):
-  - tRNALeu  [descriptive_only]  strain=Synechococcus elongatus PCC 7942
-  - psbD  [lookup_miss]  strain=Synechococcus elongatus PCC 7942  ids=['SynPCC7942_0655', 'SynPCC7942_1637']
+Unresolved gene mentions (9):
+  - psbD  [lookup_miss]  strain=Synechococcus elongatus PCC 7942  ids=['SynPCC7942_0655']
+  - psbDII  [lookup_miss]  strain=Synechococcus elongatus PCC 7942  ids=['SynPCC7942_1637']
   - ssrA  [lookup_miss]  strain=Synechococcus elongatus PCC 7942  ids=['SynPCC7942_R0017']
   - rnpB  [lookup_miss]  strain=Synechococcus elongatus PCC 7942  ids=['SynPCC7942_R0036']
   - ffs  [lookup_miss]  strain=Synechococcus elongatus PCC 7942  ids=['SynPCC7942_R0047']
-  - ncRNA136  [descriptive_only]  strain=Synechococcus elongatus PCC 7942
+  - ncRNA136  [lookup_miss]  strain=Synechococcus elongatus PCC 7942  ids=['ncRNA136', 'nc136']
+  - tRNALeu (UAA)  [descriptive_only]  strain=Synechococcus elongatus PCC 7942
+  - yrf1  [unspecified_strain]  strain=unspecified  ids=['nc549']
+  - IsrR  [unspecified_strain]  strain=unspecified  ids=['nc468']
 
 Unresolved pathway mentions (1):
   - 2-oxoglutarate decarboxylase pathway  (raw id=—)

@@ -6,75 +6,52 @@
       "Prochlorococcus MED4",
       "Prochlorococcus MIT9313"
     ],
-    "model": "gpt-4.1",
+    "model": "gpt-6.2-sol",
+    "n_chunks": 1,
+    "chunk_pages": 15,
     "self_assessment": "high",
-    "assessment_notes": "All genes discussed in the main text and figures were extracted. No KEGG pathways were explicitly named.",
-    "uncaptured_identifiers": "some",
-    "uncaptured_identifiers_note": "Supplementary Tables S1 and S2 likely contain additional locus tags and gene ids not mentioned in the main text.",
-    "extracted_at": "2026-06-04T10:06:07.937351",
-    "input_tokens": 26007,
-    "output_tokens": 3311,
+    "uncaptured_identifiers": "many",
+    "uncaptured_identifiers_note": "Figures 3 and 5 print labels for genes not named in the prose, and Figure 7 prints AS9601 reference-ortholog locus tags. Supplementary Tables S1\u2013S3 are cited but not included in the supplied text.",
+    "extracted_at": "2026-11-29T09:53:44.328404",
+    "input_tokens": 36464,
+    "output_tokens": 5557,
     "resolution": {
-      "gene_records": 38,
-      "genes_resolved": 32,
+      "gene_records": 54,
+      "genes_resolved": 42,
       "gene_methods": {
-        "multi:v": 18,
-        "unresolved": 6,
-        "locus_tag:v": 13,
-        "tier1:v": 1
+        "unresolved": 10,
+        "multi:v": 24,
+        "locus_tag:v": 16,
+        "tier1:v": 1,
+        "unspecified_strain": 2,
+        "tier1_ci:v": 1
       },
-      "pathway_records": 0,
-      "pathways_resolved": 0,
-      "pathway_methods": {},
+      "pathway_records": 4,
+      "pathways_resolved": 4,
+      "pathway_methods": {
+        "id": 4
+      },
       "paper_strains": [
         "Prochlorococcus MED4",
         "Prochlorococcus MIT9313"
       ],
-      "captured_identifiers": 39,
+      "captured_identifiers": 26,
       "truncated_identifiers": 0,
       "truncated_examples": [],
       "unresolved_reasons": {
-        "lookup_miss": 6
+        "lookup_miss": 8,
+        "descriptive_only": 2,
+        "unspecified_strain": 2
       }
     }
   },
   "genes": [
     {
-      "surface_form": "isiB",
-      "gene_name": "isiB",
-      "identifiers": [
-        "isiB"
-      ],
-      "prominence": "central",
-      "evidence": "diverse phototrophs upregulate the iron-free electron transfer gene, flavodoxin (isiB)... This expression pattern was shown in Prochlorococcus MED4, SS120 and MIT9313 (Bibby et al., 2003). (Introduction, p1-2)",
-      "mention_strain": "all",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1171",
-      "resolved_from": "isiB",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "isiB",
-      "gene_name": "isiB",
-      "identifiers": [
-        "isiB"
-      ],
-      "prominence": "central",
-      "evidence": "diverse phototrophs upregulate the iron-free electron transfer gene, flavodoxin (isiB)... This expression pattern was shown in Prochlorococcus MED4, SS120 and MIT9313 (Bibby et al., 2003). (Introduction, p1-2)",
-      "mention_strain": "all",
-      "strain": "Prochlorococcus MIT9313",
-      "locus_tag": "PMT0801",
-      "resolved_from": "isiB",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "petF",
+      "surface_form": "petF (ferredoxin)",
       "gene_name": "petF",
-      "identifiers": [
-        "petF"
-      ],
+      "identifiers": [],
       "prominence": "central",
-      "evidence": "downregulate the iron-requiring electron transfer gene, ferredoxin (petF)... This expression pattern was shown in Prochlorococcus MED4, SS120 and MIT9313 (Bibby et al., 2003). (Introduction, p1-2)",
+      "evidence": "\u201cferredoxin was downregulated and flavodoxin was upregulated during iron stress in both MED4 and MIT9313\u201d (Results and discussion, pp. 1586\u20131587)",
       "mention_strain": "all",
       "strain": "all",
       "locus_tag": null,
@@ -82,73 +59,53 @@
       "resolution_method": "unresolved"
     },
     {
-      "surface_form": "ferritin",
-      "gene_name": "ftn",
-      "identifiers": [
-        "ferritin"
-      ],
-      "prominence": "peripheral",
-      "evidence": "the core genome contains... the iron storage molecule ferritin (ftn) (Introduction, p2)",
+      "surface_form": "isiB (flavodoxin)",
+      "gene_name": "isiB",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cferredoxin was downregulated and flavodoxin was upregulated during iron stress in both MED4 and MIT9313\u201d (Results and discussion, pp. 1586\u20131587)",
       "mention_strain": "all",
       "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0804",
-      "resolved_from": "ftn",
+      "locus_tag": "PMM1171",
+      "resolved_from": "isiB",
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "fur",
-      "gene_name": "fur",
-      "identifiers": [
-        "fur"
-      ],
-      "prominence": "peripheral",
-      "evidence": "the core genome contains... two ferric uptake regulator (fur) genes (Introduction, p2)",
-      "mention_strain": "all",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0637",
-      "resolved_from": "fur",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "fur",
-      "gene_name": "fur",
-      "identifiers": [
-        "fur"
-      ],
-      "prominence": "peripheral",
-      "evidence": "the core genome contains... two ferric uptake regulator (fur) genes (Introduction, p2)",
+      "surface_form": "isiB (flavodoxin)",
+      "gene_name": "isiB",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cferredoxin was downregulated and flavodoxin was upregulated during iron stress in both MED4 and MIT9313\u201d (Results and discussion, pp. 1586\u20131587)",
       "mention_strain": "all",
       "strain": "Prochlorococcus MIT9313",
-      "locus_tag": "RG24_RS04505",
-      "resolved_from": "fur",
+      "locus_tag": "PMT0801",
+      "resolved_from": "isiB",
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "idiA (futA/afuA)",
+      "surface_form": "iron-deficiency-induced gene (idiA)",
       "gene_name": "idiA",
       "identifiers": [
-        "idiA",
         "futA",
         "afuA"
       ],
       "prominence": "central",
-      "evidence": "idiA (futA/afuA), futB and futC, homologous to components of a periplasmic binding protein-dependent Fe3+ ABC transporter... are in the core genome. (Introduction, p2)",
+      "evidence": "\u201cIdiA is hypothesized to be a periplasmic iron-binding protein component of an iron ABC-transporter system\u201d (Results and discussion, p. 1587)",
       "mention_strain": "all",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1164",
-      "resolved_from": "idiA",
+      "resolved_from": "futA",
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "idiA (futA/afuA)",
+      "surface_form": "iron-deficiency-induced gene (idiA)",
       "gene_name": "idiA",
       "identifiers": [
-        "idiA",
         "futA",
         "afuA"
       ],
       "prominence": "central",
-      "evidence": "idiA (futA/afuA), futB and futC, homologous to components of a periplasmic binding protein-dependent Fe3+ ABC transporter... are in the core genome. (Introduction, p2)",
+      "evidence": "\u201cIdiA is hypothesized to be a periplasmic iron-binding protein component of an iron ABC-transporter system\u201d (Results and discussion, p. 1587)",
       "mention_strain": "all",
       "strain": "Prochlorococcus MIT9313",
       "locus_tag": "PMT0287",
@@ -156,13 +113,45 @@
       "resolution_method": "multi:v"
     },
     {
+      "surface_form": "hli05/hli08",
+      "gene_name": "hli",
+      "identifiers": [
+        "hli05",
+        "hli08",
+        "PMM1404",
+        "PMT1154"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cdifferentially expressed in both strains is the hli gene hli05/hli08 (PMM1404/PMT1154)\u201d (Results and discussion, p. 1587)",
+      "mention_strain": "all",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM1404",
+      "resolved_from": "PMM1404",
+      "resolution_method": "locus_tag:v"
+    },
+    {
+      "surface_form": "hli05/hli08",
+      "gene_name": "hli",
+      "identifiers": [
+        "hli05",
+        "hli08",
+        "PMM1404",
+        "PMT1154"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cdifferentially expressed in both strains is the hli gene hli05/hli08 (PMM1404/PMT1154)\u201d (Results and discussion, p. 1587)",
+      "mention_strain": "all",
+      "strain": "Prochlorococcus MIT9313",
+      "locus_tag": "PMT_1154",
+      "resolved_from": "PMT1154",
+      "resolution_method": "tier1:v"
+    },
+    {
       "surface_form": "futB",
       "gene_name": "futB",
-      "identifiers": [
-        "futB"
-      ],
+      "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "idiA (futA/afuA), futB and futC... are in the core genome. (Introduction, p2)",
+      "evidence": "\u201cprotein (futC) and permease (futB) (Webb et al., 2001), which were not differentially expressed in either Prochlorococcus strain\u201d (Results and discussion, p. 1587)",
       "mention_strain": "all",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0489",
@@ -172,11 +161,9 @@
     {
       "surface_form": "futB",
       "gene_name": "futB",
-      "identifiers": [
-        "futB"
-      ],
+      "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "idiA (futA/afuA), futB and futC... are in the core genome. (Introduction, p2)",
+      "evidence": "\u201cprotein (futC) and permease (futB) (Webb et al., 2001), which were not differentially expressed in either Prochlorococcus strain\u201d (Results and discussion, p. 1587)",
       "mention_strain": "all",
       "strain": "Prochlorococcus MIT9313",
       "locus_tag": "PMT1287",
@@ -184,77 +171,105 @@
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "futC/sfuC",
+      "surface_form": "futC",
       "gene_name": "futC",
       "identifiers": [
-        "futC",
         "sfuC"
       ],
       "prominence": "peripheral",
-      "evidence": "futC/sfuC\u2014ABC transporter, ATP binding component, possibly iron transporter (Table 1, p2)",
+      "evidence": "\u201cprotein (futC) and permease (futB) (Webb et al., 2001), which were not differentially expressed in either Prochlorococcus strain\u201d (Results and discussion, p. 1587)",
       "mention_strain": "all",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0803",
-      "resolved_from": "futC",
+      "resolved_from": "sfuC",
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "futC/sfuC",
+      "surface_form": "futC",
       "gene_name": "futC",
       "identifiers": [
-        "futC",
         "sfuC"
       ],
       "prominence": "peripheral",
-      "evidence": "futC/sfuC\u2014ABC transporter, ATP binding component, possibly iron transporter (Table 1, p2)",
+      "evidence": "\u201cprotein (futC) and permease (futB) (Webb et al., 2001), which were not differentially expressed in either Prochlorococcus strain\u201d (Results and discussion, p. 1587)",
       "mention_strain": "all",
       "strain": "Prochlorococcus MIT9313",
       "locus_tag": "PMT0501",
-      "resolved_from": "futC",
+      "resolved_from": "sfuC",
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "hli05/hli08 (PMM1404/PMT1154)",
-      "gene_name": "",
-      "identifiers": [
-        "hli05",
-        "hli08",
-        "PMM1404",
-        "PMT1154"
-      ],
+      "surface_form": "fur",
+      "gene_name": "fur",
+      "identifiers": [],
       "prominence": "central",
-      "evidence": "Another MED4-MIT9313 shared gene... is the hli gene hli05/hli08 (PMM1404/PMT1154), which is upregulated in MED4 during iron stress and downregulated in both strains upon rescue (Results, p8)",
+      "evidence": "\u201cwas not differentially expressed in MED4 or MIT9313\u201d (Results and discussion, p. 1588, on fur)",
       "mention_strain": "all",
       "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1404",
-      "resolved_from": "PMM1404",
+      "locus_tag": "PMM0637",
+      "resolved_from": "fur",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "fur",
+      "gene_name": "fur",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cwas not differentially expressed in MED4 or MIT9313\u201d (Results and discussion, p. 1588, on fur)",
+      "mention_strain": "all",
+      "strain": "Prochlorococcus MIT9313",
+      "locus_tag": "RG24_RS04505",
+      "resolved_from": "fur",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "ferritin (PMT0499)",
+      "gene_name": "ftn",
+      "identifiers": [
+        "PMT0499",
+        "PMT0495"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cOne of the two ferritin (iron storage) genes in MIT9313 (PMT0499), for example, was upregulated 16 h after iron deprivation\u201d (Results and discussion, p. 1588)",
+      "mention_strain": "Prochlorococcus MIT9313",
+      "strain": "Prochlorococcus MIT9313",
+      "locus_tag": "PMT0499",
+      "resolved_from": "PMT0499",
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "hli05/hli08 (PMM1404/PMT1154)",
-      "gene_name": "",
+      "surface_form": "ferritin (PMT0499)",
+      "gene_name": "ftn",
       "identifiers": [
-        "hli05",
-        "hli08",
-        "PMM1404",
-        "PMT1154"
+        "PMT0499",
+        "PMT0495"
       ],
       "prominence": "central",
-      "evidence": "Another MED4-MIT9313 shared gene... is the hli gene hli05/hli08 (PMM1404/PMT1154), which is upregulated in MED4 during iron stress and downregulated in both strains upon rescue (Results, p8)",
-      "mention_strain": "all",
+      "evidence": "\u201cOne of the two ferritin (iron storage) genes in MIT9313 (PMT0499), for example, was upregulated 16 h after iron deprivation\u201d (Results and discussion, p. 1588)",
+      "mention_strain": "Prochlorococcus MIT9313",
       "strain": "Prochlorococcus MIT9313",
-      "locus_tag": "PMT_1154",
-      "resolved_from": "PMT1154",
-      "resolution_method": "tier1:v"
+      "locus_tag": "PMT0495",
+      "resolved_from": "PMT0495",
+      "resolution_method": "locus_tag:v"
+    },
+    {
+      "surface_form": "single ferritin gene in MED4",
+      "gene_name": "ftn",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201cthe single ferritin gene in MED4 was not differentially expressed\u201d (Results and discussion, p. 1588)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM0804",
+      "resolved_from": "ftn",
+      "resolution_method": "multi:v"
     },
     {
       "surface_form": "psaM",
       "gene_name": "psaM",
-      "identifiers": [
-        "psaM"
-      ],
-      "prominence": "peripheral",
-      "evidence": "PSI components\u2014psaM in MIT9313, psaI and psaL in MED4\u2014are transmembrane-a helices that stabilize cofactors of the PSI core antennae system (Results, p8)",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cthese PSI components\u2014psaM in MIT9313, psaI and psaL in MED4\u2014are transmembrane-\u03b1 helices\u201d (Results and discussion, p. 1587)",
       "mention_strain": "Prochlorococcus MIT9313",
       "strain": "Prochlorococcus MIT9313",
       "locus_tag": "PMT1220",
@@ -264,11 +279,9 @@
     {
       "surface_form": "psaI",
       "gene_name": "psaI",
-      "identifiers": [
-        "psaI"
-      ],
-      "prominence": "peripheral",
-      "evidence": "PSI components\u2014psaM in MIT9313, psaI and psaL in MED4\u2014are transmembrane-a helices that stabilize cofactors of the PSI core antennae system (Results, p8)",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cthese PSI components\u2014psaM in MIT9313, psaI and psaL in MED4\u2014are transmembrane-\u03b1 helices\u201d (Results and discussion, p. 1587)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1520",
@@ -278,11 +291,9 @@
     {
       "surface_form": "psaL",
       "gene_name": "psaL",
-      "identifiers": [
-        "psaL"
-      ],
-      "prominence": "peripheral",
-      "evidence": "PSI components\u2014psaM in MIT9313, psaI and psaL in MED4\u2014are transmembrane-a helices that stabilize cofactors of the PSI core antennae system (Results, p8)",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cthese PSI components\u2014psaM in MIT9313, psaI and psaL in MED4\u2014are transmembrane-\u03b1 helices\u201d (Results and discussion, p. 1587)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1519",
@@ -290,13 +301,35 @@
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "petA",
-      "gene_name": "petA",
-      "identifiers": [
-        "petA"
-      ],
+      "surface_form": "psaA",
+      "gene_name": "psaA",
+      "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "cytochrome b6/f complex components were downregulated in both strains, including heme-binding petA (cytochrome f) (Results, p9)",
+      "evidence": "\u201cprecedes downregulation of the major PSI components (such as psaA)\u201d (Results and discussion, p. 1587)",
+      "mention_strain": "all",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM1524",
+      "resolved_from": "psaA",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "psaA",
+      "gene_name": "psaA",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201cprecedes downregulation of the major PSI components (such as psaA)\u201d (Results and discussion, p. 1587)",
+      "mention_strain": "all",
+      "strain": "Prochlorococcus MIT9313",
+      "locus_tag": "PMT1770",
+      "resolved_from": "psaA",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "heme-binding petA (cytochrome f)",
+      "gene_name": "petA",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cincluding heme-binding petA (cytochrome f) and the Rieske iron\u2013sulfur subunit, petC, in MED4\u201d (Results and discussion, p. 1588)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0461",
@@ -304,13 +337,11 @@
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "petC",
+      "surface_form": "Rieske iron\u2013sulfur subunit, petC",
       "gene_name": "petC",
-      "identifiers": [
-        "petC"
-      ],
-      "prominence": "peripheral",
-      "evidence": "cytochrome b6/f complex components were downregulated in both strains, including... the Rieske iron\u2013sulfur subunit, petC, in MED4 (Results, p9)",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cincluding heme-binding petA (cytochrome f) and the Rieske iron\u2013sulfur subunit, petC, in MED4\u201d (Results and discussion, p. 1588)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0462",
@@ -320,11 +351,9 @@
     {
       "surface_form": "cytochrome b6/f complex subunit VII",
       "gene_name": "",
-      "identifiers": [
-        "cytochrome b6/f complex subunit VII"
-      ],
-      "prominence": "peripheral",
-      "evidence": "cytochrome b6/f complex components were downregulated in both strains, including... cytochrome b6/f complex subunit VII in MIT9313 (Results, p9)",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cthe cytochrome b6/f complex subunit VII in MIT9313\u201d (Results and discussion, p. 1588)",
       "mention_strain": "Prochlorococcus MIT9313",
       "strain": "Prochlorococcus MIT9313",
       "locus_tag": null,
@@ -332,15 +361,25 @@
       "resolution_method": "unresolved"
     },
     {
+      "surface_form": "Yfr1",
+      "gene_name": "Yfr1",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201cone particular sRNA, Yfr1, has been shown to target the transcription of two specific outer membrane proteins\u201d (Results and discussion, p. 1588)",
+      "mention_strain": "unspecified",
+      "strain": "unspecified",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unspecified_strain"
+    },
+    {
       "surface_form": "Yfr11",
       "gene_name": "Yfr11",
-      "identifiers": [
-        "Yfr11"
-      ],
+      "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "some sRNAs, for example Yfr11 and Yfr19, are also controlled by light and phage infection, suggesting a range of target genes and functional roles for sRNAs in Prochlorococcus iron metabolism (Results, p9)",
-      "mention_strain": "all",
-      "strain": "all",
+      "evidence": "\u201csome sRNAs, for example Yfr11 and Yfr19, are also controlled by light and phage infection\u201d (Results and discussion, p. 1588; MED4 attribution in Figure 3)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
       "locus_tag": null,
       "resolved_from": "",
       "resolution_method": "unresolved"
@@ -348,25 +387,23 @@
     {
       "surface_form": "Yfr19",
       "gene_name": "Yfr19",
-      "identifiers": [
-        "Yfr19"
-      ],
+      "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "some sRNAs, for example Yfr11 and Yfr19, are also controlled by light and phage infection, suggesting a range of target genes and functional roles for sRNAs in Prochlorococcus iron metabolism (Results, p9)",
-      "mention_strain": "all",
-      "strain": "all",
+      "evidence": "\u201csome sRNAs, for example Yfr11 and Yfr19, are also controlled by light and phage infection\u201d (Results and discussion, p. 1588; MED4 attribution in Figure 3)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
       "locus_tag": null,
       "resolved_from": "",
       "resolution_method": "unresolved"
     },
     {
-      "surface_form": "PMM0370",
+      "surface_form": "PMM0370\u2014a putative cyanate transporter",
       "gene_name": "",
       "identifiers": [
         "PMM0370"
       ],
-      "prominence": "peripheral",
-      "evidence": "In MED4, PMM0370\u2014a putative cyanate transporter\u2014was downregulated following rescue (Results, p9)",
+      "prominence": "central",
+      "evidence": "\u201cIn MED4, PMM0370\u2014a putative cyanate transporter\u2014was downregulated following rescue\u201d (Results and discussion, p. 1588)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0370",
@@ -374,13 +411,13 @@
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "PMT2240",
+      "surface_form": "PMT2240 (formate/nitrite transporter)",
       "gene_name": "",
       "identifiers": [
         "PMT2240"
       ],
-      "prominence": "peripheral",
-      "evidence": "In MIT9313, PMT2240 (formate/nitrite transporter) was downregulated with iron stress (Results, p9)",
+      "prominence": "central",
+      "evidence": "\u201cIn MIT9313, PMT2240 (formate/nitrite transporter) was downregulated with iron stress\u201d (Results and discussion, p. 1588)",
       "mention_strain": "Prochlorococcus MIT9313",
       "strain": "Prochlorococcus MIT9313",
       "locus_tag": "PMT2240",
@@ -388,18 +425,16 @@
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "PMT0499",
+      "surface_form": "MIT9313 nitrite reductase",
       "gene_name": "",
-      "identifiers": [
-        "PMT0499"
-      ],
+      "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "One of the two ferritin (iron storage) genes in MIT9313 (PMT0499), for example, was upregulated 16 h after iron deprivation (Results, p9)",
+      "evidence": "\u201cthe MIT9313 nitrite reductase was not differentially expressed\u201d (Results and discussion, p. 1588)",
       "mention_strain": "Prochlorococcus MIT9313",
       "strain": "Prochlorococcus MIT9313",
-      "locus_tag": "PMT0499",
-      "resolved_from": "PMT0499",
-      "resolution_method": "locus_tag:v"
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
     },
     {
       "surface_form": "PMT0862",
@@ -407,8 +442,8 @@
       "identifiers": [
         "PMT0862"
       ],
-      "prominence": "peripheral",
-      "evidence": "PMT0862, another MED4-MIT9313 shared gene predicted to encode an Fe\u2013S oxidoreductase, was also strongly upregulated in MIT9313 during iron stress (Results, p9)",
+      "prominence": "central",
+      "evidence": "\u201cPMT0862, another MED4-MIT9313 shared gene predicted to encode an Fe\u2013S oxidoreductase, was also strongly upregulated in MIT9313 during iron stress\u201d (Results and discussion, p. 1588)",
       "mention_strain": "Prochlorococcus MIT9313",
       "strain": "Prochlorococcus MIT9313",
       "locus_tag": "PMT0862",
@@ -416,13 +451,13 @@
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "PMT1554",
+      "surface_form": "pentapeptide repeat gene, PMT1554",
       "gene_name": "",
       "identifiers": [
         "PMT1554"
       ],
-      "prominence": "peripheral",
-      "evidence": "The pentapeptide repeat gene, PMT1554, is another interesting case as it was strongly induced in MIT9313 during iron stress (Results, p9)",
+      "prominence": "central",
+      "evidence": "\u201cPMT1554, is another interesting case as it was strongly induced in MIT9313 during iron stress, yet not differentially expressed in MED4\u201d (Results and discussion, p. 1588)",
       "mention_strain": "Prochlorococcus MIT9313",
       "strain": "Prochlorococcus MIT9313",
       "locus_tag": "PMT1554",
@@ -436,7 +471,7 @@
         "PMT0510"
       ],
       "prominence": "peripheral",
-      "evidence": "the shared gene rimI (PMT0510) encodes a GCN5-related N-acetyltransferase protein and was downregulated in MIT9313 during iron stress (Results, p9)",
+      "evidence": "\u201crimI (PMT0510) encodes a GCN5-related N-acetyltransferase protein and was downregulated in MIT9313 during iron stress\u201d (Results and discussion, p. 1588)",
       "mention_strain": "Prochlorococcus MIT9313",
       "strain": "Prochlorococcus MIT9313",
       "locus_tag": "PMT0510",
@@ -444,16 +479,26 @@
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "hemA",
+      "surface_form": "hemA (glutamyl-tRNA reductase)",
       "gene_name": "hemA",
-      "identifiers": [
-        "hemA"
-      ],
-      "prominence": "peripheral",
-      "evidence": "Notably, the transcription of hemA (glutamyl-tRNA reductase), of the chlorophyll synthesis pathway, was strongly downregulated in MED4 with iron stress (Results, p9)",
-      "mention_strain": "Prochlorococcus MED4",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cthe transcription of hemA (glutamyl-tRNA reductase), of the chlorophyll synthesis pathway, was strongly downregulated in MED4 with iron stress\u201d (Results and discussion, p. 1588)",
+      "mention_strain": "all",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0768",
+      "resolved_from": "hemA",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "hemA (glutamyl-tRNA reductase)",
+      "gene_name": "hemA",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cthe transcription of hemA (glutamyl-tRNA reductase), of the chlorophyll synthesis pathway, was strongly downregulated in MED4 with iron stress\u201d (Results and discussion, p. 1588)",
+      "mention_strain": "all",
+      "strain": "Prochlorococcus MIT9313",
+      "locus_tag": "PMT0567",
       "resolved_from": "hemA",
       "resolution_method": "multi:v"
     },
@@ -463,8 +508,8 @@
       "identifiers": [
         "PMM1283"
       ],
-      "prominence": "peripheral",
-      "evidence": "Another MED4-MIT9313 shared gene, PMM1283, was upregulated during iron stress in MED4 (Results, p9)",
+      "prominence": "central",
+      "evidence": "\u201cPMM1283, was upregulated during iron stress in MED4, but was unchanged in MIT9313\u201d (Results and discussion, p. 1588)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1283",
@@ -472,13 +517,41 @@
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "PMM0345",
+      "surface_form": "metalloprotease FtsH",
+      "gene_name": "ftsH",
+      "identifiers": [
+        "FtsH"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201cPMM1283 is annotated as an integral-membrane protein interacting with the metalloprotease FtsH\u201d (Results and discussion, p. 1588)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "D1 protein of PSII",
       "gene_name": "",
+      "identifiers": [
+        "D1"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201ca protein that possibly degrades the D1 protein of PSII during photoinhibition\u201d (Results and discussion, p. 1588, on FtsH)",
+      "mention_strain": "unspecified",
+      "strain": "unspecified",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unspecified_strain"
+    },
+    {
+      "surface_form": "PMM0345 (a peroxiredoxin and possible bacterioferritin comigratory protein)",
+      "gene_name": "bcp",
       "identifiers": [
         "PMM0345"
       ],
-      "prominence": "peripheral",
-      "evidence": "PMM0345 (a peroxiredoxin and possible bacterioferritin co-migratory protein) is induced in MED4 during iron stress (Results, p10)",
+      "prominence": "central",
+      "evidence": "\u201cPMM0345 (a peroxiredoxin and possible bacterioferritin comigratory protein) is induced in MED4 during iron stress, but not in MIT9313\u201d (Results and discussion, pp. 1588\u20131589)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0345",
@@ -486,13 +559,65 @@
       "resolution_method": "locus_tag:v"
     },
     {
+      "surface_form": "PMM0805",
+      "gene_name": "",
+      "identifiers": [
+        "PMM0805"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cPMM0805 was upregulated, whereas PMT0498 was downregulated\u201d (Results and discussion, p. 1589)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM0805",
+      "resolved_from": "PMM0805",
+      "resolution_method": "locus_tag:v"
+    },
+    {
+      "surface_form": "PMT0498",
+      "gene_name": "",
+      "identifiers": [
+        "PMT0498"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cPMM0805 was upregulated, whereas PMT0498 was downregulated\u201d (Results and discussion, p. 1589)",
+      "mention_strain": "Prochlorococcus MIT9313",
+      "strain": "Prochlorococcus MIT9313",
+      "locus_tag": "PMT0498",
+      "resolved_from": "PMT0498",
+      "resolution_method": "locus_tag:v"
+    },
+    {
+      "surface_form": "CRP-family bacterial regulatory protein",
+      "gene_name": "crp",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201ca CRP-family bacterial regulatory protein (a shared gene iron induced only in MED4)\u201d (Results and discussion, p. 1589)",
+      "mention_strain": "all",
+      "strain": "Prochlorococcus MIT9313",
+      "locus_tag": "PMT2151",
+      "resolved_from": "crp",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "iron transport gene fepC",
+      "gene_name": "fepC",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201ciron transport gene fepC in MED4\u201d (Results and discussion, p. 1589)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
+    },
+    {
       "surface_form": "PMM1400",
       "gene_name": "",
       "identifiers": [
         "PMM1400"
       ],
-      "prominence": "peripheral",
-      "evidence": "PMM1400 (a redox-related protein with homology to the viral protein hemagglutinin neuraminidase) draws our attention as its expression is highly induced in MED4 during iron stress (Results, p10)",
+      "prominence": "central",
+      "evidence": "\u201cPMM1400 (a redox-related protein with homology to the viral protein hemagglutinin neuraminidase) draws our attention as its expression is highly induced in MED4 during iron stress\u201d (p. 1589)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1400",
@@ -500,13 +625,11 @@
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "iraI",
+      "surface_form": "possible Mn ABC transporter (iraI)",
       "gene_name": "iraI",
-      "identifiers": [
-        "iraI"
-      ],
-      "prominence": "peripheral",
-      "evidence": "Another MED4 gene of particular interest is a possible Mn ABC transporter (iraI) that was upregulated during iron stress, clustered with idiA and isiB, and is absent in MIT9313 (Results, p10)",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201ca possible Mn ABC transporter (iraI) that was upregulated during iron stress, clustered with idiA and isiB, and is absent in MIT9313\u201d (Results and discussion, p. 1589)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": null,
@@ -517,10 +640,10 @@
       "surface_form": "pcbB",
       "gene_name": "pcbB",
       "identifiers": [
-        "pcbB"
+        "PcbB"
       ],
-      "prominence": "peripheral",
-      "evidence": "One notable member of this group is pcbB. The association of PcbB with PSI under iron stress has been shown in MIT9313 (Bibby et al., 2003) and we observed similar differential expression (Results, p10)",
+      "prominence": "central",
+      "evidence": "\u201cThe association of PcbB with PSI under iron stress has been shown in MIT9313\u201d (Results and discussion, p. 1589)",
       "mention_strain": "Prochlorococcus MIT9313",
       "strain": "Prochlorococcus MIT9313",
       "locus_tag": null,
@@ -528,13 +651,49 @@
       "resolution_method": "unresolved"
     },
     {
-      "surface_form": "PMT0284 (possible porin)",
-      "gene_name": "",
+      "surface_form": "pcbA",
+      "gene_name": "pcbA",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201cpcbB is very similar to the constitutively expressed pcbA genes of MED4 and MIT9313\u201d (Results and discussion, p. 1589)",
+      "mention_strain": "all",
+      "strain": "all",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "glyQ (glycyl-tRNA synthetase \u03b1-subunit)",
+      "gene_name": "glyQ",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cthree genes between idiA and glyQ (glycyl-tRNA synthetase \u03b1-subunit, iron stress induced in MIT9313 only)\u201d (Results and discussion, p. 1589)",
+      "mention_strain": "all",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM1165",
+      "resolved_from": "glyQ",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "glyQ (glycyl-tRNA synthetase \u03b1-subunit)",
+      "gene_name": "glyQ",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cthree genes between idiA and glyQ (glycyl-tRNA synthetase \u03b1-subunit, iron stress induced in MIT9313 only)\u201d (Results and discussion, p. 1589)",
+      "mention_strain": "all",
+      "strain": "Prochlorococcus MIT9313",
+      "locus_tag": "PMT0283",
+      "resolved_from": "glyQ",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "PMT0284 (a possible porin)",
+      "gene_name": "som",
       "identifiers": [
         "PMT0284"
       ],
       "prominence": "central",
-      "evidence": "The genes include PMT0284 (a possible porin)... and are present and induced by iron stress in MIT9313 (Abstract, p1; Results, p10-11)",
+      "evidence": "\u201cporins (PMT0284) are important molecules in cyanobacteria for small solute uptake through diffusion\u201d (Results and discussion, p. 1589; symbol in Figure 6)",
       "mention_strain": "Prochlorococcus MIT9313",
       "strain": "Prochlorococcus MIT9313",
       "locus_tag": "PMT0284",
@@ -542,13 +701,13 @@
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "PMT0285 (possible peptidase of family M20/M25/M40)",
+      "surface_form": "PMT0285 (a possible peptidase of family M20/M25/M40)",
       "gene_name": "",
       "identifiers": [
         "PMT0285"
       ],
       "prominence": "central",
-      "evidence": "The genes include... PMT0285 (a possible peptidase of family M20/M25/M40)... and are present and induced by iron stress in MIT9313 (Abstract, p1; Results, p10-11)",
+      "evidence": "\u201cPMT0285 (a possible peptidase of family M20/M25/M40)\u201d (Results and discussion, p. 1589)",
       "mention_strain": "Prochlorococcus MIT9313",
       "strain": "Prochlorococcus MIT9313",
       "locus_tag": "PMT0285",
@@ -556,14 +715,13 @@
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "PMT0286 (putative hydroxylase, piuC)",
+      "surface_form": "PMT0286 (piuC)",
       "gene_name": "piuC",
       "identifiers": [
-        "PMT0286",
-        "piuC"
+        "PMT0286"
       ],
       "prominence": "central",
-      "evidence": "The genes include... PMT0286 (a putative hydroxylase with homology to the pneumococcal iron uptake gene, piuC)... and are present and induced by iron stress in MIT9313 (Abstract, p1; Results, p10-11)",
+      "evidence": "\u201cPMT0286 (piuC) is homologous to a component of an iron transport system in Streptococcus pneumoniae\u201d (Results and discussion, p. 1589)",
       "mention_strain": "Prochlorococcus MIT9313",
       "strain": "Prochlorococcus MIT9313",
       "locus_tag": "PMT0286",
@@ -571,19 +729,70 @@
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "glyQ",
-      "gene_name": "glyQ",
+      "surface_form": "psbD (photosystem II D2 protein)",
+      "gene_name": "psbD",
       "identifiers": [
-        "glyQ"
+        "D2"
       ],
       "prominence": "peripheral",
-      "evidence": "glyQ (glycyl-tRNA synthetase a-subunit, iron stress induced in MIT9313 only) (Results, p10)",
-      "mention_strain": "Prochlorococcus MIT9313",
-      "strain": "Prochlorococcus MIT9313",
-      "locus_tag": "PMT0283",
-      "resolved_from": "glyQ",
+      "evidence": "\u201ccore gene psbD (photosystem II D2 protein) that we expect to occur in single copy in Prochlorococcus cells\u201d (Results and discussion, p. 1590)",
+      "mention_strain": "all",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM1157",
+      "resolved_from": "psbD",
       "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "psbD (photosystem II D2 protein)",
+      "gene_name": "psbD",
+      "identifiers": [
+        "D2"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201ccore gene psbD (photosystem II D2 protein) that we expect to occur in single copy in Prochlorococcus cells\u201d (Results and discussion, p. 1590)",
+      "mention_strain": "all",
+      "strain": "Prochlorococcus MIT9313",
+      "locus_tag": "PMT1179",
+      "resolved_from": "psbD",
+      "resolution_method": "tier1_ci:v"
     }
   ],
-  "pathways": []
+  "pathways": [
+    {
+      "surface_form": "ABC transporters",
+      "kegg_pathway_id_raw": "map02010",
+      "prominence": "central",
+      "evidence": "\u201cIdiA is hypothesized to be a periplasmic iron-binding protein component of an iron ABC-transporter system\u201d (Results and discussion, p. 1587)",
+      "pathway_id": "ko02010",
+      "pathway_name": "abc transporters",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "Photosynthesis",
+      "kegg_pathway_id_raw": "map00195",
+      "prominence": "central",
+      "evidence": "\u201cgenes encoding the iron-rich (12 atoms Fe) PSI complex were downregulated in response to iron stress in both strains\u201d (Results and discussion, p. 1587)",
+      "pathway_id": "ko00195",
+      "pathway_name": "photosynthesis",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "Porphyrin metabolism (chlorophyll synthesis)",
+      "kegg_pathway_id_raw": "map00860",
+      "prominence": "peripheral",
+      "evidence": "\u201chemA (glutamyl-tRNA reductase), of the chlorophyll synthesis pathway, was strongly downregulated in MED4 with iron stress\u201d (Results and discussion, p. 1588)",
+      "pathway_id": "ko00860",
+      "pathway_name": "porphyrin metabolism",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "Nitrogen metabolism",
+      "kegg_pathway_id_raw": "map00910",
+      "prominence": "peripheral",
+      "evidence": "\u201cboth strains differentially expressed nitrogen transporters, although the genes are not MED4-MIT9313 shared genes\u201d (Results and discussion, p. 1588)",
+      "pathway_id": "ko00910",
+      "pathway_name": "nitrogen metabolism",
+      "resolution_method": "id"
+    }
+  ]
 }

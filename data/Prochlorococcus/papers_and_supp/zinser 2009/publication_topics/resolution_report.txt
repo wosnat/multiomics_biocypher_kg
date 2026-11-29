@@ -1,16 +1,31 @@
 Topics resolution report: Zinser 2009
 Strains: ['Prochlorococcus MED4']
 
-Genes:    0/1 resolved (0.0%)
-  methods: unresolved=1
-Pathways: 0/0 resolved (0.0%)
-  methods: 
+Genes:    84/97 resolved (86.6%)
+  methods: locus_tag:v=13, multi:v=68, multi_ci:v=3, unresolved=13
+Pathways: 14/15 resolved (93.3%)
+  methods: id=14, unresolved=1
 
-Captured identifiers: 0  (truncated/bare-number: 0)
-Unresolved gene reasons: {'lookup_miss': 1}
+Captured identifiers: 31  (truncated/bare-number: 0)
+Unresolved gene reasons: {'lookup_miss': 13}
     descriptive_only = function/enzyme phrase, no symbol or id (paper style)
     truncated_id_only = bare locus number, recoverable via strain prefix
     lookup_miss       = had a name/full id but no mapping match
 
-Unresolved gene mentions (1):
+Unresolved gene mentions (13):
   - rnpB  [lookup_miss]  strain=Prochlorococcus MED4
+  - ffs  [lookup_miss]  strain=Prochlorococcus MED4
+  - ssrA  [lookup_miss]  strain=Prochlorococcus MED4
+  - pbp2  [lookup_miss]  strain=Prochlorococcus MED4
+  - mraW  [lookup_miss]  strain=Prochlorococcus MED4
+  - hli4  [lookup_miss]  strain=Prochlorococcus MED4
+  - rbcLS  [lookup_miss]  strain=Prochlorococcus MED4  ids=['rbcLS']
+  - NAD(P)H dehydrogenase type II  [lookup_miss]  strain=Prochlorococcus MED4  ids=['NDH-II']
+  - bicA  [lookup_miss]  strain=Prochlorococcus MED4
+  - pstCAB operon  [lookup_miss]  strain=Prochlorococcus MED4  ids=['pstCAB']
+  - urtAB  [lookup_miss]  strain=Prochlorococcus MED4  ids=['urtAB']
+  - kaiA  [lookup_miss]  strain=Prochlorococcus MED4
+  - cikA  [lookup_miss]  strain=Prochlorococcus MED4
+
+Unresolved pathway mentions (1):
+  - Cyanobacterial circadian clock  (raw id=—)

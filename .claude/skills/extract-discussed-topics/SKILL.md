@@ -30,7 +30,7 @@ All artifacts live in a `publication_topics/` subfolder of the paper directory:
 ```json
 {
   "metadata": { "paper": "...", "doi": "...", "strains": ["Prochlorococcus MED4", ...],
-                "model": "gpt-4.1", "self_assessment": "high", ... },
+                "model": "gpt-6.2-sol", "self_assessment": "high", ... },
   "genes": [
     { "surface_form": "NtcA", "gene_name": "ntcA", "identifiers": ["PMM0552"],
       "strain": "Prochlorococcus MED4", "prominence": "central",
@@ -48,7 +48,10 @@ Key fields:
   resolve 1:1 via Tier-1 `specific_lookup` in Stage 2, and the locus-tag prefix doubles as
   the strain fingerprint. Highest-value field.
 - **strain** — one of the paper's candidate strains (from `experiments[].organism`), or
-  `all` (conserved/generic across the paper's strains) or `unspecified`.
+  `all` (conserved/generic across the paper's strains) or `unspecified`. A gene a phage
+  carries (including host-derived psbA, pstS, phoH, cp12, …) goes to the phage strain.
+  Stage 2 resolves `all` in every paper strain, but `unspecified` only through a
+  strain-specific identifier (locus tag / accession) — a bare symbol stays unresolved.
 - **prominence** — `central` (a focus of the paper) or `peripheral` (passing mention).
 
 ## Usage
@@ -70,7 +73,9 @@ uv run python -m multiomics_kg.extraction.topics.extract
 uv run python -m multiomics_kg.extraction.topics.extract --report
 ```
 
-Model defaults to `gpt-4.1` (override with `--model` or `TOPICS_EXTRACTION_MODEL`).
+Model defaults to `gpt-6.2-sol` (override with `--model` or `TOPICS_EXTRACTION_MODEL`).
+GPT-6.x takes no `temperature` and no Flex (`--flex` errors); older models still get
+`temperature=0`.
 Requires `OPENAI_API_KEY` in `.env`.
 
 ## Resolution (Stage 2)

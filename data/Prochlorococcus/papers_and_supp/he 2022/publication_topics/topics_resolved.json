@@ -6,34 +6,34 @@
       "Prochlorococcus NATL1A",
       "Prochlorococcus MED4"
     ],
-    "model": "gpt-4.1",
-    "self_assessment": "high",
-    "assessment_notes": "Gene and pathway mentions are explicit and supported by direct quotes; strain attribution is clear from locus tags and context.",
-    "uncaptured_identifiers": "some",
-    "uncaptured_identifiers_note": "Supplementary Tables S1, S2 and full gene lists in Tables 2\u20134 contain additional locus tags not included here.",
-    "extracted_at": "2026-06-04T10:03:04.919470",
-    "input_tokens": 19405,
-    "output_tokens": 3171,
+    "model": "gpt-6.2-sol",
+    "n_chunks": 1,
+    "chunk_pages": 15,
+    "self_assessment": "medium",
+    "uncaptured_identifiers": "many",
+    "uncaptured_identifiers_note": "Tables 2 and 3 print many identifiers for genes not discussed in the prose; Supplementary Tables S1 and S2 are cited but were not supplied.",
+    "extracted_at": "2026-11-29T09:46:10.189066",
+    "input_tokens": 24936,
+    "output_tokens": 5495,
     "resolution": {
-      "gene_records": 38,
-      "genes_resolved": 38,
+      "gene_records": 51,
+      "genes_resolved": 51,
       "gene_methods": {
-        "multi:v": 23,
-        "multi_named:v": 5,
-        "tier1:v": 7,
-        "locus_tag:v": 3
+        "tier1:v": 31,
+        "locus_tag:v": 14,
+        "multi:v": 6
       },
-      "pathway_records": 6,
-      "pathways_resolved": 1,
+      "pathway_records": 7,
+      "pathways_resolved": 6,
       "pathway_methods": {
-        "id": 1,
-        "unresolved": 5
+        "id": 6,
+        "unresolved": 1
       },
       "paper_strains": [
         "Prochlorococcus NATL1A",
         "Prochlorococcus MED4"
       ],
-      "captured_identifiers": 59,
+      "captured_identifiers": 49,
       "truncated_identifiers": 0,
       "truncated_examples": [],
       "unresolved_reasons": {}
@@ -41,80 +41,27 @@
   },
   "genes": [
     {
-      "surface_form": "idiA",
-      "gene_name": "idiA",
-      "identifiers": [
-        "idiA",
-        "afuA",
-        "futA",
-        "gene-NATL1_16181",
-        "gene-PMM1164"
-      ],
-      "prominence": "central",
-      "evidence": "both strains up-regulated an iron ABC transporter gene, idiA, suggesting low salinity acclimated cells could be iron limited (Abstract, p1); a periplasmic ABC-type Fe3+ transporter (afuA/idiA/futA) was up-regulated in low salinity acclimated cells of both NATL1A and MED4 (p8)",
-      "mention_strain": "all",
-      "strain": "Prochlorococcus NATL1A",
-      "locus_tag": "NATL1_16181",
-      "resolved_from": "afuA",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "idiA",
-      "gene_name": "idiA",
-      "identifiers": [
-        "idiA",
-        "afuA",
-        "futA",
-        "gene-NATL1_16181",
-        "gene-PMM1164"
-      ],
-      "prominence": "central",
-      "evidence": "both strains up-regulated an iron ABC transporter gene, idiA, suggesting low salinity acclimated cells could be iron limited (Abstract, p1); a periplasmic ABC-type Fe3+ transporter (afuA/idiA/futA) was up-regulated in low salinity acclimated cells of both NATL1A and MED4 (p8)",
-      "mention_strain": "all",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1164",
-      "resolved_from": "idiA",
-      "resolution_method": "multi:v"
-    },
-    {
       "surface_form": "atpA",
       "gene_name": "atpA",
       "identifiers": [
-        "atpA",
         "gene-NATL1_18491"
       ],
       "prominence": "central",
-      "evidence": "ATP-producing genes were down-regulated (atpA, atpC, atpD, atpH and other ATP synthase genes) (p6, Results)",
+      "evidence": "\u201cATP-producing genes were down-regulated (atpA, atpC, atpD, atpH and other ATP synthase genes)\u201d (Results and discussion, p. 6)",
       "mention_strain": "Prochlorococcus NATL1A",
       "strain": "Prochlorococcus NATL1A",
       "locus_tag": "NATL1_18491",
-      "resolved_from": "atpA",
-      "resolution_method": "multi:v"
+      "resolved_from": "gene-NATL1_18491",
+      "resolution_method": "tier1:v"
     },
     {
       "surface_form": "atpC",
       "gene_name": "atpC",
       "identifiers": [
-        "atpC",
         "gene-NATL1_18391"
       ],
       "prominence": "central",
-      "evidence": "ATP-producing genes were down-regulated (atpA, atpC, atpD, atpH and other ATP synthase genes) (p6, Results)",
-      "mention_strain": "Prochlorococcus NATL1A",
-      "strain": "Prochlorococcus NATL1A",
-      "locus_tag": "NATL1_18481",
-      "resolved_from": "atpC",
-      "resolution_method": "multi_named:v"
-    },
-    {
-      "surface_form": "atpC",
-      "gene_name": "atpC",
-      "identifiers": [
-        "atpC",
-        "gene-NATL1_18391"
-      ],
-      "prominence": "central",
-      "evidence": "ATP-producing genes were down-regulated (atpA, atpC, atpD, atpH and other ATP synthase genes) (p6, Results)",
+      "evidence": "\u201cATP-producing genes were down-regulated (atpA, atpC, atpD, atpH and other ATP synthase genes)\u201d (Results and discussion, p. 6)",
       "mention_strain": "Prochlorococcus NATL1A",
       "strain": "Prochlorococcus NATL1A",
       "locus_tag": "NATL1_18391",
@@ -125,28 +72,11 @@
       "surface_form": "atpD",
       "gene_name": "atpD",
       "identifiers": [
-        "atpD",
         "gene-NATL1_18381",
         "gene-PMM1452"
       ],
       "prominence": "central",
-      "evidence": "ATP-producing genes were down-regulated (atpA, atpC, atpD, atpH and other ATP synthase genes) (p6, Results); gene-PMM1452 atpH,atpD ATP synthase, delta (OSCP) subunit (Table 3, p9)",
-      "mention_strain": "all",
-      "strain": "Prochlorococcus NATL1A",
-      "locus_tag": "NATL1_18501",
-      "resolved_from": "atpD",
-      "resolution_method": "multi_named:v"
-    },
-    {
-      "surface_form": "atpD",
-      "gene_name": "atpD",
-      "identifiers": [
-        "atpD",
-        "gene-NATL1_18381",
-        "gene-PMM1452"
-      ],
-      "prominence": "central",
-      "evidence": "ATP-producing genes were down-regulated (atpA, atpC, atpD, atpH and other ATP synthase genes) (p6, Results); gene-PMM1452 atpH,atpD ATP synthase, delta (OSCP) subunit (Table 3, p9)",
+      "evidence": "\u201cATP-producing genes (acnB, atpG, atpF, atpH, atpD) were up-regulated\u201d (Results and discussion, p. 6, MED4; NATL1A repression in the same paragraph)",
       "mention_strain": "all",
       "strain": "Prochlorococcus NATL1A",
       "locus_tag": "NATL1_18381",
@@ -157,44 +87,26 @@
       "surface_form": "atpD",
       "gene_name": "atpD",
       "identifiers": [
-        "atpD",
         "gene-NATL1_18381",
         "gene-PMM1452"
       ],
       "prominence": "central",
-      "evidence": "ATP-producing genes were down-regulated (atpA, atpC, atpD, atpH and other ATP synthase genes) (p6, Results); gene-PMM1452 atpH,atpD ATP synthase, delta (OSCP) subunit (Table 3, p9)",
+      "evidence": "\u201cATP-producing genes (acnB, atpG, atpF, atpH, atpD) were up-regulated\u201d (Results and discussion, p. 6, MED4; NATL1A repression in the same paragraph)",
       "mention_strain": "all",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1452",
-      "resolved_from": "atpD",
-      "resolution_method": "multi_named:v"
+      "resolved_from": "gene-PMM1452",
+      "resolution_method": "tier1:v"
     },
     {
       "surface_form": "atpH",
       "gene_name": "atpH",
       "identifiers": [
-        "atpH",
         "gene-NATL1_18501",
         "gene-PMM1452"
       ],
       "prominence": "central",
-      "evidence": "ATP-producing genes were down-regulated (atpA, atpC, atpD, atpH and other ATP synthase genes) (p6, Results); gene-PMM1452 atpH,atpD ATP synthase, delta (OSCP) subunit (Table 3, p9)",
-      "mention_strain": "all",
-      "strain": "Prochlorococcus NATL1A",
-      "locus_tag": "NATL1_18531",
-      "resolved_from": "atpH",
-      "resolution_method": "multi_named:v"
-    },
-    {
-      "surface_form": "atpH",
-      "gene_name": "atpH",
-      "identifiers": [
-        "atpH",
-        "gene-NATL1_18501",
-        "gene-PMM1452"
-      ],
-      "prominence": "central",
-      "evidence": "ATP-producing genes were down-regulated (atpA, atpC, atpD, atpH and other ATP synthase genes) (p6, Results); gene-PMM1452 atpH,atpD ATP synthase, delta (OSCP) subunit (Table 3, p9)",
+      "evidence": "\u201cATP-producing genes (acnB, atpG, atpF, atpH, atpD) were up-regulated\u201d (Results and discussion, p. 6, MED4; NATL1A repression in the same paragraph)",
       "mention_strain": "all",
       "strain": "Prochlorococcus NATL1A",
       "locus_tag": "NATL1_18501",
@@ -205,28 +117,11 @@
       "surface_form": "atpH",
       "gene_name": "atpH",
       "identifiers": [
-        "atpH",
         "gene-NATL1_18501",
         "gene-PMM1452"
       ],
       "prominence": "central",
-      "evidence": "ATP-producing genes were down-regulated (atpA, atpC, atpD, atpH and other ATP synthase genes) (p6, Results); gene-PMM1452 atpH,atpD ATP synthase, delta (OSCP) subunit (Table 3, p9)",
-      "mention_strain": "all",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1455",
-      "resolved_from": "atpH",
-      "resolution_method": "multi_named:v"
-    },
-    {
-      "surface_form": "atpH",
-      "gene_name": "atpH",
-      "identifiers": [
-        "atpH",
-        "gene-NATL1_18501",
-        "gene-PMM1452"
-      ],
-      "prominence": "central",
-      "evidence": "ATP-producing genes were down-regulated (atpA, atpC, atpD, atpH and other ATP synthase genes) (p6, Results); gene-PMM1452 atpH,atpD ATP synthase, delta (OSCP) subunit (Table 3, p9)",
+      "evidence": "\u201cATP-producing genes (acnB, atpG, atpF, atpH, atpD) were up-regulated\u201d (Results and discussion, p. 6, MED4; NATL1A repression in the same paragraph)",
       "mention_strain": "all",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1452",
@@ -237,206 +132,192 @@
       "surface_form": "psaC",
       "gene_name": "psaC",
       "identifiers": [
-        "psaC",
         "gene-NATL1_20591"
       ],
       "prominence": "central",
-      "evidence": "many genes involved in photosynthesis (psaC, psb27, rbcS) ... were up-regulated (p6, Results)",
+      "evidence": "\u201cphotosynthesis (psaC, psb27, rbcS)\u201d (Results and discussion, p. 6, NATL1A up-regulation)",
       "mention_strain": "Prochlorococcus NATL1A",
       "strain": "Prochlorococcus NATL1A",
       "locus_tag": "NATL1_20591",
-      "resolved_from": "psaC",
-      "resolution_method": "multi:v"
+      "resolved_from": "gene-NATL1_20591",
+      "resolution_method": "tier1:v"
     },
     {
       "surface_form": "psb27",
       "gene_name": "psb27",
       "identifiers": [
-        "psb27",
         "gene-NATL1_05651"
       ],
       "prominence": "central",
-      "evidence": "many genes involved in photosynthesis (psaC, psb27, rbcS) ... were up-regulated (p6, Results)",
+      "evidence": "\u201cphotosynthesis (psaC, psb27, rbcS)\u201d (Results and discussion, p. 6, NATL1A up-regulation)",
       "mention_strain": "Prochlorococcus NATL1A",
       "strain": "Prochlorococcus NATL1A",
       "locus_tag": "NATL1_05651",
-      "resolved_from": "psb27",
-      "resolution_method": "multi:v"
+      "resolved_from": "gene-NATL1_05651",
+      "resolution_method": "tier1:v"
     },
     {
       "surface_form": "rbcS",
       "gene_name": "rbcS",
       "identifiers": [
-        "rbcS",
         "gene-NATL1_06051"
       ],
       "prominence": "central",
-      "evidence": "many genes involved in photosynthesis (psaC, psb27, rbcS) ... were up-regulated (p6, Results)",
+      "evidence": "\u201cphotosynthesis (psaC, psb27, rbcS)\u201d (Results and discussion, p. 6, NATL1A up-regulation)",
       "mention_strain": "Prochlorococcus NATL1A",
       "strain": "Prochlorococcus NATL1A",
       "locus_tag": "NATL1_06051",
-      "resolved_from": "rbcS",
-      "resolution_method": "multi:v"
+      "resolved_from": "gene-NATL1_06051",
+      "resolution_method": "tier1:v"
     },
     {
       "surface_form": "cyoA",
       "gene_name": "cyoA",
       "identifiers": [
-        "cyoA",
         "gene-NATL1_05001"
       ],
-      "prominence": "peripheral",
-      "evidence": "cytochrome oxidation (cyoA, cyoB, ctaE) were up-regulated (p6, Results)",
+      "prominence": "central",
+      "evidence": "\u201ccytochrome oxidation (cyoA, cyoB, ctaE), NADH dehydrogenase (ndhA, ndhH) were up-regulated\u201d (Results and discussion, p. 6)",
       "mention_strain": "Prochlorococcus NATL1A",
       "strain": "Prochlorococcus NATL1A",
       "locus_tag": "NATL1_05001",
-      "resolved_from": "cyoA",
-      "resolution_method": "multi:v"
+      "resolved_from": "gene-NATL1_05001",
+      "resolution_method": "tier1:v"
     },
     {
       "surface_form": "cyoB",
       "gene_name": "cyoB",
       "identifiers": [
-        "cyoB",
         "gene-NATL1_04991"
       ],
-      "prominence": "peripheral",
-      "evidence": "cytochrome oxidation (cyoA, cyoB, ctaE) were up-regulated (p6, Results)",
+      "prominence": "central",
+      "evidence": "\u201ccytochrome oxidation (cyoA, cyoB, ctaE), NADH dehydrogenase (ndhA, ndhH) were up-regulated\u201d (Results and discussion, p. 6)",
       "mention_strain": "Prochlorococcus NATL1A",
       "strain": "Prochlorococcus NATL1A",
       "locus_tag": "NATL1_04991",
-      "resolved_from": "cyoB",
-      "resolution_method": "multi:v"
+      "resolved_from": "gene-NATL1_04991",
+      "resolution_method": "tier1:v"
     },
     {
       "surface_form": "ctaE",
       "gene_name": "ctaE",
       "identifiers": [
-        "ctaE",
         "gene-NATL1_04981"
       ],
-      "prominence": "peripheral",
-      "evidence": "cytochrome oxidation (cyoA, cyoB, ctaE) were up-regulated (p6, Results)",
+      "prominence": "central",
+      "evidence": "\u201ccytochrome oxidation (cyoA, cyoB, ctaE), NADH dehydrogenase (ndhA, ndhH) were up-regulated\u201d (Results and discussion, p. 6)",
       "mention_strain": "Prochlorococcus NATL1A",
       "strain": "Prochlorococcus NATL1A",
       "locus_tag": "NATL1_04981",
-      "resolved_from": "ctaE",
-      "resolution_method": "multi:v"
+      "resolved_from": "gene-NATL1_04981",
+      "resolution_method": "tier1:v"
     },
     {
       "surface_form": "ndhA",
       "gene_name": "ndhA",
       "identifiers": [
-        "ndhA",
         "gene-NATL1_02331"
       ],
-      "prominence": "peripheral",
-      "evidence": "NADH dehydrogenase (ndhA, ndhH) were up-regulated (p6, Results)",
+      "prominence": "central",
+      "evidence": "\u201cNADH dehydrogenase (ndhA, ndhH) were up-regulated\u201d (Results and discussion, p. 6)",
       "mention_strain": "Prochlorococcus NATL1A",
       "strain": "Prochlorococcus NATL1A",
       "locus_tag": "NATL1_02331",
-      "resolved_from": "ndhA",
-      "resolution_method": "multi:v"
+      "resolved_from": "gene-NATL1_02331",
+      "resolution_method": "tier1:v"
     },
     {
       "surface_form": "ndhH",
       "gene_name": "ndhH",
       "identifiers": [
-        "ndhH",
         "gene-NATL1_02471"
       ],
-      "prominence": "peripheral",
-      "evidence": "NADH dehydrogenase (ndhA, ndhH) were up-regulated (p6, Results)",
+      "prominence": "central",
+      "evidence": "\u201cNADH dehydrogenase (ndhA, ndhH) were up-regulated\u201d (Results and discussion, p. 6)",
       "mention_strain": "Prochlorococcus NATL1A",
       "strain": "Prochlorococcus NATL1A",
       "locus_tag": "NATL1_02471",
-      "resolved_from": "ndhH",
-      "resolution_method": "multi:v"
+      "resolved_from": "gene-NATL1_02471",
+      "resolution_method": "tier1:v"
     },
     {
       "surface_form": "psbA",
       "gene_name": "psbA",
       "identifiers": [
-        "psbA",
         "gene-PMM0223"
       ],
       "prominence": "central",
-      "evidence": "genes for photosynthesis were down-regulated, such as photosystems II (psbA, psbB, psbD, psbN) (p6, Results)",
+      "evidence": "\u201cgenes for photosynthesis were down-regulated, such as photosystems II (psbA, psbB, psbD, psbN)\u201d (Results and discussion, p. 6)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0223",
-      "resolved_from": "psbA",
-      "resolution_method": "multi:v"
+      "resolved_from": "gene-PMM0223",
+      "resolution_method": "tier1:v"
     },
     {
       "surface_form": "psbB",
       "gene_name": "psbB",
       "identifiers": [
-        "psbB",
         "gene-PMM0315"
       ],
       "prominence": "central",
-      "evidence": "genes for photosynthesis were down-regulated, such as photosystems II (psbA, psbB, psbD, psbN) (p6, Results)",
+      "evidence": "\u201cgenes for photosynthesis were down-regulated, such as photosystems II (psbA, psbB, psbD, psbN)\u201d (Results and discussion, p. 6)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0315",
-      "resolved_from": "psbB",
-      "resolution_method": "multi:v"
+      "resolved_from": "gene-PMM0315",
+      "resolution_method": "tier1:v"
     },
     {
       "surface_form": "psbD",
       "gene_name": "psbD",
       "identifiers": [
-        "psbD",
         "gene-PMM1157"
       ],
       "prominence": "central",
-      "evidence": "genes for photosynthesis were down-regulated, such as photosystems II (psbA, psbB, psbD, psbN) (p6, Results)",
+      "evidence": "\u201cgenes for photosynthesis were down-regulated, such as photosystems II (psbA, psbB, psbD, psbN)\u201d (Results and discussion, p. 6)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1157",
-      "resolved_from": "psbD",
-      "resolution_method": "multi:v"
+      "resolved_from": "gene-PMM1157",
+      "resolution_method": "tier1:v"
     },
     {
       "surface_form": "psbN",
       "gene_name": "psbN",
       "identifiers": [
-        "psbN",
         "gene-PMM0252"
       ],
       "prominence": "central",
-      "evidence": "genes for photosynthesis were down-regulated, such as photosystems II (psbA, psbB, psbD, psbN) (p6, Results)",
+      "evidence": "\u201cgenes for photosynthesis were down-regulated, such as photosystems II (psbA, psbB, psbD, psbN)\u201d (Results and discussion, p. 6)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0252",
-      "resolved_from": "psbN",
-      "resolution_method": "multi:v"
+      "resolved_from": "gene-PMM0252",
+      "resolution_method": "tier1:v"
     },
     {
-      "surface_form": "petA",
+      "surface_form": "cytochrome F (petA)",
       "gene_name": "petA",
       "identifiers": [
-        "petA",
         "gene-PMM0461"
       ],
-      "prominence": "peripheral",
-      "evidence": "cytochrome F (petA), and electron transport chain intermediate (ndhD) (p6, Results)",
+      "prominence": "central",
+      "evidence": "\u201ccytochrome F (petA), and electron transport chain intermediate (ndhD)\u201d (Results and discussion, p. 6, MED4 down-regulation)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0461",
-      "resolved_from": "petA",
-      "resolution_method": "multi:v"
+      "resolved_from": "gene-PMM0461",
+      "resolution_method": "tier1:v"
     },
     {
       "surface_form": "ndhD",
       "gene_name": "ndhD",
       "identifiers": [
-        "ndhD",
         "gene-PMM0594"
       ],
-      "prominence": "peripheral",
-      "evidence": "cytochrome F (petA), and electron transport chain intermediate (ndhD) (p6, Results)",
+      "prominence": "central",
+      "evidence": "\u201celectron transport chain intermediate (ndhD)\u201d (Results and discussion, p. 6, MED4 down-regulation)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0594",
@@ -444,31 +325,56 @@
       "resolution_method": "tier1:v"
     },
     {
-      "surface_form": "gpgP",
-      "gene_name": "gpgP",
+      "surface_form": "acnB",
+      "gene_name": "acnB",
       "identifiers": [
-        "gpgP",
-        "NATL1_05721",
-        "PMM0515"
+        "gene-PMM1700"
       ],
       "prominence": "central",
-      "evidence": "significant decrease in transcript abundance of the GGA synthesis genes (gpgP, encoding glucosyl-phosphoglycerate phosphatase) in the low salinity acclimated cells (p6, Results; Table 4, p10)",
-      "mention_strain": "all",
-      "strain": "Prochlorococcus NATL1A",
-      "locus_tag": "NATL1_09151",
-      "resolved_from": "gpgP",
-      "resolution_method": "multi:v"
+      "evidence": "\u201cATP-producing genes (acnB, atpG, atpF, atpH, atpD) were up-regulated\u201d (Results and discussion, p. 6)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM1700",
+      "resolved_from": "gene-PMM1700",
+      "resolution_method": "tier1:v"
+    },
+    {
+      "surface_form": "atpG",
+      "gene_name": "atpG",
+      "identifiers": [
+        "gene-PMM1454"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cATP-producing genes (acnB, atpG, atpF, atpH, atpD) were up-regulated\u201d (Results and discussion, p. 6)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM1454",
+      "resolved_from": "gene-PMM1454",
+      "resolution_method": "tier1:v"
+    },
+    {
+      "surface_form": "atpF",
+      "gene_name": "atpF",
+      "identifiers": [
+        "gene-PMM1453"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cATP-producing genes (acnB, atpG, atpF, atpH, atpD) were up-regulated\u201d (Results and discussion, p. 6)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM1453",
+      "resolved_from": "gene-PMM1453",
+      "resolution_method": "tier1:v"
     },
     {
       "surface_form": "gpgP",
       "gene_name": "gpgP",
       "identifiers": [
-        "gpgP",
         "NATL1_05721",
         "PMM0515"
       ],
       "prominence": "central",
-      "evidence": "significant decrease in transcript abundance of the GGA synthesis genes (gpgP, encoding glucosyl-phosphoglycerate phosphatase) in the low salinity acclimated cells (p6, Results; Table 4, p10)",
+      "evidence": "\u201cGGA synthesis genes (gpgP, encoding glucosyl-phosphoglycerate phosphatase, and gpgS, encoding glucosyl-phosphoglycerate synthase)\u201d (Results and discussion, p. 6)",
       "mention_strain": "all",
       "strain": "Prochlorococcus NATL1A",
       "locus_tag": "NATL1_05721",
@@ -479,28 +385,11 @@
       "surface_form": "gpgP",
       "gene_name": "gpgP",
       "identifiers": [
-        "gpgP",
         "NATL1_05721",
         "PMM0515"
       ],
       "prominence": "central",
-      "evidence": "significant decrease in transcript abundance of the GGA synthesis genes (gpgP, encoding glucosyl-phosphoglycerate phosphatase) in the low salinity acclimated cells (p6, Results; Table 4, p10)",
-      "mention_strain": "all",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0960",
-      "resolved_from": "gpgP",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "gpgP",
-      "gene_name": "gpgP",
-      "identifiers": [
-        "gpgP",
-        "NATL1_05721",
-        "PMM0515"
-      ],
-      "prominence": "central",
-      "evidence": "significant decrease in transcript abundance of the GGA synthesis genes (gpgP, encoding glucosyl-phosphoglycerate phosphatase) in the low salinity acclimated cells (p6, Results; Table 4, p10)",
+      "evidence": "\u201cGGA synthesis genes (gpgP, encoding glucosyl-phosphoglycerate phosphatase, and gpgS, encoding glucosyl-phosphoglycerate synthase)\u201d (Results and discussion, p. 6)",
       "mention_strain": "all",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0515",
@@ -511,60 +400,56 @@
       "surface_form": "gpgS",
       "gene_name": "gpgS",
       "identifiers": [
-        "gpgS",
         "NATL1_09131",
         "PMM0962"
       ],
       "prominence": "central",
-      "evidence": "significant decrease in transcript abundance of the GGA synthesis genes (gpgS, encoding glucosyl-phosphoglycerate synthase) in the low salinity acclimated cells (p6, Results; Table 4, p10)",
+      "evidence": "\u201cGGA synthesis genes (gpgP, encoding glucosyl-phosphoglycerate phosphatase, and gpgS, encoding glucosyl-phosphoglycerate synthase)\u201d (Results and discussion, p. 6)",
       "mention_strain": "all",
       "strain": "Prochlorococcus NATL1A",
       "locus_tag": "NATL1_09131",
-      "resolved_from": "gpgS",
-      "resolution_method": "multi:v"
+      "resolved_from": "NATL1_09131",
+      "resolution_method": "locus_tag:v"
     },
     {
       "surface_form": "gpgS",
       "gene_name": "gpgS",
       "identifiers": [
-        "gpgS",
         "NATL1_09131",
         "PMM0962"
       ],
       "prominence": "central",
-      "evidence": "significant decrease in transcript abundance of the GGA synthesis genes (gpgS, encoding glucosyl-phosphoglycerate synthase) in the low salinity acclimated cells (p6, Results; Table 4, p10)",
+      "evidence": "\u201cGGA synthesis genes (gpgP, encoding glucosyl-phosphoglycerate phosphatase, and gpgS, encoding glucosyl-phosphoglycerate synthase)\u201d (Results and discussion, p. 6)",
       "mention_strain": "all",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0962",
-      "resolved_from": "gpgS",
-      "resolution_method": "multi:v"
+      "resolved_from": "PMM0962",
+      "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "spsA",
+      "surface_form": "sucrose synthesis gene spsA",
       "gene_name": "spsA",
       "identifiers": [
-        "spsA",
         "NATL1_21951",
         "PMM1711"
       ],
-      "prominence": "peripheral",
-      "evidence": "did not observe significant change on the sucrose synthesis gene spsA (encoding sucrose phosphate synthase) (p6, Results; Table 4, p10)",
+      "prominence": "central",
+      "evidence": "\u201cwe did not observe significant change on the sucrose synthesis gene spsA\u201d (Results and discussion, p. 6)",
       "mention_strain": "all",
       "strain": "Prochlorococcus NATL1A",
       "locus_tag": "NATL1_21951",
-      "resolved_from": "spsA",
-      "resolution_method": "multi:v"
+      "resolved_from": "NATL1_21951",
+      "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "spsA",
+      "surface_form": "sucrose synthesis gene spsA",
       "gene_name": "spsA",
       "identifiers": [
-        "spsA",
         "NATL1_21951",
         "PMM1711"
       ],
-      "prominence": "peripheral",
-      "evidence": "did not observe significant change on the sucrose synthesis gene spsA (encoding sucrose phosphate synthase) (p6, Results; Table 4, p10)",
+      "prominence": "central",
+      "evidence": "\u201cwe did not observe significant change on the sucrose synthesis gene spsA\u201d (Results and discussion, p. 6)",
       "mention_strain": "all",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1711",
@@ -572,30 +457,90 @@
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "nhaP",
+      "surface_form": "Na+/H+ antiporter (nhaP)",
       "gene_name": "nhaP",
       "identifiers": [
-        "nhaP",
         "gene-NATL1_05281"
       ],
-      "prominence": "peripheral",
-      "evidence": "the transcript level of Na+/H+ antiporter (nhaP) was increased under low salinity stress in NATL1A cells (p6, Results)",
+      "prominence": "central",
+      "evidence": "\u201cNa+/H+ antiporter (nhaP) was increased under low salinity stress in NATL1A cells\u201d (Results and discussion, p. 6)",
       "mention_strain": "Prochlorococcus NATL1A",
       "strain": "Prochlorococcus NATL1A",
       "locus_tag": "NATL1_05281",
-      "resolved_from": "nhaP",
-      "resolution_method": "multi:v"
+      "resolved_from": "gene-NATL1_05281",
+      "resolution_method": "tier1:v"
+    },
+    {
+      "surface_form": "afuA/idiA/futA",
+      "gene_name": "idiA",
+      "identifiers": [
+        "gene-NATL1_16181",
+        "gene-PMM1164"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cboth strains up-regulated an iron ABC transporter gene, idiA, suggesting low salinity acclimated cells could be iron limited\u201d (Abstract, p. 1)",
+      "mention_strain": "all",
+      "strain": "Prochlorococcus NATL1A",
+      "locus_tag": "NATL1_16181",
+      "resolved_from": "gene-NATL1_16181",
+      "resolution_method": "tier1:v"
+    },
+    {
+      "surface_form": "afuA/idiA/futA",
+      "gene_name": "idiA",
+      "identifiers": [
+        "gene-NATL1_16181",
+        "gene-PMM1164"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cboth strains up-regulated an iron ABC transporter gene, idiA, suggesting low salinity acclimated cells could be iron limited\u201d (Abstract, p. 1)",
+      "mention_strain": "all",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM1164",
+      "resolved_from": "gene-PMM1164",
+      "resolution_method": "tier1:v"
+    },
+    {
+      "surface_form": "ferric uptake regulator (NATL1_19031)",
+      "gene_name": "",
+      "identifiers": [
+        "NATL1_19031",
+        "gene-NATL1_19031"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cNATL1A also up-regulated a ferric uptake regulator (NATL1_19031)\u201d (Results and discussion, p. 8)",
+      "mention_strain": "Prochlorococcus NATL1A",
+      "strain": "Prochlorococcus NATL1A",
+      "locus_tag": "NATL1_19031",
+      "resolved_from": "NATL1_19031",
+      "resolution_method": "locus_tag:v"
+    },
+    {
+      "surface_form": "isiB (flavodoxin)",
+      "gene_name": "isiB",
+      "identifiers": [
+        "gene-PMM1171"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cthe gene isiB (flavodoxin), which was induced in low iron stress\u201d (Results and discussion, p. 8; the authors report no up-regulation in this study)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM1171",
+      "resolved_from": "gene-PMM1171",
+      "resolution_method": "tier1:v"
     },
     {
       "surface_form": "dnaK",
       "gene_name": "dnaK",
       "identifiers": [
-        "dnaK",
         "gene-NATL1_09851",
+        "NATL1_09851",
+        "gene-NATL1_21861",
+        "NATL1_21861",
         "gene-PMM1704"
       ],
       "prominence": "central",
-      "evidence": "Up-regulated expression of dnaK was observed in both MED4 and NATL1A, which suggests that this gene could play a role in low salinity acclimation (p8, Results)",
+      "evidence": "\u201cUp-regulated expression of dnaK was observed in both MED4 and NATL1A, which suggests that this gene could play a role in low salinity acclimation\u201d (Results and discussion, p. 8)",
       "mention_strain": "all",
       "strain": "Prochlorococcus NATL1A",
       "locus_tag": "NATL1_09851",
@@ -606,12 +551,32 @@
       "surface_form": "dnaK",
       "gene_name": "dnaK",
       "identifiers": [
-        "dnaK",
         "gene-NATL1_09851",
+        "NATL1_09851",
+        "gene-NATL1_21861",
+        "NATL1_21861",
         "gene-PMM1704"
       ],
       "prominence": "central",
-      "evidence": "Up-regulated expression of dnaK was observed in both MED4 and NATL1A, which suggests that this gene could play a role in low salinity acclimation (p8, Results)",
+      "evidence": "\u201cUp-regulated expression of dnaK was observed in both MED4 and NATL1A, which suggests that this gene could play a role in low salinity acclimation\u201d (Results and discussion, p. 8)",
+      "mention_strain": "all",
+      "strain": "Prochlorococcus NATL1A",
+      "locus_tag": "NATL1_21861",
+      "resolved_from": "gene-NATL1_21861",
+      "resolution_method": "tier1:v"
+    },
+    {
+      "surface_form": "dnaK",
+      "gene_name": "dnaK",
+      "identifiers": [
+        "gene-NATL1_09851",
+        "NATL1_09851",
+        "gene-NATL1_21861",
+        "NATL1_21861",
+        "gene-PMM1704"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cUp-regulated expression of dnaK was observed in both MED4 and NATL1A, which suggests that this gene could play a role in low salinity acclimation\u201d (Results and discussion, p. 8)",
       "mention_strain": "all",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1704",
@@ -619,75 +584,254 @@
       "resolution_method": "tier1:v"
     },
     {
-      "surface_form": "isiB",
-      "gene_name": "isiB",
+      "surface_form": "NATL1_02111",
+      "gene_name": "",
       "identifiers": [
-        "isiB",
-        "gene-PMM1171"
+        "NATL1_02111"
       ],
       "prominence": "peripheral",
-      "evidence": "the gene isiB (flavodoxin), which was induced in low iron stress, was not observed to be up-regulated in this study (p8, Results; Table 3, p9)",
+      "evidence": "\u201cposttranslational modification (NATL1_02111 and NATL1_13731)\u201d (Results and discussion, p. 10)",
+      "mention_strain": "Prochlorococcus NATL1A",
+      "strain": "Prochlorococcus NATL1A",
+      "locus_tag": "NATL1_02111",
+      "resolved_from": "NATL1_02111",
+      "resolution_method": "locus_tag:v"
+    },
+    {
+      "surface_form": "NATL1_13731",
+      "gene_name": "",
+      "identifiers": [
+        "NATL1_13731"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201cposttranslational modification (NATL1_02111 and NATL1_13731)\u201d (Results and discussion, p. 10)",
+      "mention_strain": "Prochlorococcus NATL1A",
+      "strain": "Prochlorococcus NATL1A",
+      "locus_tag": "NATL1_13731",
+      "resolved_from": "NATL1_13731",
+      "resolution_method": "locus_tag:v"
+    },
+    {
+      "surface_form": "typA",
+      "gene_name": "typA",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201csignal transduction mechanisms (typA)\u201d (Results and discussion, p. 10)",
+      "mention_strain": "Prochlorococcus NATL1A",
+      "strain": "Prochlorococcus NATL1A",
+      "locus_tag": "NATL1_07981",
+      "resolved_from": "typA",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "NATL1_08371",
+      "gene_name": "",
+      "identifiers": [
+        "NATL1_08371"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201ccell envelope biogenesis, outer membrane (NATL1_08371 and NATL1_04491)\u201d (Results and discussion, p. 10)",
+      "mention_strain": "Prochlorococcus NATL1A",
+      "strain": "Prochlorococcus NATL1A",
+      "locus_tag": "NATL1_08371",
+      "resolved_from": "NATL1_08371",
+      "resolution_method": "locus_tag:v"
+    },
+    {
+      "surface_form": "NATL1_04491",
+      "gene_name": "",
+      "identifiers": [
+        "NATL1_04491"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201ccell envelope biogenesis, outer membrane (NATL1_08371 and NATL1_04491)\u201d (Results and discussion, p. 10)",
+      "mention_strain": "Prochlorococcus NATL1A",
+      "strain": "Prochlorococcus NATL1A",
+      "locus_tag": "NATL1_04491",
+      "resolved_from": "NATL1_04491",
+      "resolution_method": "locus_tag:v"
+    },
+    {
+      "surface_form": "rpsR",
+      "gene_name": "rpsR",
+      "identifiers": [
+        "gene-NATL1_10131"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201ctranslation, ribosomal structure and biogenesis (rpsR)\u201d (Results and discussion, p. 10)",
+      "mention_strain": "Prochlorococcus NATL1A",
+      "strain": "Prochlorococcus NATL1A",
+      "locus_tag": "NATL1_10131",
+      "resolved_from": "gene-NATL1_10131",
+      "resolution_method": "tier1:v"
+    },
+    {
+      "surface_form": "folE",
+      "gene_name": "folE",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201ccoenzyme metabolism (folE)\u201d (Results and discussion, p. 10)",
+      "mention_strain": "Prochlorococcus NATL1A",
+      "strain": "Prochlorococcus NATL1A",
+      "locus_tag": "NATL1_18971",
+      "resolved_from": "folE",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "proA",
+      "gene_name": "proA",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201camino acid transport and metabolism (proA)\u201d (Results and discussion, p. 10)",
+      "mention_strain": "Prochlorococcus NATL1A",
+      "strain": "Prochlorococcus NATL1A",
+      "locus_tag": "NATL1_06461",
+      "resolved_from": "proA",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "PMM0316",
+      "gene_name": "",
+      "identifiers": [
+        "PMM0316",
+        "gene-PMM0316"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201cenergy production and conversion (PMM0316)\u201d (Results and discussion, p. 10)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1171",
-      "resolved_from": "isiB",
+      "locus_tag": "PMM0316",
+      "resolved_from": "PMM0316",
+      "resolution_method": "locus_tag:v"
+    },
+    {
+      "surface_form": "PMM0280",
+      "gene_name": "",
+      "identifiers": [
+        "PMM0280"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201csecondary metabolites biosynthesis, transport, and catabolism (PMM0280)\u201d (Results and discussion, p. 10)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM0280",
+      "resolved_from": "PMM0280",
+      "resolution_method": "locus_tag:v"
+    },
+    {
+      "surface_form": "ruvC",
+      "gene_name": "ruvC",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201cDNA replication, recombination, and repair (ruvC)\u201d (Results and discussion, p. 10)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM1054",
+      "resolved_from": "ruvC",
       "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "des",
+      "gene_name": "des",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201clipid metabolism (des, yocE)\u201d (Results and discussion, p. 10)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM1378",
+      "resolved_from": "des",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "yocE",
+      "gene_name": "yocE",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201clipid metabolism (des, yocE)\u201d (Results and discussion, p. 10)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM1378",
+      "resolved_from": "yocE",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "PMM1006",
+      "gene_name": "",
+      "identifiers": [
+        "PMM1006"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201cposttranslational modification (PMM1006)\u201d (Results and discussion, p. 10)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM1006",
+      "resolved_from": "PMM1006",
+      "resolution_method": "locus_tag:v"
     }
   ],
   "pathways": [
     {
-      "surface_form": "photosynthesis",
-      "kegg_pathway_id_raw": "ko00195",
+      "surface_form": "Photosynthesis",
+      "kegg_pathway_id_raw": "map00195",
       "prominence": "central",
-      "evidence": "up-regulated photosynthesis-related genes (Abstract, p1); enhanced photosynthesis (Conclusion, p10)",
+      "evidence": "\u201cNATL1A enhanced photosynthesis but repressed ATP production and translation and biosynthesis\u201d (Results and discussion, p. 6)",
       "pathway_id": "ko00195",
       "pathway_name": "photosynthesis",
       "resolution_method": "id"
     },
     {
-      "surface_form": "translation, ribosomal structure and biogenesis",
+      "surface_form": "Oxidative phosphorylation (electron transport and ATP production)",
+      "kegg_pathway_id_raw": "map00190",
+      "prominence": "central",
+      "evidence": "\u201ccytochrome oxidation (cyoA, cyoB, ctaE), NADH dehydrogenase (ndhA, ndhH) were up-regulated\u201d (Results and discussion, p. 6, in the comparison of ATP-producing and electron transport genes)",
+      "pathway_id": "ko00190",
+      "pathway_name": "oxidative phosphorylation",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "Ribosome (translation, ribosomal structure and biogenesis)",
+      "kegg_pathway_id_raw": "map03010",
+      "prominence": "central",
+      "evidence": "\u201camong the genes involved in translation, ribosomal structure and biogenesis, five were up-regulated and 33 were down-regulated\u201d (Results and discussion, p. 6)",
+      "pathway_id": "ko03010",
+      "pathway_name": "ribosome",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "ABC transporters (iron uptake)",
+      "kegg_pathway_id_raw": "map02010",
+      "prominence": "central",
+      "evidence": "\u201cboth strains up-regulated an iron ABC transporter gene, idiA\u201d (Abstract, p. 1)",
+      "pathway_id": "ko02010",
+      "pathway_name": "abc transporters",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "Glucosylglycerate (GGA) biosynthesis",
       "kegg_pathway_id_raw": "",
       "prominence": "central",
-      "evidence": "down-regulated the transcript of genes involved in translation, ribosomal structure and biogenesis (Abstract, p1; Table 1, p5)",
+      "evidence": "\u201cIn NATL1A, we observed significant decrease in transcript abundance of the GGA synthesis genes\u201d (Results and discussion, p. 6)",
       "pathway_id": null,
       "pathway_name": null,
       "resolution_method": "unresolved"
     },
     {
-      "surface_form": "ATP-production",
-      "kegg_pathway_id_raw": "",
+      "surface_form": "Sucrose biosynthesis (starch and sucrose metabolism)",
+      "kegg_pathway_id_raw": "map00500",
       "prominence": "central",
-      "evidence": "down-regulated the transcript of genes involved in ... ATP-production (Abstract, p1; Table 1, p5)",
-      "pathway_id": null,
-      "pathway_name": null,
-      "resolution_method": "unresolved"
+      "evidence": "\u201cwe did not observe significant change on the sucrose synthesis gene spsA (encoding sucrose phosphate synthase)\u201d (Results and discussion, p. 6)",
+      "pathway_id": "ko00500",
+      "pathway_name": "starch and sucrose metabolism",
+      "resolution_method": "id"
     },
     {
-      "surface_form": "energy production and conversion",
-      "kegg_pathway_id_raw": "",
-      "prominence": "central",
-      "evidence": "regulation of genes involved in energy production and conversion were also in distinct patterns (p6, Results; Table 1, p5)",
-      "pathway_id": null,
-      "pathway_name": null,
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "compatible solute biosynthesis",
-      "kegg_pathway_id_raw": "",
-      "prominence": "central",
-      "evidence": "significant decrease in transcript abundance of the GGA synthesis genes (gpgP, gpgS) (p6, Results; Table 4, p10)",
-      "pathway_id": null,
-      "pathway_name": null,
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "iron transport",
-      "kegg_pathway_id_raw": "",
-      "prominence": "central",
-      "evidence": "both strains up-regulated an iron ABC transporter gene, idiA (Abstract, p1; p8, Results)",
-      "pathway_id": null,
-      "pathway_name": null,
-      "resolution_method": "unresolved"
+      "surface_form": "Carbon fixation in photosynthetic organisms",
+      "kegg_pathway_id_raw": "map00710",
+      "prominence": "peripheral",
+      "evidence": "\u201cplaying a significant role in carbon fixation and biogeochemical cycles in the ocean\u201d (Introduction, p. 1)",
+      "pathway_id": "ko00710",
+      "pathway_name": "carbon fixation by calvin cycle",
+      "resolution_method": "id"
     }
   ]
 }

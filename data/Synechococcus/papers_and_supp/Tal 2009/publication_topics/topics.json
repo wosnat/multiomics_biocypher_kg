@@ -1,538 +1,303 @@
 {
   "metadata": {
     "paper": "Tai 2009",
-    "doi": null,
+    "doi": "10.1111/j.1462-2920.2009.01997.x",
     "strains": [
       "Synechococcus WH8102",
       "Vibrio parahaemolyticus"
     ],
-    "model": "gpt-4.1",
-    "self_assessment": "high",
-    "assessment_notes": "All genes and pathways are directly named in the main text or tables. Strain attribution is clear from locus tags.",
+    "model": "gpt-6.2-sol",
+    "n_chunks": 1,
+    "chunk_pages": 15,
+    "self_assessment": "medium",
     "uncaptured_identifiers": "many",
-    "uncaptured_identifiers_note": "Supplementary Tables S1 and S2 list many additional gene locus tags not discussed in the main text.",
-    "extracted_at": "2026-06-04T10:23:27.810595",
-    "input_tokens": 18344,
-    "output_tokens": 4653
+    "uncaptured_identifiers_note": "Tables 2\u20134 contain additional locus tags not individually discussed in the prose, and Figure 4 prints abbreviated WH8102 locus numbers; supplementary tables were not supplied.",
+    "extracted_at": "2026-11-29T10:25:57.086817",
+    "input_tokens": 22712,
+    "output_tokens": 4621
   },
   "genes": [
     {
-      "surface_form": "SYNW1018",
-      "gene_name": "",
+      "surface_form": "phosphate binding protein homologous to PstS",
+      "gene_name": "pstS",
       "identifiers": [
         "SYNW1018"
       ],
       "strain": "Synechococcus WH8102",
       "prominence": "central",
-      "evidence": "The phosphate binding protein of an ABC phosphate transporter homologous to PstS (SYNW1018) ... among the most significantly upregulated genes (Table 2). (p3-4, Results)"
+      "evidence": "\u201cThe phosphate binding protein of an ABC phosphate transporter homologous to PstS (SYNW1018)\u201d (Results, p. 3)"
     },
     {
-      "surface_form": "SYNW1019",
+      "surface_form": "phosphate transcriptional regulator",
       "gene_name": "",
       "identifiers": [
         "SYNW1019"
       ],
       "strain": "Synechococcus WH8102",
       "prominence": "central",
-      "evidence": "a phosphate transcriptional regulator (SYNW1019) were among the most significantly upregulated genes (Table 2). (p4, Results)"
+      "evidence": "\u201ca phosphate transcriptional regulator (SYNW1019) were among the most significantly upregulated genes\u201d (Results, p. 3)"
     },
     {
-      "surface_form": "SYNW2390",
+      "surface_form": "putative alkaline phosphatase/5\u2032nucleotidase",
       "gene_name": "",
       "identifiers": [
         "SYNW2390"
       ],
       "strain": "Synechococcus WH8102",
       "prominence": "central",
-      "evidence": "SYNW2390 Putative alkaline phosphatase/5\u2032nucleotidase (Table 2, p4)"
+      "evidence": "\u201cincluding alkaline phosphatases (APs) and a possible phytase\u201d (Results, pp. 3\u20134; SYNW2390 in Tables 2 and 3)"
     },
     {
-      "surface_form": "SYNW0196",
+      "surface_form": "putative alkaline phosphatase",
       "gene_name": "",
       "identifiers": [
-        "SYNW0196"
-      ],
-      "strain": "Synechococcus WH8102",
-      "prominence": "central",
-      "evidence": "SYNW0196 Putative alkaline phosphatase (Table 2, p4)"
-    },
-    {
-      "surface_form": "SYNW2391",
-      "gene_name": "",
-      "identifiers": [
+        "SYNW0196",
         "SYNW2391"
       ],
       "strain": "Synechococcus WH8102",
-      "prominence": "peripheral",
-      "evidence": "SYNW2391 Putative alkaline phosphatase (Table 2, p4)"
+      "prominence": "central",
+      "evidence": "\u201cBecause AP genes showed increased expression in the co-cultures, it was expected that AP activity would be higher.\u201d (Results, p. 4; SYNW0196 in Tables 2 and 3)"
     },
     {
-      "surface_form": "SYNW0762",
+      "surface_form": "possible phytase",
       "gene_name": "",
       "identifiers": [
         "SYNW0762"
       ],
       "strain": "Synechococcus WH8102",
-      "prominence": "peripheral",
-      "evidence": "SYNW0762 Conserved hypothetical, possible phytase (Table 2, p4)"
+      "prominence": "central",
+      "evidence": "\u201cincluding alkaline phosphatases (APs) and a possible phytase\u201d (Results, pp. 3\u20134; SYNW0762 in Tables 2 and 3)"
     },
     {
-      "surface_form": "SYNW1271",
+      "surface_form": "putative phosphate ABC transporter",
       "gene_name": "",
       "identifiers": [
-        "SYNW1271"
-      ],
-      "strain": "Synechococcus WH8102",
-      "prominence": "peripheral",
-      "evidence": "SYNW1271 Putative phosphate ABC transporter (Table 2, p4)"
-    },
-    {
-      "surface_form": "SYNW1286",
-      "gene_name": "",
-      "identifiers": [
-        "SYNW1286"
-      ],
-      "strain": "Synechococcus WH8102",
-      "prominence": "peripheral",
-      "evidence": "SYNW1286 ABC transporter substrate binding protein component, possibly phosphate (Table 2, p4)"
-    },
-    {
-      "surface_form": "SYNW1815",
-      "gene_name": "",
-      "identifiers": [
-        "SYNW1815"
-      ],
-      "strain": "Synechococcus WH8102",
-      "prominence": "peripheral",
-      "evidence": "SYNW1815 ABC transporter substrate binding protein phosphate (Table 2, p4)"
-    },
-    {
-      "surface_form": "SYNW1270",
-      "gene_name": "",
-      "identifiers": [
+        "SYNW1271",
         "SYNW1270"
       ],
       "strain": "Synechococcus WH8102",
-      "prominence": "peripheral",
-      "evidence": "SYNW1270 Putative phosphate ABC transporter (Table 2, p4)"
+      "prominence": "central",
+      "evidence": "\u201cGenes for two additional phosphate transporters and other genes involved in phosphate acquisition also increased in expression\u201d (Results, p. 3; SYNW1271 in Table 2)"
     },
     {
-      "surface_form": "SYNW1946",
-      "gene_name": "",
-      "identifiers": [
-        "SYNW1946"
-      ],
-      "strain": "Synechococcus WH8102",
-      "prominence": "peripheral",
-      "evidence": "SYNW1946 PhoH family protein (Table 2, p4)"
-    },
-    {
-      "surface_form": "SYNW2480",
+      "surface_form": "zinc transporter ATP-binding component",
       "gene_name": "",
       "identifiers": [
         "SYNW2480"
       ],
       "strain": "Synechococcus WH8102",
       "prominence": "central",
-      "evidence": "SYNW2480 ABC transporter ATP binding component possibly zinc transport (Table 3, p4)"
+      "evidence": "\u201cExpression of cell wall synthesis genes and the components of a zinc transporter were also upregulated.\u201d (Summary, p. 1; SYNW2480 in Table 3)"
     },
     {
-      "surface_form": "SYNW2409",
+      "surface_form": "putative secreted protease",
       "gene_name": "",
       "identifiers": [
+        "SYNW2304",
         "SYNW2409"
       ],
       "strain": "Synechococcus WH8102",
-      "prominence": "peripheral",
-      "evidence": "SYNW2409 Putative haemolysin-type calcium-binding protein; similar to HlyA (Table 3, p4)"
+      "prominence": "central",
+      "evidence": "\u201cTwo putative secreted proteases (SYNW2304 and SYNW2409) were upregulated\u201d (Results, p. 6)"
     },
     {
-      "surface_form": "SYNW2304",
-      "gene_name": "",
-      "identifiers": [
-        "SYNW2304"
-      ],
-      "strain": "Synechococcus WH8102",
-      "prominence": "peripheral",
-      "evidence": "SYNW2304 Possible secreted protease (Table 3, p4)"
-    },
-    {
-      "surface_form": "SYNW1139",
-      "gene_name": "",
-      "identifiers": [
-        "SYNW1139"
-      ],
-      "strain": "Synechococcus WH8102",
-      "prominence": "peripheral",
-      "evidence": "SYNW1139 Hypothetical (Table 3, p4)"
-    },
-    {
-      "surface_form": "SYNW0512",
-      "gene_name": "",
-      "identifiers": [
-        "SYNW0512"
-      ],
-      "strain": "Synechococcus WH8102",
-      "prominence": "peripheral",
-      "evidence": "SYNW0512 ATP synthase beta subunit (Table 3, p4)"
-    },
-    {
-      "surface_form": "SYNW2176",
+      "surface_form": "probably secretory protease",
       "gene_name": "",
       "identifiers": [
         "SYNW2176"
       ],
       "strain": "Synechococcus WH8102",
       "prominence": "peripheral",
-      "evidence": "Of the downregulated proteases, one was probably secretory (SYNW2176) (p6, Results)"
+      "evidence": "\u201cOf the downregulated proteases, one was probably secretory (SYNW2176)\u201d (Results, p. 6)"
     },
     {
-      "surface_form": "SYNW1476",
+      "surface_form": "membrane-bound protease",
       "gene_name": "",
       "identifiers": [
-        "SYNW1476"
-      ],
-      "strain": "Synechococcus WH8102",
-      "prominence": "peripheral",
-      "evidence": "three others were membrane-bound (SYNW1476, SYNW1884 and SYNW1909) (p6, Results)"
-    },
-    {
-      "surface_form": "SYNW1884",
-      "gene_name": "",
-      "identifiers": [
-        "SYNW1884"
-      ],
-      "strain": "Synechococcus WH8102",
-      "prominence": "peripheral",
-      "evidence": "three others were membrane-bound (SYNW1476, SYNW1884 and SYNW1909) (p6, Results)"
-    },
-    {
-      "surface_form": "SYNW1909",
-      "gene_name": "",
-      "identifiers": [
+        "SYNW1476",
+        "SYNW1884",
         "SYNW1909"
       ],
       "strain": "Synechococcus WH8102",
       "prominence": "peripheral",
-      "evidence": "three others were membrane-bound (SYNW1476, SYNW1884 and SYNW1909) (p6, Results)"
+      "evidence": "\u201cthree others were membrane-bound (SYNW1476, SYNW1884 and SYNW1909)\u201d (Results, p. 6)"
     },
     {
-      "surface_form": "SYNW2401",
+      "surface_form": "ferric uptake regulation (Fur) family gene",
       "gene_name": "",
       "identifiers": [
         "SYNW2401"
       ],
       "strain": "Synechococcus WH8102",
       "prominence": "central",
-      "evidence": "The expression of these genes may be regulated by a ferric uptake regulation (Fur) family gene (SYNW2401). This gene decreased in expression (Table 4, p6-7)"
+      "evidence": "\u201cThe expression of these genes may be regulated by a ferric uptake regulation (Fur) family gene (SYNW2401).\u201d (Discussion, p. 6)"
     },
     {
-      "surface_form": "SYNW2463",
-      "gene_name": "",
-      "identifiers": [
-        "SYNW2463"
-      ],
-      "strain": "Synechococcus WH8102",
-      "prominence": "peripheral",
-      "evidence": "shared decreased expression of a nitrate transporter (SYNW2463) (p8, Results)"
-    },
-    {
-      "surface_form": "SYNW2447",
-      "gene_name": "",
-      "identifiers": [
-        "SYNW2447"
-      ],
-      "strain": "Synechococcus WH8102",
-      "prominence": "peripheral",
-      "evidence": "and urease genes (SYNW2447 and SYNW2449) (p8, Results)"
-    },
-    {
-      "surface_form": "SYNW2449",
-      "gene_name": "",
-      "identifiers": [
-        "SYNW2449"
-      ],
-      "strain": "Synechococcus WH8102",
-      "prominence": "peripheral",
-      "evidence": "and urease genes (SYNW2447 and SYNW2449) (p8, Results)"
-    },
-    {
-      "surface_form": "NtcA",
-      "gene_name": "ntcA",
-      "identifiers": [],
-      "strain": "Synechococcus WH8102",
-      "prominence": "peripheral",
-      "evidence": "the global nitrogen regulatory protein, NtcA, did not change in expression level in WH8102 when grown with V. parahaemolyticus (p8, Results)"
-    },
-    {
-      "surface_form": "SYNW0303",
-      "gene_name": "",
-      "identifiers": [
-        "SYNW0303"
-      ],
-      "strain": "Synechococcus WH8102",
-      "prominence": "peripheral",
-      "evidence": "SYNW0303 Photosystem II manganese-stabilizing polypeptide (Table 4, p7)"
-    },
-    {
-      "surface_form": "SYNW0927",
-      "gene_name": "",
-      "identifiers": [
-        "SYNW0927"
-      ],
-      "strain": "Synechococcus WH8102",
-      "prominence": "peripheral",
-      "evidence": "SYNW0927 Putative photosystem II oxygen-evolving complex PsbP (Table 4, p7)"
-    },
-    {
-      "surface_form": "SYNW2151",
-      "gene_name": "",
-      "identifiers": [
-        "SYNW2151"
-      ],
-      "strain": "Synechococcus WH8102",
-      "prominence": "peripheral",
-      "evidence": "SYNW2151 Photosystem II D1 protein form II (Table 4, p7)"
-    },
-    {
-      "surface_form": "SYNW1982",
-      "gene_name": "",
-      "identifiers": [
-        "SYNW1982"
-      ],
-      "strain": "Synechococcus WH8102",
-      "prominence": "peripheral",
-      "evidence": "SYNW1982 Photosystem II chlorophyll-binding protein CP47 (Table 4, p7)"
-    },
-    {
-      "surface_form": "SYNW1065",
-      "gene_name": "",
-      "identifiers": [
-        "SYNW1065"
-      ],
-      "strain": "Synechococcus WH8102",
-      "prominence": "peripheral",
-      "evidence": "SYNW1065 Putative photosystem II reaction centre Psb28 protein (Table 4, p7)"
-    },
-    {
-      "surface_form": "SYNW1919",
-      "gene_name": "",
-      "identifiers": [
-        "SYNW1919"
-      ],
-      "strain": "Synechococcus WH8102",
-      "prominence": "peripheral",
-      "evidence": "SYNW1919 Photosystem II D1 protein form II (Table 4, p7)"
-    },
-    {
-      "surface_form": "SYNW0676",
-      "gene_name": "",
-      "identifiers": [
-        "SYNW0676"
-      ],
-      "strain": "Synechococcus WH8102",
-      "prominence": "peripheral",
-      "evidence": "SYNW0676 Photosystem II chlorophyll-binding protein CP43 (Table 4, p7)"
-    },
-    {
-      "surface_form": "SYNW2403",
-      "gene_name": "",
-      "identifiers": [
-        "SYNW2403"
-      ],
-      "strain": "Synechococcus WH8102",
-      "prominence": "peripheral",
-      "evidence": "SYNW2403 Putative high light inducible protein (Table 4, p7)"
-    },
-    {
-      "surface_form": "SYNW1097",
-      "gene_name": "",
-      "identifiers": [
-        "SYNW1097"
-      ],
-      "strain": "Synechococcus WH8102",
-      "prominence": "peripheral",
-      "evidence": "SYNW1097 Geranylgeranyl hydrogenase (Table 4, p7)"
-    },
-    {
-      "surface_form": "SYNW1967",
+      "surface_form": "apocytochrome b6",
       "gene_name": "",
       "identifiers": [
         "SYNW1967"
       ],
       "strain": "Synechococcus WH8102",
-      "prominence": "peripheral",
-      "evidence": "SYNW1967 Apocytochrome b6 (Table 4, p7)"
+      "prominence": "central",
+      "evidence": "\u201cdownregulated were 4 out of 8 cytochrome b6f genes\u201d (Results, p. 3; SYNW1967 in Table 4)"
     },
     {
-      "surface_form": "SYNW1841",
+      "surface_form": "cytochrome b6/f complex subunit (Rieske iron-sulfur protein)",
       "gene_name": "",
       "identifiers": [
         "SYNW1841"
       ],
       "strain": "Synechococcus WH8102",
-      "prominence": "peripheral",
-      "evidence": "SYNW1841 Cytochrome b6/f complex subunit (Rieske iron-sulfur protein) (Table 4, p7)"
+      "prominence": "central",
+      "evidence": "\u201cdownregulated were 4 out of 8 cytochrome b6f genes\u201d (Results, p. 3; SYNW1841 in Table 4)"
     },
     {
-      "surface_form": "SYNW1842",
+      "surface_form": "apocytochrome f",
       "gene_name": "",
       "identifiers": [
         "SYNW1842"
       ],
       "strain": "Synechococcus WH8102",
-      "prominence": "peripheral",
-      "evidence": "SYNW1842 Apocytochrome f (Table 4, p7)"
+      "prominence": "central",
+      "evidence": "\u201cdownregulated were 4 out of 8 cytochrome b6f genes\u201d (Results, p. 3; SYNW1842 in Table 4)"
     },
     {
-      "surface_form": "SYNW1966",
+      "surface_form": "cytochrome b6-f complex subunit 4",
       "gene_name": "",
       "identifiers": [
         "SYNW1966"
       ],
       "strain": "Synechococcus WH8102",
-      "prominence": "peripheral",
-      "evidence": "SYNW1966 Cytochrome b6-f complex subunit 4 (17 kDa polypeptide) (Table 4, p7)"
+      "prominence": "central",
+      "evidence": "\u201cdownregulated were 4 out of 8 cytochrome b6f genes\u201d (Results, p. 3; SYNW1966 in Table 4)"
     },
     {
-      "surface_form": "SYNW1277",
+      "surface_form": "ferredoxin",
       "gene_name": "",
       "identifiers": [
         "SYNW1277"
       ],
       "strain": "Synechococcus WH8102",
-      "prominence": "peripheral",
-      "evidence": "SYNW1277 Ferredoxin (Table 4, p7)"
+      "prominence": "central",
+      "evidence": "\u201cincluding the cytochrome b6f complex, ferrodoxins, superoxide dismutase and other antioxidant enzymes\u201d (Discussion, p. 6; SYNW1277 in Table 4)"
     },
     {
-      "surface_form": "SYNW0751",
-      "gene_name": "",
-      "identifiers": [
-        "SYNW0751"
-      ],
-      "strain": "Synechococcus WH8102",
-      "prominence": "peripheral",
-      "evidence": "SYNW0751 Ferredoxin\u2013NADP reductase (FNR) (Table 4, p7)"
-    },
-    {
-      "surface_form": "SYNW0318",
-      "gene_name": "",
-      "identifiers": [
-        "SYNW0318"
-      ],
-      "strain": "Synechococcus WH8102",
-      "prominence": "peripheral",
-      "evidence": "SYNW0318 Ferredoxin thioredoxin reductase catalytic beta chain (Table 4, p7)"
-    },
-    {
-      "surface_form": "SYNW0624",
+      "surface_form": "possible 3Fe-4S ferredoxin",
       "gene_name": "",
       "identifiers": [
         "SYNW0624"
       ],
       "strain": "Synechococcus WH8102",
-      "prominence": "peripheral",
-      "evidence": "SYNW0624 Possible 3Fe-4S ferredoxin (Table 4, p7)"
+      "prominence": "central",
+      "evidence": "\u201cincluding the cytochrome b6f complex, ferrodoxins, superoxide dismutase and other antioxidant enzymes\u201d (Discussion, p. 6; SYNW0624 in Table 4)"
     },
     {
-      "surface_form": "SYNW0687",
-      "gene_name": "",
-      "identifiers": [
-        "SYNW0687"
-      ],
-      "strain": "Synechococcus WH8102",
-      "prominence": "peripheral",
-      "evidence": "SYNW0687 Putative thioredoxin reductase (Table 4, p7)"
-    },
-    {
-      "surface_form": "SYNW0280",
-      "gene_name": "",
-      "identifiers": [
-        "SYNW0280"
-      ],
-      "strain": "Synechococcus WH8102",
-      "prominence": "peripheral",
-      "evidence": "SYNW0280 Thioredoxin-like protein TxlA (Table 4, p7)"
-    },
-    {
-      "surface_form": "SYNW0099",
-      "gene_name": "",
-      "identifiers": [
-        "SYNW0099"
-      ],
-      "strain": "Synechococcus WH8102",
-      "prominence": "peripheral",
-      "evidence": "SYNW0099 Glutathione peroxidase (Table 4, p7)"
-    },
-    {
-      "surface_form": "SYNW1280",
-      "gene_name": "",
-      "identifiers": [
-        "SYNW1280"
-      ],
-      "strain": "Synechococcus WH8102",
-      "prominence": "peripheral",
-      "evidence": "SYNW1280 Alkyl hydroperoxide reductase/Thiol specific antioxidant/Mal allergens family protein (Table 4, p7)"
-    },
-    {
-      "surface_form": "SYNW1626",
+      "surface_form": "superoxide dismutase",
       "gene_name": "",
       "identifiers": [
         "SYNW1626"
       ],
       "strain": "Synechococcus WH8102",
-      "prominence": "peripheral",
-      "evidence": "SYNW1626 putative nickel-containing superoxide dismutase precursor (Table 4, p7)"
+      "prominence": "central",
+      "evidence": "\u201cincluding the cytochrome b6f complex, ferrodoxins, superoxide dismutase and other antioxidant enzymes\u201d (Discussion, p. 6; SYNW1626 in Table 4)"
+    },
+    {
+      "surface_form": "nitrate transporter",
+      "gene_name": "",
+      "identifiers": [
+        "SYNW2463"
+      ],
+      "strain": "Synechococcus WH8102",
+      "prominence": "central",
+      "evidence": "\u201cshared decreased expression of a nitrate transporter (SYNW2463) and urease genes (SYNW2447 and SYNW2449)\u201d (Discussion, p. 8)"
+    },
+    {
+      "surface_form": "urease gene",
+      "gene_name": "",
+      "identifiers": [
+        "SYNW2447",
+        "SYNW2449"
+      ],
+      "strain": "Synechococcus WH8102",
+      "prominence": "central",
+      "evidence": "\u201cshared decreased expression of a nitrate transporter (SYNW2463) and urease genes (SYNW2447 and SYNW2449)\u201d (Discussion, p. 8)"
+    },
+    {
+      "surface_form": "global nitrogen regulatory protein, NtcA",
+      "gene_name": "ntcA",
+      "identifiers": [],
+      "strain": "Synechococcus WH8102",
+      "prominence": "central",
+      "evidence": "\u201cthe global nitrogen regulatory protein, NtcA, did not change in expression level in WH8102 when grown with V. parahaemolyticus\u201d (Discussion, p. 8)"
     }
   ],
   "pathways": [
     {
-      "surface_form": "phosphate acquisition",
+      "surface_form": "Photosynthesis",
+      "kegg_pathway_id": "map00195",
+      "prominence": "central",
+      "evidence": "\u201cgenes primary related to photosystem II were downregulated\u201d (Results, p. 3)"
+    },
+    {
+      "surface_form": "Chlorophyll biosynthesis",
+      "kegg_pathway_id": "map00860",
+      "prominence": "central",
+      "evidence": "\u201cgenes responsible for the synthesis of chlorophyll and phycobilins increased in expression\u201d (Results, p. 3)"
+    },
+    {
+      "surface_form": "ABC transporters",
+      "kegg_pathway_id": "map02010",
+      "prominence": "central",
+      "evidence": "\u201cThe phosphate binding protein of an ABC phosphate transporter homologous to PstS (SYNW1018)\u201d (Results, p. 3)"
+    },
+    {
+      "surface_form": "Phosphate acquisition and phosphate stress response",
       "kegg_pathway_id": "",
       "prominence": "central",
-      "evidence": "Many genes involved in phosphate acquisition and the phosphate stress response were significantly upregulated (p3-4, Results)"
+      "evidence": "\u201cMany genes involved in phosphate acquisition and the phosphate stress response were significantly upregulated\u201d (Results, p. 3)"
     },
     {
-      "surface_form": "cell wall biosynthesis",
+      "surface_form": "Cell wall biosynthesis",
       "kegg_pathway_id": "",
       "prominence": "central",
-      "evidence": "A major response of WH8102 to the presence of V. parahaemolyticus was the increased expression of cell wall biosynthesis genes (p6, Results)"
+      "evidence": "\u201cA major response of WH8102 to the presence of V. parahaemolyticus was the increased expression of cell wall biosynthesis genes\u201d (Results, p. 6)"
     },
     {
-      "surface_form": "glycosyltransferases",
-      "kegg_pathway_id": "",
+      "surface_form": "Nitrogen metabolism",
+      "kegg_pathway_id": "map00910",
       "prominence": "central",
-      "evidence": "nine glycosyltransferases were also upregulated (Table 1 and Table S1) (p6, Results)"
+      "evidence": "\u201cThese similarities in gene expression patterns could be due to the use of ammonia by WH8102 that was generated by the heterotroph\u201d (Discussion, p. 8)"
     },
     {
-      "surface_form": "photosynthesis",
-      "kegg_pathway_id": "ko00195",
-      "prominence": "central",
-      "evidence": "genes responsible for the synthesis of chlorophyll and phycobilins increased in expression while genes primary related to photosystem II were downregulated (p3, Results)"
-    },
-    {
-      "surface_form": "nitrogen metabolism",
-      "kegg_pathway_id": "ko00910",
+      "surface_form": "Two-component system",
+      "kegg_pathway_id": "map02020",
       "prominence": "peripheral",
-      "evidence": "Nitrogen use may also have been affected in co-cultures as the gene expression changes share similarities with ammonia-grown Synechococcus (Summary, p1)"
+      "evidence": "\u201clow phosphate availability typically activates a transcription factor through a two-component sensor kinase system\u201d (Results, p. 3)"
     },
     {
-      "surface_form": "oxidative stress response",
-      "kegg_pathway_id": "",
+      "surface_form": "Quorum sensing",
+      "kegg_pathway_id": "map02024",
       "prominence": "peripheral",
-      "evidence": "genes involved in photosystem II and oxidative stress responses, and genes requiring metal cofactors were often downregulated (p6, Results)"
+      "evidence": "\u201cVibrio species are known to excrete quorum sensing molecules, such as acyl homoserine lactones\u201d (Discussion, p. 5)"
     },
     {
-      "surface_form": "iron transport and homeostasis",
-      "kegg_pathway_id": "",
+      "surface_form": "Nucleotide biosynthesis",
+      "kegg_pathway_id": "map01232",
       "prominence": "peripheral",
-      "evidence": "The expression of these genes may be regulated by a ferric uptake regulation (Fur) family gene (SYNW2401) (p6, Results)"
+      "evidence": "\u201cglycosyltransferases and nucleotide biosynthesis were more prominently upregulated rather than downregulated\u201d (Results, p. 3)"
     },
     {
-      "surface_form": "zinc transport",
-      "kegg_pathway_id": "",
+      "surface_form": "Biosynthesis of amino acids",
+      "kegg_pathway_id": "map01230",
       "prominence": "peripheral",
-      "evidence": "zinc-transporters showed increased expression (Table 3 and Table S1) (p7, Results)"
+      "evidence": "\u201camino acid and cofactor biosynthesis, proteases, post-translational modification and DNA replication, recombination and repair genes were typically downregulated\u201d (Results, p. 3)"
+    },
+    {
+      "surface_form": "Biosynthesis of cofactors",
+      "kegg_pathway_id": "map01240",
+      "prominence": "peripheral",
+      "evidence": "\u201camino acid and cofactor biosynthesis, proteases, post-translational modification and DNA replication, recombination and repair genes were typically downregulated\u201d (Results, p. 3)"
     }
   ]
 }

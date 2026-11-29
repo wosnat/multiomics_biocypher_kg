@@ -6,44 +6,62 @@
       "Alteromonas macleodii HOT1A3",
       "Prochlorococcus MED4"
     ],
-    "model": "gpt-4.1",
-    "self_assessment": "high",
-    "assessment_notes": "All gene and pathway mentions are directly from the main text and tables. Strain attribution is clear from locus tags and context.",
-    "uncaptured_identifiers": "some",
-    "uncaptured_identifiers_note": "Tables 1-4 list additional hypothetical proteins and some abbreviated gene names not included here; only those with explicit discussion or annotation are extracted.",
-    "extracted_at": "2026-06-04T10:07:18.315105",
-    "input_tokens": 21368,
-    "output_tokens": 2443,
+    "model": "gpt-6.2-sol",
+    "n_chunks": 2,
+    "chunk_pages": 15,
+    "self_assessment": "medium",
+    "uncaptured_identifiers": "many",
+    "uncaptured_identifiers_note": "Tables 1\u20134 print numerous locus tags and gene symbols for entries not individually identified in the prose; Figs. 3 and 7 also label additional genes.",
+    "extracted_at": "2026-11-29T09:58:29.457663",
+    "input_tokens": 44654,
+    "output_tokens": 3686,
     "resolution": {
-      "gene_records": 16,
-      "genes_resolved": 16,
+      "gene_records": 8,
+      "genes_resolved": 5,
       "gene_methods": {
+        "unresolved": 3,
         "multi:v": 1,
-        "tier1:v": 15
+        "tier1:v": 4
       },
-      "pathway_records": 11,
-      "pathways_resolved": 9,
+      "pathway_records": 24,
+      "pathways_resolved": 16,
       "pathway_methods": {
-        "id": 9,
-        "unresolved": 2
+        "id": 15,
+        "unresolved": 8,
+        "name": 1
       },
       "paper_strains": [
         "Alteromonas macleodii HOT1A3",
         "Prochlorococcus MED4"
       ],
-      "captured_identifiers": 15,
+      "captured_identifiers": 4,
       "truncated_identifiers": 0,
       "truncated_examples": [],
-      "unresolved_reasons": {}
+      "unresolved_reasons": {
+        "lookup_miss": 1,
+        "descriptive_only": 2
+      }
     }
   },
   "genes": [
     {
+      "surface_form": "catalase-peroxidase (katG)",
+      "gene_name": "katG",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201cProchlorococcus lacks catalase-peroxidase (katG)\u201d (Introduction, p. 1)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
+    },
+    {
       "surface_form": "ntcA",
       "gene_name": "ntcA",
       "identifiers": [],
-      "prominence": "central",
-      "evidence": "Prochlorococcus response to nitrogen starvation ... includes upregulation of enzymes involved in nitrogen metabolism and nitrogen transporters, including ntcA, the nitrogen regulator in Prochlorococcus (Introduction, p2)",
+      "prominence": "peripheral",
+      "evidence": "\u201cincluding ntcA, the nitrogen regulator in Prochlorococcus\u201d (Introduction, p. 2)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0246",
@@ -51,55 +69,25 @@
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "TX50_RS01985",
-      "gene_name": "cynS",
-      "identifiers": [
-        "TX50_RS01985"
-      ],
-      "prominence": "central",
-      "evidence": "TX50_RS01985 cynS cyanase Nitrogen metabolism ... upregulated in long-term survival (Table 1, p8)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0373",
-      "resolved_from": "TX50_RS01985",
-      "resolution_method": "tier1:v"
-    },
-    {
-      "surface_form": "TX50_RS01975",
-      "gene_name": "ntrB",
-      "identifiers": [
-        "TX50_RS01975"
-      ],
-      "prominence": "central",
-      "evidence": "TX50_RS01975 ntrB nitrate ABC transporter permease Nitrogen metabolism; ABC transporters ... upregulated (Table 1, p8)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0371",
-      "resolved_from": "TX50_RS01975",
-      "resolution_method": "tier1:v"
-    },
-    {
-      "surface_form": "TX50_RS01970",
+      "surface_form": "High-light inducible proteins",
       "gene_name": "",
-      "identifiers": [
-        "TX50_RS01970"
-      ],
-      "prominence": "central",
-      "evidence": "TX50_RS01970 ABC transporter substrate-binding protein Nitrogen metabolism; ABC transporters ... upregulated (Table 1, p8)",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201cHigh-light inducible proteins were upregulated, these genes are involved in protecting the photosynthetic mechanism during stress response.\u201d (Results, p. 6)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0370",
-      "resolved_from": "TX50_RS01970",
-      "resolution_method": "tier1:v"
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
     },
     {
-      "surface_form": "TX50_RS05300",
+      "surface_form": "a peptidase",
       "gene_name": "pepE",
       "identifiers": [
         "TX50_RS05300"
       ],
       "prominence": "peripheral",
-      "evidence": "TX50_RS05300 (pepE) peptidase E Peptidases and inhibitors ... downregulated (Table 2, p8)",
+      "evidence": "\u201cThe five top down-regulated proteins include enzymes involved in glycan metabolism and a peptidase (Table 2).\u201d (Results, p. 8)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0993",
@@ -107,83 +95,14 @@
       "resolution_method": "tier1:v"
     },
     {
-      "surface_form": "TX50_RS06610",
+      "surface_form": "TonB-receptors",
       "gene_name": "",
       "identifiers": [
-        "TX50_RS06610"
+        "ACZ81_RS18535",
+        "ACZ81_RS09835"
       ],
       "prominence": "peripheral",
-      "evidence": "TX50_RS06610 (wecA, tagO, rfe) undecaprenyl/decaprenyl-phosphate alpha-N-acetylglucosaminyl 1-phosphate transferase Glycan biosynthesis and metabolism ... downregulated (Table 2, p8)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1227",
-      "resolved_from": "TX50_RS06610",
-      "resolution_method": "tier1:v"
-    },
-    {
-      "surface_form": "ACZ81_RS16600",
-      "gene_name": "rutC",
-      "identifiers": [
-        "ACZ81_RS16600"
-      ],
-      "prominence": "central",
-      "evidence": "ACZ81_RS16600 rutC pyrimidine utilization protein C Pyrimidine metabolism ... upregulated (Table 3, p12)",
-      "mention_strain": "Alteromonas macleodii HOT1A3",
-      "strain": "Alteromonas macleodii HOT1A3",
-      "locus_tag": "ACZ81_16595",
-      "resolved_from": "ACZ81_RS16600",
-      "resolution_method": "tier1:v"
-    },
-    {
-      "surface_form": "ACZ81_RS16590",
-      "gene_name": "rutE",
-      "identifiers": [
-        "ACZ81_RS16590"
-      ],
-      "prominence": "central",
-      "evidence": "ACZ81_RS16590 (rutE) malonic semialdehyde reductase Pyrimidine metabolism ... upregulated (Table 3, p12)",
-      "mention_strain": "Alteromonas macleodii HOT1A3",
-      "strain": "Alteromonas macleodii HOT1A3",
-      "locus_tag": "ACZ81_16585",
-      "resolved_from": "ACZ81_RS16590",
-      "resolution_method": "tier1:v"
-    },
-    {
-      "surface_form": "ACZ81_RS12900",
-      "gene_name": "lctP",
-      "identifiers": [
-        "ACZ81_RS12900"
-      ],
-      "prominence": "central",
-      "evidence": "ACZ81_RS12900 (lctP) L-lactate permease Transporters ... upregulated (Table 3, p12)",
-      "mention_strain": "Alteromonas macleodii HOT1A3",
-      "strain": "Alteromonas macleodii HOT1A3",
-      "locus_tag": "ACZ81_12890",
-      "resolved_from": "ACZ81_RS12900",
-      "resolution_method": "tier1:v"
-    },
-    {
-      "surface_form": "ACZ81_RS05680",
-      "gene_name": "slyA",
-      "identifiers": [
-        "ACZ81_RS05680"
-      ],
-      "prominence": "peripheral",
-      "evidence": "ACZ81_RS05680 (slyA) MarR family transcriptional regulator ... upregulated (Table 3, p12)",
-      "mention_strain": "Alteromonas macleodii HOT1A3",
-      "strain": "Alteromonas macleodii HOT1A3",
-      "locus_tag": "ACZ81_05680",
-      "resolved_from": "ACZ81_RS05680",
-      "resolution_method": "tier1:v"
-    },
-    {
-      "surface_form": "ACZ81_RS18535",
-      "gene_name": "",
-      "identifiers": [
-        "ACZ81_RS18535"
-      ],
-      "prominence": "central",
-      "evidence": "ACZ81_RS18535 TonB-dependent receptor Transporters ... upregulated (Table 3, p13)",
+      "evidence": "\u201cThe top upregulated genes include 2 TonB-receptors\u201d (Results, p. 12; first receptor in Table 3, p. 13)",
       "mention_strain": "Alteromonas macleodii HOT1A3",
       "strain": "Alteromonas macleodii HOT1A3",
       "locus_tag": "ACZ81_18535",
@@ -191,13 +110,14 @@
       "resolution_method": "tier1:v"
     },
     {
-      "surface_form": "ACZ81_RS09835",
+      "surface_form": "TonB-receptors",
       "gene_name": "",
       "identifiers": [
+        "ACZ81_RS18535",
         "ACZ81_RS09835"
       ],
-      "prominence": "central",
-      "evidence": "ACZ81_RS09835 TonB-dependent receptor Transporters ... upregulated (Table 3, p13)",
+      "prominence": "peripheral",
+      "evidence": "\u201cThe top upregulated genes include 2 TonB-receptors\u201d (Results, p. 12; first receptor in Table 3, p. 13)",
       "mention_strain": "Alteromonas macleodii HOT1A3",
       "strain": "Alteromonas macleodii HOT1A3",
       "locus_tag": "ACZ81_09825",
@@ -205,60 +125,30 @@
       "resolution_method": "tier1:v"
     },
     {
-      "surface_form": "ACZ81_RS10115",
-      "gene_name": "sdaA, sdaB, tdcG",
+      "surface_form": "a transcription factor",
+      "gene_name": "slyA",
       "identifiers": [
-        "ACZ81_RS10115"
-      ],
-      "prominence": "central",
-      "evidence": "ACZ81_RS10115 (sdaA, sdaB, tdcG) L-serine ammonia-lyase Glycine, serine and threonine metabolism; Cysteine and methionine metabolism ... upregulated (Table 3, p13)",
-      "mention_strain": "Alteromonas macleodii HOT1A3",
-      "strain": "Alteromonas macleodii HOT1A3",
-      "locus_tag": "ACZ81_10105",
-      "resolved_from": "ACZ81_RS10115",
-      "resolution_method": "tier1:v"
-    },
-    {
-      "surface_form": "ACZ81_RS02475",
-      "gene_name": "glyA",
-      "identifiers": [
-        "ACZ81_RS02475"
-      ],
-      "prominence": "central",
-      "evidence": "ACZ81_RS02475 (glyA) serine hydroxymethyltransferase Glycine, serine and threonine metabolism ... upregulated (Table 3, p13)",
-      "mention_strain": "Alteromonas macleodii HOT1A3",
-      "strain": "Alteromonas macleodii HOT1A3",
-      "locus_tag": "ACZ81_02485",
-      "resolved_from": "ACZ81_RS02475",
-      "resolution_method": "tier1:v"
-    },
-    {
-      "surface_form": "ACZ81_RS05055",
-      "gene_name": "fliC, hag",
-      "identifiers": [
-        "ACZ81_RS05055"
+        "ACZ81_RS05680"
       ],
       "prominence": "peripheral",
-      "evidence": "ACZ81_RS05055 (fliC, hag) flagellin Flagellar assembly ... downregulated (Table 4, p13)",
+      "evidence": "\u201cThe top upregulated genes include 2 TonB-receptors, a transcription factor, and genes related to amino acids and pyrimidine metabolism (Table 3).\u201d (Results, p. 12)",
       "mention_strain": "Alteromonas macleodii HOT1A3",
       "strain": "Alteromonas macleodii HOT1A3",
-      "locus_tag": "ACZ81_05060",
-      "resolved_from": "ACZ81_RS05055",
+      "locus_tag": "ACZ81_05680",
+      "resolved_from": "ACZ81_RS05680",
       "resolution_method": "tier1:v"
     },
     {
-      "surface_form": "ACZ81_RS04970",
-      "gene_name": "flgN",
-      "identifiers": [
-        "ACZ81_RS04970"
-      ],
+      "surface_form": "HLIP",
+      "gene_name": "",
+      "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "ACZ81_RS04970 (flgN) flagellar protein FlgN Flagellar assembly ... downregulated (Table 4, p13)",
-      "mention_strain": "Alteromonas macleodii HOT1A3",
-      "strain": "Alteromonas macleodii HOT1A3",
-      "locus_tag": "ACZ81_04975",
-      "resolved_from": "ACZ81_RS04970",
-      "resolution_method": "tier1:v"
+      "evidence": "\u201cnitrogen transporters, photosynthesis, HLIP, and ribosomes\u201d (Discussion, supplied p. 1)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
     }
   ],
   "pathways": [
@@ -266,16 +156,34 @@
       "surface_form": "Nitrogen metabolism",
       "kegg_pathway_id_raw": "ko00910",
       "prominence": "central",
-      "evidence": "increased expression of genes and abundance of proteins involved in nitrogen metabolism (fig 4, p9)",
+      "evidence": "\u201cincreased expression of genes and abundance of proteins involved in nitrogen metabolism\u201d (Results, p. 9)",
       "pathway_id": "ko00910",
       "pathway_name": "nitrogen metabolism",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "Photosynthesis",
+      "kegg_pathway_id_raw": "ko00195",
+      "prominence": "central",
+      "evidence": "\u201cProchlorococcus responded by slowing down photosynthesis and upregulating nitrogen metabolism\u201d (Results, p. 6)",
+      "pathway_id": "ko00195",
+      "pathway_name": "photosynthesis",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "Carbon fixation in photosynthetic organisms",
+      "kegg_pathway_id_raw": "ko00710",
+      "prominence": "central",
+      "evidence": "\u201cby slowing down carbon fixation and reducing the production of nitrogen rich ribosomes\u201d (Discussion, p. 14; pathway label in Fig. 4, p. 9)",
+      "pathway_id": "ko00710",
+      "pathway_name": "carbon fixation by calvin cycle",
       "resolution_method": "id"
     },
     {
       "surface_form": "Ribosome",
       "kegg_pathway_id_raw": "ko03010",
       "prominence": "central",
-      "evidence": "overall down-regulation of the pathways for Ribosome, Translation and genetic information processing (fig 4, p9)",
+      "evidence": "\u201cthe overall down-regulation of the pathways for Ribosome, Translation and genetic information processing\u201d (Results, p. 9)",
       "pathway_id": "ko03010",
       "pathway_name": "ribosome",
       "resolution_method": "id"
@@ -284,81 +192,180 @@
       "surface_form": "Translation",
       "kegg_pathway_id_raw": "",
       "prominence": "central",
-      "evidence": "overall down-regulation of the pathways for Ribosome, Translation and genetic information processing (fig 4, p9)",
+      "evidence": "\u201cthe overall down-regulation of the pathways for Ribosome, Translation and genetic information processing\u201d (Results, p. 9)",
       "pathway_id": null,
       "pathway_name": null,
       "resolution_method": "unresolved"
     },
     {
-      "surface_form": "Photosynthesis",
-      "kegg_pathway_id_raw": "ko00195",
-      "prominence": "central",
-      "evidence": "strong signal of photosynthesis genes ... downregulation (Results, p5; fig 3, p7; fig 4, p9)",
-      "pathway_id": "ko00195",
-      "pathway_name": "photosynthesis",
-      "resolution_method": "id"
-    },
-    {
-      "surface_form": "ABC transporters",
-      "kegg_pathway_id_raw": "ko02010",
-      "prominence": "central",
-      "evidence": "ntrB nitrate ABC transporter permease Nitrogen metabolism; ABC transporters ... upregulated (Table 1, p8)",
-      "pathway_id": "ko02010",
-      "pathway_name": "abc transporters",
-      "resolution_method": "id"
-    },
-    {
-      "surface_form": "Glycan biosynthesis and metabolism",
-      "kegg_pathway_id_raw": "ko00510",
+      "surface_form": "Genetic information processing",
+      "kegg_pathway_id_raw": "",
       "prominence": "peripheral",
-      "evidence": "TX50_RS06610 ... Glycan biosynthesis and metabolism ... downregulated (Table 2, p8)",
-      "pathway_id": "ko00510",
-      "pathway_name": "n-glycan biosynthesis",
+      "evidence": "\u201cthe overall down-regulation of the pathways for Ribosome, Translation and genetic information processing\u201d (Results, p. 9)",
+      "pathway_id": null,
+      "pathway_name": null,
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "Membrane transport",
+      "kegg_pathway_id_raw": "",
+      "prominence": "central",
+      "evidence": "\u201cmembrane transport is upregulated in the survival phase in the proteome\u201d (Results, p. 9)",
+      "pathway_id": null,
+      "pathway_name": null,
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "RNA degradation",
+      "kegg_pathway_id_raw": "ko03018",
+      "prominence": "peripheral",
+      "evidence": "\u201cgenetic information processing (Ribosomes, RNA biosynthesis and degradation, transcription and translation)\u201d (Results, p. 10; Fig. 5)",
+      "pathway_id": "ko03018",
+      "pathway_name": "rna degradation",
       "resolution_method": "id"
     },
     {
       "surface_form": "Pyrimidine metabolism",
       "kegg_pathway_id_raw": "ko00240",
-      "prominence": "central",
-      "evidence": "rutC pyrimidine utilization protein C Pyrimidine metabolism ... upregulated (Table 3, p12)",
+      "prominence": "peripheral",
+      "evidence": "\u201cgenes related to amino acids and pyrimidine metabolism\u201d (Results, p. 12)",
       "pathway_id": "ko00240",
       "pathway_name": "pyrimidine metabolism",
       "resolution_method": "id"
     },
     {
-      "surface_form": "Glycine, serine and threonine metabolism",
-      "kegg_pathway_id_raw": "ko00260",
+      "surface_form": "Flagellar assembly",
+      "kegg_pathway_id_raw": "ko02040",
       "prominence": "central",
-      "evidence": "L-serine ammonia-lyase Glycine, serine and threonine metabolism ... upregulated (Table 3, p13)",
-      "pathway_id": "ko00260",
-      "pathway_name": "glycine, serine and threonine metabolism",
+      "evidence": "\u201cThe most downregulated genes are related to the flagellar assembly, or their function is not known.\u201d (Results, p. 12)",
+      "pathway_id": "ko02040",
+      "pathway_name": "flagellar assembly",
       "resolution_method": "id"
     },
     {
-      "surface_form": "Cysteine and methionine metabolism",
-      "kegg_pathway_id_raw": "ko00270",
-      "prominence": "peripheral",
-      "evidence": "L-serine ammonia-lyase ... Cysteine and methionine metabolism ... upregulated (Table 3, p13)",
-      "pathway_id": "ko00270",
-      "pathway_name": "cysteine and methionine metabolism",
+      "surface_form": "Bacterial chemotaxis",
+      "kegg_pathway_id_raw": "ko02030",
+      "prominence": "central",
+      "evidence": "\u201cThis includes chemotaxis and motility and secretion.\u201d (Results, p. 13; pathway label in Fig. 8, p. 14)",
+      "pathway_id": "ko02030",
+      "pathway_name": "bacterial chemotaxis",
       "resolution_method": "id"
     },
     {
-      "surface_form": "Transporters",
-      "kegg_pathway_id_raw": "ko02000",
+      "surface_form": "Cell motility",
+      "kegg_pathway_id_raw": "",
       "prominence": "central",
-      "evidence": "TonB-dependent receptor Transporters ... upregulated (Table 3, p13)",
+      "evidence": "\u201cthe observed reduction in motility may signify a phenotypic shift from a planktonic to an aggregated lifestyle\u201d (Discussion, p. 15)",
       "pathway_id": null,
       "pathway_name": null,
       "resolution_method": "unresolved"
     },
     {
-      "surface_form": "Flagellar assembly",
-      "kegg_pathway_id_raw": "ko02040",
+      "surface_form": "Bacterial secretion system",
+      "kegg_pathway_id_raw": "ko03070",
       "prominence": "peripheral",
-      "evidence": "flagellin Flagellar assembly ... downregulated (Table 4, p13)",
-      "pathway_id": "ko02040",
-      "pathway_name": "flagellar assembly",
+      "evidence": "\u201cThis includes chemotaxis and motility and secretion.\u201d (Results, p. 13; pathway label in Fig. 8, p. 14)",
+      "pathway_id": "ko03070",
+      "pathway_name": "bacterial secretion system",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "Carbohydrate metabolism",
+      "kegg_pathway_id_raw": "",
+      "prominence": "central",
+      "evidence": "\u201cupregulated carbohydrates pathways support the hypothesis that carbon is provided by Prochlorococcus\u201d (Discussion, p. 15)",
+      "pathway_id": null,
+      "pathway_name": null,
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "Amino acid metabolism",
+      "kegg_pathway_id_raw": "",
+      "prominence": "central",
+      "evidence": "\u201cThere is a complicated set of upregulated pathways related to amino acids and nucleotide metabolism, which is clearly driven by the coculture condition.\u201d (Discussion, p. 15)",
+      "pathway_id": null,
+      "pathway_name": null,
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "Nucleotide metabolism",
+      "kegg_pathway_id_raw": "",
+      "prominence": "central",
+      "evidence": "\u201cThere is a complicated set of upregulated pathways related to amino acids and nucleotide metabolism, which is clearly driven by the coculture condition.\u201d (Discussion, p. 15)",
+      "pathway_id": "ko01232",
+      "pathway_name": "nucleotide metabolism",
+      "resolution_method": "name"
+    },
+    {
+      "surface_form": "Glycan biosynthesis and metabolism",
+      "kegg_pathway_id_raw": "",
+      "prominence": "peripheral",
+      "evidence": "\u201cThe five top down-regulated proteins include enzymes involved in glycan metabolism and a peptidase\u201d (Results, p. 8; category label in Table 2)",
+      "pathway_id": null,
+      "pathway_name": null,
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "nitrogen metabolism",
+      "kegg_pathway_id_raw": "map00910",
+      "prominence": "central",
+      "evidence": "\u201cAlteromonas effectively remineralizes organic nitrogen, primarily in the form of ammonium NH4+, which is then rapidly assimilated by both partners\u201d (Conclusion, supplied p. 1)",
+      "pathway_id": "ko00910",
+      "pathway_name": "nitrogen metabolism",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "photosynthesis",
+      "kegg_pathway_id_raw": "map00195",
+      "prominence": "peripheral",
+      "evidence": "\u201cnitrogen metabolism, nitrogen transporters, photosynthesis, HLIP, and ribosomes\u201d (Discussion, supplied p. 1)",
+      "pathway_id": "ko00195",
+      "pathway_name": "photosynthesis",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "ribosomes",
+      "kegg_pathway_id_raw": "map03010",
+      "prominence": "peripheral",
+      "evidence": "\u201cnitrogen metabolism, nitrogen transporters, photosynthesis, HLIP, and ribosomes\u201d (Discussion, supplied p. 1)",
+      "pathway_id": "ko03010",
+      "pathway_name": "ribosome",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "chemotaxis",
+      "kegg_pathway_id_raw": "map02030",
+      "prominence": "peripheral",
+      "evidence": "\u201cneed for motility and chemotaxis will be reduced\u201d (Discussion, supplied p. 1)",
+      "pathway_id": "ko02030",
+      "pathway_name": "bacterial chemotaxis",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "amino sugars",
+      "kegg_pathway_id_raw": "map00520",
+      "prominence": "peripheral",
+      "evidence": "\u201crelated to amino sugars, amino acids and purines (Coe et al., 2024; Kujawinski et al., 2023). None of these pathways is significantly enriched in our experiment.\u201d (Discussion, supplied p. 1)",
+      "pathway_id": "ko00520",
+      "pathway_name": "amino sugar and nucleotide sugar metabolism",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "amino acids",
+      "kegg_pathway_id_raw": "",
+      "prominence": "peripheral",
+      "evidence": "\u201crelated to amino sugars, amino acids and purines (Coe et al., 2024; Kujawinski et al., 2023). None of these pathways is significantly enriched in our experiment.\u201d (Discussion, supplied p. 1)",
+      "pathway_id": null,
+      "pathway_name": null,
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "purines",
+      "kegg_pathway_id_raw": "map00230",
+      "prominence": "peripheral",
+      "evidence": "\u201crelated to amino sugars, amino acids and purines (Coe et al., 2024; Kujawinski et al., 2023). None of these pathways is significantly enriched in our experiment.\u201d (Discussion, supplied p. 1)",
+      "pathway_id": "ko00230",
+      "pathway_name": "purine metabolism",
       "resolution_method": "id"
     }
   ]

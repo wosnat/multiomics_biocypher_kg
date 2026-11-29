@@ -1,17 +1,19 @@
 Topics resolution report: Pandhal 2007
 Strains: ['Prochlorococcus MED4']
 
-Genes:    24/24 resolved (100.0%)
-  methods: locus_tag:v=9, multi:v=15
-Pathways: 2/4 resolved (50.0%)
-  methods: id=2, unresolved=2
+Genes:    31/35 resolved (88.6%)
+  methods: locus_tag:v=15, multi:v=16, unresolved=4
+Pathways: 4/4 resolved (100.0%)
+  methods: id=4
 
-Captured identifiers: 9  (truncated/bare-number: 0)
-Unresolved gene reasons: {}
+Captured identifiers: 24  (truncated/bare-number: 0)
+Unresolved gene reasons: {'descriptive_only': 2, 'lookup_miss': 2}
     descriptive_only = function/enzyme phrase, no symbol or id (paper style)
     truncated_id_only = bare locus number, recoverable via strain prefix
     lookup_miss       = had a name/full id but no mapping match
 
-Unresolved pathway mentions (2):
-  - ABC-type phosphate transport system  (raw id=—)
-  - zeaxanthin biosynthetic pathway  (raw id=—)
+Unresolved gene mentions (4):
+  - thioredoxin peroxidase  [descriptive_only]  strain=Prochlorococcus MED4
+  - aconitate hydratase B  [lookup_miss]  strain=Prochlorococcus MED4  ids=['aconitate hydratase 2/B']
+  - 30S ribosomal protein S11  [lookup_miss]  strain=Prochlorococcus MED4  ids=['S11']
+  - glutamate synthase  [descriptive_only]  strain=Prochlorococcus MED4

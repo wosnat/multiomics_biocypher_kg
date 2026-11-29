@@ -6,50 +6,81 @@
       "Prochlorococcus MED4",
       "Prochlorococcus MIT9313"
     ],
-    "model": "gpt-4.1",
-    "self_assessment": "high",
-    "assessment_notes": "Gene mentions and locus tags are explicit in the text and figures. Some regulatory genes (PMT0265, PMT1357, PMT2151) are mentioned only by locus tag.",
+    "model": "gpt-6.2-sol",
+    "n_chunks": 1,
+    "chunk_pages": 15,
+    "self_assessment": "medium",
     "uncaptured_identifiers": "some",
-    "uncaptured_identifiers_note": "Supporting Tables 1 and 2 (not shown here) likely list additional differentially expressed genes and locus tags not discussed in the main text.",
-    "extracted_at": "2026-06-04T10:04:39.062996",
-    "input_tokens": 16100,
-    "output_tokens": 2137,
+    "uncaptured_identifiers_note": "Fig. 4 contains abbreviated loci for genes not individually discussed in the prose; the text also prints cluster boundaries, a flanking locus, and unmapped GenBank accession ranges.",
+    "extracted_at": "2026-11-29T09:49:54.245102",
+    "input_tokens": 28890,
+    "output_tokens": 4666,
     "resolution": {
-      "gene_records": 29,
-      "genes_resolved": 25,
+      "gene_records": 39,
+      "genes_resolved": 32,
       "gene_methods": {
-        "locus_tag:v": 22,
-        "tier1:v": 3,
-        "unresolved": 4
+        "locus_tag:v": 14,
+        "multi:v": 18,
+        "unspecified_strain": 2,
+        "unresolved": 5
       },
-      "pathway_records": 1,
-      "pathways_resolved": 0,
+      "pathway_records": 6,
+      "pathways_resolved": 6,
       "pathway_methods": {
-        "unresolved": 1
+        "id": 6
       },
       "paper_strains": [
         "Prochlorococcus MED4",
         "Prochlorococcus MIT9313"
       ],
-      "captured_identifiers": 28,
-      "truncated_identifiers": 0,
-      "truncated_examples": [],
+      "captured_identifiers": 17,
+      "truncated_identifiers": 2,
+      "truncated_examples": [
+        "1406",
+        "1416"
+      ],
       "unresolved_reasons": {
-        "lookup_miss": 4
+        "unspecified_strain": 2,
+        "lookup_miss": 4,
+        "descriptive_only": 1
       }
     }
   },
   "genes": [
     {
+      "surface_form": "phoB",
+      "gene_name": "phoB",
+      "identifiers": [
+        "PMM0705"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cthe first containing the P master regulator phoB and most known P-acquisition genes\u201d (Abstract, p. 12552; MED4 locus at the start of the region in Fig. 4A)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM0705",
+      "resolved_from": "PMM0705",
+      "resolution_method": "locus_tag:v"
+    },
+    {
+      "surface_form": "phoB",
+      "gene_name": "phoB",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cboth phoB and pstABCS, which normally depend on phoR, were induced under P starvation in MIT9313\u201d (Results and Discussion, p. 12553)",
+      "mention_strain": "Prochlorococcus MIT9313",
+      "strain": "Prochlorococcus MIT9313",
+      "locus_tag": "PMT0994",
+      "resolved_from": "phoB",
+      "resolution_method": "multi:v"
+    },
+    {
       "surface_form": "pstS",
       "gene_name": "pstS",
       "identifiers": [
-        "PMM0710",
-        "PMT0508",
-        "PMT0993"
+        "PMM0710"
       ],
       "prominence": "central",
-      "evidence": "expression levels of pstS, which encodes a periplasmic P-binding protein known to be induced under P-limiting conditions in many cyanobacteria, including MED4 (15). (Results, p2)",
+      "evidence": "\u201cIn MED4, the transcript level of pstS began to increase 12 h after cells were resuspended in P-free medium\u201d (Results and Discussion, p. 12552; locus in Fig. 1A)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0710",
@@ -63,7 +94,7 @@
         "PMT0508"
       ],
       "prominence": "central",
-      "evidence": "In MIT9313, which has two copies of pstS, the expression of one (pstS1) was unresponsive to P starvation (Results, p2)",
+      "evidence": "\u201cthe expression of one (pstS1) was unresponsive to P starvation\u201d (Results and Discussion, p. 12553; locus in Fig. 1B)",
       "mention_strain": "Prochlorococcus MIT9313",
       "strain": "Prochlorococcus MIT9313",
       "locus_tag": "PMT0508",
@@ -77,7 +108,7 @@
         "PMT0993"
       ],
       "prominence": "central",
-      "evidence": "whereas that of the other (pstS2) was elevated 50-fold by 24 h (Fig. 1B), followed by a decline. (Results, p2)",
+      "evidence": "\u201cthat of the other (pstS2) was elevated 50-fold by 24 h\u201d (Results and Discussion, p. 12553; locus in Fig. 1B)",
       "mention_strain": "Prochlorococcus MIT9313",
       "strain": "Prochlorococcus MIT9313",
       "locus_tag": "PMT0993",
@@ -85,165 +116,100 @@
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "phoB",
-      "gene_name": "phoB",
-      "identifiers": [
-        "PMM0712",
-        "PMT0996"
-      ],
-      "prominence": "central",
-      "evidence": "the P master regulator phoB and most known P-acquisition genes (Abstract, p1); response regulator (phoB)... up-regulated in both strains (Results, p2)",
-      "mention_strain": "all",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0712",
-      "resolved_from": "PMM0712",
-      "resolution_method": "locus_tag:v"
-    },
-    {
-      "surface_form": "phoB",
-      "gene_name": "phoB",
-      "identifiers": [
-        "PMM0712",
-        "PMT0996"
-      ],
-      "prominence": "central",
-      "evidence": "the P master regulator phoB and most known P-acquisition genes (Abstract, p1); response regulator (phoB)... up-regulated in both strains (Results, p2)",
-      "mention_strain": "all",
-      "strain": "Prochlorococcus MIT9313",
-      "locus_tag": "PMT_0996",
-      "resolved_from": "PMT0996",
-      "resolution_method": "tier1:v"
+      "surface_form": "pstS",
+      "gene_name": "pstS",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201cThe pstS gene is encoded in the genomes of cyanophages that infect Prochlorococcus\u201d (Results and Discussion, pp. 12554\u201312555)",
+      "mention_strain": "unspecified",
+      "strain": "unspecified",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unspecified_strain"
     },
     {
       "surface_form": "pstA",
       "gene_name": "pstA",
-      "identifiers": [
-        "PMM0711",
-        "PMT0994"
-      ],
+      "identifiers": [],
       "prominence": "central",
-      "evidence": "transport system for orthophosphate (pstABCS)... up-regulated in both strains (Results, p2)",
+      "evidence": "\u201cthe transport system for orthophosphate (pstABCS)\u201d (Results and Discussion, p. 12553; pstA labeled in Figs. 2 and 4A)",
       "mention_strain": "all",
       "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0711",
-      "resolved_from": "PMM0711",
-      "resolution_method": "locus_tag:v"
+      "locus_tag": "PMM0724",
+      "resolved_from": "pstA",
+      "resolution_method": "multi:v"
     },
     {
       "surface_form": "pstA",
       "gene_name": "pstA",
-      "identifiers": [
-        "PMM0711",
-        "PMT0994"
-      ],
+      "identifiers": [],
       "prominence": "central",
-      "evidence": "transport system for orthophosphate (pstABCS)... up-regulated in both strains (Results, p2)",
+      "evidence": "\u201cthe transport system for orthophosphate (pstABCS)\u201d (Results and Discussion, p. 12553; pstA labeled in Figs. 2 and 4A)",
       "mention_strain": "all",
       "strain": "Prochlorococcus MIT9313",
-      "locus_tag": "PMT0994",
-      "resolved_from": "PMT0994",
-      "resolution_method": "locus_tag:v"
+      "locus_tag": "PMT0701",
+      "resolved_from": "pstA",
+      "resolution_method": "multi:v"
     },
     {
       "surface_form": "pstB",
       "gene_name": "pstB",
       "identifiers": [
-        "PMM0713",
-        "PMT0995"
+        "PMM0725"
       ],
       "prominence": "central",
-      "evidence": "transport system for orthophosphate (pstABCS)... up-regulated in both strains (Results, p2)",
-      "mention_strain": "all",
+      "evidence": "\u201cthe transport system for orthophosphate (pstABCS)\u201d (Results and Discussion, p. 12553; pstB at the end of the MED4 region in Fig. 4A)",
+      "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0713",
-      "resolved_from": "PMM0713",
+      "locus_tag": "PMM0725",
+      "resolved_from": "PMM0725",
       "resolution_method": "locus_tag:v"
     },
     {
       "surface_form": "pstB",
       "gene_name": "pstB",
-      "identifiers": [
-        "PMM0713",
-        "PMT0995"
-      ],
+      "identifiers": [],
       "prominence": "central",
-      "evidence": "transport system for orthophosphate (pstABCS)... up-regulated in both strains (Results, p2)",
-      "mention_strain": "all",
+      "evidence": "\u201cboth phoB and pstABCS, which normally depend on phoR, were induced under P starvation in MIT9313\u201d (Results and Discussion, p. 12553; pstB labeled in Fig. 4A)",
+      "mention_strain": "Prochlorococcus MIT9313",
       "strain": "Prochlorococcus MIT9313",
-      "locus_tag": "PMT_0995",
-      "resolved_from": "PMT0995",
-      "resolution_method": "tier1:v"
+      "locus_tag": "PMT0700",
+      "resolved_from": "pstB",
+      "resolution_method": "multi:v"
     },
     {
       "surface_form": "pstC",
       "gene_name": "pstC",
-      "identifiers": [
-        "PMM0714",
-        "PMT0997"
-      ],
+      "identifiers": [],
       "prominence": "central",
-      "evidence": "transport system for orthophosphate (pstABCS)... up-regulated in both strains (Results, p2)",
+      "evidence": "\u201cthe transport system for orthophosphate (pstABCS)\u201d (Results and Discussion, p. 12553; pstC labeled in Figs. 2 and 4A)",
       "mention_strain": "all",
       "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0714",
-      "resolved_from": "PMM0714",
-      "resolution_method": "locus_tag:v"
+      "locus_tag": "PMM0723",
+      "resolved_from": "pstC",
+      "resolution_method": "multi:v"
     },
     {
       "surface_form": "pstC",
       "gene_name": "pstC",
-      "identifiers": [
-        "PMM0714",
-        "PMT0997"
-      ],
+      "identifiers": [],
       "prominence": "central",
-      "evidence": "transport system for orthophosphate (pstABCS)... up-regulated in both strains (Results, p2)",
+      "evidence": "\u201cthe transport system for orthophosphate (pstABCS)\u201d (Results and Discussion, p. 12553; pstC labeled in Figs. 2 and 4A)",
       "mention_strain": "all",
       "strain": "Prochlorococcus MIT9313",
-      "locus_tag": "PMT_0997",
-      "resolved_from": "PMT0997",
-      "resolution_method": "tier1:v"
-    },
-    {
-      "surface_form": "pstS",
-      "gene_name": "pstS",
-      "identifiers": [
-        "PMM0710",
-        "PMT0993"
-      ],
-      "prominence": "central",
-      "evidence": "transport system for orthophosphate (pstABCS)... up-regulated in both strains (Results, p2)",
-      "mention_strain": "all",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0710",
-      "resolved_from": "PMM0710",
-      "resolution_method": "locus_tag:v"
-    },
-    {
-      "surface_form": "pstS",
-      "gene_name": "pstS",
-      "identifiers": [
-        "PMM0710",
-        "PMT0993"
-      ],
-      "prominence": "central",
-      "evidence": "transport system for orthophosphate (pstABCS)... up-regulated in both strains (Results, p2)",
-      "mention_strain": "all",
-      "strain": "Prochlorococcus MIT9313",
-      "locus_tag": "PMT0993",
-      "resolved_from": "PMT0993",
-      "resolution_method": "locus_tag:v"
+      "locus_tag": "PMT0702",
+      "resolved_from": "pstC",
+      "resolution_method": "multi:v"
     },
     {
       "surface_form": "phoE",
       "gene_name": "phoE",
       "identifiers": [
-        "PMM0709",
-        "PMT0998"
+        "PMM0709"
       ],
       "prominence": "central",
-      "evidence": "A porin gene located just downstream from phoB (PMM0709 in MED4 and PMT0998 in MIT9313) was also induced in both strains, and we propose that this gene encodes phoE (Results, p2)",
-      "mention_strain": "all",
+      "evidence": "\u201cA porin gene located just downstream from phoB (PMM0709 in MED4 and PMT0998 in MIT9313) was also induced in both strains\u201d (Results and Discussion, p. 12553)",
+      "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0709",
       "resolved_from": "PMM0709",
@@ -253,12 +219,11 @@
       "surface_form": "phoE",
       "gene_name": "phoE",
       "identifiers": [
-        "PMM0709",
         "PMT0998"
       ],
       "prominence": "central",
-      "evidence": "A porin gene located just downstream from phoB (PMM0709 in MED4 and PMT0998 in MIT9313) was also induced in both strains, and we propose that this gene encodes phoE (Results, p2)",
-      "mention_strain": "all",
+      "evidence": "\u201cand we propose that this gene encodes phoE, which is known to facilitate transport of orthophosphate across the outer membrane in other organisms\u201d (Results and Discussion, p. 12553)",
+      "mention_strain": "Prochlorococcus MIT9313",
       "strain": "Prochlorococcus MIT9313",
       "locus_tag": "PMT0998",
       "resolved_from": "PMT0998",
@@ -267,76 +232,158 @@
     {
       "surface_form": "gap1",
       "gene_name": "gap1",
-      "identifiers": [
-        "PMM0723",
-        "PMT1002"
-      ],
+      "identifiers": [],
       "prominence": "central",
-      "evidence": "gap1, which encodes glyceraldehyde-3-phosphate dehydrogenase... up-regulated in both strains (Results, p2)",
+      "evidence": "\u201cOnly two of these genes were common to both MED4 and MIT9313: gap1, which encodes glyceraldehyde-3-phosphate dehydrogenase\u201d (Results and Discussion, p. 12553)",
       "mention_strain": "all",
       "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0723",
-      "resolved_from": "PMM0723",
-      "resolution_method": "locus_tag:v"
-    },
-    {
-      "surface_form": "gap1",
-      "gene_name": "gap1",
-      "identifiers": [
-        "PMM0723",
-        "PMT1002"
-      ],
-      "prominence": "central",
-      "evidence": "gap1, which encodes glyceraldehyde-3-phosphate dehydrogenase... up-regulated in both strains (Results, p2)",
-      "mention_strain": "all",
-      "strain": "Prochlorococcus MIT9313",
-      "locus_tag": "PMT1002",
-      "resolved_from": "PMT1002",
-      "resolution_method": "locus_tag:v"
+      "locus_tag": "PMM0713",
+      "resolved_from": "gap1",
+      "resolution_method": "multi:v"
     },
     {
       "surface_form": "mfs",
       "gene_name": "mfs",
-      "identifiers": [
-        "PMM0722",
-        "PMT1001"
-      ],
+      "identifiers": [],
       "prominence": "central",
-      "evidence": "mfs, which encodes a major facilitator superfamily transporter... up-regulated in both strains (Results, p2)",
+      "evidence": "\u201cmfs, which encodes a major facilitator superfamily transporter. Both genes are located just downstream from phoB\u201d (Results and Discussion, p. 12553)",
       "mention_strain": "all",
       "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0722",
-      "resolved_from": "PMM0722",
-      "resolution_method": "locus_tag:v"
+      "locus_tag": "PMM0712",
+      "resolved_from": "mfs",
+      "resolution_method": "multi:v"
     },
     {
-      "surface_form": "mfs",
-      "gene_name": "mfs",
-      "identifiers": [
-        "PMM0722",
-        "PMT1001"
-      ],
-      "prominence": "central",
-      "evidence": "mfs, which encodes a major facilitator superfamily transporter... up-regulated in both strains (Results, p2)",
+      "surface_form": "phoH",
+      "gene_name": "phoH",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201cwere not induced in either Prochlorococcus strain, including phoH (whose function is unknown)\u201d (Results and Discussion, p. 12553)",
+      "mention_strain": "all",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM1284",
+      "resolved_from": "phoH",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "phoH",
+      "gene_name": "phoH",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201cwere not induced in either Prochlorococcus strain, including phoH (whose function is unknown)\u201d (Results and Discussion, p. 12553)",
       "mention_strain": "all",
       "strain": "Prochlorococcus MIT9313",
-      "locus_tag": "PMT1001",
-      "resolved_from": "PMT1001",
-      "resolution_method": "locus_tag:v"
+      "locus_tag": "PMT0351",
+      "resolved_from": "phoH",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "phnC",
+      "gene_name": "phnC",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cwere not induced in either Prochlorococcus strain, including phoH (whose function is unknown) and phosphonate transport genes (phnCDE)\u201d (Results and Discussion, p. 12553)",
+      "mention_strain": "all",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM0672",
+      "resolved_from": "phnC",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "phnC",
+      "gene_name": "phnC",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cwere not induced in either Prochlorococcus strain, including phoH (whose function is unknown) and phosphonate transport genes (phnCDE)\u201d (Results and Discussion, p. 12553)",
+      "mention_strain": "all",
+      "strain": "Prochlorococcus MIT9313",
+      "locus_tag": "PMT0781",
+      "resolved_from": "phnC",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "phnD",
+      "gene_name": "phnD",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cphnCDE encode a transport system for a different substrate in Prochlorococcus or may be nonfunctional\u201d (Results and Discussion, p. 12553)",
+      "mention_strain": "all",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM0673",
+      "resolved_from": "phnD",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "phnD",
+      "gene_name": "phnD",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cphnCDE encode a transport system for a different substrate in Prochlorococcus or may be nonfunctional\u201d (Results and Discussion, p. 12553)",
+      "mention_strain": "all",
+      "strain": "Prochlorococcus MIT9313",
+      "locus_tag": "PMT0780",
+      "resolved_from": "phnD",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "phnE",
+      "gene_name": "phnE",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201can intriguing linkage between genes found in the phoB region of MED4 and phosphonate uptake genes (phnCDE)\u201d (Results and Discussion, p. 12554)",
+      "mention_strain": "all",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM0671",
+      "resolved_from": "phnE",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "phnE",
+      "gene_name": "phnE",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201can intriguing linkage between genes found in the phoB region of MED4 and phosphonate uptake genes (phnCDE)\u201d (Results and Discussion, p. 12554)",
+      "mention_strain": "all",
+      "strain": "Prochlorococcus MIT9313",
+      "locus_tag": "PMT0782",
+      "resolved_from": "phnE",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "ppK",
+      "gene_name": "ppK",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201cgenes encoding polyphosphate utilization (ppK and ppX) did not respond to P starvation in either strain of Prochlorococcus\u201d (Results and Discussion, p. 12553)",
+      "mention_strain": "all",
+      "strain": "all",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "ppX",
+      "gene_name": "ppX",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201cgenes encoding polyphosphate utilization (ppK and ppX) did not respond to P starvation in either strain of Prochlorococcus\u201d (Results and Discussion, p. 12553)",
+      "mention_strain": "all",
+      "strain": "all",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
     },
     {
       "surface_form": "phoA",
       "gene_name": "phoA",
-      "identifiers": [
-        "PMM0717"
-      ],
+      "identifiers": [],
       "prominence": "central",
-      "evidence": "MIT9313 lacks an ortholog to the most highly up-regulated gene in MED4, phoA, encoding alkaline phosphatase (Results, p2)",
+      "evidence": "\u201cMIT9313 lacks an ortholog to the most highly up-regulated gene in MED4, phoA, encoding alkaline phosphatase\u201d (Results and Discussion, p. 12553)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0717",
-      "resolved_from": "PMM0717",
-      "resolution_method": "locus_tag:v"
+      "locus_tag": "PMM0708",
+      "resolved_from": "phoA",
+      "resolution_method": "multi:v"
     },
     {
       "surface_form": "ptrA",
@@ -345,7 +392,7 @@
         "PMM0718"
       ],
       "prominence": "central",
-      "evidence": "ptrA, which encodes a transcription factor thought to be involved in the P-starvation response (17), is up-regulated 8-fold in MED4 (PMM0718) (Results, p2)",
+      "evidence": "\u201cptrA, which encodes a transcription factor thought to be involved in the P-starvation response (17), is up-regulated 8-fold in MED4 (PMM0718)\u201d (Results and Discussion, p. 12553)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0718",
@@ -353,27 +400,35 @@
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "phoR",
-      "gene_name": "phoR",
-      "identifiers": [
-        "PMM0713"
-      ],
+      "surface_form": "ptrA remnant",
+      "gene_name": "ptrA",
+      "identifiers": [],
       "prominence": "central",
-      "evidence": "the intact version of this gene was up-regulated in MED4 (Results, p2)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0713",
-      "resolved_from": "PMM0713",
-      "resolution_method": "locus_tag:v"
+      "evidence": "\u201cMIT9313 carries only a remnant of this gene (between PMT0998 and -999) that is not expressed\u201d (Results and Discussion, p. 12553)",
+      "mention_strain": "Prochlorococcus MIT9313",
+      "strain": "Prochlorococcus MIT9313",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
     },
     {
-      "surface_form": "phoR (pseudogene)",
+      "surface_form": "phoR",
       "gene_name": "phoR",
-      "identifiers": [
-        "PMT0995-999 (remnant)"
-      ],
-      "prominence": "peripheral",
-      "evidence": "MIT9313 carries a pseudogene of the sensor kinase phoR (17), which was not up-regulated (Results, p2)",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cwhereas the intact version of this gene was up-regulated in MED4\u201d (Results and Discussion, p. 12553, referring to phoR)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM0706",
+      "resolved_from": "phoR",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "phoR pseudogene",
+      "gene_name": "phoR",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cMIT9313 carries a pseudogene of the sensor kinase phoR (17), which was not up-regulated\u201d (Results and Discussion, p. 12553)",
       "mention_strain": "Prochlorococcus MIT9313",
       "strain": "Prochlorococcus MIT9313",
       "locus_tag": null,
@@ -386,8 +441,8 @@
       "identifiers": [
         "PMT0265"
       ],
-      "prominence": "peripheral",
-      "evidence": "Several regulatory genes that do not have orthologs in MED4 (PMT0265, PMT1357, and PMT2151) were differentially expressed in MIT9313 (Results, p2)",
+      "prominence": "central",
+      "evidence": "\u201cSeveral regulatory genes that do not have orthologs in MED4 (PMT0265, PMT1357, and PMT2151) were differentially expressed in MIT9313\u201d (Results and Discussion, p. 12553)",
       "mention_strain": "Prochlorococcus MIT9313",
       "strain": "Prochlorococcus MIT9313",
       "locus_tag": "PMT0265",
@@ -400,8 +455,8 @@
       "identifiers": [
         "PMT1357"
       ],
-      "prominence": "peripheral",
-      "evidence": "Several regulatory genes that do not have orthologs in MED4 (PMT0265, PMT1357, and PMT2151) were differentially expressed in MIT9313 (Results, p2)",
+      "prominence": "central",
+      "evidence": "\u201cSeveral regulatory genes that do not have orthologs in MED4 (PMT0265, PMT1357, and PMT2151) were differentially expressed in MIT9313\u201d (Results and Discussion, p. 12553)",
       "mention_strain": "Prochlorococcus MIT9313",
       "strain": "Prochlorococcus MIT9313",
       "locus_tag": "PMT1357",
@@ -414,8 +469,8 @@
       "identifiers": [
         "PMT2151"
       ],
-      "prominence": "peripheral",
-      "evidence": "Several regulatory genes that do not have orthologs in MED4 (PMT0265, PMT1357, and PMT2151) were differentially expressed in MIT9313 (Results, p2)",
+      "prominence": "central",
+      "evidence": "\u201cSeveral regulatory genes that do not have orthologs in MED4 (PMT0265, PMT1357, and PMT2151) were differentially expressed in MIT9313\u201d (Results and Discussion, p. 12553)",
       "mention_strain": "Prochlorococcus MIT9313",
       "strain": "Prochlorococcus MIT9313",
       "locus_tag": "PMT2151",
@@ -423,11 +478,56 @@
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "phnCDE",
-      "gene_name": "phnCDE",
+      "surface_form": "PMM1403",
+      "gene_name": "",
+      "identifiers": [
+        "PMM1403"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201cMED4 contains a second cluster of up-regulated genes located between PMM1403 and PMM1416\u201d (Results and Discussion, p. 12553; PMM1403 also labeled in Fig. 3A)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM1403",
+      "resolved_from": "PMM1403",
+      "resolution_method": "locus_tag:v"
+    },
+    {
+      "surface_form": "PMM1406",
+      "gene_name": "",
+      "identifiers": [
+        "PMM1406",
+        "1406"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cThese fragments demonstrated physical linkage between PMM1406 and phoBR, PMM1416 and phoA and several other combinations\u201d (Results and Discussion, p. 12554; Fig. 4D)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM1406",
+      "resolved_from": "PMM1406",
+      "resolution_method": "locus_tag:v"
+    },
+    {
+      "surface_form": "PMM1416",
+      "gene_name": "",
+      "identifiers": [
+        "PMM1416",
+        "-1416",
+        "1416"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cThese fragments demonstrated physical linkage between PMM1406 and phoBR, PMM1416 and phoA and several other combinations\u201d (Results and Discussion, p. 12554; Fig. 4D)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM1416",
+      "resolved_from": "PMM1416",
+      "resolution_method": "locus_tag:v"
+    },
+    {
+      "surface_form": "16S rRNA",
+      "gene_name": "",
       "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "A number of orthologs to genes involved in the P-starvation response in other bacteria (18) were not induced in either Prochlorococcus strain, including ... phosphonate transport genes (phnCDE). (Results, p2)",
+      "evidence": "\u201cTwo HL-adapted strains belonging to the eMED4 clade (MIT9515 and MED4) share 99.9% 16S rRNA sequence identity\u201d (Results and Discussion, p. 12554)",
       "mention_strain": "all",
       "strain": "all",
       "locus_tag": null,
@@ -435,39 +535,72 @@
       "resolution_method": "unresolved"
     },
     {
-      "surface_form": "ppK",
-      "gene_name": "ppK",
+      "surface_form": "nitrite reductase",
+      "gene_name": "",
       "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "genes encoding polyphosphate utilization (ppK and ppX) did not respond to P starvation in either strain (Results, p2)",
-      "mention_strain": "all",
-      "strain": "all",
+      "evidence": "\u201cthe acquisition of a few key genes can rapidly change the spectrum of nutrient sources for a cell (e.g., nitrite reductase and alkaline phosphatase)\u201d (Results and Discussion, p. 12555)",
+      "mention_strain": "unspecified",
+      "strain": "unspecified",
       "locus_tag": null,
       "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "ppX",
-      "gene_name": "ppX",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "genes encoding polyphosphate utilization (ppK and ppX) did not respond to P starvation in either strain (Results, p2)",
-      "mention_strain": "all",
-      "strain": "all",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
+      "resolution_method": "unspecified_strain"
     }
   ],
   "pathways": [
     {
-      "surface_form": "Phosphate acquisition",
-      "kegg_pathway_id_raw": "",
+      "surface_form": "ABC transporters (orthophosphate and phosphonate uptake)",
+      "kegg_pathway_id_raw": "map02010",
       "prominence": "central",
-      "evidence": "Here we examine adaptations to phosphate (P) limitation among ecotypes. (Abstract, p1)",
-      "pathway_id": null,
-      "pathway_name": null,
-      "resolution_method": "unresolved"
+      "evidence": "\u201cthe transport system for orthophosphate (pstABCS)\u201d (Results and Discussion, p. 12553)",
+      "pathway_id": "ko02010",
+      "pathway_name": "abc transporters",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "Two-component system (PhoR\u2013PhoB phosphate-starvation response)",
+      "kegg_pathway_id_raw": "map02020",
+      "prominence": "central",
+      "evidence": "\u201cDespite the absence of phoR expression, both phoB and pstABCS, which normally depend on phoR, were induced under P starvation in MIT9313\u201d (Results and Discussion, p. 12553)",
+      "pathway_id": "ko02020",
+      "pathway_name": "two-component system",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "Phosphonate and phosphinate metabolism",
+      "kegg_pathway_id_raw": "map00440",
+      "prominence": "central",
+      "evidence": "\u201cThe lack of an identifiable phosphonatase or C-P lyase gene suggests that phnCDE encode a transport system for a different substrate in Prochlorococcus or may be nonfunctional\u201d (Results, p. 12553)",
+      "pathway_id": "ko00440",
+      "pathway_name": "phosphonate and phosphinate metabolism",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "Ribosome",
+      "kegg_pathway_id_raw": "map03010",
+      "prominence": "peripheral",
+      "evidence": "\u201cThe high fraction of down-regulated genes, including many ribosomal proteins, could indicate a general reduction in the metabolic rate of MIT9313 cells\u201d (Results and Discussion, p. 12553)",
+      "pathway_id": "ko03010",
+      "pathway_name": "ribosome",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "Photosynthesis",
+      "kegg_pathway_id_raw": "map00195",
+      "prominence": "peripheral",
+      "evidence": "\u201cphotosynthesis requires a large protein complex that does not readily incorporate whole genes from foreign organisms\u201d (Results and Discussion, p. 12555)",
+      "pathway_id": "ko00195",
+      "pathway_name": "photosynthesis",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "Nitrogen metabolism",
+      "kegg_pathway_id_raw": "map00910",
+      "prominence": "peripheral",
+      "evidence": "\u201csome LL-adapted strains can use nitrite as sole nitrogen source, whereas others require ammonium\u201d (Introduction, p. 12552)",
+      "pathway_id": "ko00910",
+      "pathway_name": "nitrogen metabolism",
+      "resolution_method": "id"
     }
   ]
 }

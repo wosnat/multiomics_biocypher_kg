@@ -5,71 +5,37 @@
     "strains": [
       "Synechococcus WH8102"
     ],
-    "model": "gpt-5.4",
+    "model": "gpt-6.2-sol",
     "n_chunks": 1,
     "chunk_pages": 15,
-    "self_assessment": "medium",
-    "uncaptured_identifiers": "some",
-    "uncaptured_identifiers_note": "Many additional printed SYNW locus tags appear in Tables 1 and 2 and figure annotations for genes discussed as clusters; not all were extracted because many were only listed in tables without substantive narrative discussion.",
-    "extracted_at": "2026-10-28T23:48:59.735461",
-    "input_tokens": 26147,
-    "output_tokens": 3408,
+    "self_assessment": "high",
+    "uncaptured_identifiers": "many",
+    "uncaptured_identifiers_note": "Tables 1 and 2 print many loci not individually named in the prose, and Figures 2 and 3 also include figure-only identifiers.",
+    "extracted_at": "2026-11-29T11:22:33.009803",
+    "input_tokens": 34298,
+    "output_tokens": 7186,
     "resolution": {
-      "gene_records": 49,
-      "genes_resolved": 44,
+      "gene_records": 57,
+      "genes_resolved": 57,
       "gene_methods": {
-        "locus_tag:v": 34,
-        "multi:v": 10,
-        "unresolved": 5
+        "locus_tag:v": 55,
+        "multi:v": 2
       },
-      "pathway_records": 7,
-      "pathways_resolved": 5,
+      "pathway_records": 6,
+      "pathways_resolved": 6,
       "pathway_methods": {
-        "unresolved": 2,
-        "id": 5
+        "id": 6
       },
       "paper_strains": [
         "Synechococcus WH8102"
       ],
-      "captured_identifiers": 34,
+      "captured_identifiers": 57,
       "truncated_identifiers": 0,
       "truncated_examples": [],
-      "unresolved_reasons": {
-        "lookup_miss": 5
-      }
+      "unresolved_reasons": {}
     }
   },
   "genes": [
-    {
-      "surface_form": "PhoBR",
-      "gene_name": "phoBR",
-      "identifiers": [
-        "SYNW0947",
-        "SYNW0948"
-      ],
-      "prominence": "central",
-      "evidence": "Previous microarray analyses have shown a key role for the two-component system PhoBR (SYNW0947, SYNW0948) (Abstract, p1)",
-      "mention_strain": "Synechococcus WH8102",
-      "strain": "Synechococcus WH8102",
-      "locus_tag": "SYNW0947",
-      "resolved_from": "SYNW0947",
-      "resolution_method": "locus_tag:v"
-    },
-    {
-      "surface_form": "PhoBR",
-      "gene_name": "phoBR",
-      "identifiers": [
-        "SYNW0947",
-        "SYNW0948"
-      ],
-      "prominence": "central",
-      "evidence": "Previous microarray analyses have shown a key role for the two-component system PhoBR (SYNW0947, SYNW0948) (Abstract, p1)",
-      "mention_strain": "Synechococcus WH8102",
-      "strain": "Synechococcus WH8102",
-      "locus_tag": "SYNW0948",
-      "resolved_from": "SYNW0948",
-      "resolution_method": "locus_tag:v"
-    },
     {
       "surface_form": "PtrA",
       "gene_name": "ptrA",
@@ -77,7 +43,7 @@
         "SYNW1019"
       ],
       "prominence": "central",
-      "evidence": "another regulator, SYNW1019 (PtrA), probably under the control of PhoBR, is involved in the response to P depletion (Abstract, p1)",
+      "evidence": "\u201cIn response to P stress the ptrA mutant failed to upregulate phosphatase activity.\u201d (Abstract, p. 908)",
       "mention_strain": "Synechococcus WH8102",
       "strain": "Synechococcus WH8102",
       "locus_tag": "SYNW1019",
@@ -85,29 +51,132 @@
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "NtcA",
-      "gene_name": "ntcA",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "PtrA is a member of the cAMP receptor protein transcriptional regulator family that shows homology to NtcA (Abstract, p1)",
-      "mention_strain": "all",
+      "surface_form": "PhoB",
+      "gene_name": "phoB",
+      "identifiers": [
+        "SYNW0947"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cIt is highly likely that PtrA is directly regulated by PhoB\u201d (Results and discussion, p. 915)",
+      "mention_strain": "Synechococcus WH8102",
       "strain": "Synechococcus WH8102",
-      "locus_tag": "SYNW0275",
-      "resolved_from": "ntcA",
-      "resolution_method": "multi:v"
+      "locus_tag": "SYNW0947",
+      "resolved_from": "SYNW0947",
+      "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "psip1",
+      "surface_form": "PhoR",
+      "gene_name": "phoR",
+      "identifiers": [
+        "SYNW0948"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cComparisons of gene expression in knockout mutants constructed in phoB and phoR confirm a role for P sensing and regulation for these genes in this strain\u201d (Introduction, p. 909)",
+      "mention_strain": "Synechococcus WH8102",
+      "strain": "Synechococcus WH8102",
+      "locus_tag": "SYNW0948",
+      "resolved_from": "SYNW0948",
+      "resolution_method": "locus_tag:v"
+    },
+    {
+      "surface_form": "P-starvation inducible polypeptide",
       "gene_name": "psip1",
       "identifiers": [
         "SYNW0165"
       ],
       "prominence": "central",
-      "evidence": "including two phosphatases, a predicted phytase and a gene of unknown function psip1 (SYNW0165) (Abstract, p1)",
+      "evidence": "\u201cthe gene for a P-starvation inducible polypeptide (psip1, SYNW0165), which is localized to the cell wall\u201d (Results and discussion, p. 912)",
       "mention_strain": "Synechococcus WH8102",
       "strain": "Synechococcus WH8102",
       "locus_tag": "SYNW0165",
       "resolved_from": "SYNW0165",
+      "resolution_method": "locus_tag:v"
+    },
+    {
+      "surface_form": "alkaline phosphatase",
+      "gene_name": "phoA",
+      "identifiers": [
+        "SYNW0196",
+        "SYNW2390"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cbinding to specific promoter elements in SYNW0165, SYNW0196 and SYNW2390\u201d (Results and discussion, p. 918)",
+      "mention_strain": "Synechococcus WH8102",
+      "strain": "Synechococcus WH8102",
+      "locus_tag": "SYNW0196",
+      "resolved_from": "SYNW0196",
+      "resolution_method": "locus_tag:v"
+    },
+    {
+      "surface_form": "alkaline phosphatase",
+      "gene_name": "phoA",
+      "identifiers": [
+        "SYNW0196",
+        "SYNW2390"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cbinding to specific promoter elements in SYNW0165, SYNW0196 and SYNW2390\u201d (Results and discussion, p. 918)",
+      "mention_strain": "Synechococcus WH8102",
+      "strain": "Synechococcus WH8102",
+      "locus_tag": "SYNW2390",
+      "resolved_from": "SYNW2390",
+      "resolution_method": "locus_tag:v"
+    },
+    {
+      "surface_form": "predicted phytase",
+      "gene_name": "",
+      "identifiers": [
+        "SYNW0762"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cscavenging of organic P involving PtrA-induced expression of two phosphatases (SYNW0196 and SYNW2390), and a predicted phytase (SYNW0762)\u201d (Results and discussion, p. 918)",
+      "mention_strain": "Synechococcus WH8102",
+      "strain": "Synechococcus WH8102",
+      "locus_tag": "SYNW0762",
+      "resolved_from": "SYNW0762",
+      "resolution_method": "locus_tag:v"
+    },
+    {
+      "surface_form": "conserved hypothetical gene",
+      "gene_name": "",
+      "identifiers": [
+        "SYNW1333"
+      ],
+      "prominence": "central",
+      "evidence": "\u201ca possible phytase (SYNW0762), a conserved hypothetical gene (SYNW1333)\u201d (Results and discussion, p. 912)",
+      "mention_strain": "Synechococcus WH8102",
+      "strain": "Synechococcus WH8102",
+      "locus_tag": "SYNW1333",
+      "resolved_from": "SYNW1333",
+      "resolution_method": "locus_tag:v"
+    },
+    {
+      "surface_form": "phosphatase/nucleotidase gene",
+      "gene_name": "",
+      "identifiers": [
+        "SYNW2391",
+        "SYWN2391"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cSYNW2390 is predominantly regulated by PtrA and SYNW2391 is regulated by PhoB.\u201d (Results and discussion, p. 918)",
+      "mention_strain": "Synechococcus WH8102",
+      "strain": "Synechococcus WH8102",
+      "locus_tag": "SYNW2391",
+      "resolved_from": "SYNW2391",
+      "resolution_method": "locus_tag:v"
+    },
+    {
+      "surface_form": "phosphatase gene SYNW1799",
+      "gene_name": "",
+      "identifiers": [
+        "SYNW1799"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201cfour identified phosphatase genes in Synechococcus sp. WH8102 (SYNW0196, SYNW1799, SYNW2390 and SYNW2391)\u201d (Results and discussion, p. 912)",
+      "mention_strain": "Synechococcus WH8102",
+      "strain": "Synechococcus WH8102",
+      "locus_tag": "SYNW1799",
+      "resolved_from": "SYNW1799",
       "resolution_method": "locus_tag:v"
     },
     {
@@ -119,7 +188,7 @@
         "SYNW2507"
       ],
       "prominence": "central",
-      "evidence": "including four genes encoding paralogues of the periplasmic P-binding proteins, PstS (SYNW1018, SYNW1815, SYNW2507) (Introduction, p2)",
+      "evidence": "\u201cno mobility shift was observed for the DNA fragment corresponding to the upstream region of pstS (SYNW1018; Figure 4)\u201d (Results and discussion, p. 918)",
       "mention_strain": "Synechococcus WH8102",
       "strain": "Synechococcus WH8102",
       "locus_tag": "SYNW1018",
@@ -135,7 +204,7 @@
         "SYNW2507"
       ],
       "prominence": "central",
-      "evidence": "including four genes encoding paralogues of the periplasmic P-binding proteins, PstS (SYNW1018, SYNW1815, SYNW2507) (Introduction, p2)",
+      "evidence": "\u201cno mobility shift was observed for the DNA fragment corresponding to the upstream region of pstS (SYNW1018; Figure 4)\u201d (Results and discussion, p. 918)",
       "mention_strain": "Synechococcus WH8102",
       "strain": "Synechococcus WH8102",
       "locus_tag": "SYNW1815",
@@ -151,7 +220,7 @@
         "SYNW2507"
       ],
       "prominence": "central",
-      "evidence": "including four genes encoding paralogues of the periplasmic P-binding proteins, PstS (SYNW1018, SYNW1815, SYNW2507) (Introduction, p2)",
+      "evidence": "\u201cno mobility shift was observed for the DNA fragment corresponding to the upstream region of pstS (SYNW1018; Figure 4)\u201d (Results and discussion, p. 918)",
       "mention_strain": "Synechococcus WH8102",
       "strain": "Synechococcus WH8102",
       "locus_tag": "SYNW2507",
@@ -164,8 +233,8 @@
       "identifiers": [
         "SYNW1286"
       ],
-      "prominence": "peripheral",
-      "evidence": "and SphX (SYNW1286) (Introduction, p2)",
+      "prominence": "central",
+      "evidence": "\u201cPhoB-induced expression of pstS genes (SYNW1018, SYNW1286 and SYNW1815)\u201d (Results and discussion, p. 918; named SphX in the Introduction, p. 909)",
       "mention_strain": "Synechococcus WH8102",
       "strain": "Synechococcus WH8102",
       "locus_tag": "SYNW1286",
@@ -173,13 +242,13 @@
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "pstC",
+      "surface_form": "phosphate ABC transporter component SYNW1270",
       "gene_name": "pstC",
       "identifiers": [
         "SYNW1270"
       ],
       "prominence": "peripheral",
-      "evidence": "genes of the ABC transport system for P (SYNW1270, SYNW1271) (Introduction, p2)",
+      "evidence": "\u201cgenes of the ABC transport system for P (SYNW1270, SYNW1271)\u201d (Introduction, p. 909; symbol in Fig. 2)",
       "mention_strain": "Synechococcus WH8102",
       "strain": "Synechococcus WH8102",
       "locus_tag": "SYNW1270",
@@ -187,13 +256,13 @@
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "pstA",
+      "surface_form": "phosphate ABC transporter component SYNW1271",
       "gene_name": "pstA",
       "identifiers": [
         "SYNW1271"
       ],
       "prominence": "peripheral",
-      "evidence": "genes of the ABC transport system for P (SYNW1270, SYNW1271) (Introduction, p2)",
+      "evidence": "\u201cgenes of the ABC transport system for P (SYNW1270, SYNW1271)\u201d (Introduction, p. 909; symbol in Fig. 2)",
       "mention_strain": "Synechococcus WH8102",
       "strain": "Synechococcus WH8102",
       "locus_tag": "SYNW1271",
@@ -201,83 +270,13 @@
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "SYNW0196",
-      "gene_name": "",
-      "identifiers": [
-        "SYNW0196"
-      ],
-      "prominence": "central",
-      "evidence": "including at least three diverse predicted phosphatases (SYNW0196, SYNW2390 and SYNW2391) (Introduction, p2)",
-      "mention_strain": "Synechococcus WH8102",
-      "strain": "Synechococcus WH8102",
-      "locus_tag": "SYNW0196",
-      "resolved_from": "SYNW0196",
-      "resolution_method": "locus_tag:v"
-    },
-    {
-      "surface_form": "SYNW2390",
-      "gene_name": "",
-      "identifiers": [
-        "SYNW2390"
-      ],
-      "prominence": "central",
-      "evidence": "including at least three diverse predicted phosphatases (SYNW0196, SYNW2390 and SYNW2391) (Introduction, p2)",
-      "mention_strain": "Synechococcus WH8102",
-      "strain": "Synechococcus WH8102",
-      "locus_tag": "SYNW2390",
-      "resolved_from": "SYNW2390",
-      "resolution_method": "locus_tag:v"
-    },
-    {
-      "surface_form": "SYNW2391",
-      "gene_name": "",
-      "identifiers": [
-        "SYNW2391"
-      ],
-      "prominence": "central",
-      "evidence": "including at least three diverse predicted phosphatases (SYNW0196, SYNW2390 and SYNW2391) (Introduction, p2)",
-      "mention_strain": "Synechococcus WH8102",
-      "strain": "Synechococcus WH8102",
-      "locus_tag": "SYNW2391",
-      "resolved_from": "SYNW2391",
-      "resolution_method": "locus_tag:v"
-    },
-    {
-      "surface_form": "SYNW0762",
-      "gene_name": "",
-      "identifiers": [
-        "SYNW0762"
-      ],
-      "prominence": "central",
-      "evidence": "a predicted phytase and a gene of unknown function psip1 (SYNW0165) (Abstract, p1)",
-      "mention_strain": "Synechococcus WH8102",
-      "strain": "Synechococcus WH8102",
-      "locus_tag": "SYNW0762",
-      "resolved_from": "SYNW0762",
-      "resolution_method": "locus_tag:v"
-    },
-    {
-      "surface_form": "SYNW1333",
-      "gene_name": "",
-      "identifiers": [
-        "SYNW1333"
-      ],
-      "prominence": "peripheral",
-      "evidence": "and a number of genes with weakly associated or no functional predictions (SYNW0165, SYNW0762 and SYNW1333) (Introduction, p2)",
-      "mention_strain": "Synechococcus WH8102",
-      "strain": "Synechococcus WH8102",
-      "locus_tag": "SYNW1333",
-      "resolved_from": "SYNW1333",
-      "resolution_method": "locus_tag:v"
-    },
-    {
-      "surface_form": "SYNW2224",
-      "gene_name": "",
+      "surface_form": "porin SYNW2224",
+      "gene_name": "som",
       "identifiers": [
         "SYNW2224"
       ],
-      "prominence": "peripheral",
-      "evidence": "porins (SYNW2224, SYNW2223) (Introduction, p2)",
+      "prominence": "central",
+      "evidence": "\u201cthe lag between the induction of PstS (SYNW1018) and porin (SYNW2224) expression after 96 h\u201d (Results and discussion, p. 912; symbol in Fig. 2)",
       "mention_strain": "Synechococcus WH8102",
       "strain": "Synechococcus WH8102",
       "locus_tag": "SYNW2224",
@@ -285,13 +284,13 @@
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "SYNW2223",
+      "surface_form": "P-stress-induced porin SYNW2223",
       "gene_name": "",
       "identifiers": [
         "SYNW2223"
       ],
       "prominence": "peripheral",
-      "evidence": "porins (SYNW2224, SYNW2223) (Introduction, p2)",
+      "evidence": "\u201caccommodate additional P-stress-induced porins (SYNW2224 and SYNW2223)\u201d (Results and discussion, p. 916)",
       "mention_strain": "Synechococcus WH8102",
       "strain": "Synechococcus WH8102",
       "locus_tag": "SYNW2223",
@@ -299,132 +298,72 @@
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "SphS",
-      "gene_name": "phoB",
+      "surface_form": "NtcA",
+      "gene_name": "ntcA",
       "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "activation of the response regulator, SphS (PhoB), by its cognate sensor histidine kinase, SphR (PhoR) (Introduction, p2)",
-      "mention_strain": "all",
-      "strain": "Synechococcus WH8102",
-      "locus_tag": "SYNW0947",
-      "resolved_from": "phoB",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "SphR",
-      "gene_name": "phoR",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "activation of the response regulator, SphS (PhoB), by its cognate sensor histidine kinase, SphR (PhoR) (Introduction, p2)",
-      "mention_strain": "all",
-      "strain": "Synechococcus WH8102",
-      "locus_tag": "SYNW0948",
-      "resolved_from": "phoR",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "phoB",
-      "gene_name": "phoB",
-      "identifiers": [],
-      "prominence": "central",
-      "evidence": "Comparisons of gene expression in knockout mutants constructed in phoB and phoR confirm a role for P sensing and regulation (Introduction, p2)",
+      "evidence": "\u201cthere are a predicted 17\u201354 NtcA targets in Synechococcus sp. WH8102\u201d (Introduction, p. 909)",
       "mention_strain": "Synechococcus WH8102",
       "strain": "Synechococcus WH8102",
-      "locus_tag": "SYNW0947",
-      "resolved_from": "phoB",
+      "locus_tag": "SYNW0275",
+      "resolved_from": "ntcA",
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "phoR",
-      "gene_name": "phoR",
-      "identifiers": [],
-      "prominence": "central",
-      "evidence": "Comparisons of gene expression in knockout mutants constructed in phoB and phoR confirm a role for P sensing and regulation (Introduction, p2)",
-      "mention_strain": "Synechococcus WH8102",
-      "strain": "Synechococcus WH8102",
-      "locus_tag": "SYNW0948",
-      "resolved_from": "phoR",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "rnpB",
-      "gene_name": "rnpB",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "The gene for the class B RNaseP (rnpB) was used as an internal reference (Methods, p4)",
-      "mention_strain": "Synechococcus WH8102",
-      "strain": "Synechococcus WH8102",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "SYNW1799",
+      "surface_form": "ferredoxin-nitrite reductase",
       "gene_name": "",
       "identifiers": [
-        "SYNW1799"
+        "SYNW2477"
       ],
       "prominence": "peripheral",
-      "evidence": "four identified phosphatase genes in Synechococcus sp. WH8102 (SYNW0196, SYNW1799, SYNW2390 and SYNW2391) (Results, p5)",
+      "evidence": "\u201ca ferredoxin-nitrite reductase, a putative cyanate transporter\u201d (Results and discussion, p. 915; locus in Table 1)",
       "mention_strain": "Synechococcus WH8102",
       "strain": "Synechococcus WH8102",
-      "locus_tag": "SYNW1799",
-      "resolved_from": "SYNW1799",
+      "locus_tag": "SYNW2477",
+      "resolved_from": "SYNW2477",
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "SwmB",
-      "gene_name": "swmB",
-      "identifiers": [
-        "SYNW0953"
-      ],
-      "prominence": "peripheral",
-      "evidence": "These genes include three that were shown by transposon mutagenesis to have a role in swimming motility, including the 34 kb gene for SwmB (SYNW0953) (Discussion, p8)",
-      "mention_strain": "Synechococcus WH8102",
-      "strain": "Synechococcus WH8102",
-      "locus_tag": "SYNW0953",
-      "resolved_from": "SYNW0953",
-      "resolution_method": "locus_tag:v"
-    },
-    {
-      "surface_form": "SYNW0958",
+      "surface_form": "predicted zinc ABC transporter component",
       "gene_name": "",
       "identifiers": [
-        "SYNW0958"
+        "SYNW2479"
       ],
       "prominence": "peripheral",
-      "evidence": "and two associated orfs (SYNW0958 and SYNW0960) (Discussion, p8)",
+      "evidence": "\u201cincludes genes for a predicted Zn2+ ABC transport system\u201d (Results and discussion, p. 915; locus in Table 1)",
       "mention_strain": "Synechococcus WH8102",
       "strain": "Synechococcus WH8102",
-      "locus_tag": "SYNW0958",
-      "resolved_from": "SYNW0958",
+      "locus_tag": "SYNW2479",
+      "resolved_from": "SYNW2479",
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "SYNW0960",
+      "surface_form": "predicted zinc ABC transporter ATP-binding component",
       "gene_name": "",
       "identifiers": [
-        "SYNW0960"
+        "SYNW2480"
       ],
       "prominence": "peripheral",
-      "evidence": "and two associated orfs (SYNW0958 and SYNW0960) (Discussion, p8)",
+      "evidence": "\u201cincludes genes for a predicted Zn2+ ABC transport system\u201d (Results and discussion, p. 915; locus in Table 1)",
       "mention_strain": "Synechococcus WH8102",
       "strain": "Synechococcus WH8102",
-      "locus_tag": "SYNW0960",
-      "resolved_from": "SYNW0960",
+      "locus_tag": "SYNW2480",
+      "resolved_from": "SYNW2480",
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "SwmA",
-      "gene_name": "swmA",
-      "identifiers": [],
+      "surface_form": "putative cyanate transporter",
+      "gene_name": "",
+      "identifiers": [
+        "SYNW2485"
+      ],
       "prominence": "peripheral",
-      "evidence": "genes for other integral components of the swimming apparatus, such as SwmA, do not show a similar pattern (Discussion, p8)",
+      "evidence": "\u201ca ferredoxin-nitrite reductase, a putative cyanate transporter\u201d (Results and discussion, p. 915; locus in Table 1)",
       "mention_strain": "Synechococcus WH8102",
       "strain": "Synechococcus WH8102",
-      "locus_tag": "SYNW0085",
-      "resolved_from": "swmA",
-      "resolution_method": "multi:v"
+      "locus_tag": "SYNW2485",
+      "resolved_from": "SYNW2485",
+      "resolution_method": "locus_tag:v"
     },
     {
       "surface_form": "Zur",
@@ -433,7 +372,7 @@
         "SYNW2401"
       ],
       "prominence": "peripheral",
-      "evidence": "Synechococcus sp. WH8102 possesses Zur (SYNW2401) and SmtA (SYNW0359) orthologues (Discussion, p8)",
+      "evidence": "\u201cSynechococcus sp. WH8102 possesses Zur (SYNW2401) and SmtA (SYNW0359) orthologues\u201d (Results and discussion, p. 915)",
       "mention_strain": "Synechococcus WH8102",
       "strain": "Synechococcus WH8102",
       "locus_tag": "SYNW2401",
@@ -447,7 +386,7 @@
         "SYNW0359"
       ],
       "prominence": "peripheral",
-      "evidence": "Synechococcus sp. WH8102 possesses Zur (SYNW2401) and SmtA (SYNW0359) orthologues (Discussion, p8)",
+      "evidence": "\u201cZur (SYNW2401) and SmtA (SYNW0359) orthologues that have the potential to function as Zn sensors and/or regulators\u201d (Results and discussion, p. 915)",
       "mention_strain": "Synechococcus WH8102",
       "strain": "Synechococcus WH8102",
       "locus_tag": "SYNW0359",
@@ -455,13 +394,111 @@
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "PhoH",
+      "surface_form": "SwmB",
+      "gene_name": "swmB",
+      "identifiers": [
+        "SYNW0953"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201cthe 34 kb gene for SwmB (SYNW0953) and two associated orfs (SYNW0958 and SYNW0960)\u201d (Results and discussion, p. 916)",
+      "mention_strain": "Synechococcus WH8102",
+      "strain": "Synechococcus WH8102",
+      "locus_tag": "SYNW0953",
+      "resolved_from": "SYNW0953",
+      "resolution_method": "locus_tag:v"
+    },
+    {
+      "surface_form": "SwmB-associated ORF SYNW0958",
+      "gene_name": "",
+      "identifiers": [
+        "SYNW0958"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201ctwo associated orfs (SYNW0958 and SYNW0960), that may encode a multicomponent transport apparatus\u201d (Results and discussion, p. 916)",
+      "mention_strain": "Synechococcus WH8102",
+      "strain": "Synechococcus WH8102",
+      "locus_tag": "SYNW0958",
+      "resolved_from": "SYNW0958",
+      "resolution_method": "locus_tag:v"
+    },
+    {
+      "surface_form": "SwmB-associated ORF SYNW0960",
+      "gene_name": "",
+      "identifiers": [
+        "SYNW0960"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201ctwo associated orfs (SYNW0958 and SYNW0960), that may encode a multicomponent transport apparatus\u201d (Results and discussion, p. 916)",
+      "mention_strain": "Synechococcus WH8102",
+      "strain": "Synechococcus WH8102",
+      "locus_tag": "SYNW0960",
+      "resolved_from": "SYNW0960",
+      "resolution_method": "locus_tag:v"
+    },
+    {
+      "surface_form": "SwmA",
+      "gene_name": "swmA",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201cother integral components of the swimming apparatus, such as SwmA, do not show a similar pattern of expression in the mutant\u201d (Results and discussion, p. 916)",
+      "mention_strain": "Synechococcus WH8102",
+      "strain": "Synechococcus WH8102",
+      "locus_tag": "SYNW0085",
+      "resolved_from": "swmA",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "cytochrome c oxidase subunit I",
+      "gene_name": "",
+      "identifiers": [
+        "SYNW1529",
+        "SYNW1862"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201cgenes for cytochrome c oxidase subunits I and II (SYNW1529, SYNW1861 and SYNW1862)\u201d (Results and discussion, p. 916; subunit assignment in Table 1)",
+      "mention_strain": "Synechococcus WH8102",
+      "strain": "Synechococcus WH8102",
+      "locus_tag": "SYNW1529",
+      "resolved_from": "SYNW1529",
+      "resolution_method": "locus_tag:v"
+    },
+    {
+      "surface_form": "cytochrome c oxidase subunit I",
+      "gene_name": "",
+      "identifiers": [
+        "SYNW1529",
+        "SYNW1862"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201cgenes for cytochrome c oxidase subunits I and II (SYNW1529, SYNW1861 and SYNW1862)\u201d (Results and discussion, p. 916; subunit assignment in Table 1)",
+      "mention_strain": "Synechococcus WH8102",
+      "strain": "Synechococcus WH8102",
+      "locus_tag": "SYNW1862",
+      "resolved_from": "SYNW1862",
+      "resolution_method": "locus_tag:v"
+    },
+    {
+      "surface_form": "possible cytochrome c oxidase subunit II",
+      "gene_name": "",
+      "identifiers": [
+        "SYNW1861"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201cgenes for cytochrome c oxidase subunits I and II (SYNW1529, SYNW1861 and SYNW1862)\u201d (Results and discussion, p. 916; subunit assignment in Table 1)",
+      "mention_strain": "Synechococcus WH8102",
+      "strain": "Synechococcus WH8102",
+      "locus_tag": "SYNW1861",
+      "resolved_from": "SYNW1861",
+      "resolution_method": "locus_tag:v"
+    },
+    {
+      "surface_form": "PhoH family protein",
       "gene_name": "phoH",
       "identifiers": [
         "SYNW1946"
       ],
       "prominence": "peripheral",
-      "evidence": "Other genes of interest with predicted functions that show lower levels of expression in the mutant include ... a PhoH family protein (SYNW1946) (Discussion, p8)",
+      "evidence": "\u201ca PhoH family protein (SYNW1946)\u201d (Results and discussion, p. 916)",
       "mention_strain": "Synechococcus WH8102",
       "strain": "Synechococcus WH8102",
       "locus_tag": "SYNW1946",
@@ -469,17 +506,115 @@
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "PTOX",
+      "surface_form": "putative transcriptional regulator",
       "gene_name": "",
+      "identifiers": [
+        "SYNW2105"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201ca putative transcriptional regulator (SYNW2105)\u201d (Results and discussion, p. 916)",
+      "mention_strain": "Synechococcus WH8102",
+      "strain": "Synechococcus WH8102",
+      "locus_tag": "SYNW2105",
+      "resolved_from": "SYNW2105",
+      "resolution_method": "locus_tag:v"
+    },
+    {
+      "surface_form": "plastoquinol terminal oxidase",
+      "gene_name": "PTOX",
       "identifiers": [
         "SYNW0887"
       ],
       "prominence": "peripheral",
-      "evidence": "the gene for the plastoquinol terminal oxidase (SYNW0887) (Discussion, p8)",
+      "evidence": "\u201cthe gene for the plastoquinol terminal oxidase (SYNW0887) that may have a role in diverting electrons from PSII\u201d (Results and discussion, p. 916; abbreviation in Fig. 3)",
       "mention_strain": "Synechococcus WH8102",
       "strain": "Synechococcus WH8102",
       "locus_tag": "SYNW0887",
       "resolved_from": "SYNW0887",
+      "resolution_method": "locus_tag:v"
+    },
+    {
+      "surface_form": "RNA polymerase \u03b2\u2032 subunit",
+      "gene_name": "",
+      "identifiers": [
+        "SYNW0615"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201cthe RNA polymerase \u03b2\u2032 subunit (SYNW0615)\u201d (Results and discussion, p. 917)",
+      "mention_strain": "Synechococcus WH8102",
+      "strain": "Synechococcus WH8102",
+      "locus_tag": "SYNW0615",
+      "resolved_from": "SYNW0615",
+      "resolution_method": "locus_tag:v"
+    },
+    {
+      "surface_form": "50S ribosomal protein L3",
+      "gene_name": "",
+      "identifiers": [
+        "SYNW2067"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201c16 ribosomal proteins (SYNW2067\u2013SYNW2091, SYNW2135 and SYNW2136)\u201d (Results and discussion, p. 917; subunit in Table 2)",
+      "mention_strain": "Synechococcus WH8102",
+      "strain": "Synechococcus WH8102",
+      "locus_tag": "SYNW2067",
+      "resolved_from": "SYNW2067",
+      "resolution_method": "locus_tag:v"
+    },
+    {
+      "surface_form": "50S ribosomal protein L17",
+      "gene_name": "",
+      "identifiers": [
+        "SYNW2091"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201c16 ribosomal proteins (SYNW2067\u2013SYNW2091, SYNW2135 and SYNW2136)\u201d (Results and discussion, p. 917; subunit in Table 2)",
+      "mention_strain": "Synechococcus WH8102",
+      "strain": "Synechococcus WH8102",
+      "locus_tag": "SYNW2091",
+      "resolved_from": "SYNW2091",
+      "resolution_method": "locus_tag:v"
+    },
+    {
+      "surface_form": "30S ribosomal protein S12",
+      "gene_name": "",
+      "identifiers": [
+        "SYNW2135"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201c16 ribosomal proteins (SYNW2067\u2013SYNW2091, SYNW2135 and SYNW2136)\u201d (Results and discussion, p. 917; subunit in Table 2)",
+      "mention_strain": "Synechococcus WH8102",
+      "strain": "Synechococcus WH8102",
+      "locus_tag": "SYNW2135",
+      "resolved_from": "SYNW2135",
+      "resolution_method": "locus_tag:v"
+    },
+    {
+      "surface_form": "30S ribosomal protein S7",
+      "gene_name": "",
+      "identifiers": [
+        "SYNW2136"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201c16 ribosomal proteins (SYNW2067\u2013SYNW2091, SYNW2135 and SYNW2136)\u201d (Results and discussion, p. 917; subunit in Table 2)",
+      "mention_strain": "Synechococcus WH8102",
+      "strain": "Synechococcus WH8102",
+      "locus_tag": "SYNW2136",
+      "resolved_from": "SYNW2136",
+      "resolution_method": "locus_tag:v"
+    },
+    {
+      "surface_form": "class II ribonucleotide reductase",
+      "gene_name": "",
+      "identifiers": [
+        "SYNW1147"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201cRibonucleotide reductase (class II, SYNW1147) also showed a higher level of expression.\u201d (Results and discussion, p. 917)",
+      "mention_strain": "Synechococcus WH8102",
+      "strain": "Synechococcus WH8102",
+      "locus_tag": "SYNW1147",
+      "resolved_from": "SYNW1147",
       "resolution_method": "locus_tag:v"
     },
     {
@@ -489,7 +624,7 @@
         "SYNW0513"
       ],
       "prominence": "peripheral",
-      "evidence": "including GroES (SYNW0513), two copies of GroEL (SYNW0514 and SYNW1854), DnaK2 (SYNW2508) and the heat shock protein HtpG (SYNW1278) (Discussion, p10)",
+      "evidence": "\u201cThe expression of several stress response proteins was also higher, including GroES (SYNW0513)\u201d (Results and discussion, p. 917)",
       "mention_strain": "Synechococcus WH8102",
       "strain": "Synechococcus WH8102",
       "locus_tag": "SYNW0513",
@@ -504,7 +639,7 @@
         "SYNW1854"
       ],
       "prominence": "peripheral",
-      "evidence": "including GroES (SYNW0513), two copies of GroEL (SYNW0514 and SYNW1854) (Discussion, p10)",
+      "evidence": "\u201ctwo copies of GroEL (SYNW0514 and SYNW1854)\u201d (Results and discussion, p. 917)",
       "mention_strain": "Synechococcus WH8102",
       "strain": "Synechococcus WH8102",
       "locus_tag": "SYNW0514",
@@ -519,7 +654,7 @@
         "SYNW1854"
       ],
       "prominence": "peripheral",
-      "evidence": "including GroES (SYNW0513), two copies of GroEL (SYNW0514 and SYNW1854) (Discussion, p10)",
+      "evidence": "\u201ctwo copies of GroEL (SYNW0514 and SYNW1854)\u201d (Results and discussion, p. 917)",
       "mention_strain": "Synechococcus WH8102",
       "strain": "Synechococcus WH8102",
       "locus_tag": "SYNW1854",
@@ -530,10 +665,11 @@
       "surface_form": "DnaK2",
       "gene_name": "dnaK2",
       "identifiers": [
-        "SYNW2508"
+        "SYNW2508",
+        "hsp70\u20132"
       ],
       "prominence": "peripheral",
-      "evidence": "including GroES (SYNW0513), two copies of GroEL (SYNW0514 and SYNW1854), DnaK2 (SYNW2508) (Discussion, p10)",
+      "evidence": "\u201cDnaK2 (SYNW2508) and the heat shock protein HtpG (SYNW1278)\u201d (Results and discussion, p. 917; alias in Table 2)",
       "mention_strain": "Synechococcus WH8102",
       "strain": "Synechococcus WH8102",
       "locus_tag": "SYNW2508",
@@ -541,13 +677,13 @@
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "HtpG",
+      "surface_form": "heat shock protein HtpG",
       "gene_name": "htpG",
       "identifiers": [
         "SYNW1278"
       ],
       "prominence": "peripheral",
-      "evidence": "including ... DnaK2 (SYNW2508) and the heat shock protein HtpG (SYNW1278) (Discussion, p10)",
+      "evidence": "\u201cthe heat shock protein HtpG (SYNW1278)\u201d (Results and discussion, p. 917)",
       "mention_strain": "Synechococcus WH8102",
       "strain": "Synechococcus WH8102",
       "locus_tag": "SYNW1278",
@@ -555,7 +691,35 @@
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "psbA",
+      "surface_form": "photosystem II reaction center protein L",
+      "gene_name": "",
+      "identifiers": [
+        "SYNW0202"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201cphotosystem II reaction center proteins L, T (SYNW0202 and SYNW1983)\u201d (Results and discussion, p. 917)",
+      "mention_strain": "Synechococcus WH8102",
+      "strain": "Synechococcus WH8102",
+      "locus_tag": "SYNW0202",
+      "resolved_from": "SYNW0202",
+      "resolution_method": "locus_tag:v"
+    },
+    {
+      "surface_form": "photosystem II reaction center protein T",
+      "gene_name": "",
+      "identifiers": [
+        "SYNW1983"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201cphotosystem II reaction center proteins L, T (SYNW0202 and SYNW1983)\u201d (Results and discussion, p. 917)",
+      "mention_strain": "Synechococcus WH8102",
+      "strain": "Synechococcus WH8102",
+      "locus_tag": "SYNW1983",
+      "resolved_from": "SYNW1983",
+      "resolution_method": "locus_tag:v"
+    },
+    {
+      "surface_form": "photosystem II D1 protein form II",
       "gene_name": "psbA",
       "identifiers": [
         "SYNW0983",
@@ -564,7 +728,7 @@
         "SYNW2151"
       ],
       "prominence": "peripheral",
-      "evidence": "all four D1 forms I and II (SYNW0983, SYNW1470, SYNW1919 and SYNW2151) showed significantly higher levels (Discussion, p10)",
+      "evidence": "\u201call four D1 forms I and II (SYNW0983, SYNW1470, SYNW1919 and SYNW2151) showed significantly higher levels\u201d (Results and discussion, p. 917; symbol in Fig. 3)",
       "mention_strain": "Synechococcus WH8102",
       "strain": "Synechococcus WH8102",
       "locus_tag": "SYNW0983",
@@ -572,7 +736,7 @@
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "psbA",
+      "surface_form": "photosystem II D1 protein form II",
       "gene_name": "psbA",
       "identifiers": [
         "SYNW0983",
@@ -581,7 +745,7 @@
         "SYNW2151"
       ],
       "prominence": "peripheral",
-      "evidence": "all four D1 forms I and II (SYNW0983, SYNW1470, SYNW1919 and SYNW2151) showed significantly higher levels (Discussion, p10)",
+      "evidence": "\u201call four D1 forms I and II (SYNW0983, SYNW1470, SYNW1919 and SYNW2151) showed significantly higher levels\u201d (Results and discussion, p. 917; symbol in Fig. 3)",
       "mention_strain": "Synechococcus WH8102",
       "strain": "Synechococcus WH8102",
       "locus_tag": "SYNW1470",
@@ -589,7 +753,7 @@
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "psbA",
+      "surface_form": "photosystem II D1 protein form II",
       "gene_name": "psbA",
       "identifiers": [
         "SYNW0983",
@@ -598,7 +762,7 @@
         "SYNW2151"
       ],
       "prominence": "peripheral",
-      "evidence": "all four D1 forms I and II (SYNW0983, SYNW1470, SYNW1919 and SYNW2151) showed significantly higher levels (Discussion, p10)",
+      "evidence": "\u201call four D1 forms I and II (SYNW0983, SYNW1470, SYNW1919 and SYNW2151) showed significantly higher levels\u201d (Results and discussion, p. 917; symbol in Fig. 3)",
       "mention_strain": "Synechococcus WH8102",
       "strain": "Synechococcus WH8102",
       "locus_tag": "SYNW1919",
@@ -606,7 +770,7 @@
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "psbA",
+      "surface_form": "photosystem II D1 protein form II",
       "gene_name": "psbA",
       "identifiers": [
         "SYNW0983",
@@ -615,7 +779,7 @@
         "SYNW2151"
       ],
       "prominence": "peripheral",
-      "evidence": "all four D1 forms I and II (SYNW0983, SYNW1470, SYNW1919 and SYNW2151) showed significantly higher levels (Discussion, p10)",
+      "evidence": "\u201call four D1 forms I and II (SYNW0983, SYNW1470, SYNW1919 and SYNW2151) showed significantly higher levels\u201d (Results and discussion, p. 917; symbol in Fig. 3)",
       "mention_strain": "Synechococcus WH8102",
       "strain": "Synechococcus WH8102",
       "locus_tag": "SYNW2151",
@@ -623,164 +787,129 @@
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "arsR",
-      "gene_name": "arsR",
-      "identifiers": [],
+      "surface_form": "NADH dehydrogenase I chain 2",
+      "gene_name": "",
+      "identifiers": [
+        "SYNW1873"
+      ],
       "prominence": "peripheral",
-      "evidence": "code F arsR possible transcriptional regulator ArsR family (Figure 5, p12)",
-      "mention_strain": "all",
+      "evidence": "\u201cThis was also the case for NADH dehydrogenase I chain 2 (SYNW1873)\u201d (Results and discussion, p. 917)",
+      "mention_strain": "Synechococcus WH8102",
       "strain": "Synechococcus WH8102",
-      "locus_tag": "SYNW0798",
-      "resolved_from": "arsR",
-      "resolution_method": "multi:v"
+      "locus_tag": "SYNW1873",
+      "resolved_from": "SYNW1873",
+      "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "arsC",
-      "gene_name": "arsC",
-      "identifiers": [],
+      "surface_form": "ATP synthase subunit c",
+      "gene_name": "",
+      "identifiers": [
+        "SYNW0490"
+      ],
       "prominence": "peripheral",
-      "evidence": "code G arsC arsenate reductase (Figure 5, p12)",
-      "mention_strain": "all",
+      "evidence": "\u201cATP synthase subunit c, cytochrome b6f complex subunit 4\u201d (Results and discussion, p. 917; locus in Table 2)",
+      "mention_strain": "Synechococcus WH8102",
       "strain": "Synechococcus WH8102",
-      "locus_tag": "SYNW1767",
-      "resolved_from": "arsC",
-      "resolution_method": "multi:v"
+      "locus_tag": "SYNW0490",
+      "resolved_from": "SYNW0490",
+      "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "gap3",
-      "gene_name": "gap3",
-      "identifiers": [],
+      "surface_form": "cytochrome b6f complex subunit 4",
+      "gene_name": "",
+      "identifiers": [
+        "SYNW1966"
+      ],
       "prominence": "peripheral",
-      "evidence": "code E gap3 glyceraldehyde-3-phosphate dehydrogenase (Figure 5, p12)",
-      "mention_strain": "all",
+      "evidence": "\u201ccytochrome b6f complex subunit 4, apocytochrome b6 and the cytochrome b559 \u03b2-chain\u201d (Results and discussion, p. 917; locus in Table 2)",
+      "mention_strain": "Synechococcus WH8102",
       "strain": "Synechococcus WH8102",
-      "locus_tag": "SYNW0799",
-      "resolved_from": "gap3",
-      "resolution_method": "multi:v"
+      "locus_tag": "SYNW1966",
+      "resolved_from": "SYNW1966",
+      "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "som",
-      "gene_name": "som",
-      "identifiers": [],
+      "surface_form": "apocytochrome b6",
+      "gene_name": "",
+      "identifiers": [
+        "SYNW1967"
+      ],
       "prominence": "peripheral",
-      "evidence": "code L som porin homolog (Figure 5, p12)",
-      "mention_strain": "all",
-      "strain": "all",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "proP",
-      "gene_name": "proP",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "code M proP permease of the major facilitator superfamily (Figure 5, p12)",
-      "mention_strain": "all",
-      "strain": "all",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "chr1",
-      "gene_name": "chr1",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "code N chr1 chromate transporter, CHR family (Figure 5, p12)",
-      "mention_strain": "all",
-      "strain": "all",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "msrA",
-      "gene_name": "msrA",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "code P msrA peptide methionine sulfoxide reductase (Figure 5, p12)",
-      "mention_strain": "all",
-      "strain": "all",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "rpaC",
-      "gene_name": "rpaC",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "code Q rpaC putative regulator (Figure 5, p12)",
-      "mention_strain": "all",
+      "evidence": "\u201capocytochrome b6 and the cytochrome b559 \u03b2-chain\u201d (Results and discussion, p. 917; locus in Table 2)",
+      "mention_strain": "Synechococcus WH8102",
       "strain": "Synechococcus WH8102",
-      "locus_tag": "SYNW1022",
-      "resolved_from": "rpaC",
-      "resolution_method": "multi:v"
+      "locus_tag": "SYNW1967",
+      "resolved_from": "SYNW1967",
+      "resolution_method": "locus_tag:v"
+    },
+    {
+      "surface_form": "cytochrome b559 \u03b2-chain",
+      "gene_name": "",
+      "identifiers": [
+        "SYNW0203"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201capocytochrome b6 and the cytochrome b559 \u03b2-chain\u201d (Results and discussion, p. 917; locus in Table 2)",
+      "mention_strain": "Synechococcus WH8102",
+      "strain": "Synechococcus WH8102",
+      "locus_tag": "SYNW0203",
+      "resolved_from": "SYNW0203",
+      "resolution_method": "locus_tag:v"
     }
   ],
   "pathways": [
     {
-      "surface_form": "phosphate transport and metabolism",
-      "kegg_pathway_id_raw": "",
+      "surface_form": "Two-component system",
+      "kegg_pathway_id_raw": "map02020",
       "prominence": "central",
-      "evidence": "PhoBR ... in the regulation of P transport and metabolism in the marine cyanobacterium Synechococcus sp. WH8102 (Abstract, p1)",
-      "pathway_id": null,
-      "pathway_name": null,
-      "resolution_method": "unresolved"
+      "evidence": "\u201ca key role for the two-component system PhoBR (SYNW0947, SYNW0948) in the regulation of P transport and metabolism\u201d (Abstract, p. 908)",
+      "pathway_id": "ko02020",
+      "pathway_name": "two-component system",
+      "resolution_method": "id"
     },
     {
-      "surface_form": "ABC transport system for phosphate",
+      "surface_form": "ABC transporters",
       "kegg_pathway_id_raw": "map02010",
       "prominence": "central",
-      "evidence": "genes of the ABC transport system for P (SYNW1270, SYNW1271) (Introduction, p2)",
+      "evidence": "\u201cgenes of the ABC transport system for P (SYNW1270, SYNW1271)\u201d (Introduction, p. 909)",
       "pathway_id": "ko02010",
       "pathway_name": "abc transporters",
       "resolution_method": "id"
     },
     {
-      "surface_form": "nitrogen metabolism",
-      "kegg_pathway_id_raw": "map00910",
-      "prominence": "peripheral",
-      "evidence": "NtcA, the global nitrogen regulator in cyanobacteria (Abstract, p1)",
-      "pathway_id": "ko00910",
-      "pathway_name": "nitrogen metabolism",
-      "resolution_method": "id"
-    },
-    {
-      "surface_form": "photosynthesis",
+      "surface_form": "Photosynthesis",
       "kegg_pathway_id_raw": "map00195",
       "prominence": "peripheral",
-      "evidence": "including those involved in ... photosynthesis, stress responses and other metabolic processes (Abstract, p1)",
+      "evidence": "\u201cmay have a role in diverting electrons from PSII out of the photosynthetic electron transport chain under certain conditions\u201d (Results and discussion, p. 916)",
       "pathway_id": "ko00195",
       "pathway_name": "photosynthesis",
       "resolution_method": "id"
     },
     {
-      "surface_form": "lipopolysaccharide biosynthesis",
+      "surface_form": "Photosynthesis - antenna proteins",
+      "kegg_pathway_id_raw": "map00196",
+      "prominence": "peripheral",
+      "evidence": "\u201cA number of genes involved in phycobilisome biosynthesis are also downregulated in the mutant\u201d (Results and discussion, p. 916)",
+      "pathway_id": "ko00196",
+      "pathway_name": "photosynthesis - antenna proteins",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "Lipopolysaccharide biosynthesis",
       "kegg_pathway_id_raw": "map00540",
       "prominence": "peripheral",
-      "evidence": "marine cyanobacteria have evolved forms of lipopolysaccharide, a major cellular constituent, that lack phosphate (Introduction, p2)",
+      "evidence": "\u201ca large region of glycosyltransferases, lipopolysaccharide and cell wall biogenesis-related genes\u201d (Results and discussion, pp. 919\u2013920)",
       "pathway_id": "ko00540",
       "pathway_name": "lipopolysaccharide biosynthesis",
       "resolution_method": "id"
     },
     {
-      "surface_form": "sulfolipid biosynthesis",
-      "kegg_pathway_id_raw": "",
+      "surface_form": "Ribosome",
+      "kegg_pathway_id_raw": "map03010",
       "prominence": "peripheral",
-      "evidence": "by substituting phospholipids for sulfolipids (Introduction, p2)",
-      "pathway_id": null,
-      "pathway_name": null,
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "phycobilisome biosynthesis",
-      "kegg_pathway_id_raw": "map00196",
-      "prominence": "peripheral",
-      "evidence": "A number of genes involved in phycobilisome biosynthesis are also downregulated in the mutant (Discussion, p8)",
-      "pathway_id": "ko00196",
-      "pathway_name": "photosynthesis - antenna proteins",
+      "evidence": "\u201cit would be advantageous for a cell to economize the biosynthesis of ribosomes, and associated components, in response to P stress\u201d (Results and discussion, p. 917)",
+      "pathway_id": "ko03010",
+      "pathway_name": "ribosome",
       "resolution_method": "id"
     }
   ]

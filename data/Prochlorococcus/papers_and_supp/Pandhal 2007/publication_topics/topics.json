@@ -5,55 +5,24 @@
     "strains": [
       "Prochlorococcus MED4"
     ],
-    "model": "gpt-4.1",
+    "model": "gpt-6.2-sol",
+    "n_chunks": 1,
+    "chunk_pages": 15,
     "self_assessment": "high",
-    "assessment_notes": "All genes and pathways are explicitly named in the narrative. Some gene symbols are inferred from standard usage but are directly referenced in the text.",
-    "uncaptured_identifiers": "many",
-    "uncaptured_identifiers_note": "Supplementary tables and figures likely list additional locus tags and protein IDs not included here; Table 4 and narrative mention only a subset.",
-    "extracted_at": "2026-06-04T10:10:35.593282",
-    "input_tokens": 22586,
-    "output_tokens": 2544
+    "uncaptured_identifiers": "some",
+    "uncaptured_identifiers_note": "Figure 4 labels additional photosystem subunits not named in the prose; the supporting protein lists are referenced but not supplied.",
+    "extracted_at": "2026-11-29T10:12:31.079854",
+    "input_tokens": 33479,
+    "output_tokens": 4514
   },
   "genes": [
     {
-      "surface_form": "GroEL",
-      "gene_name": "groEL",
-      "identifiers": [],
-      "strain": "Prochlorococcus MED4",
-      "prominence": "central",
-      "evidence": "the up-regulation of the stress-related chaperone GroEL in high light compared to low light (Abstract, p1)"
-    },
-    {
-      "surface_form": "Pcb",
+      "surface_form": "light harvesting complex protein (Pcb)",
       "gene_name": "pcb",
       "identifiers": [],
       "strain": "Prochlorococcus MED4",
       "prominence": "central",
-      "evidence": "the sole light harvesting complex protein (Pcb)... up-regulated in LL (Results, p6)"
-    },
-    {
-      "surface_form": "PsbB",
-      "gene_name": "psbB",
-      "identifiers": [],
-      "strain": "Prochlorococcus MED4",
-      "prominence": "central",
-      "evidence": "PsbB, psbC, and psbD encode CP47, CP43, and D2, respectively, and transcript levels for all were found to be down-regulated (Results, p6)"
-    },
-    {
-      "surface_form": "PsbC",
-      "gene_name": "psbC",
-      "identifiers": [],
-      "strain": "Prochlorococcus MED4",
-      "prominence": "central",
-      "evidence": "PsbB, psbC, and psbD encode CP47, CP43, and D2, respectively, and transcript levels for all were found to be down-regulated (Results, p6)"
-    },
-    {
-      "surface_form": "PsbD",
-      "gene_name": "psbD",
-      "identifiers": [],
-      "strain": "Prochlorococcus MED4",
-      "prominence": "central",
-      "evidence": "PsbB, psbC, and psbD encode CP47, CP43, and D2, respectively, and transcript levels for all were found to be down-regulated (Results, p6)"
+      "evidence": "\u201cthere is only a single copy of the pcb gene in HL-adapted P. marinus MED4\u201d (Results and Discussion, p. 1001)"
     },
     {
       "surface_form": "PsbO",
@@ -61,7 +30,47 @@
       "identifiers": [],
       "strain": "Prochlorococcus MED4",
       "prominence": "central",
-      "evidence": "Proteins 1-4: Photosystem II (PsbO, PsbB, PsbD, and PsbC) (Figure 3, p6)"
+      "evidence": "\u201cFive of the photosynthetic proteins (PsbO, PsbC, PsbD, PsaE, and PsaL) experienced very little differential regulation from LL to ML, and then decreased in expression in HL.\u201d (Results and Discussion, p. 1001)"
+    },
+    {
+      "surface_form": "PsbB",
+      "gene_name": "psbB",
+      "identifiers": [
+        "CP47"
+      ],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cPsbB and the light harvesting protein (Pcb) increased in abundance in ML then decreased in HL.\u201d (Results and Discussion, p. 1001)"
+    },
+    {
+      "surface_form": "PsbC",
+      "gene_name": "psbC",
+      "identifiers": [
+        "CP43"
+      ],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cFive of the photosynthetic proteins (PsbO, PsbC, PsbD, PsaE, and PsaL) experienced very little differential regulation from LL to ML, and then decreased in expression in HL.\u201d (Results and Discussion, p. 1001)"
+    },
+    {
+      "surface_form": "PsbD",
+      "gene_name": "psbD",
+      "identifiers": [
+        "D2"
+      ],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cFive of the photosynthetic proteins (PsbO, PsbC, PsbD, PsaE, and PsaL) experienced very little differential regulation from LL to ML, and then decreased in expression in HL.\u201d (Results and Discussion, p. 1001)"
+    },
+    {
+      "surface_form": "photosystem II (PSII) reaction center core protein D1",
+      "gene_name": "psbA",
+      "identifiers": [
+        "D1"
+      ],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "peripheral",
+      "evidence": "\u201cprotein D1 (coupled with core protein D2), encoded by the psbA gene, has been shown to increase in response to HL in MED4 in the short term\u201d (Results and Discussion, p. 1001)"
     },
     {
       "surface_form": "PsaA",
@@ -69,7 +78,7 @@
       "identifiers": [],
       "strain": "Prochlorococcus MED4",
       "prominence": "central",
-      "evidence": "Both major reaction center subunits in PSI, PsaA and PsaB, were down-regulated in increasing light (Results, p6)"
+      "evidence": "\u201cBoth major reaction center subunits in PSI, PsaA and PsaB, were down-regulated in increasing light\u201d (Results and Discussion, p. 1001)"
     },
     {
       "surface_form": "PsaB",
@@ -77,39 +86,43 @@
       "identifiers": [],
       "strain": "Prochlorococcus MED4",
       "prominence": "central",
-      "evidence": "Both major reaction center subunits in PSI, PsaA and PsaB, were down-regulated in increasing light (Results, p6)"
+      "evidence": "\u201cBoth major reaction center subunits in PSI, PsaA and PsaB, were down-regulated in increasing light\u201d (Results and Discussion, p. 1001)"
     },
     {
-      "surface_form": "PsaE",
+      "surface_form": "PSI protein PsaE",
       "gene_name": "psaE",
       "identifiers": [],
       "strain": "Prochlorococcus MED4",
       "prominence": "central",
-      "evidence": "Proteins 6-8: Photosystem I (PsaA, PsaE, and PsaB) (Figure 3, p6)"
+      "evidence": "\u201cFive of the photosynthetic proteins (PsbO, PsbC, PsbD, PsaE, and PsaL) experienced very little differential regulation from LL to ML, and then decreased in expression in HL.\u201d (Results and Discussion, p. 1001)"
     },
     {
-      "surface_form": "PsaL",
+      "surface_form": "PSI protein PsaL",
       "gene_name": "psaL",
       "identifiers": [],
       "strain": "Prochlorococcus MED4",
       "prominence": "peripheral",
-      "evidence": "down-regulation of the peptide AFINNLPFYR belonging to PSI protein PsaL (Results, p6)"
+      "evidence": "\u201cbelonging to PSI protein PsaL, the regulation was not confirmed because only one peptide was identified in only one MS/MS experiment.\u201d (Results and Discussion, p. 1001)"
     },
     {
-      "surface_form": "D1 protein",
-      "gene_name": "psbA",
-      "identifiers": [],
+      "surface_form": "GroEL",
+      "gene_name": "groEL",
+      "identifiers": [
+        "cpn60"
+      ],
       "strain": "Prochlorococcus MED4",
-      "prominence": "peripheral",
-      "evidence": "the photosystem II (PSII) reaction center core protein D1 (coupled with core protein D2), encoded by the psbA gene (Results, p6)"
+      "prominence": "central",
+      "evidence": "\u201cGroEL had the highest up-regulation (2.42) in iTRAQ2\u201d (Results and Discussion, p. 1001)"
     },
     {
       "surface_form": "GroEL2",
       "gene_name": "groEL2",
-      "identifiers": [],
+      "identifiers": [
+        "cpn60 2"
+      ],
       "strain": "Prochlorococcus MED4",
       "prominence": "central",
-      "evidence": "GroEL2 had the smallest recorded marginal up-regulation (1.36), also in iTRAQ2 (Results, p7)"
+      "evidence": "\u201cThere was no significant relative change in GroEL2 and ClpC across the three different light intensities\u201d (Results and Discussion, p. 1002)"
     },
     {
       "surface_form": "DnaK2",
@@ -119,15 +132,15 @@
       ],
       "strain": "Prochlorococcus MED4",
       "prominence": "central",
-      "evidence": "Chaperone DnaK2 is a highly conserved protein among cyanobacteria... does not seem to be differentially expressed (Results, p7; Table 4, p8)"
+      "evidence": "\u201cthe role of DnaK2 in long-term adaptation to HL is questionable.\u201d (Results and Discussion, p. 1002)"
     },
     {
-      "surface_form": "HtpG",
+      "surface_form": "heat shock protein HtpG",
       "gene_name": "htpG",
       "identifiers": [],
       "strain": "Prochlorococcus MED4",
       "prominence": "central",
-      "evidence": "The heat shock protein HtpG was up-regulated up to 1.82-fold in HL (Results, p7)"
+      "evidence": "\u201cThe heat shock protein HtpG was up-regulated up to 1.82-fold in HL\u201d (Results and Discussion, p. 1002)"
     },
     {
       "surface_form": "ClpC",
@@ -137,35 +150,37 @@
       ],
       "strain": "Prochlorococcus MED4",
       "prominence": "central",
-      "evidence": "ClpC belongs to a family which contains ATP-binding proteins... transcript levels have been shown to increase more than 10-fold in P. marinus MED4 upon exposure to HL (Results, p7; Table 4, p8)"
+      "evidence": "\u201cThere was no significant relative change in GroEL2 and ClpC across the three different light intensities\u201d (Results and Discussion, p. 1002)"
     },
     {
       "surface_form": "GroES",
       "gene_name": "groES",
-      "identifiers": [],
+      "identifiers": [
+        "cpn10"
+      ],
       "strain": "Prochlorococcus MED4",
       "prominence": "central",
-      "evidence": "GroES was up-regulated 1.99-fold in iTRAQ2 (Results, p7)"
+      "evidence": "\u201cIn this study, GroES was up-regulated 1.99-fold in iTRAQ2\u201d (Results and Discussion, p. 1001)"
     },
     {
-      "surface_form": "FtsZ",
+      "surface_form": "FtsZ cell division protein",
       "gene_name": "ftsZ",
       "identifiers": [
         "PMM1309"
       ],
       "strain": "Prochlorococcus MED4",
       "prominence": "central",
-      "evidence": "increase in the FtsZ cell division protein... up-regulated in HL in iTRAQ1 and iTRAQ2 (Results, p8; Table 4, p8)"
+      "evidence": "\u201cthe average 1.72-fold up-regulation of the FtsZ cell division protein\u201d (Conclusions, p. 1004)"
     },
     {
-      "surface_form": "MinD",
+      "surface_form": "septum site-determining protein MinD",
       "gene_name": "minD",
       "identifiers": [
         "PMM0321"
       ],
       "strain": "Prochlorococcus MED4",
-      "prominence": "peripheral",
-      "evidence": "up-regulation of the putative septum site-determining protein MinD (PMM0321) in HL (Results, p8; Table 4, p8)"
+      "prominence": "central",
+      "evidence": "\u201cThe up-regulation of the putative septum site-determining protein MinD (PMM0321) in HL provides additional evidence for increased cell division\u201d (Results and Discussion, p. 1003)"
     },
     {
       "surface_form": "CsoS1",
@@ -174,16 +189,24 @@
         "PMM0549"
       ],
       "strain": "Prochlorococcus MED4",
-      "prominence": "peripheral",
-      "evidence": "CsoS1 was identified in iTRAQ2 only... gave an up-regulation of 3.02 (Results, p8; Table 4, p8)"
+      "prominence": "central",
+      "evidence": "\u201cThere was a similar case in iTRAQ2 for CsoS1; however, the p-value of one technical replicate was zero and gave an up-regulation of 3.02.\u201d (Results and Discussion, p. 1003)"
     },
     {
       "surface_form": "CsoS2",
       "gene_name": "csoS2",
       "identifiers": [],
       "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cThe regulation of CsoS2 could not be calculated in iTRAQ1 because only one peptide in one MS experiment was detected\u201d (Results and Discussion, p. 1003)"
+    },
+    {
+      "surface_form": "CsoS3",
+      "gene_name": "csoS3",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
       "prominence": "peripheral",
-      "evidence": "CsoS2 was identified in both iTRAQ experiments... expression remains uncertain (Results, p8)"
+      "evidence": "\u201cthere are three carboxysome shell proteins in P. marinus MED4, CsoS1, CsoS2, and CsoS3.\u201d (Results and Discussion, p. 1003)"
     },
     {
       "surface_form": "Rubisco",
@@ -192,18 +215,18 @@
         "PMM0550"
       ],
       "strain": "Prochlorococcus MED4",
-      "prominence": "peripheral",
-      "evidence": "Rubisco was not significantly different in the varying irradiances (Results, p8; Table 4, p8)"
+      "prominence": "central",
+      "evidence": "\u201cThe expression of the enzyme Rubisco was not significantly different in the varying irradiances\u201d (Results and Discussion, p. 1003)"
     },
     {
-      "surface_form": "ABC transporter protein",
+      "surface_form": "ABC transporter protein (PMM0710)",
       "gene_name": "pstS",
       "identifiers": [
         "PMM0710"
       ],
       "strain": "Prochlorococcus MED4",
-      "prominence": "peripheral",
-      "evidence": "ABC transporter protein (PMM0710) is part of the ABC-type phosphate transport system... down-regulated in HL (Results, p8; Table 4, p8)"
+      "prominence": "central",
+      "evidence": "\u201cThis transporter protein is encoded by pstS, and this gene is known to be induced under phosphate-limiting conditions\u201d (Results and Discussion, p. 1003)"
     },
     {
       "surface_form": "PhoH-like phosphate starvation-inducible protein",
@@ -213,43 +236,139 @@
       ],
       "strain": "Prochlorococcus MED4",
       "prominence": "peripheral",
-      "evidence": "The noninduction of PhoH-like phosphate starvation-inducible protein (PMM1284) in iTRAQ1 implied that phosphate starvation was not a factor (Results, p8)"
+      "evidence": "\u201cThe noninduction of PhoH-like phosphate starvation-inducible protein (PMM1284) in iTRAQ1 implied that phosphate starvation was not a factor in any of the cultures.\u201d (Results and Discussion, p. 1003)"
     },
     {
-      "surface_form": "Phytoene desaturase",
+      "surface_form": "phytoene desaturase",
       "gene_name": "",
       "identifiers": [
         "PMM0144"
       ],
       "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cThe enzyme phytoene desaturase in Prochlorococcus converts phytoene to \u03b6-carotene in the zeaxanthin biosynthetic pathway.\u201d (Results and Discussion, p. 1003)"
+    },
+    {
+      "surface_form": "thioredoxin peroxidase",
+      "gene_name": "",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
       "prominence": "peripheral",
-      "evidence": "The enzyme phytoene desaturase in Prochlorococcus converts phytoene to \u03b2-carotene... identified in iTRAQ1 and was slightly up-regulated in HL (Results, p8; Table 4, p8)"
+      "evidence": "\u201cThe two most abundant proteins were PSI protein PsaE (0.36) and thioredoxin peroxidase (0.35) in iTRAQ1\u201d (Results and Discussion, pp. 999\u20131000)"
+    },
+    {
+      "surface_form": "aconitate hydratase B",
+      "gene_name": "",
+      "identifiers": [
+        "aconitate hydratase 2/B"
+      ],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "peripheral",
+      "evidence": "\u201cDnaK2 and aconitate hydratase B were identified in iTRAQ1 by 6 and 3 unique peptides, respectively\u201d (Results and Discussion, p. 1000)"
+    },
+    {
+      "surface_form": "hypothetical protein PMM0790",
+      "gene_name": "",
+      "identifiers": [
+        "PMM0790"
+      ],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "peripheral",
+      "evidence": "\u201cthe lowest pI was 3.72 (hypothetical protein PMM0790)\u201d (Results and Discussion, p. 999)"
+    },
+    {
+      "surface_form": "30S ribosomal protein S11",
+      "gene_name": "",
+      "identifiers": [
+        "S11"
+      ],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "peripheral",
+      "evidence": "\u201cthe highest pI was 12.12 (30S ribosomal protein S11, a ribosomal structure protein).\u201d (Results and Discussion, p. 999)"
+    },
+    {
+      "surface_form": "hypothetical protein PMM0465",
+      "gene_name": "",
+      "identifiers": [
+        "PMM0465"
+      ],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "peripheral",
+      "evidence": "\u201cThe observed MW range in P. marinus MED4 was 4.2 kDa (hypothetical protein PMM0465) to 168.1 kDa\u201d (Results and Discussion, p. 999)"
+    },
+    {
+      "surface_form": "glutamate synthase",
+      "gene_name": "",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "peripheral",
+      "evidence": "\u201cto 168.1 kDa (glutamate synthase in amino acid transport and metabolism)\u201d (Results and Discussion, p. 999)"
+    },
+    {
+      "surface_form": "PMM0090",
+      "gene_name": "",
+      "identifiers": [
+        "PMM0090"
+      ],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "peripheral",
+      "evidence": "\u201cPSORTb designated three of these proteins as periplasmic proteins (PMM0090, PMM0710, and PMM0970)\u201d (Results and Discussion, p. 999)"
+    },
+    {
+      "surface_form": "PMM0970",
+      "gene_name": "",
+      "identifiers": [
+        "PMM0970"
+      ],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "peripheral",
+      "evidence": "\u201cPSORTb designated three of these proteins as periplasmic proteins (PMM0090, PMM0710, and PMM0970)\u201d (Results and Discussion, p. 999)"
+    },
+    {
+      "surface_form": "PMM0226",
+      "gene_name": "",
+      "identifiers": [
+        "PMM0226"
+      ],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "peripheral",
+      "evidence": "\u201cone cytoplasmic membrane protein (PMM0226)\u201d (Results and Discussion, p. 999)"
+    },
+    {
+      "surface_form": "PMM0708",
+      "gene_name": "",
+      "identifiers": [
+        "PMM0708"
+      ],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "peripheral",
+      "evidence": "\u201cone outer membrane protein (PMM0708)\u201d (Results and Discussion, p. 999)"
     }
   ],
   "pathways": [
     {
-      "surface_form": "photosynthesis",
-      "kegg_pathway_id": "ko00195",
+      "surface_form": "Photosynthesis",
+      "kegg_pathway_id": "map00195",
       "prominence": "central",
-      "evidence": "down-regulation of photosystem-related proteins (Abstract, p1; Results, p6)"
+      "evidence": "\u201cdown-regulation of PSI and PSII proteins in HL is a response P. marinus adopts to reduce the susceptibility of cells to HL-induced damage.\u201d (Results and Discussion, p. 1001)"
     },
     {
-      "surface_form": "carbon fixation",
-      "kegg_pathway_id": "ko00710",
-      "prominence": "peripheral",
-      "evidence": "The enzyme ribulose 1,5 bisphosphate carboxylase/oxygenase (Rubisco), which converts inorganic carbon to an organic form (Results, p8)"
+      "surface_form": "Carbon fixation in photosynthetic organisms",
+      "kegg_pathway_id": "map00710",
+      "prominence": "central",
+      "evidence": "\u201cThe expression of the enzyme Rubisco was not significantly different in the varying irradiances (Table 4), and therefore, it was concluded that carbon fixation rates did not alter.\u201d (Results and Discussion, p. 1003)"
     },
     {
-      "surface_form": "ABC-type phosphate transport system",
-      "kegg_pathway_id": "",
-      "prominence": "peripheral",
-      "evidence": "ABC transporter protein (PMM0710) is part of the ABC-type phosphate transport system (Results, p8)"
+      "surface_form": "ABC transporters",
+      "kegg_pathway_id": "map02010",
+      "prominence": "central",
+      "evidence": "\u201cABC transporter protein (PMM0710) is part of the ABC-type phosphate transport system\u201d (Results and Discussion, p. 1003)"
     },
     {
-      "surface_form": "zeaxanthin biosynthetic pathway",
-      "kegg_pathway_id": "",
-      "prominence": "peripheral",
-      "evidence": "phytoene desaturase... in the zeaxanthin biosynthetic pathway (Results, p8)"
+      "surface_form": "Carotenoid biosynthesis",
+      "kegg_pathway_id": "map00906",
+      "prominence": "central",
+      "evidence": "\u201cThe enzyme phytoene desaturase in Prochlorococcus converts phytoene to \u03b6-carotene in the zeaxanthin biosynthetic pathway.\u201d (Results and Discussion, p. 1003)"
     }
   ]
 }

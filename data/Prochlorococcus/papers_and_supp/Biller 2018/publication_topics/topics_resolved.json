@@ -6,28 +6,30 @@
       "Prochlorococcus NATL2A",
       "Alteromonas macleodii MIT1002"
     ],
-    "model": "gpt-4.1",
-    "self_assessment": "high",
-    "assessment_notes": "Gene and pathway mentions were explicit and mostly attributed to Prochlorococcus NATL2A. Some gene symbols are grouped as families or pathways, but all are directly discussed.",
+    "model": "gpt-6.2-sol",
+    "n_chunks": 2,
+    "chunk_pages": 15,
+    "self_assessment": "low",
     "uncaptured_identifiers": "many",
-    "uncaptured_identifiers_note": "Table S3 and S4 contain extensive lists of differentially expressed genes with locus tags and abbreviated IDs not all included here.",
-    "extracted_at": "2026-06-04T15:27:27.561854",
-    "input_tokens": 27697,
-    "output_tokens": 2534,
+    "uncaptured_identifiers_note": "Tables 1 and 2 and Figure 4 print identifiers for genes not individually named in the prose; supplementary gene lists are referenced but not supplied.",
+    "extracted_at": "2026-11-29T09:42:52.572695",
+    "input_tokens": 37299,
+    "output_tokens": 4564,
     "resolution": {
-      "gene_records": 17,
-      "genes_resolved": 15,
+      "gene_records": 33,
+      "genes_resolved": 24,
       "gene_methods": {
-        "multi:v": 10,
-        "unresolved": 2,
+        "multi_ci:v": 2,
+        "unresolved": 9,
+        "multi:v": 17,
         "locus_tag:v": 4,
         "tier1:v": 1
       },
-      "pathway_records": 9,
-      "pathways_resolved": 6,
+      "pathway_records": 18,
+      "pathways_resolved": 12,
       "pathway_methods": {
-        "id": 6,
-        "unresolved": 3
+        "id": 12,
+        "unresolved": 6
       },
       "paper_strains": [
         "Prochlorococcus NATL2A",
@@ -37,31 +39,44 @@
       "truncated_identifiers": 0,
       "truncated_examples": [],
       "unresolved_reasons": {
-        "lookup_miss": 2
+        "descriptive_only": 3,
+        "lookup_miss": 6
       }
     }
   },
   "genes": [
     {
-      "surface_form": "kaiB, kaiC",
-      "gene_name": "kaiB, kaiC",
+      "surface_form": "KaiB",
+      "gene_name": "",
       "identifiers": [],
       "prominence": "central",
-      "evidence": "Prochlorococcus, in contrast, carries genes that encode only a partial circadian oscillator comprised of KaiB and KaiC; it lacks the KaiA regulator (33, 34). (p2)",
+      "evidence": "\u201cpartial circadian oscillator comprised of KaiB and KaiC\u201d (Introduction, p2)",
       "mention_strain": "Prochlorococcus NATL2A",
       "strain": "Prochlorococcus NATL2A",
       "locus_tag": "PMN2A_0914",
-      "resolved_from": "kaiB, kaiC",
-      "resolution_method": "multi:v"
+      "resolved_from": "KaiB",
+      "resolution_method": "multi_ci:v"
     },
     {
-      "surface_form": "KaiA",
-      "gene_name": "kaiA",
+      "surface_form": "KaiC",
+      "gene_name": "",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cpartial circadian oscillator comprised of KaiB and KaiC\u201d (Introduction, p2)",
+      "mention_strain": "Prochlorococcus NATL2A",
+      "strain": "Prochlorococcus NATL2A",
+      "locus_tag": "PMN2A_0913",
+      "resolved_from": "KaiC",
+      "resolution_method": "multi_ci:v"
+    },
+    {
+      "surface_form": "adenylate kinase",
+      "gene_name": "",
       "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "In Synechococcus elongatus, the KaiA and KaiB subunits regulate daily oscillations in the phosphorylation state of KaiC (p2)",
-      "mention_strain": "all",
-      "strain": "all",
+      "evidence": "\u201cadenylate kinase, and respiratory functions\u201d (Results and Discussion, p7)",
+      "mention_strain": "Prochlorococcus NATL2A",
+      "strain": "Prochlorococcus NATL2A",
       "locus_tag": null,
       "resolved_from": "",
       "resolution_method": "unresolved"
@@ -71,7 +86,7 @@
       "gene_name": "glgP",
       "identifiers": [],
       "prominence": "central",
-      "evidence": "as reflected in the depletion of transcripts for genes involved in glycogen degradation, such as glgP (p7)",
+      "evidence": "\u201cdepletion of transcripts for genes involved in glycogen degradation, such as glgP\u201d (Results and Discussion, p7)",
       "mention_strain": "Prochlorococcus NATL2A",
       "strain": "Prochlorococcus NATL2A",
       "locus_tag": "PMN2A_1176",
@@ -79,11 +94,11 @@
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "pykF",
+      "surface_form": "pyruvate kinase (pykF)",
       "gene_name": "pykF",
       "identifiers": [],
       "prominence": "central",
-      "evidence": "enrichment of both pyruvate kinase (pykF), which generates pyruvate and ATP from phosphoenolpyruvate, as well as the proposed pyruvate efflux transporter (PMN2A_0294) during the dark (Table 2 and Table S3) (p7)",
+      "evidence": "\u201cenrichment of both pyruvate kinase (pykF), which generates pyruvate and ATP from phosphoenolpyruvate\u201d (Results and Discussion, p7)",
       "mention_strain": "Prochlorococcus NATL2A",
       "strain": "Prochlorococcus NATL2A",
       "locus_tag": "PMN2A_0295",
@@ -91,13 +106,13 @@
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "PMN2A_0294",
+      "surface_form": "proposed pyruvate efflux transporter",
       "gene_name": "",
       "identifiers": [
         "PMN2A_0294"
       ],
       "prominence": "central",
-      "evidence": "the proposed pyruvate efflux transporter (PMN2A_0294) during the dark (Table 2 and Table S3) (p7)",
+      "evidence": "\u201cthe proposed pyruvate efflux transporter (PMN2A_0294) during the dark\u201d (Results and Discussion, p7)",
       "mention_strain": "Prochlorococcus NATL2A",
       "strain": "Prochlorococcus NATL2A",
       "locus_tag": "PMN2A_0294",
@@ -105,25 +120,49 @@
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "groES, clpB, dnaJ",
-      "gene_name": "groES, clpB, dnaJ",
+      "surface_form": "groES",
+      "gene_name": "groES",
       "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "enriched in transcripts for a variety of common stress-responsive genes such as groES, clpB, and dnaJ within the first hour of extended darkness (Table S3) (p8)",
+      "evidence": "\u201cstress-responsive genes such as groES, clpB, and dnaJ within the first hour of extended darkness\u201d (Results and Discussion, p8)",
       "mention_strain": "Prochlorococcus NATL2A",
       "strain": "Prochlorococcus NATL2A",
       "locus_tag": "PMN2A_0969",
-      "resolved_from": "groES, clpB, dnaJ",
+      "resolved_from": "groES",
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "CCRG-1 (NATL2_11351)",
+      "surface_form": "clpB",
+      "gene_name": "clpB",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201cstress-responsive genes such as groES, clpB, and dnaJ within the first hour of extended darkness\u201d (Results and Discussion, p8)",
+      "mention_strain": "Prochlorococcus NATL2A",
+      "strain": "Prochlorococcus NATL2A",
+      "locus_tag": "PMN2A_0016",
+      "resolved_from": "clpB",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "dnaJ",
+      "gene_name": "dnaJ",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201cstress-responsive genes such as groES, clpB, and dnaJ within the first hour of extended darkness\u201d (Results and Discussion, p8)",
+      "mention_strain": "Prochlorococcus NATL2A",
+      "strain": "Prochlorococcus NATL2A",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "CCRG-1",
       "gene_name": "CCRG-1",
       "identifiers": [
         "NATL2_11351"
       ],
-      "prominence": "peripheral",
-      "evidence": "transcripts encoding CCRG-1 (NATL2_11351), a gene previously identified as being induced under coculture conditions (15), were enriched during extended darkness (p8)",
+      "prominence": "central",
+      "evidence": "\u201ctranscripts encoding CCRG-1 (NATL2_11351), a gene previously identified as being induced under coculture conditions\u201d (Results and Discussion, p8)",
       "mention_strain": "Prochlorococcus NATL2A",
       "strain": "Prochlorococcus NATL2A",
       "locus_tag": "PMN2A_0467",
@@ -131,59 +170,155 @@
       "resolution_method": "tier1:v"
     },
     {
-      "surface_form": "recA, ruvB, mutS, radA",
-      "gene_name": "recA, ruvB, mutS, radA",
+      "surface_form": "recA",
+      "gene_name": "recA",
       "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "transcripts for a number of genes involved in DNA repair, such as recA, ruvB, mutS, and radA, were enriched only in the axenic cells (Table S3) (p8)",
+      "evidence": "\u201csuch as recA, ruvB, mutS, and radA, were enriched only in the axenic cells\u201d (Results and Discussion, p8)",
       "mention_strain": "Prochlorococcus NATL2A",
       "strain": "Prochlorococcus NATL2A",
       "locus_tag": "PMN2A_1133",
-      "resolved_from": "recA, ruvB, mutS, radA",
+      "resolved_from": "recA",
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "psbA, psbB, psaA, psaB",
-      "gene_name": "psbA, psbB, psaA, psaB",
+      "surface_form": "ruvB",
+      "gene_name": "ruvB",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201csuch as recA, ruvB, mutS, and radA, were enriched only in the axenic cells\u201d (Results and Discussion, p8)",
+      "mention_strain": "Prochlorococcus NATL2A",
+      "strain": "Prochlorococcus NATL2A",
+      "locus_tag": "PMN2A_1192",
+      "resolved_from": "ruvB",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "mutS",
+      "gene_name": "mutS",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201csuch as recA, ruvB, mutS, and radA, were enriched only in the axenic cells\u201d (Results and Discussion, p8)",
+      "mention_strain": "Prochlorococcus NATL2A",
+      "strain": "Prochlorococcus NATL2A",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "radA",
+      "gene_name": "radA",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201csuch as recA, ruvB, mutS, and radA, were enriched only in the axenic cells\u201d (Results and Discussion, p8)",
+      "mention_strain": "Prochlorococcus NATL2A",
+      "strain": "Prochlorococcus NATL2A",
+      "locus_tag": "PMN2A_1499",
+      "resolved_from": "radA",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "psbA",
+      "gene_name": "psbA",
       "identifiers": [],
       "prominence": "central",
-      "evidence": "many of the increases in transcript abundance for photosystem subunits (e.g., psbA, psbB, psaA, and psaB) seen in the axenic cultures did not occur in the cocultures (Table 2 and Table S3) (p9)",
+      "evidence": "\u201cphotosystem subunits (e.g., psbA, psbB, psaA, and psaB) seen in the axenic cultures did not occur in the cocultures\u201d (Results and Discussion, p9)",
+      "mention_strain": "Prochlorococcus NATL2A",
+      "strain": "Prochlorococcus NATL2A",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "psbB",
+      "gene_name": "psbB",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cphotosystem subunits (e.g., psbA, psbB, psaA, and psaB) seen in the axenic cultures did not occur in the cocultures\u201d (Results and Discussion, p9)",
       "mention_strain": "Prochlorococcus NATL2A",
       "strain": "Prochlorococcus NATL2A",
       "locus_tag": "PMN2A_1692",
-      "resolved_from": "psbA, psbB, psaA, psaB",
+      "resolved_from": "psbB",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "psaA",
+      "gene_name": "psaA",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cphotosystem subunits (e.g., psbA, psbB, psaA, and psaB) seen in the axenic cultures did not occur in the cocultures\u201d (Results and Discussion, p9)",
+      "mention_strain": "Prochlorococcus NATL2A",
+      "strain": "Prochlorococcus NATL2A",
+      "locus_tag": "PMN2A_1082",
+      "resolved_from": "psaA",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "psaB",
+      "gene_name": "psaB",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cphotosystem subunits (e.g., psbA, psbB, psaA, and psaB) seen in the axenic cultures did not occur in the cocultures\u201d (Results and Discussion, p9)",
+      "mention_strain": "Prochlorococcus NATL2A",
+      "strain": "Prochlorococcus NATL2A",
+      "locus_tag": "PMN2A_1083",
+      "resolved_from": "psaB",
       "resolution_method": "multi:v"
     },
     {
       "surface_form": "Eda (2-keto-3-deoxygluconate-6-phosphate aldolase)",
-      "gene_name": "eda",
+      "gene_name": "",
       "identifiers": [],
       "prominence": "central",
-      "evidence": "transcripts for the key enzyme in the ED pathway, Eda (2-keto-3-deoxygluconate-6-phosphate aldolase), were enriched in coculture and consistently depleted in axenic cultures (Table S3) (p9)",
+      "evidence": "\u201ctranscripts for the key enzyme in the ED pathway, Eda (2-keto-3-deoxygluconate-6-phosphate aldolase), were enriched in coculture and consistently depleted in axenic cultures\u201d (Results, p9)",
       "mention_strain": "Prochlorococcus NATL2A",
       "strain": "Prochlorococcus NATL2A",
-      "locus_tag": "PMN2A_1594",
-      "resolved_from": "eda",
-      "resolution_method": "multi:v"
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
     },
     {
-      "surface_form": "gdh, gk, edd",
-      "gene_name": "gdh, gk, edd",
+      "surface_form": "gdh",
+      "gene_name": "gdh",
       "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "we also found dark enrichment of gdh, no change in gk, and depletion of edd; Table S3 (p9)",
+      "evidence": "\u201cdark enrichment of gdh, no change in gk, and depletion of edd\u201d (Results and Discussion, p9)",
       "mention_strain": "Prochlorococcus NATL2A",
       "strain": "Prochlorococcus NATL2A",
       "locus_tag": "PMN2A_1785",
-      "resolved_from": "gdh, gk, edd",
+      "resolved_from": "gdh",
       "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "gk",
+      "gene_name": "gk",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201cdark enrichment of gdh, no change in gk, and depletion of edd\u201d (Results and Discussion, p9)",
+      "mention_strain": "Prochlorococcus NATL2A",
+      "strain": "Prochlorococcus NATL2A",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "edd",
+      "gene_name": "edd",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201cdark enrichment of gdh, no change in gk, and depletion of edd\u201d (Results and Discussion, p9)",
+      "mention_strain": "Prochlorococcus NATL2A",
+      "strain": "Prochlorococcus NATL2A",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
     },
     {
       "surface_form": "hpf",
       "gene_name": "hpf",
       "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "cocultures did not exhibit any enrichment for hpf, which encodes a stringent-response-regulated ribosome hibernation-promoting factor (p10)",
+      "prominence": "central",
+      "evidence": "\u201ccocultures did not exhibit any enrichment for hpf, which encodes a stringent-response-regulated ribosome hibernation-promoting factor\u201d (Results and Discussion, p10)",
       "mention_strain": "Prochlorococcus NATL2A",
       "strain": "Prochlorococcus NATL2A",
       "locus_tag": "PMN2A_1735",
@@ -197,7 +332,7 @@
         "Pro1404"
       ],
       "prominence": "peripheral",
-      "evidence": "the Pro1404 transporter, which can take up glucose (54), were similarly depleted in the presence of Alteromonas (Table S3) (p10)",
+      "evidence": "\u201cthe Pro1404 transporter, which can take up glucose (54), were similarly depleted in the presence of Alteromonas\u201d (Results and Discussion, p10)",
       "mention_strain": "Prochlorococcus NATL2A",
       "strain": "Prochlorococcus NATL2A",
       "locus_tag": null,
@@ -205,14 +340,13 @@
       "resolution_method": "unresolved"
     },
     {
-      "surface_form": "PMN2A_1303, PMN2A_1891",
+      "surface_form": "putative citrate efflux transporter",
       "gene_name": "",
       "identifiers": [
-        "PMN2A_1303",
-        "PMN2A_1891"
+        "PMN2A_1303"
       ],
-      "prominence": "peripheral",
-      "evidence": "transcripts for two putative efflux transporters proposed to excrete citrate (PMN2A_1303) and glycolate (PMN2A_1891) in Prochlorococcus (52) were significantly depleted in axenic cultures (Table S3) (p10)",
+      "prominence": "central",
+      "evidence": "\u201ctwo putative efflux transporters proposed to excrete citrate (PMN2A_1303) and glycolate (PMN2A_1891)\u201d (Results and Discussion, p10)",
       "mention_strain": "Prochlorococcus NATL2A",
       "strain": "Prochlorococcus NATL2A",
       "locus_tag": "PMN2A_1303",
@@ -220,14 +354,13 @@
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "PMN2A_1303, PMN2A_1891",
+      "surface_form": "putative glycolate efflux transporter",
       "gene_name": "",
       "identifiers": [
-        "PMN2A_1303",
         "PMN2A_1891"
       ],
-      "prominence": "peripheral",
-      "evidence": "transcripts for two putative efflux transporters proposed to excrete citrate (PMN2A_1303) and glycolate (PMN2A_1891) in Prochlorococcus (52) were significantly depleted in axenic cultures (Table S3) (p10)",
+      "prominence": "central",
+      "evidence": "\u201ctwo putative efflux transporters proposed to excrete citrate (PMN2A_1303) and glycolate (PMN2A_1891)\u201d (Results and Discussion, p10)",
       "mention_strain": "Prochlorococcus NATL2A",
       "strain": "Prochlorococcus NATL2A",
       "locus_tag": "PMN2A_1891",
@@ -235,13 +368,25 @@
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "mqo, PMN2A_1755",
+      "surface_form": "malate:quinone oxidoreductase (Mqo)",
       "gene_name": "mqo",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201ctranscripts for mqo and the proposed uptake transporter (PMN2A_1755) were significantly depleted in axenic cultures during extended darkness\u201d (Results and Discussion, p12)",
+      "mention_strain": "Prochlorococcus NATL2A",
+      "strain": "Prochlorococcus NATL2A",
+      "locus_tag": "PMN2A_1753",
+      "resolved_from": "mqo",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "proposed uptake transporter",
+      "gene_name": "",
       "identifiers": [
         "PMN2A_1755"
       ],
-      "prominence": "peripheral",
-      "evidence": "transcripts for mqo and the proposed uptake transporter (PMN2A_1755) were significantly depleted in axenic cultures during extended darkness (Table S3) (p12)",
+      "prominence": "central",
+      "evidence": "\u201ctranscripts for mqo and the proposed uptake transporter (PMN2A_1755) were significantly depleted in axenic cultures during extended darkness\u201d (Results and Discussion, p12)",
       "mention_strain": "Prochlorococcus NATL2A",
       "strain": "Prochlorococcus NATL2A",
       "locus_tag": "PMN2A_1755",
@@ -249,96 +394,225 @@
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "kefB, nhaP",
-      "gene_name": "kefB, nhaP",
+      "surface_form": "kefB",
+      "gene_name": "kefB",
       "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "enriched for transcripts encoding two putative Na+/H+ antiporters (kefB and nhaP; Table S3) (p13)",
+      "prominence": "central",
+      "evidence": "\u201ctwo putative Na+/H+ antiporters (kefB and nhaP; Table S3)\u201d (Results and Discussion, p13)",
       "mention_strain": "Prochlorococcus NATL2A",
       "strain": "Prochlorococcus NATL2A",
       "locus_tag": "PMN2A_1175",
-      "resolved_from": "kefB, nhaP",
+      "resolved_from": "kefB",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "nhaP",
+      "gene_name": "nhaP",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201ctwo putative Na+/H+ antiporters (kefB and nhaP; Table S3)\u201d (Results and Discussion, p13)",
+      "mention_strain": "Prochlorococcus NATL2A",
+      "strain": "Prochlorococcus NATL2A",
+      "locus_tag": "PMN2A_1805",
+      "resolved_from": "nhaP",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "iron starvation-induced chlorophyll binding protein",
+      "gene_name": "",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201can iron starvation-induced chlorophyll binding protein\u201d (Results and Discussion, p13)",
+      "mention_strain": "Prochlorococcus NATL2A",
+      "strain": "Prochlorococcus NATL2A",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "RubisCO large chain",
+      "gene_name": "rbcL",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201cRubisCO large and small chains\u201d (Results and Discussion, p13; symbol in Table 1, p8)",
+      "mention_strain": "Prochlorococcus NATL2A",
+      "strain": "Prochlorococcus NATL2A",
+      "locus_tag": "PMN2A_1879",
+      "resolved_from": "rbcL",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "RubisCO small chain",
+      "gene_name": "rbcS",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201cRubisCO large and small chains\u201d (Results and Discussion, p13; symbol in Table 1, p8)",
+      "mention_strain": "Prochlorococcus NATL2A",
+      "strain": "Prochlorococcus NATL2A",
+      "locus_tag": "PMN2A_1880",
+      "resolved_from": "rbcS",
       "resolution_method": "multi:v"
     }
   ],
   "pathways": [
     {
-      "surface_form": "oxidative pentose phosphate pathway",
-      "kegg_pathway_id_raw": "map00030",
-      "prominence": "central",
-      "evidence": "depletion of transcripts for genes involved in glycogen degradation, such as glgP, as well as the oxidative pentose phosphate pathway and the late steps of glycolysis (Table 1 and Table S3) (p7)",
-      "pathway_id": "ko00030",
-      "pathway_name": "pentose phosphate pathway",
-      "resolution_method": "id"
-    },
-    {
-      "surface_form": "glycolysis",
-      "kegg_pathway_id_raw": "map00010",
-      "prominence": "central",
-      "evidence": "depletion of transcripts for genes involved in ... the late steps of glycolysis (Table 1 and Table S3) (p7)",
-      "pathway_id": "ko00010",
-      "pathway_name": "glycolysis / gluconeogenesis",
-      "resolution_method": "id"
-    },
-    {
-      "surface_form": "fermentation",
-      "kegg_pathway_id_raw": "",
-      "prominence": "central",
-      "evidence": "enrichment of multiple fermentation-associated transcripts in the axenic cultures (Table 2) (p7)",
-      "pathway_id": null,
-      "pathway_name": null,
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "light reactions of photosynthesis (including photosystem I [PSI] and PSII components)",
+      "surface_form": "Photosynthesis",
       "kegg_pathway_id_raw": "map00195",
       "prominence": "central",
-      "evidence": "transcriptomes were enriched for genes involved in the light reactions of photosynthesis (including photosystem I [PSI] and PSII components) (p7)",
+      "evidence": "\u201cthe transcriptomes were enriched for genes involved in the light reactions of photosynthesis\u201d (Results and Discussion, pp6\u20137)",
       "pathway_id": "ko00195",
       "pathway_name": "photosynthesis",
       "resolution_method": "id"
     },
     {
-      "surface_form": "stringent response",
+      "surface_form": "Chlorophyll metabolism",
+      "kegg_pathway_id_raw": "map00860",
+      "prominence": "peripheral",
+      "evidence": "\u201ccocultured Prochlorococcus maintained higher levels of chlorophyll synthesis than the axenic cells\u201d (Results and Discussion, p4)",
+      "pathway_id": "ko00860",
+      "pathway_name": "porphyrin metabolism",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "Nicotinate and nicotinamide metabolism (NAD metabolism)",
+      "kegg_pathway_id_raw": "map00760",
+      "prominence": "peripheral",
+      "evidence": "\u201cCells were depleted in transcripts encoding a number of biosynthetic pathways, NAD metabolism genes, and ATP synthase subunits\u201d (Results and Discussion, p6)",
+      "pathway_id": "ko00760",
+      "pathway_name": "nicotinate and nicotinamide metabolism",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "Respiratory energy metabolism (oxidative phosphorylation)",
+      "kegg_pathway_id_raw": "map00190",
+      "prominence": "peripheral",
+      "evidence": "\u201cadenylate kinase, and respiratory functions\u201d (Results and Discussion, p7)",
+      "pathway_id": "ko00190",
+      "pathway_name": "oxidative phosphorylation",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "Starch and sucrose metabolism (glycogen metabolism)",
+      "kegg_pathway_id_raw": "map00500",
+      "prominence": "central",
+      "evidence": "\u201cdepletion of transcripts for genes involved in glycogen degradation, such as glgP\u201d (Results and Discussion, p7)",
+      "pathway_id": "ko00500",
+      "pathway_name": "starch and sucrose metabolism",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "Oxidative pentose phosphate pathway",
+      "kegg_pathway_id_raw": "map00030",
+      "prominence": "central",
+      "evidence": "\u201cthe oxidative pentose phosphate pathway was depleted under extended darkness in all cultures\u201d (Results and Discussion, p9)",
+      "pathway_id": "ko00030",
+      "pathway_name": "pentose phosphate pathway",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "Glycolysis",
+      "kegg_pathway_id_raw": "map00010",
+      "prominence": "central",
+      "evidence": "\u201cthe oxidative pentose phosphate pathway and the late steps of glycolysis\u201d (Results and Discussion, p7)",
+      "pathway_id": "ko00010",
+      "pathway_name": "glycolysis / gluconeogenesis",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "Fermentation",
       "kegg_pathway_id_raw": "",
       "prominence": "central",
-      "evidence": "activation of the stringent response, a conserved bacterial pathway that downregulates cellular growth in response to a variety of stress conditions (p8)",
+      "evidence": "\u201cthe enrichment of multiple fermentation-associated transcripts in the axenic cultures\u201d (Results and Discussion, p7)",
       "pathway_id": null,
       "pathway_name": null,
       "resolution_method": "unresolved"
     },
     {
-      "surface_form": "Entner-Doudoroff (ED) pathway",
-      "kegg_pathway_id_raw": "map00053",
+      "surface_form": "Stringent response",
+      "kegg_pathway_id_raw": "",
       "prominence": "central",
-      "evidence": "organic molecules could have been metabolized via the Entner-Doudoroff (ED) pathway, which has been proposed to be the primary means by which Prochlorococcus oxidizes glucose under mixotrophic conditions (59) (p9)",
-      "pathway_id": "ko00053",
-      "pathway_name": "ascorbate and aldarate metabolism",
+      "evidence": "\u201cdark activation of the stringent response, which was seen in the axenic cultures, did not occur similarly in cocultures\u201d (Results and Discussion, p10)",
+      "pathway_id": null,
+      "pathway_name": null,
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "DNA repair",
+      "kegg_pathway_id_raw": "",
+      "prominence": "peripheral",
+      "evidence": "\u201cgenes involved in DNA repair, such as recA, ruvB, mutS, and radA, were enriched only in the axenic cells\u201d (Results and Discussion, p8)",
+      "pathway_id": null,
+      "pathway_name": null,
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "Amino acid degradation and salvage",
+      "kegg_pathway_id_raw": "",
+      "prominence": "central",
+      "evidence": "\u201cdegradation/salvage pathways, such as those for amino acids, that could be used by the cell to process organic substrates\u201d (Results and Discussion, p9)",
+      "pathway_id": null,
+      "pathway_name": null,
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "Biosynthesis of amino acids",
+      "kegg_pathway_id_raw": "map01230",
+      "prominence": "central",
+      "evidence": "\u201cTranscripts involved in some amino acid and nucleotide biosynthetic pathways were depleted under extended darkness in the axenic cells, but not in the cocultures\u201d (Results, p9)",
+      "pathway_id": "ko01230",
+      "pathway_name": "biosynthesis of amino acids",
       "resolution_method": "id"
     },
     {
-      "surface_form": "Calvin cycle",
-      "kegg_pathway_id_raw": "map00710",
+      "surface_form": "Nucleotide metabolism (biosynthesis and salvage)",
+      "kegg_pathway_id_raw": "map01232",
+      "prominence": "central",
+      "evidence": "\u201cmost nucleotide biosynthesis occurs at night in Prochlorococcus\u201d (Results and Discussion, p9)",
+      "pathway_id": "ko01232",
+      "pathway_name": "nucleotide metabolism",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "ABC transporters",
+      "kegg_pathway_id_raw": "map02010",
       "prominence": "peripheral",
-      "evidence": "transcripts associated with a variety of metabolic pathways, including the Calvin cycle, glycolysis, fatty acid biosynthesis, glycogen metabolism, and photosynthesis (Table S4A) (p11)",
+      "evidence": "\u201ca number of ABC transporters of unknown substrate\u201d (Results and Discussion, p10)",
+      "pathway_id": "ko02010",
+      "pathway_name": "abc transporters",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "Carbon fixation in photosynthetic organisms (Calvin cycle)",
+      "kegg_pathway_id_raw": "map00710",
+      "prominence": "central",
+      "evidence": "\u201cincluding the Calvin cycle, glycolysis, fatty acid biosynthesis, glycogen metabolism, and photosynthesis\u201d (Results and Discussion, p11)",
       "pathway_id": "ko00710",
       "pathway_name": "carbon fixation by calvin cycle",
       "resolution_method": "id"
     },
     {
-      "surface_form": "fatty acid biosynthesis",
+      "surface_form": "Fatty acid biosynthesis",
       "kegg_pathway_id_raw": "map00061",
-      "prominence": "peripheral",
-      "evidence": "transcripts associated with a variety of metabolic pathways, including the Calvin cycle, glycolysis, fatty acid biosynthesis, glycogen metabolism, and photosynthesis (Table S4A) (p11)",
+      "prominence": "central",
+      "evidence": "\u201cincluding the Calvin cycle, glycolysis, fatty acid biosynthesis, glycogen metabolism, and photosynthesis\u201d (Results and Discussion, p11)",
       "pathway_id": "ko00061",
       "pathway_name": "fatty acid biosynthesis",
       "resolution_method": "id"
     },
     {
-      "surface_form": "glycogen metabolism",
+      "surface_form": "Malate uptake pathway",
       "kegg_pathway_id_raw": "",
-      "prominence": "peripheral",
-      "evidence": "transcripts associated with a variety of metabolic pathways, including the Calvin cycle, glycolysis, fatty acid biosynthesis, glycogen metabolism, and photosynthesis (Table S4A) (p11)",
+      "prominence": "central",
+      "evidence": "\u201cthe malate uptake pathway, which modulates redox balance by transferring electrons directly into the quinone pool\u201d (Results and Discussion, p12)",
+      "pathway_id": null,
+      "pathway_name": null,
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "KaiBC circadian timing system",
+      "kegg_pathway_id_raw": "",
+      "prominence": "central",
+      "evidence": "\u201cthe Prochlorococcus KaiBC timer cannot sustain free-running 24-h periodic oscillations\u201d (Results and Discussion, p10)",
       "pathway_id": null,
       "pathway_name": null,
       "resolution_method": "unresolved"

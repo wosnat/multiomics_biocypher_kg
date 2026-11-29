@@ -1,20 +1,25 @@
 Topics resolution report: Read 2017
 Strains: ['Prochlorococcus MED4']
 
-Genes:    14/15 resolved (93.3%)
-  methods: locus_tag:v=4, multi:v=10, unresolved=1
-Pathways: 0/2 resolved (0.0%)
-  methods: unresolved=2
+Genes:    7/16 resolved (43.8%)
+  methods: locus_tag:v=4, multi:v=3, unresolved=6, unspecified_strain=3
+Pathways: 7/7 resolved (100.0%)
+  methods: id=7
 
-Captured identifiers: 13  (truncated/bare-number: 0)
-Unresolved gene reasons: {'lookup_miss': 1}
+Captured identifiers: 10  (truncated/bare-number: 0)
+Unresolved gene reasons: {'lookup_miss': 5, 'descriptive_only': 1, 'unspecified_strain': 3}
     descriptive_only = function/enzyme phrase, no symbol or id (paper style)
     truncated_id_only = bare locus number, recoverable via strain prefix
     lookup_miss       = had a name/full id but no mapping match
+    unspecified_strain = no strain attribution and no strain-specific id
 
-Unresolved gene mentions (1):
+Unresolved gene mentions (9):
+  - ureA-C  [lookup_miss]  strain=Prochlorococcus MED4  ids=['ureA-C']
+  - urtA-E  [lookup_miss]  strain=Prochlorococcus MED4  ids=['urtA-E', 'Urt']
   - Hli10  [lookup_miss]  strain=Prochlorococcus MED4  ids=['Hli10']
-
-Unresolved pathway mentions (2):
-  - urea assimilation pathway  (raw id=—)
-  - cyanate assimilation pathway  (raw id=—)
+  - ammonium transporter Amt1  [lookup_miss]  strain=Prochlorococcus MED4  ids=['Amt1']
+  - ferredoxin-NADP reductase  [descriptive_only]  strain=Prochlorococcus MED4
+  - flavodoxin  [unspecified_strain]  strain=unspecified
+  - ferredoxin  [unspecified_strain]  strain=unspecified
+  - 16 S rRNA  [unspecified_strain]  strain=unspecified
+  - ribosomal protein S1  [lookup_miss]  strain=Prochlorococcus MED4  ids=['S1']

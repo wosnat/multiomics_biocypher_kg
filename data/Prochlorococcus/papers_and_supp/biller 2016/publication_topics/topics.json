@@ -6,123 +6,169 @@
       "Prochlorococcus NATL2A",
       "Alteromonas macleodii MIT1002"
     ],
-    "model": "gpt-4.1",
+    "model": "gpt-6.2-sol",
+    "n_chunks": 1,
+    "chunk_pages": 15,
     "self_assessment": "high",
-    "assessment_notes": "All genes and pathways were explicitly named in the main text or Table 2. Some gene symbols (e.g., hli, clpB) were not given locus tags.",
-    "uncaptured_identifiers": "some",
-    "uncaptured_identifiers_note": "Supplementary Table S2 likely lists additional locus tags and gene IDs not included here; Table 2 includes some locus tags not mapped to gene symbols.",
-    "extracted_at": "2026-06-04T10:19:58.546486",
-    "input_tokens": 21124,
-    "output_tokens": 4273
+    "uncaptured_identifiers": "many",
+    "uncaptured_identifiers_note": "Tables 2 and 4 print many symbols and locus tags for genes not individually named in the prose; Supplementary Tables S2 and S3 are cited but were not supplied.",
+    "extracted_at": "2026-11-29T09:41:44.867088",
+    "input_tokens": 22360,
+    "output_tokens": 9588
   },
   "genes": [
     {
-      "surface_form": "hli family of stress\u2013response proteins",
+      "surface_form": "high light inducible (hli) family",
       "gene_name": "hli",
+      "identifiers": [
+        "hli",
+        "PMN2A_0886"
+      ],
+      "strain": "Prochlorococcus NATL2A",
+      "prominence": "central",
+      "evidence": "\u201c12 encoded members of the high light inducible (hli) family of stress-responsive proteins\u201d (Results and Discussion, p. 2834)"
+    },
+    {
+      "surface_form": "catalase gene",
+      "gene_name": "",
       "identifiers": [],
       "strain": "Prochlorococcus NATL2A",
       "prominence": "central",
-      "evidence": "depletion of transcripts encoding DNA repair enzymes and many members of the \u2018high light inducible\u2019 family of stress\u2013response proteins (Abstract, p1)"
+      "evidence": "\u201cthe evolutionary loss of the catalase gene in Prochlorococcus\u201d (Results and Discussion, p. 2840; discussed as absent)"
     },
     {
       "surface_form": "DnaJ chaperone",
       "gene_name": "dnaJ",
       "identifiers": [
+        "DnaJ",
         "dnaJ"
       ],
       "strain": "Prochlorococcus NATL2A",
-      "prominence": "peripheral",
-      "evidence": "multiple DNA repair enzymes, including the DnaJ chaperone... were transcriptionally depleted in co-culture (p5, Table 2)"
+      "prominence": "central",
+      "evidence": "\u201cincluding the DnaJ chaperone\u201d (Results and Discussion, p. 2835; symbol in Table 2)"
     },
     {
-      "surface_form": "deoxyribodipyrimidine photolyase",
+      "surface_form": "putative deoxyribodipyrimidine photolyase",
       "gene_name": "phr",
       "identifiers": [
         "phr"
       ],
       "strain": "Prochlorococcus NATL2A",
-      "prominence": "peripheral",
-      "evidence": "a putative deoxyribodipyrimidine photolyase... were transcriptionally depleted in co-culture (p5, Table 2)"
+      "prominence": "central",
+      "evidence": "\u201ca putative deoxyribodipyrimidine photolyase\u201d (Results and Discussion, p. 2835; symbol in Table 2)"
     },
     {
       "surface_form": "RecG helicase",
       "gene_name": "recG",
       "identifiers": [
+        "RecG",
         "recG"
       ],
       "strain": "Prochlorococcus NATL2A",
-      "prominence": "peripheral",
-      "evidence": "the RecG helicase... were transcriptionally depleted in co-culture (p5, Table 2)"
+      "prominence": "central",
+      "evidence": "\u201cthe RecG helicase and the error-prone DNA repair protein UmuD were transcriptionally depleted in co-culture\u201d (Results and Discussion, p. 2835; symbols in Table 2)"
     },
     {
-      "surface_form": "UmuD",
+      "surface_form": "error-prone DNA repair protein UmuD",
       "gene_name": "umuD",
       "identifiers": [
+        "UmuD",
         "umuD"
       ],
       "strain": "Prochlorococcus NATL2A",
-      "prominence": "peripheral",
-      "evidence": "the error-prone DNA repair protein UmuD were transcriptionally depleted in co-culture (p5, Table 2)"
+      "prominence": "central",
+      "evidence": "\u201cthe error-prone DNA repair protein UmuD were transcriptionally depleted in co-culture\u201d (Results and Discussion, p. 2835; symbol in Table 2)"
     },
     {
       "surface_form": "ClpB chaperone",
       "gene_name": "clpB",
-      "identifiers": [],
+      "identifiers": [
+        "ClpB"
+      ],
       "strain": "Prochlorococcus NATL2A",
-      "prominence": "peripheral",
-      "evidence": "other stress-associated transcripts encoding the ClpB chaperone... also decreased in relative abundance (p5)"
+      "prominence": "central",
+      "evidence": "\u201cthe ClpB chaperone (which helps to refold stress-damaged proteins)\u201d (Results and Discussion, p. 2835)"
     },
     {
       "surface_form": "alkyl hydroperoxide reductase",
       "gene_name": "",
       "identifiers": [],
       "strain": "Prochlorococcus NATL2A",
-      "prominence": "peripheral",
-      "evidence": "an alkyl hydroperoxide reductase... also decreased in relative abundance (p5)"
+      "prominence": "central",
+      "evidence": "\u201can alkyl hydroperoxide reductase and multiple putative oxidoreductases also decreased in relative abundance\u201d (Results and Discussion, p. 2835)"
     },
     {
-      "surface_form": "PSI subunits",
+      "surface_form": "PSII D1 protein",
       "gene_name": "",
       "identifiers": [
-        "psaD",
-        "psaF",
-        "psaI",
-        "psaJ",
-        "psaL"
+        "D1"
+      ],
+      "strain": "Prochlorococcus NATL2A",
+      "prominence": "peripheral",
+      "evidence": "\u201ctranscripts encoding the PSII D1 and D2 proteins, which are sensitive to oxidative damage\u201d (Results and Discussion, p. 2836)"
+    },
+    {
+      "surface_form": "PSII D2 protein",
+      "gene_name": "",
+      "identifiers": [
+        "D2"
+      ],
+      "strain": "Prochlorococcus NATL2A",
+      "prominence": "peripheral",
+      "evidence": "\u201ctranscripts encoding the PSII D1 and D2 proteins, which are sensitive to oxidative damage\u201d (Results and Discussion, p. 2836)"
+    },
+    {
+      "surface_form": "phycoerythrin subunit",
+      "gene_name": "",
+      "identifiers": [
+        "PMN2A_1678"
+      ],
+      "strain": "Prochlorococcus NATL2A",
+      "prominence": "peripheral",
+      "evidence": "\u201ccytochromes and cytochrome oxidase, and a phycoerythrin subunit (PMN2A_1678)\u201d (Results and Discussion, p. 2836)"
+    },
+    {
+      "surface_form": "PSI assembly protein Ycf3",
+      "gene_name": "ycf3",
+      "identifiers": [
+        "Ycf3",
+        "ycf3"
       ],
       "strain": "Prochlorococcus NATL2A",
       "prominence": "central",
-      "evidence": "notable changes were seen in transcripts encoding components of the photosynthetic apparatus (particularly, an increase in PSI subunits...) (Abstract, p1; Table 2)"
+      "evidence": "\u201ctranscripts for numerous PSI subunits, as well as the PSI assembly protein Ycf3, were enriched during co-culture\u201d (Results and Discussion, p. 2836; symbol in Table 2)"
     },
     {
-      "surface_form": "chlorophyll synthesis enzymes",
-      "gene_name": "",
+      "surface_form": "cytochrome b559 subunit PsbF",
+      "gene_name": "psbF",
       "identifiers": [
-        "chlL",
-        "chlN"
+        "PsbF",
+        "psbF"
       ],
       "strain": "Prochlorococcus NATL2A",
       "prominence": "central",
-      "evidence": "notable changes were seen in transcripts encoding... chlorophyll synthesis enzymes (Abstract, p1; Table 2)"
+      "evidence": "\u201cthe cytochrome b559 subunit PsbF and a PSII assembly protein, Psb27\u201d (Results and Discussion, p. 2836; psbF in Table 2)"
     },
     {
-      "surface_form": "PSII D1 and D2 proteins",
-      "gene_name": "psbA, psbD",
-      "identifiers": [],
+      "surface_form": "PSII assembly protein Psb27",
+      "gene_name": "psb27",
+      "identifiers": [
+        "Psb27"
+      ],
       "strain": "Prochlorococcus NATL2A",
-      "prominence": "peripheral",
-      "evidence": "no significant change in... the expression of transcripts encoding the PSII D1 and D2 proteins (p6)"
+      "prominence": "central",
+      "evidence": "\u201cthe cytochrome b559 subunit PsbF and a PSII assembly protein, Psb27\u201d (Results and Discussion, p. 2836)"
     },
     {
-      "surface_form": "RuBisCO operon regulator",
+      "surface_form": "transcriptional regulator for the RuBisCO operon",
       "gene_name": "rbcR",
       "identifiers": [
         "rbcR",
         "PMN2A_1513"
       ],
       "strain": "Prochlorococcus NATL2A",
-      "prominence": "peripheral",
-      "evidence": "the transcriptional regulator for the RuBisCO operon (rbcR, PMN2A_1513) simultaneously decreased in abundance (p6)"
+      "prominence": "central",
+      "evidence": "\u201cthe transcriptional regulator for the RuBisCO operon (rbcR, PMN2A_1513) simultaneously decreased in abundance\u201d (Results and Discussion, p. 2836)"
     },
     {
       "surface_form": "RuBisCO subunits",
@@ -130,55 +176,17 @@
       "identifiers": [],
       "strain": "Prochlorococcus NATL2A",
       "prominence": "peripheral",
-      "evidence": "no significant changes in transcript abundance for the RuBisCO subunits (p6)"
+      "evidence": "\u201cwithout any significant changes in transcript abundance for the RuBisCO subunits\u201d (Results and Discussion, p. 2836)"
     },
     {
-      "surface_form": "NAD(P)H-quinone oxidoreductase",
-      "gene_name": "",
-      "identifiers": [],
+      "surface_form": "plastiquinol terminal oxidase",
+      "gene_name": "PTOX",
+      "identifiers": [
+        "PTOX"
+      ],
       "strain": "Prochlorococcus NATL2A",
-      "prominence": "peripheral",
-      "evidence": "significant enrichment for transcripts encoding proteins involved in photosynthetic electron transfer, such as for subunits of NAD(P)H-quinone oxidoreductase (p6)"
-    },
-    {
-      "surface_form": "NADH-ubiquinone/plastoquinone",
-      "gene_name": "",
-      "identifiers": [],
-      "strain": "Prochlorococcus NATL2A",
-      "prominence": "peripheral",
-      "evidence": "significant enrichment for transcripts encoding proteins involved in... NADH-ubiquinone/plastoquinone (p6)"
-    },
-    {
-      "surface_form": "plastiquinol terminal oxidase (PTOX)",
-      "gene_name": "",
-      "identifiers": [],
-      "strain": "Prochlorococcus NATL2A",
-      "prominence": "peripheral",
-      "evidence": "Transcripts encoding the plastiquinol terminal oxidase (PTOX) were also less abundant following 24 and 48 h of co-culture (p6)"
-    },
-    {
-      "surface_form": "ribosomal proteins",
-      "gene_name": "",
-      "identifiers": [],
-      "strain": "Prochlorococcus NATL2A",
-      "prominence": "peripheral",
-      "evidence": "increases in transcripts for multiple ribosomal proteins (p7)"
-    },
-    {
-      "surface_form": "chorismate pathway genes",
-      "gene_name": "",
-      "identifiers": [],
-      "strain": "Prochlorococcus NATL2A",
-      "prominence": "peripheral",
-      "evidence": "enzymes involved in amino acid biosynthesis pathways (specifically genes in the chorismate pathway...) (p7)"
-    },
-    {
-      "surface_form": "tricarboxylic acid cycle enzymes",
-      "gene_name": "",
-      "identifiers": [],
-      "strain": "Prochlorococcus NATL2A",
-      "prominence": "peripheral",
-      "evidence": "transcripts encoding multiple tricarboxylic acid cycle enzymes... were also enriched (p7)"
+      "prominence": "central",
+      "evidence": "\u201cTranscripts encoding the plastiquinol terminal oxidase (PTOX) were also less abundant following 24 and 48 h of co-culture.\u201d (Results and Discussion, p. 2836)"
     },
     {
       "surface_form": "glycogen debranching enzyme",
@@ -186,7 +194,7 @@
       "identifiers": [],
       "strain": "Prochlorococcus NATL2A",
       "prominence": "peripheral",
-      "evidence": "glycolysis enzymes (including both a glycogen debranching enzyme and glucose-6-phosphate isomerase) (p7)"
+      "evidence": "\u201cglycolysis enzymes (including both a glycogen debranching enzyme and glucose-6-phosphate isomerase)\u201d (Results and Discussion, p. 2837)"
     },
     {
       "surface_form": "glucose-6-phosphate isomerase",
@@ -196,48 +204,58 @@
       ],
       "strain": "Prochlorococcus NATL2A",
       "prominence": "peripheral",
-      "evidence": "glycolysis enzymes (including both a glycogen debranching enzyme and glucose-6-phosphate isomerase) (p7, Table 2)"
+      "evidence": "\u201ca glycogen debranching enzyme and glucose-6-phosphate isomerase\u201d (Results and Discussion, p. 2837; pgi in Table 2)"
     },
     {
-      "surface_form": "NAD biosynthesis enzymes",
-      "gene_name": "",
+      "surface_form": "DnaE",
+      "gene_name": "dnaE",
       "identifiers": [
-        "nadC",
-        "nadD"
+        "DnaE"
       ],
       "strain": "Prochlorococcus NATL2A",
       "prominence": "peripheral",
-      "evidence": "NAD biosynthesis enzymes were also enriched in the presence of the heterotroph (p7, Table 2)"
-    },
-    {
-      "surface_form": "DnaE, DNA polymerase III subunit",
-      "gene_name": "dnaE",
-      "identifiers": [],
-      "strain": "Prochlorococcus NATL2A",
-      "prominence": "peripheral",
-      "evidence": "DnaE, a subunit of DNA polymerase III, exhibited increased transcript abundance (p7)"
+      "evidence": "\u201cDnaE, a subunit of DNA polymerase III, exhibited increased transcript abundance across multiple time points\u201d (Results and Discussion, p. 2837)"
     },
     {
       "surface_form": "DnaB replicative helicase",
       "gene_name": "dnaB",
       "identifiers": [
+        "DnaB",
         "dnaB"
       ],
       "strain": "Prochlorococcus NATL2A",
       "prominence": "peripheral",
-      "evidence": "the DnaB replicative helicase was transcriptionally depleted (p7, Table 2)"
+      "evidence": "\u201cthe DnaB replicative helicase was transcriptionally depleted\u201d (Results and Discussion, p. 2837; symbol in Table 2)"
     },
     {
-      "surface_form": "ABC-type transporters",
+      "surface_form": "ABC-type transporter component PMN2A_1780",
       "gene_name": "",
       "identifiers": [
-        "PMN2A_1780",
-        "PMN2A_1891",
+        "PMN2A_1780"
+      ],
+      "strain": "Prochlorococcus NATL2A",
+      "prominence": "central",
+      "evidence": "\u201ctransporters (PMN2A_1780 and PMN2A_1891) increased in Prochlorococcus\u201d (Results and Discussion, p. 2837)"
+    },
+    {
+      "surface_form": "ABC-type transporter component PMN2A_1891",
+      "gene_name": "",
+      "identifiers": [
+        "PMN2A_1891"
+      ],
+      "strain": "Prochlorococcus NATL2A",
+      "prominence": "central",
+      "evidence": "\u201ctransporters (PMN2A_1780 and PMN2A_1891) increased in Prochlorococcus\u201d (Results and Discussion, p. 2837)"
+    },
+    {
+      "surface_form": "ABC-type transporter component PMN2A_1455",
+      "gene_name": "",
+      "identifiers": [
         "PMN2A_1455"
       ],
       "strain": "Prochlorococcus NATL2A",
-      "prominence": "peripheral",
-      "evidence": "components for at two ABC-type transporters (PMN2A_1780 and PMN2A_1891) increased... PMN2A_1455 decreased (p7)"
+      "prominence": "central",
+      "evidence": "\u201cwhereas another, PMN2A_1455, decreased\u201d (Results and Discussion, p. 2837)"
     },
     {
       "surface_form": "putative Mn2+/Fe2+ transporter",
@@ -246,204 +264,552 @@
         "PMN2A_0237"
       ],
       "strain": "Prochlorococcus NATL2A",
-      "prominence": "peripheral",
-      "evidence": "A putative Mn2+/Fe2+ transporter, PMN2A_0237, was also significantly transcriptionally enriched (p7)"
+      "prominence": "central",
+      "evidence": "\u201cA putative Mn2+/Fe2+ transporter, PMN2A_0237, was also significantly transcriptionally enriched\u201d (Results and Discussion, p. 2837)"
     },
     {
-      "surface_form": "SecA, SecE",
-      "gene_name": "secA, secE",
+      "surface_form": "preprotein translocase component SecA",
+      "gene_name": "secA",
       "identifiers": [
-        "secA",
+        "SecA",
+        "secA"
+      ],
+      "strain": "Prochlorococcus NATL2A",
+      "prominence": "central",
+      "evidence": "\u201ccomponent SecA, the SecE component of the preprotein transport channel\u201d (Results and Discussion, p. 2837; symbols in Table 2)"
+    },
+    {
+      "surface_form": "SecE component of the preprotein transport channel",
+      "gene_name": "secE",
+      "identifiers": [
+        "SecE",
         "secE"
       ],
       "strain": "Prochlorococcus NATL2A",
-      "prominence": "peripheral",
-      "evidence": "transcripts encoding the secreted preprotein translocase component SecA, the SecE component... increased (p7, Table 2)"
+      "prominence": "central",
+      "evidence": "\u201cthe SecE component of the preprotein transport channel\u201d (Results and Discussion, p. 2837; symbol in Table 2)"
     },
     {
-      "surface_form": "outer membrane transporter",
+      "surface_form": "putative outer membrane transporter",
       "gene_name": "",
       "identifiers": [
         "PMN2A_1465"
       ],
       "strain": "Prochlorococcus NATL2A",
-      "prominence": "peripheral",
-      "evidence": "a putative outer membrane transporter (PMN2A_1465) increased (p7)"
+      "prominence": "central",
+      "evidence": "\u201ca putative outer membrane transporter (PMN2A_1465) increased\u201d (Results and Discussion, p. 2837)"
     },
     {
-      "surface_form": "outer membrane import channel",
+      "surface_form": "putative outer membrane import channel",
       "gene_name": "",
       "identifiers": [
         "PMN2A_0909"
       ],
       "strain": "Prochlorococcus NATL2A",
-      "prominence": "peripheral",
-      "evidence": "Transcripts for a putative outer membrane import channel (PMN2A_0909) also significantly increased (p7)"
+      "prominence": "central",
+      "evidence": "\u201couter membrane import channel (PMN2A_0909) also significantly increased during co-culture\u201d (Results and Discussion, p. 2837)"
     },
     {
-      "surface_form": "Vitamin B12 biosynthesis proteins",
-      "gene_name": "",
+      "surface_form": "B12-independent MetE methionine synthetase",
+      "gene_name": "metE",
       "identifiers": [
-        "PMN2A_0380",
-        "PMN2A_1611",
-        "PMN2A_1855"
+        "MetE"
       ],
-      "strain": "Prochlorococcus NATL2A",
-      "prominence": "peripheral",
-      "evidence": "increased abundance of transcripts encoding multiple B12 synthesis proteins (p7, Table 2)"
+      "strain": "Alteromonas macleodii MIT1002",
+      "prominence": "central",
+      "evidence": "\u201cit encodes the B12-independent MetE methionine synthetase\u201d (Results and Discussion, p. 2837)"
     },
     {
-      "surface_form": "MetE, MetH methionine synthetase",
-      "gene_name": "metE, metH",
-      "identifiers": [],
+      "surface_form": "B12-dependent MetH methionine synthetase",
+      "gene_name": "metH",
+      "identifiers": [
+        "MetH"
+      ],
       "strain": "Alteromonas macleodii MIT1002",
-      "prominence": "peripheral",
-      "evidence": "encodes the B12-independent MetE methionine synthetase... also encodes the B12-dependent MetH methionine synthetase (p7)"
+      "prominence": "central",
+      "evidence": "\u201cMetH methionine synthetase, an isoform of MetE\u201d (Results and Discussion, p. 2837)"
     },
     {
       "surface_form": "PhoB transcription factor",
       "gene_name": "phoB",
-      "identifiers": [],
-      "strain": "Prochlorococcus NATL2A",
-      "prominence": "peripheral",
-      "evidence": "Transcripts for the PhoB transcription factor... were significantly less abundant in Prochlorococcus cells (p7)"
-    },
-    {
-      "surface_form": "PhoH",
-      "gene_name": "phoH",
-      "identifiers": [],
-      "strain": "Prochlorococcus NATL2A",
-      "prominence": "peripheral",
-      "evidence": "the phosphate starvation-inducible protein PhoH was also significantly less abundant (p7)"
-    },
-    {
-      "surface_form": "urease subunits",
-      "gene_name": "ureA, ureB",
       "identifiers": [
-        "ureA",
+        "PhoB",
+        "phoB"
+      ],
+      "strain": "Prochlorococcus NATL2A",
+      "prominence": "central",
+      "evidence": "\u201cphoB transcripts remained transcriptionally depleted throughout the rest of the experiment\u201d (Results and Discussion, p. 2837)"
+    },
+    {
+      "surface_form": "phosphate starvation-inducible protein PhoH",
+      "gene_name": "phoH",
+      "identifiers": [
+        "PhoH"
+      ],
+      "strain": "Prochlorococcus NATL2A",
+      "prominence": "central",
+      "evidence": "\u201cinducible protein PhoH was also significantly less abundant after both 24 and 48 h of co-culture\u201d (Results and Discussion, p. 2837)"
+    },
+    {
+      "surface_form": "urease subunit ureA",
+      "gene_name": "ureA",
+      "identifiers": [
+        "ureA"
+      ],
+      "strain": "Prochlorococcus NATL2A",
+      "prominence": "peripheral",
+      "evidence": "\u201ctwo urease subunits (ureA, ureB) were also transcriptionally depleted after 48 h in co-culture\u201d (Results and Discussion, p. 2837)"
+    },
+    {
+      "surface_form": "urease subunit ureB",
+      "gene_name": "ureB",
+      "identifiers": [
         "ureB"
       ],
       "strain": "Prochlorococcus NATL2A",
       "prominence": "peripheral",
-      "evidence": "two urease subunits (ureA, ureB) were also transcriptionally depleted after 48 h in co-culture (p8, Table 2)"
+      "evidence": "\u201ctwo urease subunits (ureA, ureB) were also transcriptionally depleted after 48 h in co-culture\u201d (Results and Discussion, p. 2837)"
+    },
+    {
+      "surface_form": "sigma factor PMN2A_0013",
+      "gene_name": "",
+      "identifiers": [
+        "PMN2A_0013"
+      ],
+      "strain": "Prochlorococcus NATL2A",
+      "prominence": "central",
+      "evidence": "\u201cincluding four sigma factors (PMN2A_0013, PMN2A_1207, PMN2A_1305, PMN2A_1829)\u201d (Results and Discussion, p. 2838)"
+    },
+    {
+      "surface_form": "sigma factor PMN2A_1207",
+      "gene_name": "",
+      "identifiers": [
+        "PMN2A_1207"
+      ],
+      "strain": "Prochlorococcus NATL2A",
+      "prominence": "central",
+      "evidence": "\u201cincluding four sigma factors (PMN2A_0013, PMN2A_1207, PMN2A_1305, PMN2A_1829)\u201d (Results and Discussion, p. 2838)"
+    },
+    {
+      "surface_form": "sigma factor PMN2A_1305",
+      "gene_name": "",
+      "identifiers": [
+        "PMN2A_1305"
+      ],
+      "strain": "Prochlorococcus NATL2A",
+      "prominence": "central",
+      "evidence": "\u201cincluding four sigma factors (PMN2A_0013, PMN2A_1207, PMN2A_1305, PMN2A_1829)\u201d (Results and Discussion, p. 2838)"
+    },
+    {
+      "surface_form": "sigma factor PMN2A_1829",
+      "gene_name": "",
+      "identifiers": [
+        "PMN2A_1829"
+      ],
+      "strain": "Prochlorococcus NATL2A",
+      "prominence": "central",
+      "evidence": "\u201cincluding four sigma factors (PMN2A_0013, PMN2A_1207, PMN2A_1305, PMN2A_1829)\u201d (Results and Discussion, p. 2838)"
     },
     {
       "surface_form": "NrdR transcription factor",
       "gene_name": "nrdR",
       "identifiers": [
+        "NrdR",
         "nrdR"
       ],
       "strain": "Prochlorococcus NATL2A",
-      "prominence": "peripheral",
-      "evidence": "NrdR transcription factor... was both transcriptionally enriched in the co-cultures (p8, Table 2)"
+      "prominence": "central",
+      "evidence": "\u201cthe NrdR transcription factor (involved in regulating ribonucleotide reductase expression\u201d (Results and Discussion, p. 2838; symbol in Table 2)"
     },
     {
-      "surface_form": "AbrB-family regulator",
+      "surface_form": "putative AbrB-family regulator",
       "gene_name": "",
       "identifiers": [],
       "strain": "Prochlorococcus NATL2A",
       "prominence": "peripheral",
-      "evidence": "a putative AbrB-family regulator were both transcriptionally enriched in the co-cultures (p8)"
+      "evidence": "\u201cAbrB-family regulator were both transcriptionally enriched in the co-cultures\u201d (Results and Discussion, p. 2838)"
     },
     {
-      "surface_form": "GntR-like transcription factor",
+      "surface_form": "putative GntR-like transcription factor",
       "gene_name": "",
       "identifiers": [],
       "strain": "Prochlorococcus NATL2A",
       "prominence": "peripheral",
-      "evidence": "a putative GntR-like transcription factor was found to be depleted after 24 h (p8)"
+      "evidence": "\u201ctranscription factor was found to be depleted after 24 h\u201d (Results and Discussion, p. 2838, sentence on the GntR-like factor)"
     },
     {
-      "surface_form": "Rho",
+      "surface_form": "Rho transcription termination factor",
       "gene_name": "rho",
-      "identifiers": [],
+      "identifiers": [
+        "Rho"
+      ],
       "strain": "Prochlorococcus NATL2A",
-      "prominence": "peripheral",
-      "evidence": "the abundance of Rho transcripts... decreased after 24 h of co-culture (p8)"
+      "prominence": "central",
+      "evidence": "\u201cthe abundance of Rho transcripts, a gene that has an important role in regulating transcriptional termination\u201d (Results and Discussion, p. 2838)"
     },
     {
       "surface_form": "LdpA",
       "gene_name": "ldpA",
-      "identifiers": [],
+      "identifiers": [
+        "LdpA"
+      ],
       "strain": "Prochlorococcus NATL2A",
-      "prominence": "peripheral",
-      "evidence": "transcripts encoding LdpA, an input sensor to the circadian clock... were significantly less abundant following 24 h of co-culture (p8)"
+      "prominence": "central",
+      "evidence": "\u201ctranscripts encoding LdpA, an input sensor to the circadian clock\u201d (Results and Discussion, p. 2838)"
     },
     {
       "surface_form": "KaiB",
       "gene_name": "kaiB",
-      "identifiers": [],
+      "identifiers": [
+        "KaiB"
+      ],
       "strain": "Prochlorococcus NATL2A",
+      "prominence": "central",
+      "evidence": "\u201ctranscripts for KaiB, one of the central circadian clock proteins, were less abundant after 48 h\u201d (Results and Discussion, p. 2838)"
+    },
+    {
+      "surface_form": "hsp20",
+      "gene_name": "hsp20",
+      "identifiers": [
+        "hsp20"
+      ],
+      "strain": "Alteromonas macleodii MIT1002",
       "prominence": "peripheral",
-      "evidence": "transcripts for KaiB, one of the central circadian clock proteins, were less abundant after 48 h (p8)"
+      "evidence": "\u201cthose encoding heat shock (hsp20), cold shock (cspG) and phage shock proteins\u201d (Results and Discussion, p. 2839)"
+    },
+    {
+      "surface_form": "cspG",
+      "gene_name": "cspG",
+      "identifiers": [
+        "cspG"
+      ],
+      "strain": "Alteromonas macleodii MIT1002",
+      "prominence": "peripheral",
+      "evidence": "\u201ccold shock (cspG) and phage shock proteins\u201d (Results and Discussion, p. 2839)"
+    },
+    {
+      "surface_form": "radC",
+      "gene_name": "radC",
+      "identifiers": [
+        "radC"
+      ],
+      "strain": "Alteromonas macleodii MIT1002",
+      "prominence": "peripheral",
+      "evidence": "\u201cDNA repair (radC, alkA), all increased in co-culture\u201d (Results and Discussion, p. 2839)"
+    },
+    {
+      "surface_form": "alkA",
+      "gene_name": "alkA",
+      "identifiers": [
+        "alkA"
+      ],
+      "strain": "Alteromonas macleodii MIT1002",
+      "prominence": "peripheral",
+      "evidence": "\u201cDNA repair (radC, alkA), all increased in co-culture\u201d (Results and Discussion, p. 2839)"
+    },
+    {
+      "surface_form": "stringent starvation protein A",
+      "gene_name": "",
+      "identifiers": [],
+      "strain": "Alteromonas macleodii MIT1002",
+      "prominence": "central",
+      "evidence": "\u201ctranscriptional enrichment for stringent starvation protein A, further indicating that the population might have been starved for some nutrient\u201d (Results and Discussion, p. 2839)"
+    },
+    {
+      "surface_form": "tonB transporters",
+      "gene_name": "tonB",
+      "identifiers": [
+        "tonB"
+      ],
+      "strain": "Alteromonas macleodii MIT1002",
+      "prominence": "peripheral",
+      "evidence": "\u201ccholine and tonB transporters for iron uptake\u201d (Results and Discussion, p. 2839)"
+    },
+    {
+      "surface_form": "phoA",
+      "gene_name": "phoA",
+      "identifiers": [
+        "phoA"
+      ],
+      "strain": "Alteromonas macleodii MIT1002",
+      "prominence": "central",
+      "evidence": "\u201crepresenting phosphorous uptake genes (phoA, phoH, pstS) also consistently increased in relative abundance\u201d (Results and Discussion, p. 2839)"
+    },
+    {
+      "surface_form": "phoH",
+      "gene_name": "phoH",
+      "identifiers": [
+        "phoH"
+      ],
+      "strain": "Alteromonas macleodii MIT1002",
+      "prominence": "central",
+      "evidence": "\u201crepresenting phosphorous uptake genes (phoA, phoH, pstS) also consistently increased in relative abundance\u201d (Results and Discussion, p. 2839)"
+    },
+    {
+      "surface_form": "pstS",
+      "gene_name": "pstS",
+      "identifiers": [
+        "pstS"
+      ],
+      "strain": "Alteromonas macleodii MIT1002",
+      "prominence": "central",
+      "evidence": "\u201crepresenting phosphorous uptake genes (phoA, phoH, pstS) also consistently increased in relative abundance\u201d (Results and Discussion, p. 2839)"
+    },
+    {
+      "surface_form": "pck",
+      "gene_name": "pck",
+      "identifiers": [
+        "pck"
+      ],
+      "strain": "Alteromonas macleodii MIT1002",
+      "prominence": "peripheral",
+      "evidence": "\u201ccentral metabolism (for example, pck, ndh, gnd, gapA\u201d (Results and Discussion, p. 2839)"
+    },
+    {
+      "surface_form": "ndh",
+      "gene_name": "ndh",
+      "identifiers": [
+        "ndh"
+      ],
+      "strain": "Alteromonas macleodii MIT1002",
+      "prominence": "peripheral",
+      "evidence": "\u201ccentral metabolism (for example, pck, ndh, gnd, gapA\u201d (Results and Discussion, p. 2839)"
+    },
+    {
+      "surface_form": "gnd",
+      "gene_name": "gnd",
+      "identifiers": [
+        "gnd"
+      ],
+      "strain": "Alteromonas macleodii MIT1002",
+      "prominence": "peripheral",
+      "evidence": "\u201ccentral metabolism (for example, pck, ndh, gnd, gapA\u201d (Results and Discussion, p. 2839)"
+    },
+    {
+      "surface_form": "gapA",
+      "gene_name": "gapA",
+      "identifiers": [
+        "gapA"
+      ],
+      "strain": "Alteromonas macleodii MIT1002",
+      "prominence": "peripheral",
+      "evidence": "\u201ccentral metabolism (for example, pck, ndh, gnd, gapA\u201d (Results and Discussion, p. 2839)"
+    },
+    {
+      "surface_form": "dnaA",
+      "gene_name": "dnaA",
+      "identifiers": [
+        "dnaA"
+      ],
+      "strain": "Alteromonas macleodii MIT1002",
+      "prominence": "peripheral",
+      "evidence": "\u201creplication and cell division proteins (dnaA, scpB, holB, zipA, ftsH, ftsJ\u201d (Results and Discussion, p. 2839)"
+    },
+    {
+      "surface_form": "scpB",
+      "gene_name": "scpB",
+      "identifiers": [
+        "scpB"
+      ],
+      "strain": "Alteromonas macleodii MIT1002",
+      "prominence": "peripheral",
+      "evidence": "\u201creplication and cell division proteins (dnaA, scpB, holB, zipA, ftsH, ftsJ\u201d (Results and Discussion, p. 2839)"
+    },
+    {
+      "surface_form": "holB",
+      "gene_name": "holB",
+      "identifiers": [
+        "holB"
+      ],
+      "strain": "Alteromonas macleodii MIT1002",
+      "prominence": "peripheral",
+      "evidence": "\u201creplication and cell division proteins (dnaA, scpB, holB, zipA, ftsH, ftsJ\u201d (Results and Discussion, p. 2839)"
+    },
+    {
+      "surface_form": "zipA",
+      "gene_name": "zipA",
+      "identifiers": [
+        "zipA"
+      ],
+      "strain": "Alteromonas macleodii MIT1002",
+      "prominence": "peripheral",
+      "evidence": "\u201creplication and cell division proteins (dnaA, scpB, holB, zipA, ftsH, ftsJ\u201d (Results and Discussion, p. 2839)"
+    },
+    {
+      "surface_form": "ftsH",
+      "gene_name": "ftsH",
+      "identifiers": [
+        "ftsH"
+      ],
+      "strain": "Alteromonas macleodii MIT1002",
+      "prominence": "peripheral",
+      "evidence": "\u201creplication and cell division proteins (dnaA, scpB, holB, zipA, ftsH, ftsJ\u201d (Results and Discussion, p. 2839)"
+    },
+    {
+      "surface_form": "ftsJ",
+      "gene_name": "ftsJ",
+      "identifiers": [
+        "ftsJ"
+      ],
+      "strain": "Alteromonas macleodii MIT1002",
+      "prominence": "peripheral",
+      "evidence": "\u201creplication and cell division proteins (dnaA, scpB, holB, zipA, ftsH, ftsJ\u201d (Results and Discussion, p. 2839)"
+    },
+    {
+      "surface_form": "catalase-peroxidase",
+      "gene_name": "katG",
+      "identifiers": [
+        "katG"
+      ],
+      "strain": "Alteromonas macleodii MIT1002",
+      "prominence": "central",
+      "evidence": "\u201cwe also observed a significant increase in the abundance of catalase-peroxidase transcripts\u201d (Results and Discussion, p. 2840; symbol in Table 4)"
     }
   ],
   "pathways": [
     {
-      "surface_form": "Vitamin B12 biosynthesis",
-      "kegg_pathway_id": "",
-      "prominence": "peripheral",
-      "evidence": "Vitamin B12 biosynthesis... increased abundance during co-culture (Table 2, p5)"
-    },
-    {
-      "surface_form": "Transcription regulation",
-      "kegg_pathway_id": "",
-      "prominence": "peripheral",
-      "evidence": "Transcription regulation... increased abundance during co-culture (Table 2, p5)"
-    },
-    {
-      "surface_form": "Generation of precursor metabolites and energy",
-      "kegg_pathway_id": "",
-      "prominence": "peripheral",
-      "evidence": "Generation of precursor metabolites and energy... increased abundance during co-culture (Table 2, p5)"
-    },
-    {
-      "surface_form": "Cofactor biosynthesis (including chlorophyll)",
-      "kegg_pathway_id": "",
-      "prominence": "peripheral",
-      "evidence": "Cofactor biosynthesis (including chlorophyll)... increased abundance during co-culture (Table 2, p5)"
-    },
-    {
-      "surface_form": "Photosynthesis",
-      "kegg_pathway_id": "ko00195",
+      "surface_form": "Photosynthesis, including photosystem remodeling and photosynthetic electron transfer",
+      "kegg_pathway_id": "map00195",
       "prominence": "central",
-      "evidence": "Photosynthesis... increased abundance during co-culture (Table 2, p5)"
+      "evidence": "\u201ctranscripts for numerous PSI subunits, as well as the PSI assembly protein Ycf3, were enriched during co-culture\u201d (Results and Discussion, p. 2836)"
     },
     {
-      "surface_form": "NAD Metabolism/biosynthesis",
-      "kegg_pathway_id": "",
-      "prominence": "peripheral",
-      "evidence": "NAD Metabolism/biosynthesis... increased abundance during co-culture (Table 2, p5)"
+      "surface_form": "Porphyrin metabolism: chlorophyll biosynthesis",
+      "kegg_pathway_id": "map00860",
+      "prominence": "central",
+      "evidence": "\u201cTranscripts for chlorophyll biosynthesis enzymes also increased\u201d (Results and Discussion, p. 2836)"
     },
     {
-      "surface_form": "Intracellular transport",
-      "kegg_pathway_id": "",
-      "prominence": "peripheral",
-      "evidence": "Intracellular transport... increased abundance during co-culture (Table 2, p5)"
+      "surface_form": "Carbon fixation by the Calvin cycle",
+      "kegg_pathway_id": "map00710",
+      "prominence": "central",
+      "evidence": "\u201cinvolving carbon fixation also increased during co-culture\u201d (Results and Discussion, p. 2836, discussion of the dark reactions and RuBisCO)"
     },
     {
-      "surface_form": "Amines and polyamines degradation; urea degradation",
-      "kegg_pathway_id": "",
+      "surface_form": "Purine metabolism: purine nucleotide salvage",
+      "kegg_pathway_id": "map00230",
       "prominence": "peripheral",
-      "evidence": "Amines and polyamines degradation; urea degradation... decreased abundance during co-culture (Table 2, p5)"
+      "evidence": "\u201ctranscripts for purine nucleotide salvage, an alkyl hydroperoxide reductase and multiple putative oxidoreductases also decreased\u201d (Results and Discussion, p. 2835)"
     },
     {
-      "surface_form": "Nucleic acid metabolism",
-      "kegg_pathway_id": "",
-      "prominence": "peripheral",
-      "evidence": "Nucleic acid metabolism... decreased abundance during co-culture (Table 2, p5)"
+      "surface_form": "Ribosome",
+      "kegg_pathway_id": "map03010",
+      "prominence": "central",
+      "evidence": "\u201cThese included increases in transcripts for multiple ribosomal proteins\u201d (Results and Discussion, p. 2837)"
     },
     {
-      "surface_form": "Nucleosides and nucleotides degradation",
-      "kegg_pathway_id": "",
+      "surface_form": "Phenylalanine, tyrosine and tryptophan biosynthesis: chorismate pathway",
+      "kegg_pathway_id": "map00400",
       "prominence": "peripheral",
-      "evidence": "Nucleosides and nucleotides degradation... decreased abundance during co-culture (Table 2, p5)"
+      "evidence": "\u201cgenes in the chorismate pathway, which makes the precursor for tryptophan, tyrosine and phenylalanine biosynthesis\u201d (Results and Discussion, p. 2837)"
     },
     {
-      "surface_form": "Purine ribonucleotides biosynthesis",
-      "kegg_pathway_id": "",
+      "surface_form": "Citrate cycle (TCA cycle)",
+      "kegg_pathway_id": "map00020",
       "prominence": "peripheral",
-      "evidence": "Purine ribonucleotides biosynthesis... decreased abundance during co-culture (Table 2, p5)"
+      "evidence": "\u201ctranscripts encoding multiple tricarboxylic acid cycle enzymes\u201d (Results and Discussion, p. 2837)"
+    },
+    {
+      "surface_form": "Glycolysis",
+      "kegg_pathway_id": "map00010",
+      "prominence": "peripheral",
+      "evidence": "\u201cglycolysis enzymes (including both a glycogen debranching enzyme and glucose-6-phosphate isomerase)\u201d (Results and Discussion, p. 2837)"
+    },
+    {
+      "surface_form": "Nicotinate and nicotinamide metabolism: NAD biosynthesis",
+      "kegg_pathway_id": "map00760",
+      "prominence": "peripheral",
+      "evidence": "\u201cNAD biosynthesis enzymes were also enriched in the presence of the heterotroph\u201d (Results and Discussion, p. 2837)"
+    },
+    {
+      "surface_form": "ABC transporters",
+      "kegg_pathway_id": "map02010",
+      "prominence": "central",
+      "evidence": "\u201ctransporters (PMN2A_1780 and PMN2A_1891) increased in Prochlorococcus, whereas another, PMN2A_1455, decreased\u201d (Results and Discussion, p. 2837)"
+    },
+    {
+      "surface_form": "Bacterial secretion system: Sec-dependent preprotein transport",
+      "kegg_pathway_id": "map03070",
+      "prominence": "central",
+      "evidence": "\u201ccomponent SecA, the SecE component of the preprotein transport channel\u201d (Results and Discussion, p. 2837)"
+    },
+    {
+      "surface_form": "Cysteine and methionine metabolism: methionine biosynthesis",
+      "kegg_pathway_id": "map00270",
+      "prominence": "central",
+      "evidence": "\u201cMetH is typically used preferentially in the presence of vitamin B12\u201d (Results and Discussion, p. 2837, comparison of methionine synthetases)"
+    },
+    {
+      "surface_form": "Phosphate acquisition and starvation response",
+      "kegg_pathway_id": "",
+      "prominence": "central",
+      "evidence": "\u201cTranscripts for the PhoB transcription factor, which regulates expression of phosphate acquisition genes, were significantly less abundant\u201d (Results and Discussion, p. 2837)"
+    },
+    {
+      "surface_form": "Nitrogen metabolism: urea degradation",
+      "kegg_pathway_id": "map00910",
+      "prominence": "peripheral",
+      "evidence": "\u201ctwo urease subunits (ureA, ureB) were also transcriptionally depleted after 48 h in co-culture\u201d (Results and Discussion, p. 2837; nitrogen metabolism interpretation on p. 2838)"
+    },
+    {
+      "surface_form": "Prochlorococcus circadian regulation",
+      "kegg_pathway_id": "",
+      "prominence": "central",
+      "evidence": "\u201cwe observed significant changes in transcript levels for some of the major circadian clock proteins\u201d (Results and Discussion, p. 2838)"
+    },
+    {
+      "surface_form": "Arginine and proline metabolism: arginine degradation",
+      "kegg_pathway_id": "map00330",
+      "prominence": "peripheral",
+      "evidence": "\u201camino acid degradation pathways (particularly those for arginine, isoleucine, phenylalanine, tyrosine and valine)\u201d (Results and Discussion, p. 2839)"
+    },
+    {
+      "surface_form": "Valine, leucine and isoleucine degradation: valine and isoleucine",
+      "kegg_pathway_id": "map00280",
+      "prominence": "peripheral",
+      "evidence": "\u201camino acid degradation pathways (particularly those for arginine, isoleucine, phenylalanine, tyrosine and valine)\u201d (Results and Discussion, p. 2839)"
+    },
+    {
+      "surface_form": "Phenylalanine metabolism: phenylalanine degradation",
+      "kegg_pathway_id": "map00360",
+      "prominence": "peripheral",
+      "evidence": "\u201camino acid degradation pathways (particularly those for arginine, isoleucine, phenylalanine, tyrosine and valine)\u201d (Results and Discussion, p. 2839)"
+    },
+    {
+      "surface_form": "Tyrosine metabolism: tyrosine degradation",
+      "kegg_pathway_id": "map00350",
+      "prominence": "peripheral",
+      "evidence": "\u201camino acid degradation pathways (particularly those for arginine, isoleucine, phenylalanine, tyrosine and valine)\u201d (Results and Discussion, p. 2839)"
+    },
+    {
+      "surface_form": "Degradation of aromatic compounds",
+      "kegg_pathway_id": "map01220",
+      "prominence": "peripheral",
+      "evidence": "\u201cdegradation of aromatic compounds, and multiple proteases and lipases\u201d (Results and Discussion, p. 2839)"
+    },
+    {
+      "surface_form": "Fatty acid biosynthesis",
+      "kegg_pathway_id": "map00061",
+      "prominence": "peripheral",
+      "evidence": "\u201cfatty-acid and lipid biosynthesis consistently increased in abundance\u201d (Results and Discussion, p. 2839)"
+    },
+    {
+      "surface_form": "Flagellar assembly",
+      "kegg_pathway_id": "map02040",
+      "prominence": "peripheral",
+      "evidence": "\u201cTranscripts encoding 25 flagellar biosynthesis proteins were also consistently enriched\u201d (Results and Discussion, p. 2839)"
+    },
+    {
+      "surface_form": "DNA replication",
+      "kegg_pathway_id": "map03030",
+      "prominence": "peripheral",
+      "evidence": "\u201creplication and cell division proteins (dnaA, scpB, holB, zipA, ftsH, ftsJ\u201d (Results and Discussion, p. 2839)"
+    },
+    {
+      "surface_form": "Reactive oxygen species degradation",
+      "kegg_pathway_id": "",
+      "prominence": "central",
+      "evidence": "\u201cthe role of heterotrophs in detoxifying reactive oxygen species that Prochlorococcus, which lacks catalase, cannot\u201d (Abstract, p. 2831)"
     }
   ]
 }

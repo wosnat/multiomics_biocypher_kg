@@ -6,27 +6,28 @@
       "Synechococcus WH7803",
       "Ruegeria pomeroyi DSS-3"
     ],
-    "model": "gpt-4.1",
+    "model": "gpt-6.2-sol",
+    "n_chunks": 1,
+    "chunk_pages": 15,
     "self_assessment": "high",
-    "assessment_notes": "All genes and pathways are directly named in the main text or tables. Some proteins of unknown function are discussed but not linked to KEGG pathways.",
-    "uncaptured_identifiers": "some",
-    "uncaptured_identifiers_note": "Supporting Tables S4 and S5 list additional proteins/identifiers not discussed in the main text.",
-    "extracted_at": "2026-06-04T15:29:22.943622",
-    "input_tokens": 25128,
-    "output_tokens": 2602,
+    "uncaptured_identifiers": "many",
+    "uncaptured_identifiers_note": "Table 2 (p. 794) prints AAV accessions and an additional SPO locus tag for hydrolases not individually named in the narrative.",
+    "extracted_at": "2026-11-29T11:11:24.365224",
+    "input_tokens": 30806,
+    "output_tokens": 4029,
     "resolution": {
-      "gene_records": 22,
+      "gene_records": 29,
       "genes_resolved": 21,
       "gene_methods": {
         "locus_tag:v": 13,
-        "unresolved": 1,
-        "heuristic_multi:v": 8
+        "unresolved": 7,
+        "heuristic_multi:v": 8,
+        "unspecified_strain": 1
       },
-      "pathway_records": 3,
-      "pathways_resolved": 2,
+      "pathway_records": 5,
+      "pathways_resolved": 5,
       "pathway_methods": {
-        "id": 2,
-        "unresolved": 1
+        "id": 5
       },
       "paper_strains": [
         "Synechococcus WH7803",
@@ -36,19 +37,21 @@
       "truncated_identifiers": 0,
       "truncated_examples": [],
       "unresolved_reasons": {
-        "descriptive_only": 1
+        "descriptive_only": 6,
+        "lookup_miss": 1,
+        "unspecified_strain": 1
       }
     }
   },
   "genes": [
     {
-      "surface_form": "SynWH7803_1823",
+      "surface_form": "nucleotide-binding protein SynWH7803_1823",
       "gene_name": "",
       "identifiers": [
         "SynWH7803_1823"
       ],
-      "prominence": "peripheral",
-      "evidence": "One of these proteins is the nucleotide-binding protein SynWH7803_1823, a protein predicted to be involved in the temporal control of bacteriophage gene transcription (Results, p5)",
+      "prominence": "central",
+      "evidence": "\u201cOne of these proteins is the nucleotide-binding protein SynWH7803_1823\u201d (Results and discussion, p. 789)",
       "mention_strain": "Synechococcus WH7803",
       "strain": "Synechococcus WH7803",
       "locus_tag": "SynWH7803_1823",
@@ -56,13 +59,13 @@
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "SynWH7803_1045",
+      "surface_form": "periplasmic substrate binding protein for phosphate SynWH7803_1045",
       "gene_name": "",
       "identifiers": [
         "SynWH7803_1045"
       ],
       "prominence": "central",
-      "evidence": "Synechococcus shows a clear rise in P starvation over time under oligotrophic SW conditions as seen by the progressive increase in abundance of the periplasmic substrate binding protein for phosphate SynWH7803_1045 (Results, p5)",
+      "evidence": "\u201cprotein for phosphate SynWH7803_1045 from 0.7% at day 1 to over 14% after the 100 day incubation\u201d (Results and discussion, p. 789)",
       "mention_strain": "Synechococcus WH7803",
       "strain": "Synechococcus WH7803",
       "locus_tag": "SynWH7803_1045",
@@ -70,13 +73,13 @@
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "SynWH7803_0993",
+      "surface_form": "P stress-linked porin SynWH7803_0993",
       "gene_name": "",
       "identifiers": [
         "SynWH7803_0993"
       ],
-      "prominence": "peripheral",
-      "evidence": "A similar trend is observed for porins that are linked to P stress (SynWH7803_0993, 0.1\u20133.1%) (Results, p5)",
+      "prominence": "central",
+      "evidence": "\u201cporins that are linked to P stress (SynWH7803_0993, 0.1\u20133.1%; SynWH7803_2236, below 0.1\u20130.7%)\u201d (Results and discussion, p. 789)",
       "mention_strain": "Synechococcus WH7803",
       "strain": "Synechococcus WH7803",
       "locus_tag": "SynWH7803_0993",
@@ -84,13 +87,13 @@
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "SynWH7803_2236",
+      "surface_form": "P stress-linked porin SynWH7803_2236",
       "gene_name": "",
       "identifiers": [
         "SynWH7803_2236"
       ],
-      "prominence": "peripheral",
-      "evidence": "A similar trend is observed for porins that are linked to P stress ... SynWH7803_2236, below 0.1\u20130.7% (Results, p5)",
+      "prominence": "central",
+      "evidence": "\u201cporins that are linked to P stress (SynWH7803_0993, 0.1\u20133.1%; SynWH7803_2236, below 0.1\u20130.7%)\u201d (Results and discussion, p. 789)",
       "mention_strain": "Synechococcus WH7803",
       "strain": "Synechococcus WH7803",
       "locus_tag": "SynWH7803_2236",
@@ -98,13 +101,13 @@
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "SynWH7803_2199",
+      "surface_form": "outer membrane efflux protein SynWH7803_2199",
       "gene_name": "",
       "identifiers": [
         "SynWH7803_2199"
       ],
       "prominence": "peripheral",
-      "evidence": "an outer membrane efflux protein involved in protein secretion which needs further characterization (SynWH7803_2199, below 0.01\u20130.11%) (Results, p5)",
+      "evidence": "\u201can outer membrane efflux protein involved in protein secretion which needs further characterization (SynWH7803_2199\u201d (Results and discussion, p. 789)",
       "mention_strain": "Synechococcus WH7803",
       "strain": "Synechococcus WH7803",
       "locus_tag": "SynWH7803_2199",
@@ -112,11 +115,11 @@
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "superoxide dismutase (SOD)",
+      "surface_form": "Fe-containing SOD",
       "gene_name": "",
       "identifiers": [],
       "prominence": "central",
-      "evidence": "the abundance of the Fe-containing SOD in the exoproteome of Synechococcus sp. WH7803 was surprisingly high throughout the entire time course experiment (Results, p6)",
+      "evidence": "\u201cthe abundance of the Fe-containing SOD in the exoproteome of Synechococcus sp. WH7803 was surprisingly high\u201d (Results and discussion, p. 790)",
       "mention_strain": "Synechococcus WH7803",
       "strain": "Synechococcus WH7803",
       "locus_tag": null,
@@ -124,13 +127,13 @@
       "resolution_method": "unresolved"
     },
     {
-      "surface_form": "SynWH7803_0951",
+      "surface_form": "copper-containing SOD SynWH7803_0951",
       "gene_name": "",
       "identifiers": [
         "SynWH7803_0951"
       ],
       "prominence": "peripheral",
-      "evidence": "The second SOD encoded by Synechococcus sp. WH7803, the copper-contain protein SynWH7803_0951, was also detected (Results, p6)",
+      "evidence": "\u201cthe copper-contain protein SynWH7803_0951, was also detected in both SW and ASW exoproteomes\u201d (Results and discussion, p. 790)",
       "mention_strain": "Synechococcus WH7803",
       "strain": "Synechococcus WH7803",
       "locus_tag": "SynWH7803_0951",
@@ -138,13 +141,13 @@
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "SynWH7803_1795",
+      "surface_form": "type IV pili protein SynWH7803_1795",
       "gene_name": "",
       "identifiers": [
         "SynWH7803_1795"
       ],
-      "prominence": "peripheral",
-      "evidence": "we already reported a high abundance of the pili proteins SynWH7803_1795 and SynWH7803_1796 (Results, p6)",
+      "prominence": "central",
+      "evidence": "\u201ca peak of SynWH7803_1795 detection at day 7 (25.7%)\u201d (Results and discussion, p. 790)",
       "mention_strain": "Synechococcus WH7803",
       "strain": "Synechococcus WH7803",
       "locus_tag": "SynWH7803_1795",
@@ -152,13 +155,13 @@
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "SynWH7803_1796",
+      "surface_form": "type IV pili protein SynWH7803_1796",
       "gene_name": "",
       "identifiers": [
         "SynWH7803_1796"
       ],
-      "prominence": "peripheral",
-      "evidence": "we already reported a high abundance of the pili proteins SynWH7803_1795 and SynWH7803_1796 (Results, p6)",
+      "prominence": "central",
+      "evidence": "\u201cthe pili proteins SynWH7803_1795 and SynWH7803_1796 (17.9% and 1.3%, respectively)\u201d (Results and discussion, p. 790)",
       "mention_strain": "Synechococcus WH7803",
       "strain": "Synechococcus WH7803",
       "locus_tag": "SynWH7803_1796",
@@ -171,8 +174,8 @@
       "identifiers": [
         "SynWH7803_0982"
       ],
-      "prominence": "peripheral",
-      "evidence": "the five most abundant proteins in this category were common in both SW and ASW conditions ... SynWH7803_0982 (Results, p6)",
+      "prominence": "central",
+      "evidence": "\u201cSynWH7803_0982, SynWH7803_2169 and SynWH7803_1017 showed very similar behavior\u201d (Results and discussion, p. 790)",
       "mention_strain": "Synechococcus WH7803",
       "strain": "Synechococcus WH7803",
       "locus_tag": "SynWH7803_0982",
@@ -185,8 +188,8 @@
       "identifiers": [
         "SynWH7803_2169"
       ],
-      "prominence": "peripheral",
-      "evidence": "the five most abundant proteins in this category were common in both SW and ASW conditions ... SynWH7803_2169 (Results, p6)",
+      "prominence": "central",
+      "evidence": "\u201cSynWH7803_0982, SynWH7803_2169 and SynWH7803_1017 showed very similar behavior\u201d (Results and discussion, p. 790)",
       "mention_strain": "Synechococcus WH7803",
       "strain": "Synechococcus WH7803",
       "locus_tag": "SynWH7803_2169",
@@ -199,8 +202,8 @@
       "identifiers": [
         "SynWH7803_1017"
       ],
-      "prominence": "peripheral",
-      "evidence": "the five most abundant proteins in this category were common in both SW and ASW conditions ... SynWH7803_1017 (Results, p6)",
+      "prominence": "central",
+      "evidence": "\u201cSynWH7803_0982, SynWH7803_2169 and SynWH7803_1017 showed very similar behavior\u201d (Results and discussion, p. 790)",
       "mention_strain": "Synechococcus WH7803",
       "strain": "Synechococcus WH7803",
       "locus_tag": "SynWH7803_1017",
@@ -213,8 +216,8 @@
       "identifiers": [
         "SynWH7803_1824"
       ],
-      "prominence": "peripheral",
-      "evidence": "protein SynWH7803_1824, which is unique to strain WH7803 and conserved only among Burkholderia (Results, p6)",
+      "prominence": "central",
+      "evidence": "\u201cprotein SynWH7803_1824, which is unique to strain WH7803 and conserved only among Burkholderia\u201d (Results and discussion, p. 790)",
       "mention_strain": "Synechococcus WH7803",
       "strain": "Synechococcus WH7803",
       "locus_tag": "SynWH7803_1824",
@@ -227,8 +230,8 @@
       "identifiers": [
         "SynWH7803_1556"
       ],
-      "prominence": "peripheral",
-      "evidence": "protein SynWH7803_1556 showed identical behavior in both culture conditions (Results, p6)",
+      "prominence": "central",
+      "evidence": "\u201cprotein SynWH7803_1556 showed identical behavior in both culture conditions over time but with a lag of a few days in ASW\u201d (Results and discussion, p. 790)",
       "mention_strain": "Synechococcus WH7803",
       "strain": "Synechococcus WH7803",
       "locus_tag": "SynWH7803_1556",
@@ -236,14 +239,86 @@
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "AAV93776",
+      "surface_form": "isocitrate dehydrogenase",
+      "gene_name": "",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201cbeing three of them common between both conditions (i.e., isocitrate dehydrogenase\u201d (Results and discussion, p. 791)",
+      "mention_strain": "Ruegeria pomeroyi DSS-3",
+      "strain": "Ruegeria pomeroyi DSS-3",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "hypothetical protein with high similarity to a phosphoenolpyruvate mutase",
+      "gene_name": "",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201ca hypothetical protein with high similarity to a phosphoenolpyruvate mutase\u201d (Results and discussion, p. 791)",
+      "mention_strain": "Ruegeria pomeroyi DSS-3",
+      "strain": "Ruegeria pomeroyi DSS-3",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "imidazoleglycerol-phosphate dehydratase",
+      "gene_name": "",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201cphosphoenolpyruvate mutase and imidazoleglycerol-phosphate dehydratase\u201d (Results and discussion, p. 791)",
+      "mention_strain": "Ruegeria pomeroyi DSS-3",
+      "strain": "Ruegeria pomeroyi DSS-3",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "flagellin",
+      "gene_name": "",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cDuring initial culture stages flagellin represented over 50% of the total protein abundance\u201d (Results and discussion, p. 791)",
+      "mention_strain": "Ruegeria pomeroyi DSS-3",
+      "strain": "Ruegeria pomeroyi DSS-3",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "periplasmic component of the manganese ABC transporter",
+      "gene_name": "",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cthe periplasmic component of the manganese ABC transporter showed a decrease in abundance in both SW and ASW conditions\u201d (Results and discussion, p. 792)",
+      "mention_strain": "Ruegeria pomeroyi DSS-3",
+      "strain": "Ruegeria pomeroyi DSS-3",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "RTX-like protein PaxA",
+      "gene_name": "PaxA",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201cthe RTX-like protein PaxA represented over 50% of the proteins in the exoproteome when R. pomeroyi was grown in marine broth\u201d (Results and discussion, p. 793)",
+      "mention_strain": "Ruegeria pomeroyi DSS-3",
+      "strain": "Ruegeria pomeroyi DSS-3",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "possible pectate lyase AAV93776",
       "gene_name": "",
       "identifiers": [
         "AAV93776",
         "SPO0459"
       ],
       "prominence": "central",
-      "evidence": "The two most abundantly detected hydrolases were AAV93776 (2.1% and 2.7% in ASW and SW, respectively) ... re-annotated here as a possible pectate lyase (Results, Table 2, p10)",
+      "evidence": "\u201cwith only the increase of the pectate lyase AAV93776 (from 1.4% to 3.6%)\u201d (Results and discussion, p. 795)",
       "mention_strain": "Ruegeria pomeroyi DSS-3",
       "strain": "Ruegeria pomeroyi DSS-3",
       "locus_tag": "SPO0459",
@@ -251,13 +326,13 @@
       "resolution_method": "heuristic_multi:v"
     },
     {
-      "surface_form": "AAV95476",
+      "surface_form": "possible sialidase AAV95476",
       "gene_name": "",
       "identifiers": [
         "AAV95476"
       ],
       "prominence": "central",
-      "evidence": "AAV95476 (0.9% and 2.68% in ASW and SW, respectively), re-annotated here as a possible ... sialidase (Results, Table 2, p10)",
+      "evidence": "\u201cAAV95476 (0.9% and 2.68% in ASW and SW, respectively), re-annotated here as a possible pectate lyase and sialidase, respectively\u201d (Results and discussion, p. 793)",
       "mention_strain": "Ruegeria pomeroyi DSS-3",
       "strain": "Ruegeria pomeroyi DSS-3",
       "locus_tag": "SPO2210",
@@ -265,55 +340,13 @@
       "resolution_method": "heuristic_multi:v"
     },
     {
-      "surface_form": "AAV95139",
-      "gene_name": "PhoX",
-      "identifiers": [
-        "AAV95139"
-      ],
-      "prominence": "central",
-      "evidence": "AAV95139 Twin-arginine pathway (phosphatase PhoX) ... PhoX was the predominant alkaline phosphatase in our dataset (Results, Table 2, p10; p11)",
-      "mention_strain": "Ruegeria pomeroyi DSS-3",
-      "strain": "Ruegeria pomeroyi DSS-3",
-      "locus_tag": "SPO1860",
-      "resolved_from": "AAV95139",
-      "resolution_method": "heuristic_multi:v"
-    },
-    {
-      "surface_form": "AAV93580",
-      "gene_name": "PhoD",
-      "identifiers": [
-        "AAV93580"
-      ],
-      "prominence": "peripheral",
-      "evidence": "AAV93580 Alkaline phosphatase (phosphatase PhoD) ... the less-known PhoD, which was in very low abundance throughout most of the time course (Results, Table 2, p10; p11)",
-      "mention_strain": "Ruegeria pomeroyi DSS-3",
-      "strain": "Ruegeria pomeroyi DSS-3",
-      "locus_tag": "SPO0260",
-      "resolved_from": "AAV93580",
-      "resolution_method": "heuristic_multi:v"
-    },
-    {
-      "surface_form": "AAV96145",
-      "gene_name": "",
-      "identifiers": [
-        "AAV96145"
-      ],
-      "prominence": "peripheral",
-      "evidence": "Ruegeria pomeroyi also abundantly secretes the nucleotidase AAV96145 when grown in co-culture with Synechococcus (Results, p11)",
-      "mention_strain": "Ruegeria pomeroyi DSS-3",
-      "strain": "Ruegeria pomeroyi DSS-3",
-      "locus_tag": "SPO2904",
-      "resolved_from": "AAV96145",
-      "resolution_method": "heuristic_multi:v"
-    },
-    {
-      "surface_form": "AAV95890",
+      "surface_form": "protease AAV95890",
       "gene_name": "",
       "identifiers": [
         "AAV95890"
       ],
-      "prominence": "peripheral",
-      "evidence": "During this time period, R. pomeroyi shows an increased production of proteases (i.e., AAV95890 and AAV97448) (Results, p11)",
+      "prominence": "central",
+      "evidence": "\u201cthe protease AAV95890 (from < 0.01% to 0.13%) over time\u201d (Results and discussion, p. 795)",
       "mention_strain": "Ruegeria pomeroyi DSS-3",
       "strain": "Ruegeria pomeroyi DSS-3",
       "locus_tag": "SPO2645",
@@ -321,13 +354,13 @@
       "resolution_method": "heuristic_multi:v"
     },
     {
-      "surface_form": "AAV97448",
+      "surface_form": "amidohydrolase AAV97448",
       "gene_name": "",
       "identifiers": [
         "AAV97448"
       ],
-      "prominence": "peripheral",
-      "evidence": "During this time period, R. pomeroyi shows an increased production of proteases (i.e., AAV95890 and AAV97448) and amidohydrolases (AAV97448 and AAV94260) (Results, p11)",
+      "prominence": "central",
+      "evidence": "\u201c(i.e., AAV95890 and AAV97448) and amidohydrolases (AAV97448 and AAV94260)\u201d (Results and discussion, p. 795)",
       "mention_strain": "Ruegeria pomeroyi DSS-3",
       "strain": "Ruegeria pomeroyi DSS-3",
       "locus_tag": "SPOA0316",
@@ -335,47 +368,119 @@
       "resolution_method": "heuristic_multi:v"
     },
     {
-      "surface_form": "AAV94260",
+      "surface_form": "amidohydrolase AAV94260",
       "gene_name": "",
       "identifiers": [
         "AAV94260"
       ],
-      "prominence": "peripheral",
-      "evidence": "During this time period, R. pomeroyi shows an increased production of ... amidohydrolases (AAV97448 and AAV94260) (Results, p11)",
+      "prominence": "central",
+      "evidence": "\u201cand amidohydrolases (AAV97448 and AAV94260)\u201d (Results and discussion, p. 795)",
       "mention_strain": "Ruegeria pomeroyi DSS-3",
       "strain": "Ruegeria pomeroyi DSS-3",
       "locus_tag": "SPO0955",
       "resolved_from": "AAV94260",
+      "resolution_method": "heuristic_multi:v"
+    },
+    {
+      "surface_form": "alkaline phosphatase PhoX",
+      "gene_name": "PhoX",
+      "identifiers": [
+        "AAV95139"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cPhoX was the predominant alkaline phosphatase in our dataset\u201d (Results and discussion, p. 795)",
+      "mention_strain": "Ruegeria pomeroyi DSS-3",
+      "strain": "Ruegeria pomeroyi DSS-3",
+      "locus_tag": "SPO1860",
+      "resolved_from": "AAV95139",
+      "resolution_method": "heuristic_multi:v"
+    },
+    {
+      "surface_form": "alkaline phosphatase PhoD",
+      "gene_name": "PhoD",
+      "identifiers": [
+        "AAV93580"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cthe less-known PhoD, which was in very low abundance throughout most of the time course\u201d (Results and discussion, p. 795)",
+      "mention_strain": "Ruegeria pomeroyi DSS-3",
+      "strain": "Ruegeria pomeroyi DSS-3",
+      "locus_tag": "SPO0260",
+      "resolved_from": "AAV93580",
+      "resolution_method": "heuristic_multi:v"
+    },
+    {
+      "surface_form": "PhoA",
+      "gene_name": "PhoA",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201cPhoX, and not PhoA, is prevalent in marine microbes\u201d (Results and discussion, p. 795)",
+      "mention_strain": "unspecified",
+      "strain": "unspecified",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unspecified_strain"
+    },
+    {
+      "surface_form": "nucleotidase AAV96145",
+      "gene_name": "",
+      "identifiers": [
+        "AAV96145"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cRuegeria pomeroyi also abundantly secretes the nucleotidase AAV96145 when grown in co-culture with Synechococcus\u201d (Results and discussion, p. 795)",
+      "mention_strain": "Ruegeria pomeroyi DSS-3",
+      "strain": "Ruegeria pomeroyi DSS-3",
+      "locus_tag": "SPO2904",
+      "resolved_from": "AAV96145",
       "resolution_method": "heuristic_multi:v"
     }
   ],
   "pathways": [
     {
       "surface_form": "Photosynthesis",
-      "kegg_pathway_id_raw": "ko00195",
+      "kegg_pathway_id_raw": "map00195",
       "prominence": "central",
-      "evidence": "proteins involved in photosynthesis are among the most abundant categories found in the exoproteome of Synechococcus sp. WH7803 (Results, p4)",
+      "evidence": "\u201cproteins involved in photosynthesis are among the most abundant categories found in the exoproteome\u201d (Results and discussion, p. 788)",
       "pathway_id": "ko00195",
       "pathway_name": "photosynthesis",
       "resolution_method": "id"
     },
     {
-      "surface_form": "ABC transporters",
-      "kegg_pathway_id_raw": "ko02010",
+      "surface_form": "Photosynthesis - antenna proteins",
+      "kegg_pathway_id_raw": "map00196",
       "prominence": "central",
-      "evidence": "The periplasmic-binding component of ABC transporters is commonly found in microbial exoproteomes ... detection of membrane transporters is a good indicator of ... the nutrients that are targeted (Results, p5)",
+      "evidence": "\u201cthe presence of these proteins from the photosynthetic antenna shows a strong decrease in the natural SW exoproteome over time\u201d (Results and discussion, p. 789)",
+      "pathway_id": "ko00196",
+      "pathway_name": "photosynthesis - antenna proteins",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "ABC transporters",
+      "kegg_pathway_id_raw": "map02010",
+      "prominence": "central",
+      "evidence": "\u201cthe periplasmic substrate-binding component of ABC transporters made up 100% of the proteins detected for these transport systems\u201d (Results and discussion, p. 792)",
       "pathway_id": "ko02010",
       "pathway_name": "abc transporters",
       "resolution_method": "id"
     },
     {
-      "surface_form": "Reactive oxygen species (ROS) scavenging",
-      "kegg_pathway_id_raw": "",
+      "surface_form": "Flagellar assembly",
+      "kegg_pathway_id_raw": "map02040",
       "prominence": "central",
-      "evidence": "the scavenging of reactive oxygen species (ROS) is considered a pivotal process in marine cyanobacteria\u2013heterotroph interactions (Results, p6)",
-      "pathway_id": null,
-      "pathway_name": null,
-      "resolution_method": "unresolved"
+      "evidence": "\u201csuggesting a substrate repression in flagella biosynthesis\u201d (Results and discussion, p. 792)",
+      "pathway_id": "ko02040",
+      "pathway_name": "flagellar assembly",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "Ribosome",
+      "kegg_pathway_id_raw": "map03010",
+      "prominence": "peripheral",
+      "evidence": "\u201cthe detection of predicted cytoplasmic proteins and ribosomal proteins in the exoproteomes can be used as indicators of cell lysis\u201d (Results and discussion, p. 790)",
+      "pathway_id": "ko03010",
+      "pathway_name": "ribosome",
+      "resolution_method": "id"
     }
   ]
 }

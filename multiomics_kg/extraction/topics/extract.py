@@ -99,6 +99,12 @@ table: include a gene only if the paper's prose actually mentions it.
   that the paper attributes this gene to. If the paper discusses it generically across
   all its strains (e.g. a conserved regulator), use "all". If you genuinely cannot
   tell, use "unspecified". A locus-tag prefix usually tells you the strain.
+- phage genes: a gene the paper says a phage carries (including host-derived
+  phage genes such as psbA, hli, pstS, phoH, cp12, talC) is attributed to the
+  phage strain, even when the host has a homolog. Never use "all" for a gene
+  only because both phage and host carry a copy; use "all" only when the paper
+  discusses the gene in every listed strain. A host gene the paper discusses in
+  its own right (e.g. the host's rbcL used as a reference) stays with the host.
 - prominence: "central" if the gene/pathway is a focus of the paper's findings or
   discussion; "peripheral" if mentioned only in passing.
 - pathways: use KEGG pathway language. Put the KEGG pathway id in `kegg_pathway_id`
@@ -137,13 +143,21 @@ def build_prompt(strains: list[str]) -> str:
 # ── LLM layer ──
 
 
-def extract_topics(client, file_ids, strains, model="gpt-5.4", flex=False):
+DEFAULT_MODEL = "gpt-6.2-sol"
+
+
+def _is_gpt6(model: str) -> bool:
+    """GPT-6.x rejects temperature and Flex; it takes reasoning.effort instead."""
+    return model.startswith("gpt-6")
+
+
+def extract_topics(client, file_ids, strains, model=DEFAULT_MODEL, flex=False):
     """Run topic extraction for one paper. Returns (parsed, usage_dict)."""
     dev_msg = build_prompt(strains)
     file_inputs = [{"type": "input_file", "file_id": fid} for fid in file_ids]
 
     kwargs = dict(
-        model=model, temperature=0,
+        model=model,
         input=[
             {"role": "developer", "content": dev_msg},
             {"role": "user", "content": file_inputs + [
@@ -153,8 +167,14 @@ def extract_topics(client, file_ids, strains, model="gpt-5.4", flex=False):
         ],
         text_format=TopicsExtraction,
     )
-    if flex:
-        kwargs["service_tier"] = "flex"
+    if _is_gpt6(model):
+        kwargs["reasoning"] = {"effort": "medium"}
+        if flex:
+            raise ValueError(f"{model} does not support Flex processing; drop --flex")
+    else:
+        kwargs["temperature"] = 0
+        if flex:
+            kwargs["service_tier"] = "flex"
 
     t0 = time.time()
     resp = client.responses.parse(**kwargs)
@@ -164,7 +184,8 @@ def extract_topics(client, file_ids, strains, model="gpt-5.4", flex=False):
         "output_tokens": resp.usage.output_tokens,
         "duration_sec": elapsed,
     }
-    return resp.output[0].content[0].parsed, usage
+    # output_parsed, not output[0]: a reasoning model's first item is reasoning.
+    return resp.output_parsed, usage
 
 
 # ── Chunked extraction (split large PDFs into <=N-page chunks, skip refs, merge) ──
@@ -227,7 +248,7 @@ def merge_extractions(parsed_list: list[dict]) -> dict:
     }
 
 
-def extract_topics_chunked(client, pdf_path, strains, model="gpt-5.4",
+def extract_topics_chunked(client, pdf_path, strains, model=DEFAULT_MODEL,
                            flex=False, chunk_pages=15):
     """Extract by splitting the PDF into <=chunk_pages-page chunks (reference pages
     skipped), one request per chunk, then merging. Returns (merged, usage, n_chunks).
@@ -316,7 +337,7 @@ def main():
 
     parser = argparse.ArgumentParser(description="Publication topics extraction pipeline")
     parser.add_argument("--paper", help="Filter by paper name (partial match)")
-    parser.add_argument("--model", default=os.environ.get("TOPICS_EXTRACTION_MODEL", "gpt-5.4"))
+    parser.add_argument("--model", default=os.environ.get("TOPICS_EXTRACTION_MODEL", DEFAULT_MODEL))
     parser.add_argument("--flex", action="store_true", help="Flex processing (cheaper)")
     parser.add_argument("--force", action="store_true", help="Overwrite existing")
     parser.add_argument("--dry-run", action="store_true", help="Show what would run")

@@ -5,35 +5,38 @@
     "strains": [
       "Prochlorococcus MED4"
     ],
-    "model": "gpt-4.1",
+    "model": "gpt-6.2-sol",
     "n_chunks": 1,
     "chunk_pages": 15,
     "self_assessment": "high",
     "uncaptured_identifiers": "some",
-    "uncaptured_identifiers_note": "Supplementary Table S1 and Table 2 may list additional locus tags or abbreviated ids not included here.",
-    "extracted_at": "2026-06-04T15:54:55.716407",
-    "input_tokens": 20111,
-    "output_tokens": 3681,
+    "uncaptured_identifiers_note": "Tables 2 and 3 and Fig. 3B contain identifiers for genes not individually named in the narrative. Supplementary Table S1 is referenced but was not supplied.",
+    "extracted_at": "2026-11-29T09:51:10.883596",
+    "input_tokens": 31071,
+    "output_tokens": 5934,
     "resolution": {
-      "gene_records": 44,
-      "genes_resolved": 44,
+      "gene_records": 51,
+      "genes_resolved": 47,
       "gene_methods": {
-        "locus_tag:v": 15,
-        "multi:v": 28,
+        "locus_tag:v": 27,
+        "multi:v": 19,
+        "unresolved": 4,
         "multi_named:v": 1
       },
-      "pathway_records": 3,
-      "pathways_resolved": 3,
+      "pathway_records": 5,
+      "pathways_resolved": 5,
       "pathway_methods": {
-        "id": 3
+        "id": 5
       },
       "paper_strains": [
         "Prochlorococcus MED4"
       ],
-      "captured_identifiers": 37,
+      "captured_identifiers": 35,
       "truncated_identifiers": 0,
       "truncated_examples": [],
-      "unresolved_reasons": {}
+      "unresolved_reasons": {
+        "lookup_miss": 4
+      }
     }
   },
   "genes": [
@@ -43,8 +46,8 @@
       "identifiers": [
         "PMM1629"
       ],
-      "prominence": "peripheral",
-      "evidence": "We found two group II sigma factors (PMM1629 and PMM1697) that were antagonistically regulated under our light shift conditions. (p6)",
+      "prominence": "central",
+      "evidence": "\u201cPMM1629 was upregulated in all light treatments\u201d (Results and Discussion, p. 7801)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1629",
@@ -57,8 +60,8 @@
       "identifiers": [
         "PMM1697"
       ],
-      "prominence": "peripheral",
-      "evidence": "We found two group II sigma factors (PMM1629 and PMM1697) that were antagonistically regulated under our light shift conditions. (p6)",
+      "prominence": "central",
+      "evidence": "\u201cPMM1697 was downregulated in high white and blue light\u201d (Results and Discussion, p. 7801)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1697",
@@ -70,7 +73,7 @@
       "gene_name": "psaA",
       "identifiers": [],
       "prominence": "central",
-      "evidence": "The inner core subunits of PSI, psaA, psaB, and psaC, were downregulated 2.5-fold upon transfer from darkness to high light (p6, Table 2)",
+      "evidence": "\u201cThe inner core subunits of PSI, psaA, psaB, and psaC, were downregulated 2.5-fold upon transfer from darkness to high light\u201d (Results and Discussion, p. 7801)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1524",
@@ -82,7 +85,7 @@
       "gene_name": "psaB",
       "identifiers": [],
       "prominence": "central",
-      "evidence": "The inner core subunits of PSI, psaA, psaB, and psaC, were downregulated 2.5-fold upon transfer from darkness to high light (p6, Table 2)",
+      "evidence": "\u201cThe inner core subunits of PSI, psaA, psaB, and psaC, were downregulated 2.5-fold upon transfer from darkness to high light\u201d (Results and Discussion, p. 7801)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1523",
@@ -94,7 +97,7 @@
       "gene_name": "psaC",
       "identifiers": [],
       "prominence": "central",
-      "evidence": "The inner core subunits of PSI, psaA, psaB, and psaC, were downregulated 2.5-fold upon transfer from darkness to high light (p6, Table 2)",
+      "evidence": "\u201cThe inner core subunits of PSI, psaA, psaB, and psaC, were downregulated 2.5-fold upon transfer from darkness to high light\u201d (Results and Discussion, p. 7801)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1607",
@@ -106,7 +109,7 @@
       "gene_name": "psaD",
       "identifiers": [],
       "prominence": "central",
-      "evidence": "psaD, a PSI core subunit also declined 4.3-fold, similar to the external subunits. (p6, Table 2)",
+      "evidence": "\u201cInterestingly, psaD, a PSI core subunit also declined 4.3-fold, similar to the external subunits.\u201d (Results and Discussion, p. 7801)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1578",
@@ -118,7 +121,7 @@
       "gene_name": "psaF",
       "identifiers": [],
       "prominence": "central",
-      "evidence": "many external subunits of PSI (psaF, psaI, psaJ, psaK, psaL, and psaM) declined in gene expression four- to fivefold (Table 2)",
+      "evidence": "\u201csubunits involved in antenna binding (psaJ, psaF, and psaK)\u201d (Results and Discussion, p. 7801)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0469",
@@ -130,7 +133,7 @@
       "gene_name": "psaI",
       "identifiers": [],
       "prominence": "central",
-      "evidence": "many external subunits of PSI (psaF, psaI, psaJ, psaK, psaL, and psaM) declined in gene expression four- to fivefold (Table 2)",
+      "evidence": "\u201cexternal subunits of PSI (psaF, psaI, psaJ, psaK, psaL, and psaM) declined in gene expression four- to fivefold\u201d (Results and Discussion, p. 7801)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1520",
@@ -142,7 +145,7 @@
       "gene_name": "psaJ",
       "identifiers": [],
       "prominence": "central",
-      "evidence": "many external subunits of PSI (psaF, psaI, psaJ, psaK, psaL, and psaM) declined in gene expression four- to fivefold (Table 2)",
+      "evidence": "\u201csubunits involved in antenna binding (psaJ, psaF, and psaK)\u201d (Results and Discussion, p. 7801)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0468",
@@ -152,21 +155,23 @@
     {
       "surface_form": "psaK",
       "gene_name": "psaK",
-      "identifiers": [],
+      "identifiers": [
+        "PMM0906"
+      ],
       "prominence": "central",
-      "evidence": "many external subunits of PSI (psaF, psaI, psaJ, psaK, psaL, and psaM) declined in gene expression four- to fivefold (Table 2)",
+      "evidence": "\u201csubunits involved in antenna binding (psaJ, psaF, and psaK)\u201d (Results and Discussion, p. 7801; locus in Fig. 1)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0906",
-      "resolved_from": "psaK",
-      "resolution_method": "multi:v"
+      "resolved_from": "PMM0906",
+      "resolution_method": "locus_tag:v"
     },
     {
       "surface_form": "psaL",
       "gene_name": "psaL",
       "identifiers": [],
       "prominence": "central",
-      "evidence": "many external subunits of PSI (psaF, psaI, psaJ, psaK, psaL, and psaM) declined in gene expression four- to fivefold (Table 2)",
+      "evidence": "\u201cexternal subunits of PSI (psaF, psaI, psaJ, psaK, psaL, and psaM) declined in gene expression four- to fivefold\u201d (Results and Discussion, p. 7801)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1519",
@@ -178,7 +183,7 @@
       "gene_name": "psaM",
       "identifiers": [],
       "prominence": "central",
-      "evidence": "many external subunits of PSI (psaF, psaI, psaJ, psaK, psaL, and psaM) declined in gene expression four- to fivefold (Table 2)",
+      "evidence": "\u201cexternal subunits of PSI (psaF, psaI, psaJ, psaK, psaL, and psaM) declined in gene expression four- to fivefold\u201d (Results and Discussion, p. 7801)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0540",
@@ -188,9 +193,11 @@
     {
       "surface_form": "psbA",
       "gene_name": "psbA",
-      "identifiers": [],
+      "identifiers": [
+        "D1"
+      ],
       "prominence": "central",
-      "evidence": "PSII gene expression of psbA, psbN (new designation psbTc), and psb28 was induced upon high-light exposure (Table 2)",
+      "evidence": "\u201cD1, the gene product of psbA, is the most rapidly turned over component of the thylakoid membrane\u201d (Results and Discussion, p. 7801)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0223",
@@ -198,11 +205,14 @@
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "psbN (psbTc)",
-      "gene_name": "psbN",
-      "identifiers": [],
+      "surface_form": "psbN (new designation psbTc)",
+      "gene_name": "psbTc",
+      "identifiers": [
+        "psbN",
+        "psbTc"
+      ],
       "prominence": "central",
-      "evidence": "PSII gene expression of psbA, psbN (new designation psbTc), and psb28 was induced upon high-light exposure (Table 2)",
+      "evidence": "\u201cPSII gene expression of psbA, psbN (new designation psbTc), and psb28 was induced upon high-light exposure\u201d (Results and Discussion, p. 7801)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0252",
@@ -212,9 +222,11 @@
     {
       "surface_form": "psb28",
       "gene_name": "psb28",
-      "identifiers": [],
+      "identifiers": [
+        "Psb28"
+      ],
       "prominence": "central",
-      "evidence": "PSII gene expression of psbA, psbN (new designation psbTc), and psb28 was induced upon high-light exposure (Table 2)",
+      "evidence": "\u201cPsb28 is a peripheral subunit of PSII, which might link PSII dimers in rows\u201d (Results and Discussion, p. 7801)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0926",
@@ -222,221 +234,25 @@
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "hli6, hli7, hli8, hli9, hli16, hli17, hli18, hli19",
-      "gene_name": "",
+      "surface_form": "hli1",
+      "gene_name": "hli1",
       "identifiers": [
-        "hli6",
-        "hli7",
-        "hli8",
-        "hli9",
-        "hli16",
-        "hli17",
-        "hli18",
-        "hli19"
+        "PMM0093"
       ],
       "prominence": "central",
-      "evidence": "Among these, hli6, hli7, hli8, and hli9 form an operon, which has been duplicated (hli16, hli17, hli18, and hli19) in this strain. Both copies of the operon were significantly upregulated under all light conditions except green light (p7)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1317",
-      "resolved_from": "hli6",
-      "resolution_method": "multi_named:v"
-    },
-    {
-      "surface_form": "hli6, hli7, hli8, hli9, hli16, hli17, hli18, hli19",
-      "gene_name": "",
-      "identifiers": [
-        "hli6",
-        "hli7",
-        "hli8",
-        "hli9",
-        "hli16",
-        "hli17",
-        "hli18",
-        "hli19"
-      ],
-      "prominence": "central",
-      "evidence": "Among these, hli6, hli7, hli8, and hli9 form an operon, which has been duplicated (hli16, hli17, hli18, and hli19) in this strain. Both copies of the operon were significantly upregulated under all light conditions except green light (p7)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1396",
-      "resolved_from": "hli9",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "hli6, hli7, hli8, hli9, hli16, hli17, hli18, hli19",
-      "gene_name": "",
-      "identifiers": [
-        "hli6",
-        "hli7",
-        "hli8",
-        "hli9",
-        "hli16",
-        "hli17",
-        "hli18",
-        "hli19"
-      ],
-      "prominence": "central",
-      "evidence": "Among these, hli6, hli7, hli8, and hli9 form an operon, which has been duplicated (hli16, hli17, hli18, and hli19) in this strain. Both copies of the operon were significantly upregulated under all light conditions except green light (p7)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0815",
-      "resolved_from": "hli19",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "hli4, hli5, hli14, hli21",
-      "gene_name": "",
-      "identifiers": [
-        "hli4",
-        "hli5",
-        "hli14",
-        "hli21"
-      ],
-      "prominence": "central",
-      "evidence": "The same expression pattern was apparent for hli4, hli5, hli14, and hli21 (p7)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1404",
-      "resolved_from": "hli5",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "hli4, hli5, hli14, hli21",
-      "gene_name": "",
-      "identifiers": [
-        "hli4",
-        "hli5",
-        "hli14",
-        "hli21"
-      ],
-      "prominence": "central",
-      "evidence": "The same expression pattern was apparent for hli4, hli5, hli14, and hli21 (p7)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1135",
-      "resolved_from": "hli14",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "hli4, hli5, hli14, hli21",
-      "gene_name": "",
-      "identifiers": [
-        "hli4",
-        "hli5",
-        "hli14",
-        "hli21"
-      ],
-      "prominence": "central",
-      "evidence": "The same expression pattern was apparent for hli4, hli5, hli14, and hli21 (p7)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0690",
-      "resolved_from": "hli21",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "hli11, hli12, hli22, hli3, hli15",
-      "gene_name": "",
-      "identifiers": [
-        "hli11",
-        "hli12",
-        "hli22",
-        "hli3",
-        "hli15"
-      ],
-      "prominence": "peripheral",
-      "evidence": "only modest to minor changes were detectable for hli11, hli12, hli22, hli3, and hli15 (p7)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1385",
-      "resolved_from": "hli11",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "hli11, hli12, hli22, hli3, hli15",
-      "gene_name": "",
-      "identifiers": [
-        "hli11",
-        "hli12",
-        "hli22",
-        "hli3",
-        "hli15"
-      ],
-      "prominence": "peripheral",
-      "evidence": "only modest to minor changes were detectable for hli11, hli12, hli22, hli3, and hli15 (p7)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0689",
-      "resolved_from": "hli22",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "hli11, hli12, hli22, hli3, hli15",
-      "gene_name": "",
-      "identifiers": [
-        "hli11",
-        "hli12",
-        "hli22",
-        "hli3",
-        "hli15"
-      ],
-      "prominence": "peripheral",
-      "evidence": "only modest to minor changes were detectable for hli11, hli12, hli22, hli3, and hli15 (p7)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1482",
-      "resolved_from": "hli3",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "hli11, hli12, hli22, hli3, hli15",
-      "gene_name": "",
-      "identifiers": [
-        "hli11",
-        "hli12",
-        "hli22",
-        "hli3",
-        "hli15"
-      ],
-      "prominence": "peripheral",
-      "evidence": "only modest to minor changes were detectable for hli11, hli12, hli22, hli3, and hli15 (p7)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1128",
-      "resolved_from": "hli15",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "hli1, hli2, hli10, hli13, hli20",
-      "gene_name": "",
-      "identifiers": [
-        "hli1",
-        "hli2",
-        "hli10",
-        "hli13",
-        "hli20"
-      ],
-      "prominence": "peripheral",
-      "evidence": "Genes for five additional HLIPS, hli1, hli2, hli10, hli13, and hli20, were constitutively expressed under all experimental conditions (p7)",
+      "evidence": "\u201chli1, hli2, hli10, hli13, and hli20, were constitutively expressed under all experimental conditions\u201d (Results and Discussion, p. 7802; locus in Fig. 1)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0093",
-      "resolved_from": "hli1",
-      "resolution_method": "multi:v"
+      "resolved_from": "PMM0093",
+      "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "hli1, hli2, hli10, hli13, hli20",
-      "gene_name": "",
-      "identifiers": [
-        "hli1",
-        "hli2",
-        "hli10",
-        "hli13",
-        "hli20"
-      ],
-      "prominence": "peripheral",
-      "evidence": "Genes for five additional HLIPS, hli1, hli2, hli10, hli13, and hli20, were constitutively expressed under all experimental conditions (p7)",
+      "surface_form": "hli2",
+      "gene_name": "hli2",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201chli1, hli2, hli10, hli13, and hli20, were constitutively expressed under all experimental conditions\u201d (Results and Discussion, p. 7802)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0064",
@@ -444,17 +260,103 @@
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "hli1, hli2, hli10, hli13, hli20",
-      "gene_name": "",
+      "surface_form": "hli3",
+      "gene_name": "hli3",
       "identifiers": [
-        "hli1",
-        "hli2",
-        "hli10",
-        "hli13",
-        "hli20"
+        "PMM1482"
       ],
-      "prominence": "peripheral",
-      "evidence": "Genes for five additional HLIPS, hli1, hli2, hli10, hli13, and hli20, were constitutively expressed under all experimental conditions (p7)",
+      "prominence": "central",
+      "evidence": "\u201conly modest to minor changes were detectable for hli11, hli12, hli22, hli3, and hli15\u201d (Results and Discussion, p. 7802; locus in Fig. 1)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM1482",
+      "resolved_from": "PMM1482",
+      "resolution_method": "locus_tag:v"
+    },
+    {
+      "surface_form": "hli4",
+      "gene_name": "hli4",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cThe same expression pattern was apparent for hli4, hli5, hli14, and hli21\u201d (Results and Discussion, p. 7802)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "hli5",
+      "gene_name": "hli5",
+      "identifiers": [
+        "PMM1404"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cThe same expression pattern was apparent for hli4, hli5, hli14, and hli21\u201d (Results and Discussion, p. 7802; locus in Table 3)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM1404",
+      "resolved_from": "PMM1404",
+      "resolution_method": "locus_tag:v"
+    },
+    {
+      "surface_form": "hli6",
+      "gene_name": "hli6",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cAmong these, hli6, hli7, hli8, and hli9 form an operon\u201d (Results and Discussion, p. 7802)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM1317",
+      "resolved_from": "hli6",
+      "resolution_method": "multi_named:v"
+    },
+    {
+      "surface_form": "hli7",
+      "gene_name": "hli7",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cAmong these, hli6, hli7, hli8, and hli9 form an operon\u201d (Results and Discussion, p. 7802)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "hli8",
+      "gene_name": "hli8",
+      "identifiers": [
+        "PMM1397"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cthe expression levels of hli8 and pgk, which responded in blue and red light (probably regulated by redox signaling), were measured simultaneously\u201d (Results and Discussion, p. 7805; locus in Fig. 5)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM1397",
+      "resolved_from": "PMM1397",
+      "resolution_method": "locus_tag:v"
+    },
+    {
+      "surface_form": "hli9",
+      "gene_name": "hli9",
+      "identifiers": [
+        "PMM1396"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cAmong these, hli6, hli7, hli8, and hli9 form an operon\u201d (Results and Discussion, p. 7802; locus in Table 3)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM1396",
+      "resolved_from": "PMM1396",
+      "resolution_method": "locus_tag:v"
+    },
+    {
+      "surface_form": "hli10",
+      "gene_name": "hli10",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201chli1, hli2, hli10, hli13, and hli20, were constitutively expressed under all experimental conditions\u201d (Results and Discussion, p. 7802)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1390",
@@ -462,17 +364,35 @@
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "hli1, hli2, hli10, hli13, hli20",
-      "gene_name": "",
-      "identifiers": [
-        "hli1",
-        "hli2",
-        "hli10",
-        "hli13",
-        "hli20"
-      ],
-      "prominence": "peripheral",
-      "evidence": "Genes for five additional HLIPS, hli1, hli2, hli10, hli13, and hli20, were constitutively expressed under all experimental conditions (p7)",
+      "surface_form": "hli11",
+      "gene_name": "hli11",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201conly modest to minor changes were detectable for hli11, hli12, hli22, hli3, and hli15\u201d (Results and Discussion, p. 7802)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM1385",
+      "resolved_from": "hli11",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "hli12",
+      "gene_name": "hli12",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201conly modest to minor changes were detectable for hli11, hli12, hli22, hli3, and hli15\u201d (Results and Discussion, p. 7802)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "hli13",
+      "gene_name": "hli13",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201chli1, hli2, hli10, hli13, and hli20, were constitutively expressed under all experimental conditions\u201d (Results and Discussion, p. 7802)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1317",
@@ -480,22 +400,122 @@
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "hli1, hli2, hli10, hli13, hli20",
-      "gene_name": "",
+      "surface_form": "hli14",
+      "gene_name": "hli14",
       "identifiers": [
-        "hli1",
-        "hli2",
-        "hli10",
-        "hli13",
-        "hli20"
+        "PMM1135"
       ],
-      "prominence": "peripheral",
-      "evidence": "Genes for five additional HLIPS, hli1, hli2, hli10, hli13, and hli20, were constitutively expressed under all experimental conditions (p7)",
+      "prominence": "central",
+      "evidence": "\u201cThe same expression pattern was apparent for hli4, hli5, hli14, and hli21\u201d (Results and Discussion, p. 7802; locus in Table 3)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM1135",
+      "resolved_from": "PMM1135",
+      "resolution_method": "locus_tag:v"
+    },
+    {
+      "surface_form": "hli15",
+      "gene_name": "hli15",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201conly modest to minor changes were detectable for hli11, hli12, hli22, hli3, and hli15\u201d (Results and Discussion, p. 7802)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM1128",
+      "resolved_from": "hli15",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "hli16",
+      "gene_name": "hli16",
+      "identifiers": [
+        "PMM0818"
+      ],
+      "prominence": "central",
+      "evidence": "\u201chas been duplicated (hli16, hli17, hli18, and hli19) in this strain\u201d (Results and Discussion, p. 7802; locus in Table 3)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM0818",
+      "resolved_from": "PMM0818",
+      "resolution_method": "locus_tag:v"
+    },
+    {
+      "surface_form": "hli17",
+      "gene_name": "hli17",
+      "identifiers": [
+        "PMM0817"
+      ],
+      "prominence": "central",
+      "evidence": "\u201chas been duplicated (hli16, hli17, hli18, and hli19) in this strain\u201d (Results and Discussion, p. 7802; locus in Table 3)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM0817",
+      "resolved_from": "PMM0817",
+      "resolution_method": "locus_tag:v"
+    },
+    {
+      "surface_form": "hli18",
+      "gene_name": "hli18",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201chas been duplicated (hli16, hli17, hli18, and hli19) in this strain\u201d (Results and Discussion, p. 7802)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "hli19",
+      "gene_name": "hli19",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201chas been duplicated (hli16, hli17, hli18, and hli19) in this strain\u201d (Results and Discussion, p. 7802)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM0815",
+      "resolved_from": "hli19",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "hli20",
+      "gene_name": "hli20",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201chli1, hli2, hli10, hli13, and hli20, were constitutively expressed under all experimental conditions\u201d (Results and Discussion, p. 7802)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0471",
       "resolved_from": "hli20",
       "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "hli21",
+      "gene_name": "hli21",
+      "identifiers": [
+        "PMM0690"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cThe same expression pattern was apparent for hli4, hli5, hli14, and hli21\u201d (Results and Discussion, p. 7802; locus in Table 3)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM0690",
+      "resolved_from": "PMM0690",
+      "resolution_method": "locus_tag:v"
+    },
+    {
+      "surface_form": "hli22",
+      "gene_name": "hli22",
+      "identifiers": [
+        "PMM0689"
+      ],
+      "prominence": "central",
+      "evidence": "\u201conly modest to minor changes were detectable for hli11, hli12, hli22, hli3, and hli15\u201d (Results and Discussion, p. 7802; locus in Table 3)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM0689",
+      "resolved_from": "PMM0689",
+      "resolution_method": "locus_tag:v"
     },
     {
       "surface_form": "PMM1359",
@@ -504,7 +524,7 @@
         "PMM1359"
       ],
       "prominence": "central",
-      "evidence": "The most highly upregulated gene (61.2-fold upregulated upon darkness-to-high-light transition) was PMM1359 (p7)",
+      "evidence": "\u201cThe most highly upregulated gene (61.2-fold upregulated upon darkness-to-high-light transition) was PMM1359, which codes for a protein of unknown function.\u201d (Results and Discussion, p. 7802)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1359",
@@ -517,8 +537,8 @@
       "identifiers": [
         "PMM1148"
       ],
-      "prominence": "peripheral",
-      "evidence": "The most highly downregulated gene (11.3-fold reduced in high light) was PMM1148 (p7)",
+      "prominence": "central",
+      "evidence": "\u201cThe most highly downregulated gene (11.3-fold reduced in high light) was PMM1148, again a gene of unknown function.\u201d (Results and Discussion, p. 7802)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1148",
@@ -529,10 +549,11 @@
       "surface_form": "PMM0336",
       "gene_name": "",
       "identifiers": [
-        "PMM0336"
+        "PMM0336",
+        "PTOX"
       ],
       "prominence": "central",
-      "evidence": "The expression of only four genes, PMM0336, PMM0356, PMM1359, and PMM1462, was influenced by DCMU (p7)",
+      "evidence": "\u201crecent studies assigned the product of PMM0336 to the group of plastoquinol terminal oxidases (PTOX)\u201d (Results and Discussion, p. 7802)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0336",
@@ -546,7 +567,7 @@
         "PMM0356"
       ],
       "prominence": "central",
-      "evidence": "The expression of only four genes, PMM0336, PMM0356, PMM1359, and PMM1462, was influenced by DCMU (p7)",
+      "evidence": "\u201cSince only a limited number of genes responded to DCMU, and moreover, PMM0356 was upregulated\u201d (Results and Discussion, p. 7802)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0356",
@@ -559,8 +580,8 @@
       "identifiers": [
         "PMM1462"
       ],
-      "prominence": "peripheral",
-      "evidence": "The expression of only four genes, PMM0336, PMM0356, PMM1359, and PMM1462, was influenced by DCMU (p7)",
+      "prominence": "central",
+      "evidence": "\u201cWe found a single gene, PMM1462, that was significantly downregulated in green light\u201d (Results and Discussion, p. 7805)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1462",
@@ -573,8 +594,8 @@
       "identifiers": [
         "PMM0285"
       ],
-      "prominence": "peripheral",
-      "evidence": "at least one of the genes annotated as photolyase (45) or photolyase related (10) in MED4 (PMM0285, PMM0425, and PMM1360) might indeed serve as a blue-light-sensing cryptochrome (p7)",
+      "prominence": "central",
+      "evidence": "\u201cin MED4 (PMM0285, PMM0425, and PMM1360) might indeed serve as a blue-light-sensing cryptochrome instead of a photolyase\u201d (Results and Discussion, p. 7802)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0285",
@@ -587,8 +608,8 @@
       "identifiers": [
         "PMM0425"
       ],
-      "prominence": "peripheral",
-      "evidence": "at least one of the genes annotated as photolyase (45) or photolyase related (10) in MED4 (PMM0285, PMM0425, and PMM1360) might indeed serve as a blue-light-sensing cryptochrome (p7)",
+      "prominence": "central",
+      "evidence": "\u201cExcept for the possible cryptochrome homologs PMM0425 and PMM1360\u201d (Summary, p. 7805)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0425",
@@ -601,8 +622,8 @@
       "identifiers": [
         "PMM1360"
       ],
-      "prominence": "peripheral",
-      "evidence": "at least one of the genes annotated as photolyase (45) or photolyase related (10) in MED4 (PMM0285, PMM0425, and PMM1360) might indeed serve as a blue-light-sensing cryptochrome (p7)",
+      "prominence": "central",
+      "evidence": "\u201cExcept for the possible cryptochrome homologs PMM0425 and PMM1360\u201d (Summary, p. 7805)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1360",
@@ -616,7 +637,7 @@
         "PMM1670"
       ],
       "prominence": "central",
-      "evidence": "Genes PMM1670, PMM1671, and PMM1672, for example, were induced in red light and high light but became repressed in blue light (p8)",
+      "evidence": "\u201cPMM1670 and PMM1671 are organized in an operon and code for genes of unknown function.\u201d (Results and Discussion, p. 7803)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1670",
@@ -630,7 +651,7 @@
         "PMM1671"
       ],
       "prominence": "central",
-      "evidence": "Genes PMM1670, PMM1671, and PMM1672, for example, were induced in red light and high light but became repressed in blue light (p8)",
+      "evidence": "\u201cdirectly supporting the view that PMM1671 and PMM1672 are under redox signaling through chlorophylls\u201d (Results and Discussion, p. 7805)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1671",
@@ -641,10 +662,12 @@
       "surface_form": "PMM1672 (des9)",
       "gene_name": "des9",
       "identifiers": [
-        "PMM1672"
+        "PMM1672",
+        "des9",
+        "desC"
       ],
       "prominence": "central",
-      "evidence": "PMM1672 is an ortholog of a gene well studied in other cyanobacteria (27) that encodes a fatty acid desaturase (des9 and desC) (p8)",
+      "evidence": "\u201cwe found that in Prochlorococcus MED4, only desC varied in transcript levels upon transfer to different light colors\u201d (Results and Discussion, p. 7805; des9 in Table 3)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1672",
@@ -654,23 +677,25 @@
     {
       "surface_form": "pgk",
       "gene_name": "pgk",
-      "identifiers": [],
+      "identifiers": [
+        "PMM0195"
+      ],
       "prominence": "peripheral",
-      "evidence": "the expression levels of hli8 and pgk, which responded in blue and red light (probably regulated by redox signaling), were measured simultaneously (p10)",
+      "evidence": "\u201cthe expression levels of hli8 and pgk, which responded in blue and red light (probably regulated by redox signaling), were measured simultaneously\u201d (Results and Discussion, p. 7805; locus in Fig. 5)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0195",
-      "resolved_from": "pgk",
-      "resolution_method": "multi:v"
+      "resolved_from": "PMM0195",
+      "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "cpeB (PMM0305)",
+      "surface_form": "\u03b2 phycoerythrin (cpeB, PMM0305)",
       "gene_name": "cpeB",
       "identifiers": [
         "PMM0305"
       ],
       "prominence": "peripheral",
-      "evidence": "a specific form of phycoerythrin (cpeB, PMM0305) (48) and retinal, which is formed by a carotenoid oxygenase (PMM0280, Diox1) (46) (p10)",
+      "evidence": "\u201ca specific form of \u03b2 phycoerythrin (cpeB, PMM0305)\u201d (Results and Discussion, p. 7805)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0305",
@@ -678,13 +703,14 @@
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "PMM0280 (Diox1)",
-      "gene_name": "",
+      "surface_form": "carotenoid oxygenase (PMM0280, Diox1)",
+      "gene_name": "Diox1",
       "identifiers": [
-        "PMM0280"
+        "PMM0280",
+        "Diox1"
       ],
       "prominence": "peripheral",
-      "evidence": "retinal, which is formed by a carotenoid oxygenase (PMM0280, Diox1) (46) (p10)",
+      "evidence": "\u201cretinal, which is formed by a carotenoid oxygenase (PMM0280, Diox1)\u201d (Results and Discussion, p. 7805)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0280",
@@ -694,30 +720,48 @@
   ],
   "pathways": [
     {
-      "surface_form": "photosynthesis",
-      "kegg_pathway_id_raw": "ko00195",
+      "surface_form": "Photosynthesis",
+      "kegg_pathway_id_raw": "map00195",
       "prominence": "central",
-      "evidence": "Light is one of the crucial factors for the modulation of photosynthesis gene expression (18, 19, 42), and indeed, our data may indicate a reorganization of the photosystem I (PSI) and PSII complexes upon shifting to high-light conditions. (p6)",
+      "evidence": "\u201cour data may indicate a reorganization of the photosystem I (PSI) and PSII complexes upon shifting to high-light conditions\u201d (Results and Discussion, p. 7801)",
       "pathway_id": "ko00195",
       "pathway_name": "photosynthesis",
       "resolution_method": "id"
     },
     {
-      "surface_form": "fatty acid desaturation",
-      "kegg_pathway_id_raw": "ko00062",
+      "surface_form": "Photosynthesis - antenna proteins",
+      "kegg_pathway_id_raw": "map00196",
       "prominence": "peripheral",
-      "evidence": "PMM1672 is an ortholog of a gene well studied in other cyanobacteria (27) that encodes a fatty acid desaturase (des9 and desC) (p8)",
-      "pathway_id": "ko00062",
-      "pathway_name": "fatty acid elongation",
+      "evidence": "\u201cthe Pcb antenna system of Prochlorococcus is based on two major pigments, divinyl-chlorophylls a and b\u201d (Introduction, p. 7796)",
+      "pathway_id": "ko00196",
+      "pathway_name": "photosynthesis - antenna proteins",
       "resolution_method": "id"
     },
     {
-      "surface_form": "chlorophyll metabolism",
-      "kegg_pathway_id_raw": "ko00860",
+      "surface_form": "Porphyrin metabolism (tetrapyrrole biosynthesis)",
+      "kegg_pathway_id_raw": "map00860",
       "prominence": "peripheral",
-      "evidence": "The absorption of blue-light and/or red-light photons by chlorophylls may ultimately induce alterations in the redox state of the photosynthetic electron transport chain (p7)",
+      "evidence": "\u201cthey may play a role in the regulation of tetrapyrrole biosynthesis\u201d (Results and Discussion, p. 7802)",
       "pathway_id": "ko00860",
       "pathway_name": "porphyrin metabolism",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "Carotenoid biosynthesis",
+      "kegg_pathway_id_raw": "map00906",
+      "prominence": "peripheral",
+      "evidence": "\u201cPTOX has also been shown to play an important role in carotenoid biosynthesis\u201d (Results and Discussion, p. 7802)",
+      "pathway_id": "ko00906",
+      "pathway_name": "carotenoid biosynthesis",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "Biosynthesis of unsaturated fatty acids",
+      "kegg_pathway_id_raw": "map01040",
+      "prominence": "peripheral",
+      "evidence": "\u201cthe manipulation of the glycerolipid unsaturation level of their thylakoid membranes through the activity of these desaturases\u201d (Results and Discussion, p. 7803)",
+      "pathway_id": "ko01040",
+      "pathway_name": "biosynthesis of unsaturated fatty acids",
       "resolution_method": "id"
     }
   ]

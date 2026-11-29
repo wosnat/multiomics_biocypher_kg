@@ -1,18 +1,22 @@
 Topics resolution report: Oleza 2015
 Strains: ['Ruegeria pomeroyi DSS-3', 'Synechococcus WH7803', 'Synechococcus WH8102']
 
-Genes:    7/10 resolved (70.0%)
-  methods: multi:v=7, unresolved=3
-Pathways: 0/0 resolved (0.0%)
-  methods: 
+Genes:    6/12 resolved (50.0%)
+  methods: multi:v=6, unresolved=4, unspecified_strain=2
+Pathways: 1/1 resolved (100.0%)
+  methods: id=1
 
-Captured identifiers: 10  (truncated/bare-number: 0)
-Unresolved gene reasons: {'lookup_miss': 3}
+Captured identifiers: 9  (truncated/bare-number: 0)
+Unresolved gene reasons: {'lookup_miss': 3, 'unspecified_strain': 2, 'descriptive_only': 1}
     descriptive_only = function/enzyme phrase, no symbol or id (paper style)
     truncated_id_only = bare locus number, recoverable via strain prefix
     lookup_miss       = had a name/full id but no mapping match
+    unspecified_strain = no strain attribution and no strain-specific id
 
-Unresolved gene mentions (3):
-  - YP_165625.1  [lookup_miss]  strain=Ruegeria pomeroyi DSS-3  ids=['YP_165625.1']
-  - YP_167620.1  [lookup_miss]  strain=Ruegeria pomeroyi DSS-3  ids=['YP_167620.1']
+Unresolved gene mentions (6):
+  - RTX-like serralysin peptidase YP_165625.1  [lookup_miss]  strain=Ruegeria pomeroyi DSS-3  ids=['YP_165625.1']
+  - RTX-like serralysin peptidase YP_167620.1  [lookup_miss]  strain=Ruegeria pomeroyi DSS-3  ids=['YP_167620.1']
   - PaxA  [lookup_miss]  strain=Ruegeria pomeroyi DSS-3  ids=['YP_165496.1']
+  - superoxide dismutase  [unspecified_strain]  strain=unspecified
+  - catalase/peroxidase  [unspecified_strain]  strain=unspecified
+  - secreted nucleotidase  [descriptive_only]  strain=Ruegeria pomeroyi DSS-3

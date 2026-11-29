@@ -12,31 +12,31 @@
       "Synechococcus WH7805",
       "Synechococcus WH8102",
       "Ruegeria pomeroyi DSS-3",
-      "Phage"
+      "Synechococcus phage S-RSM4"
     ],
-    "model": "gpt-5.4",
+    "model": "gpt-6.2-sol",
     "n_chunks": 1,
     "chunk_pages": 15,
     "self_assessment": "medium",
-    "uncaptured_identifiers": "some",
-    "uncaptured_identifiers_note": "Additional protein IDs and cluster-linked identifiers are likely in Table S4 and Appendix S1, which are referenced in the prose but not fully reproduced here.",
-    "extracted_at": "2026-10-28T23:52:32.673520",
-    "input_tokens": 23680,
-    "output_tokens": 3288,
+    "uncaptured_identifiers": "many",
+    "uncaptured_identifiers_note": "The article delegates per-protein identifiers to supplementary Tables S1\u2013S2 and S4\u2013S6 and Appendix S1, which are not present in the supplied excerpt; their identifiers could not be inventoried.",
+    "extracted_at": "2026-11-29T11:23:59.514589",
+    "input_tokens": 32625,
+    "output_tokens": 6924,
     "resolution": {
-      "gene_records": 54,
-      "genes_resolved": 44,
+      "gene_records": 53,
+      "genes_resolved": 30,
       "gene_methods": {
-        "unresolved": 10,
-        "multi:v": 33,
-        "multi_ci:v": 10,
+        "multi:v": 28,
+        "unspecified_strain": 9,
+        "unresolved": 14,
+        "multi_ci:v": 1,
         "heuristic_multi:v": 1
       },
-      "pathway_records": 11,
-      "pathways_resolved": 4,
+      "pathway_records": 7,
+      "pathways_resolved": 7,
       "pathway_methods": {
-        "unresolved": 7,
-        "id": 4
+        "id": 7
       },
       "paper_strains": [
         "Synechococcus sp. BL107",
@@ -48,50 +48,26 @@
         "Synechococcus WH7805",
         "Synechococcus WH8102",
         "Ruegeria pomeroyi DSS-3",
-        "Phage"
+        "Synechococcus phage S-RSM4"
       ],
       "captured_identifiers": 29,
       "truncated_identifiers": 0,
       "truncated_examples": [],
       "unresolved_reasons": {
-        "lookup_miss": 3,
-        "descriptive_only": 7
+        "unspecified_strain": 9,
+        "descriptive_only": 14
       }
     }
   },
   "genes": [
     {
-      "surface_form": "Sec",
-      "gene_name": "sec",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "Protein translocation through the cytoplasmic membrane is believed to be mainly driven by the Sec and Tat pathways (Introduction, p1)",
-      "mention_strain": "all",
-      "strain": "all",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "Tat",
-      "gene_name": "tat",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "Protein translocation through the cytoplasmic membrane is believed to be mainly driven by the Sec and Tat pathways (Introduction, p1)",
-      "mention_strain": "all",
-      "strain": "all",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
       "surface_form": "SwmA",
-      "gene_name": "swmA",
+      "gene_name": "SwmA",
       "identifiers": [
         "NP_896180.1"
       ],
       "prominence": "central",
-      "evidence": "the swimming and grazing defence proteins SwmA and SwmB in Synechococcus sp. WH8102 (Introduction, p2)",
+      "evidence": "\u201cThe motility proteins SwmA and SwmB were also upregulated\u201d (Results, p. 3787).",
       "mention_strain": "Synechococcus WH8102",
       "strain": "Synechococcus WH8102",
       "locus_tag": "SYNW0085",
@@ -100,12 +76,12 @@
     },
     {
       "surface_form": "SwmB",
-      "gene_name": "swmB",
+      "gene_name": "SwmB",
       "identifiers": [
         "NP_897046.1"
       ],
       "prominence": "central",
-      "evidence": "the swimming and grazing defence proteins SwmA and SwmB in Synechococcus sp. WH8102 (Introduction, p2)",
+      "evidence": "\u201cThe giant protein SwmB (10 791 amino acids in length) was previously visualized in the membrane fraction\u201d (Results, pp. 3786\u20133787).",
       "mention_strain": "Synechococcus WH8102",
       "strain": "Synechococcus WH8102",
       "locus_tag": "SYNW0953",
@@ -114,109 +90,112 @@
     },
     {
       "surface_form": "PhoX alkaline phosphatase",
-      "gene_name": "phoX",
+      "gene_name": "PhoX",
       "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "and the PhoX alkaline phosphatase (Introduction, p2)",
+      "evidence": "\u201cthe PhoX alkaline phosphatase\u201d (Introduction, p. 3782).",
       "mention_strain": "unspecified",
-      "strain": "Synechococcus RS9917",
-      "locus_tag": "RS9917_09306",
-      "resolved_from": "phoX",
-      "resolution_method": "multi:v"
+      "strain": "unspecified",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unspecified_strain"
     },
     {
-      "surface_form": "PhoX alkaline phosphatase",
-      "gene_name": "phoX",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "and the PhoX alkaline phosphatase (Introduction, p2)",
-      "mention_strain": "unspecified",
-      "strain": "Synechococcus WH5701",
-      "locus_tag": "WH5701_10974",
-      "resolved_from": "phoX",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "PhoX alkaline phosphatase",
-      "gene_name": "phoX",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "and the PhoX alkaline phosphatase (Introduction, p2)",
-      "mention_strain": "unspecified",
-      "strain": "Synechococcus WH7803",
-      "locus_tag": "SynWH7803_1810",
-      "resolved_from": "phoX",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "PhoX alkaline phosphatase",
-      "gene_name": "phoX",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "and the PhoX alkaline phosphatase (Introduction, p2)",
-      "mention_strain": "unspecified",
-      "strain": "Synechococcus WH7805",
-      "locus_tag": "WH7805_13858",
-      "resolved_from": "phoX",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "PhoX alkaline phosphatase",
-      "gene_name": "phoX",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "and the PhoX alkaline phosphatase (Introduction, p2)",
-      "mention_strain": "unspecified",
-      "strain": "Synechococcus WH8102",
-      "locus_tag": "SYNW1799",
-      "resolved_from": "phoX",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "C-phycoerythrin alpha/beta chains of class I/II",
+      "surface_form": "alpha chain of class I C-phycoerythrin",
       "gene_name": "",
       "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "the four C-phycoerythrin polypeptides alpha beta chains of class I II C-phycoerythrin (Results, p4)",
-      "mention_strain": "all",
-      "strain": "Synechococcus WH7803",
-      "locus_tag": "SynWH7803_1424",
-      "resolved_from": "C-phycoerythrin alpha/beta chains of class I/II",
-      "resolution_method": "multi_ci:v"
+      "prominence": "central",
+      "evidence": "\u201calpha/beta chains of class I/II C-phycoerythrin, between 18\u201324 kDa in size; WH7805 only encodes class I\u201d (Results, p. 3784).",
+      "mention_strain": "unspecified",
+      "strain": "unspecified",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unspecified_strain"
     },
     {
-      "surface_form": "C-phycoerythrin alpha/beta chains of class I/II",
+      "surface_form": "beta chain of class I C-phycoerythrin",
       "gene_name": "",
       "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "the four C-phycoerythrin polypeptides alpha beta chains of class I II C-phycoerythrin (Results, p4)",
-      "mention_strain": "all",
-      "strain": "Ruegeria pomeroyi DSS-3",
-      "locus_tag": "SPO1088",
-      "resolved_from": "C-phycoerythrin alpha/beta chains of class I/II",
-      "resolution_method": "multi_ci:v"
+      "prominence": "central",
+      "evidence": "\u201calpha/beta chains of class I/II C-phycoerythrin, between 18\u201324 kDa in size; WH7805 only encodes class I\u201d (Results, p. 3784).",
+      "mention_strain": "unspecified",
+      "strain": "unspecified",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unspecified_strain"
+    },
+    {
+      "surface_form": "alpha chain of class II C-phycoerythrin",
+      "gene_name": "",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201calpha/beta chains of class I/II C-phycoerythrin\u201d (Results, p. 3784).",
+      "mention_strain": "unspecified",
+      "strain": "unspecified",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unspecified_strain"
+    },
+    {
+      "surface_form": "beta chain of class II C-phycoerythrin",
+      "gene_name": "",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201calpha/beta chains of class I/II C-phycoerythrin\u201d (Results, p. 3784).",
+      "mention_strain": "unspecified",
+      "strain": "unspecified",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unspecified_strain"
     },
     {
       "surface_form": "substrate binding protein of the iron ABC transporter",
       "gene_name": "",
       "identifiers": [],
       "prominence": "central",
-      "evidence": "The substrate binding protein of the iron ABC transporter was, on average, the sixth most abundant detected protein (Results, p4)",
-      "mention_strain": "all",
-      "strain": "all",
+      "evidence": "\u201cit represented 8.7% and 4.6% of the exoproteome of strains RS9916 and RS9917 respectively\u201d (Results, p. 3784).",
+      "mention_strain": "Synechococcus RS9916",
+      "strain": "Synechococcus RS9916",
       "locus_tag": null,
       "resolved_from": "",
       "resolution_method": "unresolved"
     },
     {
-      "surface_form": "substrate binding protein of the phosphate ABC transporter",
+      "surface_form": "substrate binding protein of the iron ABC transporter",
+      "gene_name": "",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cit represented 8.7% and 4.6% of the exoproteome of strains RS9916 and RS9917 respectively\u201d (Results, p. 3784).",
+      "mention_strain": "Synechococcus RS9917",
+      "strain": "Synechococcus RS9917",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "substrate binding protein of a phosphate ABC transporter",
       "gene_name": "",
       "identifiers": [
-        "NP_897111.1",
-        "NP_897906.1"
+        "NP_897906.1",
+        "NP_897111.1"
       ],
       "prominence": "central",
-      "evidence": "The substrate binding protein of the phosphate ABC transporter was the seventh most abundant protein (Results, p4)",
+      "evidence": "\u201cthe phosphate ABC transporter NP_897906.1 and NP_897111.1 showed an increase\u201d (Results, p. 3788).",
+      "mention_strain": "Synechococcus WH8102",
+      "strain": "Synechococcus WH8102",
+      "locus_tag": "SYNW1815",
+      "resolved_from": "NP_897906.1",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "substrate binding protein of a phosphate ABC transporter",
+      "gene_name": "",
+      "identifiers": [
+        "NP_897906.1",
+        "NP_897111.1"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cthe phosphate ABC transporter NP_897906.1 and NP_897111.1 showed an increase\u201d (Results, p. 3788).",
       "mention_strain": "Synechococcus WH8102",
       "strain": "Synechococcus WH8102",
       "locus_tag": "SYNW1018",
@@ -226,168 +205,153 @@
     {
       "surface_form": "substrate binding protein of the phosphate ABC transporter",
       "gene_name": "",
-      "identifiers": [
-        "NP_897111.1",
-        "NP_897906.1"
-      ],
+      "identifiers": [],
       "prominence": "central",
-      "evidence": "The substrate binding protein of the phosphate ABC transporter was the seventh most abundant protein (Results, p4)",
+      "evidence": "\u201cthe only transporter-like protein detected in Synechococcus sp. WH7803\u201d (Results, p. 3784).",
+      "mention_strain": "Synechococcus WH7803",
+      "strain": "Synechococcus WH7803",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "isoforms of the phosphate binding protein",
+      "gene_name": "",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cdifferent isoforms of the phosphate binding protein were detected in strains WH5701, WH7805 and WH8102\u201d (Results, p. 3784).",
+      "mention_strain": "Synechococcus WH5701",
+      "strain": "Synechococcus WH5701",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "isoforms of the phosphate binding protein",
+      "gene_name": "",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cdifferent isoforms of the phosphate binding protein were detected in strains WH5701, WH7805 and WH8102\u201d (Results, p. 3784).",
+      "mention_strain": "Synechococcus WH7805",
+      "strain": "Synechococcus WH7805",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "potential component of a phosphonate ABC transport protein",
+      "gene_name": "",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cA potential component of a phosphonate ABC transport protein was detected (Table S4) in strains RS9917, WH5701 and WH7805\u201d (Results, pp. 3784\u20133785).",
+      "mention_strain": "Synechococcus RS9917",
+      "strain": "Synechococcus RS9917",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "potential component of a phosphonate ABC transport protein",
+      "gene_name": "",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cA potential component of a phosphonate ABC transport protein was detected (Table S4) in strains RS9917, WH5701 and WH7805\u201d (Results, pp. 3784\u20133785).",
+      "mention_strain": "Synechococcus WH5701",
+      "strain": "Synechococcus WH5701",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "potential component of a phosphonate ABC transport protein",
+      "gene_name": "",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cA potential component of a phosphonate ABC transport protein was detected (Table S4) in strains RS9917, WH5701 and WH7805\u201d (Results, pp. 3784\u20133785).",
+      "mention_strain": "Synechococcus WH7805",
+      "strain": "Synechococcus WH7805",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "potential urea ABC transporter protein",
+      "gene_name": "",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201ctogether with active ABC transporters for iron and urea (9.8\u00d7 and 2.9\u00d7 respectively)\u201d (Results, p. 3788); the urea transport protein is also discussed on p. 3785.",
       "mention_strain": "Synechococcus WH8102",
       "strain": "Synechococcus WH8102",
-      "locus_tag": "SYNW1815",
-      "resolved_from": "NP_897906.1",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "phosphonate ABC transport protein",
-      "gene_name": "",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "A potential component of a phosphonate ABC transport protein was detected (Table S4) in strains RS9917, WH5701 and WH7805 (Results, p5)",
-      "mention_strain": "all",
-      "strain": "all",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "C-P lyase",
-      "gene_name": "",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "despite the fact that C-P lyase, the enzyme required to cleave the recalcitrant C-P bond, has not been identified (Results, p5)",
-      "mention_strain": "all",
-      "strain": "all",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "urea ABC transporter protein",
-      "gene_name": "",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "a potential urea ABC transporter protein was the most abundantly detected nitrogen transporter (Results, p5)",
-      "mention_strain": "all",
-      "strain": "Synechococcus sp. BL107",
-      "locus_tag": "BL107_06964",
-      "resolved_from": "urea ABC transporter protein",
-      "resolution_method": "multi_ci:v"
-    },
-    {
-      "surface_form": "urea ABC transporter protein",
-      "gene_name": "",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "a potential urea ABC transporter protein was the most abundantly detected nitrogen transporter (Results, p5)",
-      "mention_strain": "all",
-      "strain": "Synechococcus CC9311",
-      "locus_tag": "sync_2877",
-      "resolved_from": "urea ABC transporter protein",
-      "resolution_method": "multi_ci:v"
-    },
-    {
-      "surface_form": "urea ABC transporter protein",
-      "gene_name": "",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "a potential urea ABC transporter protein was the most abundantly detected nitrogen transporter (Results, p5)",
-      "mention_strain": "all",
-      "strain": "Synechococcus RS9916",
-      "locus_tag": "RS9916_37157",
-      "resolved_from": "urea ABC transporter protein",
-      "resolution_method": "multi_ci:v"
-    },
-    {
-      "surface_form": "urea ABC transporter protein",
-      "gene_name": "",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "a potential urea ABC transporter protein was the most abundantly detected nitrogen transporter (Results, p5)",
-      "mention_strain": "all",
-      "strain": "Synechococcus RS9917",
-      "locus_tag": "RS9917_06065",
-      "resolved_from": "urea ABC transporter protein",
-      "resolution_method": "multi_ci:v"
-    },
-    {
-      "surface_form": "urea ABC transporter protein",
-      "gene_name": "",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "a potential urea ABC transporter protein was the most abundantly detected nitrogen transporter (Results, p5)",
-      "mention_strain": "all",
-      "strain": "Synechococcus WH5701",
-      "locus_tag": "WH5701_03574",
-      "resolved_from": "urea ABC transporter protein",
-      "resolution_method": "multi_ci:v"
-    },
-    {
-      "surface_form": "urea ABC transporter protein",
-      "gene_name": "",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "a potential urea ABC transporter protein was the most abundantly detected nitrogen transporter (Results, p5)",
-      "mention_strain": "all",
-      "strain": "Synechococcus WH7805",
-      "locus_tag": "WH7805_09819",
-      "resolved_from": "urea ABC transporter protein",
-      "resolution_method": "multi_ci:v"
-    },
-    {
-      "surface_form": "urea ABC transporter protein",
-      "gene_name": "",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "a potential urea ABC transporter protein was the most abundantly detected nitrogen transporter (Results, p5)",
-      "mention_strain": "all",
-      "strain": "Synechococcus WH8102",
       "locus_tag": "SYNW2447",
-      "resolved_from": "urea ABC transporter protein",
+      "resolved_from": "potential urea ABC transporter protein",
       "resolution_method": "multi_ci:v"
     },
     {
-      "surface_form": "urea ABC transporter protein",
+      "surface_form": "ABC transporter for iron",
       "gene_name": "",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "a potential urea ABC transporter protein was the most abundantly detected nitrogen transporter (Results, p5)",
-      "mention_strain": "all",
-      "strain": "Ruegeria pomeroyi DSS-3",
-      "locus_tag": "SPO1712",
-      "resolved_from": "urea ABC transporter protein",
-      "resolution_method": "multi_ci:v"
-    },
-    {
-      "surface_form": "superoxide dismutase",
-      "gene_name": "sod",
       "identifiers": [],
       "prominence": "central",
-      "evidence": "Superoxide dismutase SOD, involved in detoxifying oxygen radicals, was detected in all strains except for BL107 (Results, p5)",
-      "mention_strain": "all",
-      "strain": "all",
+      "evidence": "\u201ctogether with active ABC transporters for iron and urea (9.8\u00d7 and 2.9\u00d7 respectively)\u201d (Results, p. 3788).",
+      "mention_strain": "Synechococcus WH8102",
+      "strain": "Synechococcus WH8102",
       "locus_tag": null,
       "resolved_from": "",
       "resolution_method": "unresolved"
     },
     {
-      "surface_form": "thioredoxin peroxidase",
+      "surface_form": "iron-containing superoxide dismutase",
       "gene_name": "",
       "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "Between one and three different thioredoxin peroxidase isoforms... were detected in all strains except BL107 and CC9311 (Results, p6)",
-      "mention_strain": "all",
-      "strain": "all",
+      "evidence": "\u201call strains encoding the iron-containing SOD produced this isoform\u201d (Results, p. 3786).",
+      "mention_strain": "unspecified",
+      "strain": "unspecified",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unspecified_strain"
+    },
+    {
+      "surface_form": "Cu/Zn superoxide dismutase",
+      "gene_name": "",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201cCC9311 and WH8102 produced the Cu/Zn and Ni isoforms respectively\u201d (Results, p. 3786).",
+      "mention_strain": "Synechococcus CC9311",
+      "strain": "Synechococcus CC9311",
       "locus_tag": null,
       "resolved_from": "",
       "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "Ni superoxide dismutase",
+      "gene_name": "",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201cCC9311 and WH8102 produced the Cu/Zn and Ni isoforms respectively\u201d (Results, p. 3786).",
+      "mention_strain": "Synechococcus WH8102",
+      "strain": "Synechococcus WH8102",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "thioredoxin peroxidase isoforms",
+      "gene_name": "",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201cBetween one and three different thioredoxin peroxidase isoforms, with a function in cleaving hydrogen peroxide, were detected in all strains except for strains BL107 and CC9311\u201d (Results, p. 3786).",
+      "mention_strain": "unspecified",
+      "strain": "unspecified",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unspecified_strain"
     },
     {
       "surface_form": "rubrerythrin-like protein",
       "gene_name": "",
       "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "In Synechococcus sp. WH8102 however, we also detected a rubrerythrin-like protein (Results, p6)",
+      "evidence": "\u201ca rubrerythrin-like protein (comprising 2.9% of the exoproteome of this strain) playing a potential role in reducing hydrogen peroxide\u201d (Results, p. 3786).",
       "mention_strain": "Synechococcus WH8102",
       "strain": "Synechococcus WH8102",
       "locus_tag": null,
@@ -401,71 +365,89 @@
         "NP_898405.1"
       ],
       "prominence": "central",
-      "evidence": "an abundant metallo-\u03b2-lactamase with 1.3% average detection excluding BL107 with high identity across genomes (Results, p6)",
-      "mention_strain": "all",
+      "evidence": "\u201can abundant metallo-\u03b2-lactamase\u201d (Results, p. 3786; accession and strain in Fig. 3A).",
+      "mention_strain": "Synechococcus WH8102",
       "strain": "Synechococcus WH8102",
       "locus_tag": "SYNW2316",
       "resolved_from": "NP_898405.1",
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "protein phosphatase 2C",
+      "surface_form": "potential protein phosphatase 2C",
       "gene_name": "",
       "identifiers": [],
       "prominence": "central",
-      "evidence": "annotated as a potential protein phosphatase 2C, that may play a key role in signal transduction (Results, p6)",
-      "mention_strain": "all",
-      "strain": "all",
+      "evidence": "\u201cthis protein phosphatase 2C is highly conserved and encoded by all eight Synechococcus strains\u201d (Results, p. 3786).",
+      "mention_strain": "unspecified",
+      "strain": "unspecified",
       "locus_tag": null,
       "resolved_from": "",
-      "resolution_method": "unresolved"
+      "resolution_method": "unspecified_strain"
     },
     {
-      "surface_form": "endo-1,4-\u03b2-glycosyl hydrolase, a type II chitinase",
+      "surface_form": "type II chitinase",
       "gene_name": "",
       "identifiers": [
-        "ZP_01081204.1",
-        "YP_001225792.1",
-        "EAR19694.1"
+        "ZP_01081204.1"
       ],
       "prominence": "central",
-      "evidence": "we abundantly detected a potential endo-1-4-beta-glycosyl hydrolase a type II chitinase (Results, p6)",
-      "mention_strain": "unspecified",
+      "evidence": "\u201cthe chitinase-like enzyme in Synechococcus sp. RS9917 and WH7805\u201d (Results, p. 3787; RS9917 accession in Figs. 2B and 3B).",
+      "mention_strain": "Synechococcus RS9917",
       "strain": "Synechococcus RS9917",
       "locus_tag": "RS9917_08070",
       "resolved_from": "ZP_01081204.1",
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "endo-1,4-\u03b2-glycosyl hydrolase, a type II chitinase",
+      "surface_form": "chitinase",
       "gene_name": "",
       "identifiers": [
-        "ZP_01081204.1",
-        "YP_001225792.1",
         "EAR19694.1"
       ],
       "prominence": "central",
-      "evidence": "we abundantly detected a potential endo-1-4-beta-glycosyl hydrolase a type II chitinase (Results, p6)",
-      "mention_strain": "unspecified",
-      "strain": "Synechococcus WH7803",
-      "locus_tag": "SYNWH7803_RS10220",
-      "resolved_from": "YP_001225792.1",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "endo-1,4-\u03b2-glycosyl hydrolase, a type II chitinase",
-      "gene_name": "",
-      "identifiers": [
-        "ZP_01081204.1",
-        "YP_001225792.1",
-        "EAR19694.1"
-      ],
-      "prominence": "central",
-      "evidence": "we abundantly detected a potential endo-1-4-beta-glycosyl hydrolase a type II chitinase (Results, p6)",
-      "mention_strain": "unspecified",
+      "evidence": "\u201chaemolysin (EAR19380.1) and chitinase (EAR19694.1) disappeared\u201d (Results, p. 3788).",
+      "mention_strain": "Synechococcus WH7805",
       "strain": "Synechococcus WH7805",
       "locus_tag": "WH7805_12278",
       "resolved_from": "EAR19694.1",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "type II chitinase",
+      "gene_name": "",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201ca chitinase-like endo-1,4-beta-glucanase (in the exoproteomes of Synechococcus spp. RS9916, RS9917, WH7803 and WH7805)\u201d (Discussion, p. 3790).",
+      "mention_strain": "Synechococcus RS9916",
+      "strain": "Synechococcus RS9916",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "type II chitinase",
+      "gene_name": "",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cthe gene encoding the Synechococcus sp. WH7803 chitinase lies immediately upstream of another annotated chitinase\u201d (Results, p. 3786).",
+      "mention_strain": "Synechococcus WH7803",
+      "strain": "Synechococcus WH7803",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "another annotated chitinase",
+      "gene_name": "",
+      "identifiers": [
+        "YP_001225792.1"
+      ],
+      "prominence": "central",
+      "evidence": "\u201canother annotated chitinase that was detected in similar abundance in the exoproteome of this strain (YP_001225792.1)\u201d (Results, p. 3786).",
+      "mention_strain": "Synechococcus WH7803",
+      "strain": "Synechococcus WH7803",
+      "locus_tag": "SYNWH7803_RS10220",
+      "resolved_from": "YP_001225792.1",
       "resolution_method": "multi:v"
     },
     {
@@ -473,22 +455,22 @@
       "gene_name": "",
       "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "Complete degradation of chitin requires \u03b2-N-acetylglucosaminidase, although this enzyme was not detected (Results, p6)",
-      "mention_strain": "all",
-      "strain": "all",
+      "evidence": "\u201cComplete degradation of chitin requires \u03b2-N-acetylglucosaminidase\u201d (Results, p. 3786).",
+      "mention_strain": "unspecified",
+      "strain": "unspecified",
       "locus_tag": null,
       "resolved_from": "",
-      "resolution_method": "unresolved"
+      "resolution_method": "unspecified_strain"
     },
     {
-      "surface_form": "pili-like structure proteins",
+      "surface_form": "pili-like structure protein",
       "gene_name": "",
       "identifiers": [
         "YP_001225518.1",
         "YP_001225519.1"
       ],
       "prominence": "central",
-      "evidence": "The exoproteome of Synechococcus sp. WH7803 contained an extremely abundant pili-like structure composed of proteins YP_001225518.1 and YP_001225519.1 (Results, p6)",
+      "evidence": "\u201can extremely abundant pili-like structure composed of proteins YP_001225518.1 and YP_001225519.1\u201d (Results, p. 3786).",
       "mention_strain": "Synechococcus WH7803",
       "strain": "Synechococcus WH7803",
       "locus_tag": "SynWH7803_1795",
@@ -496,14 +478,14 @@
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "pili-like structure proteins",
+      "surface_form": "pili-like structure protein",
       "gene_name": "",
       "identifiers": [
         "YP_001225518.1",
         "YP_001225519.1"
       ],
       "prominence": "central",
-      "evidence": "The exoproteome of Synechococcus sp. WH7803 contained an extremely abundant pili-like structure composed of proteins YP_001225518.1 and YP_001225519.1 (Results, p6)",
+      "evidence": "\u201can extremely abundant pili-like structure composed of proteins YP_001225518.1 and YP_001225519.1\u201d (Results, p. 3786).",
       "mention_strain": "Synechococcus WH7803",
       "strain": "Synechococcus WH7803",
       "locus_tag": "SynWH7803_1796",
@@ -511,13 +493,13 @@
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "EAU73526",
+      "surface_form": "MS-detected protein EAU73526",
       "gene_name": "",
       "identifiers": [
         "EAU73526"
       ],
       "prominence": "peripheral",
-      "evidence": "the MS-detected protein EAU73526 in Synechococcus sp. RS9916, a much smaller protein... contains a conserved flagellar-like domain (Results, p7)",
+      "evidence": "\u201cthe MS-detected protein EAU73526 in Synechococcus sp. RS9916\u201d (Results, p. 3787).",
       "mention_strain": "Synechococcus RS9916",
       "strain": "Synechococcus RS9916",
       "locus_tag": "RS9916_28494",
@@ -525,13 +507,13 @@
       "resolution_method": "heuristic_multi:v"
     },
     {
-      "surface_form": "EAR17767.1",
+      "surface_form": "large peptidase protein",
       "gene_name": "",
       "identifiers": [
         "EAR17767.1"
       ],
       "prominence": "central",
-      "evidence": "The large protein, EAR17767.1 ... from Synechococcus sp. WH7805 contains up to three different peptidase domains (Results, p7)",
+      "evidence": "\u201cpotential exoproteases (e.g. EAR17767.1 produced by Synechococcus sp. WH7805)\u201d (Discussion, p. 3790).",
       "mention_strain": "Synechococcus WH7805",
       "strain": "Synechococcus WH7805",
       "locus_tag": "WH7805_09564",
@@ -539,13 +521,13 @@
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "EAR19380.1",
+      "surface_form": "haemolysin",
       "gene_name": "",
       "identifiers": [
         "EAR19380.1"
       ],
       "prominence": "central",
-      "evidence": "Protein EAR19380.1, abundantly detected 2.2% and unique to Synechococcus sp. WH7805, also contained a serralysin peptidase M10 domain (Results, p7)",
+      "evidence": "\u201cProtein EAR19380.1, abundantly detected (2.2%) and unique to Synechococcus sp. WH7805, also contained a serralysin peptidase M10 domain\u201d (Results, p. 3787).",
       "mention_strain": "Synechococcus WH7805",
       "strain": "Synechococcus WH7805",
       "locus_tag": "WH7805_08481",
@@ -553,68 +535,76 @@
       "resolution_method": "multi:v"
     },
     {
+      "surface_form": "type I secretion protein",
+      "gene_name": "",
+      "identifiers": [
+        "EAR18050.1"
+      ],
+      "prominence": "central",
+      "evidence": "\u201ctype I secretion protein (EAR18050.1), haemolysin (EAR19380.1) and chitinase (EAR19694.1) disappeared\u201d (Results, p. 3788).",
+      "mention_strain": "Synechococcus WH7805",
+      "strain": "Synechococcus WH7805",
+      "locus_tag": "WH7805_04641",
+      "resolved_from": "EAR18050.1",
+      "resolution_method": "multi:v"
+    },
+    {
       "surface_form": "alkaline phosphatase",
       "gene_name": "",
       "identifiers": [
-        "EAQ75607.1",
-        "NP_898480.1",
-        "NP_898479.1",
-        "NP_896291.1"
+        "EAQ75607.1"
       ],
       "prominence": "central",
-      "evidence": "Alkaline phosphatase enzymes were only detected in Synechococcus sp. WH5701 and Synechococcus sp. WH8102 (Results, p7)",
-      "mention_strain": "unspecified",
+      "evidence": "\u201cWH5701 contained only one alkaline phosphatase in its exoproteome (EAQ75607.1, third most detected protein, 1.9%)\u201d (Results, p. 3787).",
+      "mention_strain": "Synechococcus WH5701",
       "strain": "Synechococcus WH5701",
       "locus_tag": "WH5701_02139",
       "resolved_from": "EAQ75607.1",
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "alkaline phosphatase",
+      "surface_form": "alkaline phosphatase isoenzyme",
       "gene_name": "",
       "identifiers": [
-        "EAQ75607.1",
         "NP_898480.1",
         "NP_898479.1",
         "NP_896291.1"
       ],
       "prominence": "central",
-      "evidence": "Alkaline phosphatase enzymes were only detected in Synechococcus sp. WH5701 and Synechococcus sp. WH8102 (Results, p7)",
-      "mention_strain": "unspecified",
+      "evidence": "\u201cWH8102 expressed three different potential isoenzymes (NP_898480.1, 1.8%; NP_898479.1, 0.4%; and NP_896291.1, 0.1%)\u201d (Results, p. 3787).",
+      "mention_strain": "Synechococcus WH8102",
       "strain": "Synechococcus WH8102",
       "locus_tag": "SYNW2391",
       "resolved_from": "NP_898480.1",
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "alkaline phosphatase",
+      "surface_form": "alkaline phosphatase isoenzyme",
       "gene_name": "",
       "identifiers": [
-        "EAQ75607.1",
         "NP_898480.1",
         "NP_898479.1",
         "NP_896291.1"
       ],
       "prominence": "central",
-      "evidence": "Alkaline phosphatase enzymes were only detected in Synechococcus sp. WH5701 and Synechococcus sp. WH8102 (Results, p7)",
-      "mention_strain": "unspecified",
+      "evidence": "\u201cWH8102 expressed three different potential isoenzymes (NP_898480.1, 1.8%; NP_898479.1, 0.4%; and NP_896291.1, 0.1%)\u201d (Results, p. 3787).",
+      "mention_strain": "Synechococcus WH8102",
       "strain": "Synechococcus WH8102",
       "locus_tag": "SYNW2390",
       "resolved_from": "NP_898479.1",
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "alkaline phosphatase",
+      "surface_form": "alkaline phosphatase isoenzyme",
       "gene_name": "",
       "identifiers": [
-        "EAQ75607.1",
         "NP_898480.1",
         "NP_898479.1",
         "NP_896291.1"
       ],
       "prominence": "central",
-      "evidence": "Alkaline phosphatase enzymes were only detected in Synechococcus sp. WH5701 and Synechococcus sp. WH8102 (Results, p7)",
-      "mention_strain": "unspecified",
+      "evidence": "\u201cWH8102 expressed three different potential isoenzymes (NP_898480.1, 1.8%; NP_898479.1, 0.4%; and NP_896291.1, 0.1%)\u201d (Results, p. 3787).",
+      "mention_strain": "Synechococcus WH8102",
       "strain": "Synechococcus WH8102",
       "locus_tag": "SYNW0196",
       "resolved_from": "NP_896291.1",
@@ -626,8 +616,8 @@
       "identifiers": [
         "NP_896855.1"
       ],
-      "prominence": "peripheral",
-      "evidence": "and a phytase-like protein NP_896855.1, 0.3% (Results, p7)",
+      "prominence": "central",
+      "evidence": "\u201ca phytase-like protein (NP_896855.1, 3.2\u00d7)\u201d (Results, p. 3787, co-culture comparison).",
       "mention_strain": "Synechococcus WH8102",
       "strain": "Synechococcus WH8102",
       "locus_tag": "SYNW0762",
@@ -635,13 +625,13 @@
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "NP_896260.1",
+      "surface_form": "hypothetical protein NP_896260.1",
       "gene_name": "",
       "identifiers": [
         "NP_896260.1"
       ],
-      "prominence": "peripheral",
-      "evidence": "Co-culture with R. pomeroyi revealed strong upregulation of four hypothetical proteins... NP_896260.1 with no known function 8.4\u00d7 (Results, p7)",
+      "prominence": "central",
+      "evidence": "\u201cNP_896260.1 with no known function (8.4\u00d7)\u201d (Results, p. 3787, co-culture comparison).",
       "mention_strain": "Synechococcus WH8102",
       "strain": "Synechococcus WH8102",
       "locus_tag": "SYNW0165",
@@ -649,13 +639,13 @@
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "NP_898392.1",
+      "surface_form": "hypothetical protein NP_898392.1",
       "gene_name": "",
       "identifiers": [
         "NP_898392.1"
       ],
-      "prominence": "peripheral",
-      "evidence": "NP_898392.1 5.2\u00d7, NP_896974.1 5.1\u00d7 and NP_898441.1 4.3\u00d7, which contained domains related to virulent factor proteases and adhesion (Results, p7)",
+      "prominence": "central",
+      "evidence": "\u201cNP_898392.1 (5.2\u00d7), NP_896974.1 (5.1\u00d7) and NP_898441.1 (4.3\u00d7), which contained domains related to virulent factor proteases and adhesion\u201d (Results, p. 3787).",
       "mention_strain": "Synechococcus WH8102",
       "strain": "Synechococcus WH8102",
       "locus_tag": "SYNW2303",
@@ -663,13 +653,13 @@
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "NP_896974.1",
+      "surface_form": "hypothetical protein NP_896974.1",
       "gene_name": "",
       "identifiers": [
         "NP_896974.1"
       ],
-      "prominence": "peripheral",
-      "evidence": "NP_898392.1 5.2\u00d7, NP_896974.1 5.1\u00d7 and NP_898441.1 4.3\u00d7, which contained domains related to virulent factor proteases and adhesion (Results, p7)",
+      "prominence": "central",
+      "evidence": "\u201cNP_898392.1 (5.2\u00d7), NP_896974.1 (5.1\u00d7) and NP_898441.1 (4.3\u00d7), which contained domains related to virulent factor proteases and adhesion\u201d (Results, p. 3787).",
       "mention_strain": "Synechococcus WH8102",
       "strain": "Synechococcus WH8102",
       "locus_tag": "SYNW0881",
@@ -677,13 +667,13 @@
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "NP_898441.1",
+      "surface_form": "hypothetical protein NP_898441.1",
       "gene_name": "",
       "identifiers": [
         "NP_898441.1"
       ],
-      "prominence": "peripheral",
-      "evidence": "NP_898392.1 5.2\u00d7, NP_896974.1 5.1\u00d7 and NP_898441.1 4.3\u00d7, which contained domains related to virulent factor proteases and adhesion (Results, p7)",
+      "prominence": "central",
+      "evidence": "\u201cNP_898392.1 (5.2\u00d7), NP_896974.1 (5.1\u00d7) and NP_898441.1 (4.3\u00d7), which contained domains related to virulent factor proteases and adhesion\u201d (Results, p. 3787).",
       "mention_strain": "Synechococcus WH8102",
       "strain": "Synechococcus WH8102",
       "locus_tag": "SYNW2352",
@@ -691,13 +681,13 @@
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "NP_898382.1",
+      "surface_form": "haemolysin-like protein NP_898382.1",
       "gene_name": "",
       "identifiers": [
         "NP_898382.1"
       ],
-      "prominence": "peripheral",
-      "evidence": "two haemolysin-like proteins... NP_898382.1, 3.3\u00d7; NP_898498.1, 1.8\u00d7 (Results, p7)",
+      "prominence": "central",
+      "evidence": "\u201cThe haemolysin-like protein (NP_898382.1) also contains an alpha-tubulin suppressor-like domain\u201d (Results, p. 3787).",
       "mention_strain": "Synechococcus WH8102",
       "strain": "Synechococcus WH8102",
       "locus_tag": "SYNW2293",
@@ -705,13 +695,13 @@
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "NP_898498.1",
+      "surface_form": "haemolysin-like protein NP_898498.1",
       "gene_name": "",
       "identifiers": [
         "NP_898498.1"
       ],
-      "prominence": "peripheral",
-      "evidence": "two haemolysin-like proteins... NP_898382.1, 3.3\u00d7; NP_898498.1, 1.8\u00d7 (Results, p7)",
+      "prominence": "central",
+      "evidence": "\u201ctwo haemolysin-like proteins that were also upregulated in the presence of R. pomeroyi DSS-3 (NP_898382.1, 3.3\u00d7; NP_898498.1, 1.8\u00d7)\u201d (Results, p. 3787).",
       "mention_strain": "Synechococcus WH8102",
       "strain": "Synechococcus WH8102",
       "locus_tag": "SYNW2409",
@@ -719,13 +709,14 @@
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "NP_897657.1",
+      "surface_form": "protein containing an alpha-tubulin suppressor-like domain",
       "gene_name": "",
       "identifiers": [
-        "NP_897657.1"
+        "NP_897657.1",
+        "NP_897658.1"
       ],
-      "prominence": "peripheral",
-      "evidence": "two other proteins exported under co-culture conditions NP_897657.1, 2.6\u00d7; NP_897658.1, 2.4\u00d7 (Results, p7)",
+      "prominence": "central",
+      "evidence": "\u201ctwo other proteins exported under co-culture conditions (NP_897657.1, 2.6\u00d7; NP_897658.1, 2.4\u00d7)\u201d (Results, p. 3787).",
       "mention_strain": "Synechococcus WH8102",
       "strain": "Synechococcus WH8102",
       "locus_tag": "SYNW1564",
@@ -733,13 +724,14 @@
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "NP_897658.1",
+      "surface_form": "protein containing an alpha-tubulin suppressor-like domain",
       "gene_name": "",
       "identifiers": [
+        "NP_897657.1",
         "NP_897658.1"
       ],
-      "prominence": "peripheral",
-      "evidence": "two other proteins exported under co-culture conditions NP_897657.1, 2.6\u00d7; NP_897658.1, 2.4\u00d7 (Results, p7)",
+      "prominence": "central",
+      "evidence": "\u201ctwo other proteins exported under co-culture conditions (NP_897657.1, 2.6\u00d7; NP_897658.1, 2.4\u00d7)\u201d (Results, p. 3787).",
       "mention_strain": "Synechococcus WH8102",
       "strain": "Synechococcus WH8102",
       "locus_tag": "SYNW1565",
@@ -747,13 +739,13 @@
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "NP_898316.1",
+      "surface_form": "porin NP_898316.1",
       "gene_name": "",
       "identifiers": [
         "NP_898316.1"
       ],
       "prominence": "peripheral",
-      "evidence": "two porins were strongly upregulated NP_898316.1, 15.4\u00d7; NP_898315.1, 6.9\u00d7 (Results, p8)",
+      "evidence": "\u201ctwo porins were strongly upregulated (NP_898316.1, 15.4\u00d7; NP_898315.1, 6.9\u00d7)\u201d (Results, p. 3788).",
       "mention_strain": "Synechococcus WH8102",
       "strain": "Synechococcus WH8102",
       "locus_tag": "SYNW2227",
@@ -761,130 +753,80 @@
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "NP_898315.1",
+      "surface_form": "porin NP_898315.1",
       "gene_name": "",
       "identifiers": [
         "NP_898315.1"
       ],
       "prominence": "peripheral",
-      "evidence": "two porins were strongly upregulated NP_898316.1, 15.4\u00d7; NP_898315.1, 6.9\u00d7 (Results, p8)",
+      "evidence": "\u201ctwo porins were strongly upregulated (NP_898316.1, 15.4\u00d7; NP_898315.1, 6.9\u00d7)\u201d (Results, p. 3788).",
       "mention_strain": "Synechococcus WH8102",
       "strain": "Synechococcus WH8102",
       "locus_tag": "SYNW2224",
       "resolved_from": "NP_898315.1",
       "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "type I secretion protein",
-      "gene_name": "",
-      "identifiers": [
-        "EAR18050.1"
-      ],
-      "prominence": "peripheral",
-      "evidence": "bands e and f ... containing type I secretion protein EAR18050.1, haemolysin EAR19380.1 and chitinase EAR19694.1 disappeared (Results, p8)",
-      "mention_strain": "Synechococcus WH7805",
-      "strain": "Synechococcus WH7805",
-      "locus_tag": "WH7805_04641",
-      "resolved_from": "EAR18050.1",
-      "resolution_method": "multi:v"
     }
   ],
   "pathways": [
     {
-      "surface_form": "Sec pathway",
-      "kegg_pathway_id_raw": "",
+      "surface_form": "Protein export: Sec and Tat pathways",
+      "kegg_pathway_id_raw": "map03060",
       "prominence": "peripheral",
-      "evidence": "Protein translocation through the cytoplasmic membrane is believed to be mainly driven by the Sec and Tat pathways (Introduction, p1)",
-      "pathway_id": null,
-      "pathway_name": null,
-      "resolution_method": "unresolved"
+      "evidence": "\u201cProtein translocation through the cytoplasmic membrane is believed to be mainly driven by the Sec and Tat pathways\u201d (Introduction, p. 3781).",
+      "pathway_id": "ko03060",
+      "pathway_name": "protein export",
+      "resolution_method": "id"
     },
     {
-      "surface_form": "Tat pathway",
-      "kegg_pathway_id_raw": "",
+      "surface_form": "Bacterial secretion system: type I, III and IV secretion",
+      "kegg_pathway_id_raw": "map03070",
       "prominence": "peripheral",
-      "evidence": "Protein translocation through the cytoplasmic membrane is believed to be mainly driven by the Sec and Tat pathways (Introduction, p1)",
-      "pathway_id": null,
-      "pathway_name": null,
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "type I secretion system",
-      "kegg_pathway_id_raw": "",
-      "prominence": "peripheral",
-      "evidence": "three of which secrete proteins directly though the gram-negative bilayer type I, III and IV (Introduction, p1)",
-      "pathway_id": null,
-      "pathway_name": null,
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "type III secretion system",
-      "kegg_pathway_id_raw": "",
-      "prominence": "peripheral",
-      "evidence": "three of which secrete proteins directly though the gram-negative bilayer type I, III and IV (Introduction, p1)",
-      "pathway_id": null,
-      "pathway_name": null,
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "type IV secretion system",
-      "kegg_pathway_id_raw": "",
-      "prominence": "peripheral",
-      "evidence": "three of which secrete proteins directly though the gram-negative bilayer type I, III and IV (Introduction, p1)",
-      "pathway_id": null,
-      "pathway_name": null,
-      "resolution_method": "unresolved"
+      "evidence": "\u201cthree of which secrete proteins directly though the gram-negative bilayer (type I, III and IV)\u201d (Introduction, p. 3781).",
+      "pathway_id": "ko03070",
+      "pathway_name": "bacterial secretion system",
+      "resolution_method": "id"
     },
     {
       "surface_form": "ABC transporters",
       "kegg_pathway_id_raw": "map02010",
       "prominence": "central",
-      "evidence": "Proteins involved in transporting substrates across the cell membrane were commonly found... mainly ABC transporters and porins (Results, p4)",
+      "evidence": "\u201cABC transporters specialized in transporting essential inorganic nutrients such as iron, phosphorus and, to a lesser extent, nitrogen were most abundant\u201d (Results, p. 3784).",
       "pathway_id": "ko02010",
       "pathway_name": "abc transporters",
       "resolution_method": "id"
     },
     {
-      "surface_form": "phosphonate transport",
-      "kegg_pathway_id_raw": "",
-      "prominence": "peripheral",
-      "evidence": "A potential component of a phosphonate ABC transport protein was detected (Results, p5)",
-      "pathway_id": null,
-      "pathway_name": null,
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "oxidative stress detoxification",
-      "kegg_pathway_id_raw": "",
-      "prominence": "peripheral",
-      "evidence": "Proteins involved in oxidative stress were detected... Superoxide dismutase SOD, involved in detoxifying oxygen radicals (Results, p5)",
-      "pathway_id": null,
-      "pathway_name": null,
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "chitin degradation",
-      "kegg_pathway_id_raw": "map00520",
-      "prominence": "central",
-      "evidence": "Complete degradation of chitin requires \u03b2-N-acetylglucosaminidase (Results, p6)",
-      "pathway_id": "ko00520",
-      "pathway_name": "amino sugar and nucleotide sugar metabolism",
-      "resolution_method": "id"
-    },
-    {
-      "surface_form": "photosynthesis",
+      "surface_form": "Photosynthesis",
       "kegg_pathway_id_raw": "map00195",
-      "prominence": "peripheral",
-      "evidence": "Photosynthesis energy production. Despite being proteins targeting the thylakoid membrane (Results, p4)",
+      "prominence": "central",
+      "evidence": "\u201cPhotosynthesis/energy production. Despite being proteins targeting the thylakoid membrane, this functional group of proteins is the most abundantly detected\u201d (Results, p. 3784).",
       "pathway_id": "ko00195",
       "pathway_name": "photosynthesis",
       "resolution_method": "id"
     },
     {
-      "surface_form": "carbon fixation",
+      "surface_form": "Photosynthesis - antenna proteins: phycobilisomes",
+      "kegg_pathway_id_raw": "map00196",
+      "prominence": "central",
+      "evidence": "\u201cThis is principally due to the accumulation of their light harvesting pigments and associated phycobilisomes in the milieu\u201d (Results, p. 3784).",
+      "pathway_id": "ko00196",
+      "pathway_name": "photosynthesis - antenna proteins",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "Chitin degradation within amino sugar and nucleotide sugar metabolism",
+      "kegg_pathway_id_raw": "map00520",
+      "prominence": "central",
+      "evidence": "\u201cComplete degradation of chitin requires \u03b2-N-acetylglucosaminidase\u201d (Results, p. 3786); the authors discuss possible nutritional roles of chitinase activity on p. 3790.",
+      "pathway_id": "ko00520",
+      "pathway_name": "amino sugar and nucleotide sugar metabolism",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "Carbon fixation in photosynthetic organisms",
       "kegg_pathway_id_raw": "map00710",
       "prominence": "peripheral",
-      "evidence": "four were directly involved in photosynthesis and carbon fixation (Discussion, p10)",
+      "evidence": "\u201cfour were directly involved in photosynthesis and carbon fixation\u201d (Discussion, p. 3790, comparison with a published seawater metaproteome).",
       "pathway_id": "ko00710",
       "pathway_name": "carbon fixation by calvin cycle",
       "resolution_method": "id"

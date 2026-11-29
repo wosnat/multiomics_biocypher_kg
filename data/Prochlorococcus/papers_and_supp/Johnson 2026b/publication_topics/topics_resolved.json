@@ -5,50 +5,68 @@
     "strains": [
       "Prochlorococcus MED4"
     ],
-    "model": "gpt-5.4",
+    "model": "gpt-6.2-sol",
     "n_chunks": 3,
     "chunk_pages": 15,
     "self_assessment": "low",
-    "uncaptured_identifiers": "some",
-    "uncaptured_identifiers_note": "Most genes are named by symbols only; additional identifiers likely exist in supplemental datasets and full gene lists not present in the provided text.; Figure 3 and Figure 5 print many additional PMM locus tags and gene labels inside heatmaps that were not all captured individually.; No extractable focal-paper gene identifiers were available in the provided text.",
-    "extracted_at": "2026-08-19T08:39:26.659793",
-    "input_tokens": 33130,
-    "output_tokens": 10151,
+    "uncaptured_identifiers": "many",
+    "uncaptured_identifiers_note": "Table 2 lists ortholog genes not named in the prose, including PMM0921, PMM0680, and PMM0383; Figure 2 also labels genes not named in the prose.; Figures 3 and 5 print many gene labels and locus tags for genes not individually named in the supplied narrative; Results p. 19 also prints the comparator locus tag slr0320.; Reference titles on pp. 31 and 33 print identifiers such as PMM1637 and Slr0320, which were excluded because they appear only in the bibliography.",
+    "extracted_at": "2026-11-29T10:18:56.925673",
+    "input_tokens": 43976,
+    "output_tokens": 11696,
     "resolution": {
-      "gene_records": 108,
-      "genes_resolved": 79,
+      "gene_records": 87,
+      "genes_resolved": 72,
       "gene_methods": {
+        "multi_ci:v": 9,
         "multi_named:v": 2,
-        "multi:v": 57,
-        "unresolved": 29,
-        "locus_tag:v": 15,
-        "multi_ci:v": 5
+        "unresolved": 13,
+        "multi:v": 50,
+        "locus_tag:v": 11,
+        "unspecified_strain": 2
       },
-      "pathway_records": 16,
-      "pathways_resolved": 11,
+      "pathway_records": 13,
+      "pathways_resolved": 13,
       "pathway_methods": {
-        "id": 10,
-        "unresolved": 5,
-        "name": 1
+        "id": 13
       },
       "paper_strains": [
         "Prochlorococcus MED4"
       ],
-      "captured_identifiers": 15,
+      "captured_identifiers": 85,
       "truncated_identifiers": 0,
       "truncated_examples": [],
       "unresolved_reasons": {
-        "lookup_miss": 29
+        "lookup_miss": 9,
+        "unspecified_strain": 2,
+        "descriptive_only": 4
       }
     }
   },
   "genes": [
     {
+      "surface_form": "RpaA",
+      "gene_name": "rpaA",
+      "identifiers": [
+        "RpaA",
+        "rpaA"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cResponse regulator RpaA governs circadian transcriptional programs through three distinct iModulons\u201d (Results \u00a72.6, p14)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM0128",
+      "resolved_from": "RpaA",
+      "resolution_method": "multi_ci:v"
+    },
+    {
       "surface_form": "RpaB",
       "gene_name": "rpaB",
-      "identifiers": [],
+      "identifiers": [
+        "RpaB"
+      ],
       "prominence": "central",
-      "evidence": "RpaB is named among conserved modules governing photosynthesis and light responses (Abstract, lines 34-35)",
+      "evidence": "\u201cthe RpaB photoprotection module similarly splits into two\u201d (Abstract, p1)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0134",
@@ -56,59 +74,57 @@
       "resolution_method": "multi_named:v"
     },
     {
-      "surface_form": "RpaA",
-      "gene_name": "rpaA",
-      "identifiers": [],
+      "surface_form": "NtcA",
+      "gene_name": "ntcA",
+      "identifiers": [
+        "NtcA",
+        "ntcA"
+      ],
       "prominence": "central",
-      "evidence": "RpaA governs circadian rhythms through three temporally distinct modules in MED4 (Abstract, lines 37-39)",
+      "evidence": "\u201cNtcA, the global regulator of nitrogen assimilation, is represented by two iModulons in MED4\u201d (Results \u00a72.4, p9)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0128",
-      "resolved_from": "rpaA",
-      "resolution_method": "multi:v"
+      "locus_tag": "PMM0246",
+      "resolved_from": "NtcA",
+      "resolution_method": "multi_ci:v"
     },
     {
       "surface_form": "PhoB",
       "gene_name": "phoB",
-      "identifiers": [],
+      "identifiers": [
+        "PhoB",
+        "phoB"
+      ],
       "prominence": "central",
-      "evidence": "conserved modules reveal regulatory programs governing nutrient assimilation (NtcA, PhoB) (Abstract, lines 35-36)",
+      "evidence": "\u201cthe expected PhoB response, which mediates sensing, acquisition, and secondary regulatory control of phosphate metabolism\u201d (Results \u00a72.4, p10)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0705",
-      "resolved_from": "phoB",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "NtcA",
-      "gene_name": "ntcA",
-      "identifiers": [],
-      "prominence": "central",
-      "evidence": "NtcA, the global regulator of nitrogen assimilation, is represented by two iModulons in MED4 (Results 2.4, lines 186-187)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0246",
-      "resolved_from": "ntcA",
-      "resolution_method": "multi:v"
+      "resolved_from": "PhoB",
+      "resolution_method": "multi_ci:v"
     },
     {
       "surface_form": "RbcR",
-      "gene_name": "rbcR",
-      "identifiers": [],
+      "gene_name": "",
+      "identifiers": [
+        "RbcR"
+      ],
       "prominence": "central",
-      "evidence": "MED4 retains the CCM regulator RbcR, which is inferred to regulate the CCM iModulon (Results 2.4, lines 211-213)",
+      "evidence": "\u201cMED4 retains the CCM regulator RbcR (10), which is inferred to regulate the CCM iModulon\u201d (Results \u00a72.4, p10)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0147",
-      "resolved_from": "rbcR",
-      "resolution_method": "multi:v"
+      "resolved_from": "RbcR",
+      "resolution_method": "multi_ci:v"
     },
     {
       "surface_form": "Rre1",
-      "gene_name": "rre1",
-      "identifiers": [],
+      "gene_name": "",
+      "identifiers": [
+        "Rre1"
+      ],
       "prominence": "peripheral",
-      "evidence": "conserved regulons are identified for six TFs: RpaA, RpaB and Rre1... (Results 2.3, lines 161-163)",
+      "evidence": "\u201cRpaB and Rre1, involved in light stress and proteostasis responses\u201d (Results \u00a72.3, p7)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": null,
@@ -117,424 +133,43 @@
     },
     {
       "surface_form": "LexA",
-      "gene_name": "lexA",
-      "identifiers": [],
+      "gene_name": "",
+      "identifiers": [
+        "LexA"
+      ],
       "prominence": "peripheral",
-      "evidence": "Stress-responsive iModulons encompass... the DNA damage SOS response (LexA) (Results 2.2, lines 131-132)",
+      "evidence": "\u201cthe DNA damage SOS regulator LexA\u201d (Introduction, p2)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1262",
-      "resolved_from": "lexA",
-      "resolution_method": "multi:v"
+      "resolved_from": "LexA",
+      "resolution_method": "multi_ci:v"
     },
     {
-      "surface_form": "psaC",
-      "gene_name": "psaC",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "RpaB~P ... BBH gene names (MED4) psaC, psaA, psaJ, psaK, psbO, psaF, psaD (Table 2)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1607",
-      "resolved_from": "psaC",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "psaA",
-      "gene_name": "psaA",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "RpaB~P ... BBH gene names (MED4) psaC, psaA, psaJ, psaK, psbO, psaF, psaD (Table 2)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1524",
-      "resolved_from": "psaA",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "psaJ",
-      "gene_name": "psaJ",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "RpaB~P ... BBH gene names (MED4) psaC, psaA, psaJ, psaK, psbO, psaF, psaD (Table 2)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0468",
-      "resolved_from": "psaJ",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "psaK",
-      "gene_name": "psaK",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "RpaB~P ... BBH gene names (MED4) psaC, psaA, psaJ, psaK, psbO, psaF, psaD (Table 2)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0906",
-      "resolved_from": "psaK",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "psbO",
-      "gene_name": "psbO",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "RpaB~P ... BBH gene names (MED4) psaC, psaA, psaJ, psaK, psbO, psaF, psaD (Table 2)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0228",
-      "resolved_from": "psbO",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "psaF",
-      "gene_name": "psaF",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "RpaB~P ... BBH gene names (MED4) psaC, psaA, psaJ, psaK, psbO, psaF, psaD (Table 2)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0469",
-      "resolved_from": "psaF",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "psaD",
-      "gene_name": "psaD",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "RpaB~P ... BBH gene names (MED4) psaC, psaA, psaJ, psaK, psbO, psaF, psaD (Table 2)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1578",
-      "resolved_from": "psaD",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "ftsH3",
-      "gene_name": "ftsH3",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "RpaB ROS ... BBH gene names (MED4) ftsH3, psbD2, hepB, PMM0921, PMM0680 (Table 2)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0854",
-      "resolved_from": "ftsH3",
-      "resolution_method": "multi_named:v"
-    },
-    {
-      "surface_form": "psbD2",
-      "gene_name": "psbD2",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "RpaB ROS ... BBH gene names (MED4) ftsH3, psbD2, hepB, PMM0921, PMM0680 (Table 2)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "hepB",
-      "gene_name": "hepB",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "RpaB ROS ... BBH gene names (MED4) ftsH3, psbD2, hepB, PMM0921, PMM0680 (Table 2)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "PMM0921",
+      "surface_form": "nrtABCDS",
       "gene_name": "",
       "identifiers": [
-        "PMM0921"
+        "nrtABCDS",
+        "NrtABCDS"
       ],
-      "prominence": "peripheral",
-      "evidence": "RpaB ROS ... BBH gene names (MED4) ftsH3, psbD2, hepB, PMM0921, PMM0680 (Table 2)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0921",
-      "resolved_from": "PMM0921",
-      "resolution_method": "locus_tag:v"
-    },
-    {
-      "surface_form": "PMM0680",
-      "gene_name": "",
-      "identifiers": [
-        "PMM0680"
-      ],
-      "prominence": "peripheral",
-      "evidence": "RpaB ROS ... BBH gene names (MED4) ftsH3, psbD2, hepB, PMM0921, PMM0680 (Table 2)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0680",
-      "resolved_from": "PMM0680",
-      "resolution_method": "locus_tag:v"
-    },
-    {
-      "surface_form": "rpoD3",
-      "gene_name": "rpoD3",
-      "identifiers": [],
       "prominence": "central",
-      "evidence": "HLI ... BBH gene names (MED4) rpoD3, hli17 (Table 2)",
+      "evidence": "\u201cThe smaller NtcA-ABC iModulon (18 genes) captures expression of the nitrate/cyanate transporter (nrtABCDS)\u201d (Results \u00a72.4, p9)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": null,
       "resolved_from": "",
       "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "hli17",
-      "gene_name": "hli17",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "HLI ... BBH gene names (MED4) rpoD3, hli17 (Table 2)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "pntA1",
-      "gene_name": "pntA1",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "RpaA~P ... BBH gene names (MED4) pntA1, zwf, gndA, rpoD6, tal, opcA, pntB, glgP, PMM0383 (Table 2)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1147",
-      "resolved_from": "pntA1",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "zwf",
-      "gene_name": "zwf",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "RpaA~P ... BBH gene names (MED4) pntA1, zwf, gndA, rpoD6, tal, opcA, pntB, glgP, PMM0383 (Table 2)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1074",
-      "resolved_from": "zwf",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "gndA",
-      "gene_name": "gndA",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "RpaA~P ... BBH gene names (MED4) pntA1, zwf, gndA, rpoD6, tal, opcA, pntB, glgP, PMM0383 (Table 2)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0770",
-      "resolved_from": "gndA",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "rpoD6",
-      "gene_name": "rpoD6",
-      "identifiers": [],
-      "prominence": "central",
-      "evidence": "Mapped BBH orthologs ... identify conserved regulatory control of ... transcriptional regulation (rpoD6) (Results 2.6, lines 272-273)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1289",
-      "resolved_from": "rpoD6",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "tal",
-      "gene_name": "tal",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "RpaA~P ... BBH gene names (MED4) pntA1, zwf, gndA, rpoD6, tal, opcA, pntB, glgP, PMM0383 (Table 2)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0519",
-      "resolved_from": "tal",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "opcA",
-      "gene_name": "opcA",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "RpaA~P ... BBH gene names (MED4) pntA1, zwf, gndA, rpoD6, tal, opcA, pntB, glgP, PMM0383 (Table 2)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1073",
-      "resolved_from": "opcA",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "pntB",
-      "gene_name": "pntB",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "RpaA~P ... BBH gene names (MED4) pntA1, zwf, gndA, rpoD6, tal, opcA, pntB, glgP, PMM0383 (Table 2)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1145",
-      "resolved_from": "pntB",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "glgP",
-      "gene_name": "glgP",
-      "identifiers": [],
-      "prominence": "central",
-      "evidence": "Mapped BBH orthologs ... identify conserved regulatory control of glycogen catabolism (glgP) (Results 2.6, lines 272-273)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1601",
-      "resolved_from": "glgP",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "PMM0383",
-      "gene_name": "",
-      "identifiers": [
-        "PMM0383"
-      ],
-      "prominence": "peripheral",
-      "evidence": "RpaA~P ... BBH gene names (MED4) pntA1, zwf, gndA, rpoD6, tal, opcA, pntB, glgP, PMM0383 (Table 2)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0383",
-      "resolved_from": "PMM0383",
-      "resolution_method": "locus_tag:v"
-    },
-    {
-      "surface_form": "ctaC",
-      "gene_name": "ctaC",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "RpaA cox ... BBH gene names (MED4) ctaC, ctaB, ctaE, ctaA, ctaD (Table 2)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0446",
-      "resolved_from": "ctaC",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "ctaB",
-      "gene_name": "ctaB",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "RpaA cox ... BBH gene names (MED4) ctaC, ctaB, ctaE, ctaA, ctaD (Table 2)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0448",
-      "resolved_from": "ctaB",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "ctaE",
-      "gene_name": "ctaE",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "RpaA cox ... BBH gene names (MED4) ctaC, ctaB, ctaE, ctaA, ctaD (Table 2)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0444",
-      "resolved_from": "ctaE",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "ctaA",
-      "gene_name": "ctaA",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "RpaA cox ... BBH gene names (MED4) ctaC, ctaB, ctaE, ctaA, ctaD (Table 2)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0447",
-      "resolved_from": "ctaA",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "ctaD",
-      "gene_name": "ctaD",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "RpaA cox ... BBH gene names (MED4) ctaC, ctaB, ctaE, ctaA, ctaD (Table 2)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0445",
-      "resolved_from": "ctaD",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "cynB",
-      "gene_name": "cynB",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "NtcA ABC ... BBH gene names (MED4) cynB, cynA, cynS, cynD, glnA (Table 2)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0371",
-      "resolved_from": "cynB",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "cynA",
-      "gene_name": "cynA",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "NtcA ABC ... BBH gene names (MED4) cynB, cynA, cynS, cynD, glnA (Table 2)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0370",
-      "resolved_from": "cynA",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "cynS",
-      "gene_name": "cynS",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "NtcA ABC ... BBH gene names (MED4) cynB, cynA, cynS, cynD, glnA (Table 2)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0373",
-      "resolved_from": "cynS",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "cynD",
-      "gene_name": "cynD",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "NtcA ABC ... BBH gene names (MED4) cynB, cynA, cynS, cynD, glnA (Table 2)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0372",
-      "resolved_from": "cynD",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "glnA",
-      "gene_name": "glnA",
-      "identifiers": [],
-      "prominence": "central",
-      "evidence": "The larger NtcA iModulon includes ntcA, glutamate synthase (glnA), glnB (Results 2.4, lines 193-195)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0920",
-      "resolved_from": "glnA",
-      "resolution_method": "multi:v"
     },
     {
       "surface_form": "glnB",
       "gene_name": "glnB",
-      "identifiers": [],
+      "identifiers": [
+        "glnB",
+        "GlnB",
+        "PII"
+      ],
       "prominence": "central",
-      "evidence": "The larger NtcA iModulon includes ntcA, glutamate synthase (glnA), glnB (Results 2.4, lines 193-195)",
+      "evidence": "\u201cthe NtcA transcriptional regulator (ntcA), and the PII protein regulator (glnB)\u201d (Results \u00a72.4, p9)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1463",
@@ -542,232 +177,19 @@
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "groES",
-      "gene_name": "groES",
-      "identifiers": [],
+      "surface_form": "glnA",
+      "gene_name": "glnA",
+      "identifiers": [
+        "glnA",
+        "GlnA"
+      ],
       "prominence": "peripheral",
-      "evidence": "Rre1 ... BBH gene names (MED4) groES, dnaK2, groEL1, htpG (Table 2)",
+      "evidence": "\u201cThe iModulon includes ntcA, glutamate synthase (glnA), glnB\u201d (Results \u00a72.4, p9)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1437",
-      "resolved_from": "groES",
+      "locus_tag": "PMM0920",
+      "resolved_from": "glnA",
       "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "dnaK2",
-      "gene_name": "dnaK2",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "Rre1 ... BBH gene names (MED4) groES, dnaK2, groEL1, htpG (Table 2)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "groEL1",
-      "gene_name": "groEL1",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "Rre1 ... BBH gene names (MED4) groES, dnaK2, groEL1, htpG (Table 2)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "htpG",
-      "gene_name": "htpG",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "Rre1 ... BBH gene names (MED4) groES, dnaK2, groEL1, htpG (Table 2)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0901",
-      "resolved_from": "htpG",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "pstC",
-      "gene_name": "pstC",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "PhoB ... BBH gene names (MED4) pstC, phoB / sphR (Table 2)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0723",
-      "resolved_from": "pstC",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "ptrA",
-      "gene_name": "ptrA",
-      "identifiers": [],
-      "prominence": "central",
-      "evidence": "This gene set also includes the secondary regulator (ptrA) (Results 2.4, lines 206-207)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0718",
-      "resolved_from": "ptrA",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "phoA",
-      "gene_name": "phoA",
-      "identifiers": [],
-      "prominence": "central",
-      "evidence": "This gene set also includes ... phosphatases (phoA, psip1) (Results 2.4, lines 206-207)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0708",
-      "resolved_from": "phoA",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "psip1",
-      "gene_name": "psip1",
-      "identifiers": [],
-      "prominence": "central",
-      "evidence": "This gene set also includes ... phosphatases (phoA, psip1) (Results 2.4, lines 206-207)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1416",
-      "resolved_from": "psip1",
-      "resolution_method": "multi_ci:v"
-    },
-    {
-      "surface_form": "phoE",
-      "gene_name": "phoE",
-      "identifiers": [],
-      "prominence": "central",
-      "evidence": "This gene set also includes ... the outer membrane porin (phoE) (Results 2.4, lines 206-207)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0709",
-      "resolved_from": "phoE",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "chrA",
-      "gene_name": "chrA",
-      "identifiers": [],
-      "prominence": "central",
-      "evidence": "This gene set also includes ... the chromate transporter (chrA) (Results 2.4, lines 206-207)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0711",
-      "resolved_from": "chrA",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "csoS1",
-      "gene_name": "csoS1",
-      "identifiers": [],
-      "prominence": "central",
-      "evidence": "The CCM iModulon captures ... carboxysome shell proteins, carbonic anhydrase, and Rubisco (cso1-3, rbcLS) (Results 2.4, lines 212-214)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0549",
-      "resolved_from": "csoS1",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "csoS2",
-      "gene_name": "csoS2",
-      "identifiers": [],
-      "prominence": "central",
-      "evidence": "Figure 2c labels scaffold proteins CsoS2 within the CCM iModulon (Figure 2c, page 11)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0552",
-      "resolved_from": "csoS2",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "csoS3",
-      "gene_name": "csoS3",
-      "identifiers": [],
-      "prominence": "central",
-      "evidence": "Figure 2c labels carbonic anhydrase as CA, CsoS3 within the CCM iModulon (Figure 2c, page 11)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0553",
-      "resolved_from": "csoS3",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "cbbS",
-      "gene_name": "cbbS",
-      "identifiers": [],
-      "prominence": "central",
-      "evidence": "RbcRd CCM ... BBH gene names (MED4) csoS1, cbbS, cbbL (Table 2)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0551",
-      "resolved_from": "cbbS",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "cbbL",
-      "gene_name": "cbbL",
-      "identifiers": [],
-      "prominence": "central",
-      "evidence": "RbcRd CCM ... BBH gene names (MED4) csoS1, cbbS, cbbL (Table 2)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0550",
-      "resolved_from": "cbbL",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "nrtABCDS",
-      "gene_name": "nrtABCDS",
-      "identifiers": [],
-      "prominence": "central",
-      "evidence": "shared with the PCC 7942 NtcA regulon, including the nitrate/cyanate transporter (nrtABCDS) (Results 2.4, lines 188-190)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "urtABC",
-      "gene_name": "urtABC",
-      "identifiers": [],
-      "prominence": "central",
-      "evidence": "The smaller NtcA-ABC iModulon captures ... the urea transporter (urtABC) (Results 2.4, lines 197-198)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "secG",
-      "gene_name": "secG",
-      "identifiers": [],
-      "prominence": "central",
-      "evidence": "The smaller NtcA-ABC iModulon captures ... membrane transport complex proteins (secG, tatA) (Results 2.4, lines 198-199)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1435",
-      "resolved_from": "secG",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "tatA",
-      "gene_name": "tatA",
-      "identifiers": [],
-      "prominence": "central",
-      "evidence": "The smaller NtcA-ABC iModulon captures ... membrane transport complex proteins (secG, tatA) (Results 2.4, lines 198-199)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
     },
     {
       "surface_form": "PMM1846",
@@ -775,8 +197,8 @@
       "identifiers": [
         "PMM1846"
       ],
-      "prominence": "central",
-      "evidence": "The larger NtcA iModulon includes ... IF7/IF17 ... homologs (PMM1846, TX50_RS09260) (Results 2.4, lines 194-196)",
+      "prominence": "peripheral",
+      "evidence": "\u201cIF7/IF17 glutamate synthase regulator homologs (PMM1846, TX50_RS09260)\u201d (Results \u00a72.4, p9)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1846",
@@ -789,8 +211,8 @@
       "identifiers": [
         "TX50_RS09260"
       ],
-      "prominence": "central",
-      "evidence": "The larger NtcA iModulon includes ... IF7/IF17 ... homologs (PMM1846, TX50_RS09260) (Results 2.4, lines 194-196)",
+      "prominence": "peripheral",
+      "evidence": "\u201cIF7/IF17 glutamate synthase regulator homologs (PMM1846, TX50_RS09260)\u201d (Results \u00a72.4, p9)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "TX50_RS09260",
@@ -798,11 +220,14 @@
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "KaiABC",
-      "gene_name": "kaiABC",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "canonical circadian control is mediated by the KaiABC oscillator (Results 2.5, lines 237-239)",
+      "surface_form": "urtABC",
+      "gene_name": "",
+      "identifiers": [
+        "urtABC",
+        "UrtABC"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cthe nitrate/cyanate transporter (nrtABCDS) and the urea transporter (urtABC; Figure 2a)\u201d (Results \u00a72.4, p9)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": null,
@@ -810,23 +235,357 @@
       "resolution_method": "unresolved"
     },
     {
-      "surface_form": "KaiA",
-      "gene_name": "kaiA",
-      "identifiers": [],
-      "prominence": "central",
-      "evidence": "MED4 encodes a simplified circadian architecture lacking KaiA (Results 2.5, lines 238-240)",
+      "surface_form": "secG",
+      "gene_name": "secG",
+      "identifiers": [
+        "secG",
+        "SecG"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201cmembrane transport complex proteins (secG, tatA)\u201d (Results \u00a72.4, p9)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM1435",
+      "resolved_from": "secG",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "tatA",
+      "gene_name": "tatA",
+      "identifiers": [
+        "tatA",
+        "TatA"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201cmembrane transport complex proteins (secG, tatA)\u201d (Results \u00a72.4, p9)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": null,
       "resolved_from": "",
       "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "SphR",
+      "gene_name": "sphR",
+      "identifiers": [
+        "SphR",
+        "sphR"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201cthe SphR regulon in PCC 7942, including the two-component response regulator (phoB/sphR)\u201d (Results \u00a72.4, p10)",
+      "mention_strain": "unspecified",
+      "strain": "unspecified",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unspecified_strain"
+    },
+    {
+      "surface_form": "ptrA",
+      "gene_name": "ptrA",
+      "identifiers": [
+        "ptrA",
+        "PtrA"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201cThis gene set also includes the secondary regulator (ptrA)\u201d (Results \u00a72.4, p10)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM0718",
+      "resolved_from": "ptrA",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "phoA",
+      "gene_name": "phoA",
+      "identifiers": [
+        "phoA",
+        "PhoA"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201cphosphatases (phoA, psip1)\u201d (Results \u00a72.4, p10)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM0708",
+      "resolved_from": "phoA",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "psip1",
+      "gene_name": "psip1",
+      "identifiers": [
+        "psip1",
+        "Psip1"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201cphosphatases (phoA, psip1)\u201d (Results \u00a72.4, p10)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM1416",
+      "resolved_from": "psip1",
+      "resolution_method": "multi_ci:v"
+    },
+    {
+      "surface_form": "phoE",
+      "gene_name": "phoE",
+      "identifiers": [
+        "phoE",
+        "PhoE"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201cthe outer membrane porin (phoE)\u201d (Results \u00a72.4, p10)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM0709",
+      "resolved_from": "phoE",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "chrA",
+      "gene_name": "chrA",
+      "identifiers": [
+        "chrA",
+        "ChrA"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201cthe chromate transporter (chrA)\u201d (Results \u00a72.4, p10)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM0711",
+      "resolved_from": "chrA",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "cso1\u20133",
+      "gene_name": "",
+      "identifiers": [
+        "cso1\u20133",
+        "csoS1-3",
+        "csoS1",
+        "CsoS1",
+        "CsoS2",
+        "CsoS3"
+      ],
+      "prominence": "central",
+      "evidence": "\u201ccomprising carboxysome shell proteins, carbonic anhydrase, and Rubisco (cso1\u20133, rbcLS; Figure 2c)\u201d (Results \u00a72.4, p10)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM0549",
+      "resolved_from": "csoS1",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "cso1\u20133",
+      "gene_name": "",
+      "identifiers": [
+        "cso1\u20133",
+        "csoS1-3",
+        "csoS1",
+        "CsoS1",
+        "CsoS2",
+        "CsoS3"
+      ],
+      "prominence": "central",
+      "evidence": "\u201ccomprising carboxysome shell proteins, carbonic anhydrase, and Rubisco (cso1\u20133, rbcLS; Figure 2c)\u201d (Results \u00a72.4, p10)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM0552",
+      "resolved_from": "CsoS2",
+      "resolution_method": "multi_ci:v"
+    },
+    {
+      "surface_form": "cso1\u20133",
+      "gene_name": "",
+      "identifiers": [
+        "cso1\u20133",
+        "csoS1-3",
+        "csoS1",
+        "CsoS1",
+        "CsoS2",
+        "CsoS3"
+      ],
+      "prominence": "central",
+      "evidence": "\u201ccomprising carboxysome shell proteins, carbonic anhydrase, and Rubisco (cso1\u20133, rbcLS; Figure 2c)\u201d (Results \u00a72.4, p10)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM0553",
+      "resolved_from": "CsoS3",
+      "resolution_method": "multi_ci:v"
+    },
+    {
+      "surface_form": "Rubisco (rbcLS)",
+      "gene_name": "",
+      "identifiers": [
+        "rbcLS",
+        "cbbSL",
+        "CbbSL",
+        "cbbS",
+        "cbbL"
+      ],
+      "prominence": "central",
+      "evidence": "\u201ccomprising carboxysome shell proteins, carbonic anhydrase, and Rubisco (cso1\u20133, rbcLS; Figure 2c)\u201d (Results \u00a72.4, p10)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM0551",
+      "resolved_from": "cbbS",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "Rubisco (rbcLS)",
+      "gene_name": "",
+      "identifiers": [
+        "rbcLS",
+        "cbbSL",
+        "CbbSL",
+        "cbbS",
+        "cbbL"
+      ],
+      "prominence": "central",
+      "evidence": "\u201ccomprising carboxysome shell proteins, carbonic anhydrase, and Rubisco (cso1\u20133, rbcLS; Figure 2c)\u201d (Results \u00a72.4, p10)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM0550",
+      "resolved_from": "cbbL",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "KaiABC oscillator",
+      "gene_name": "",
+      "identifiers": [
+        "KaiABC",
+        "KaiA"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201ccanonical circadian control is mediated by the KaiABC oscillator (32), MED4 encodes a simplified circadian architecture lacking KaiA\u201d (Results \u00a72.5, p12)",
+      "mention_strain": "unspecified",
+      "strain": "unspecified",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unspecified_strain"
+    },
+    {
+      "surface_form": "glgP",
+      "gene_name": "glgP",
+      "identifiers": [
+        "glgP"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cidentify conserved regulatory control of glycogen catabolism (glgP)\u201d (Results \u00a72.6, p14)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM1601",
+      "resolved_from": "glgP",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "pntAB",
+      "gene_name": "",
+      "identifiers": [
+        "pntAB",
+        "pntA1",
+        "pntB"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201cNADPH regeneration (pntAB, zwf, opcA, gndA, tal)\u201d (Results \u00a72.6, p14)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM1147",
+      "resolved_from": "pntA1",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "pntAB",
+      "gene_name": "",
+      "identifiers": [
+        "pntAB",
+        "pntA1",
+        "pntB"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201cNADPH regeneration (pntAB, zwf, opcA, gndA, tal)\u201d (Results \u00a72.6, p14)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM1145",
+      "resolved_from": "pntB",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "zwf",
+      "gene_name": "zwf",
+      "identifiers": [
+        "zwf"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201cNADPH regeneration (pntAB, zwf, opcA, gndA, tal)\u201d (Results \u00a72.6, p14)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM1074",
+      "resolved_from": "zwf",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "opcA",
+      "gene_name": "opcA",
+      "identifiers": [
+        "opcA"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201cNADPH regeneration (pntAB, zwf, opcA, gndA, tal)\u201d (Results \u00a72.6, p14)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM1073",
+      "resolved_from": "opcA",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "gndA",
+      "gene_name": "gndA",
+      "identifiers": [
+        "gndA"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201cNADPH regeneration (pntAB, zwf, opcA, gndA, tal)\u201d (Results \u00a72.6, p14)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM0770",
+      "resolved_from": "gndA",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "tal",
+      "gene_name": "tal",
+      "identifiers": [
+        "tal"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201cNADPH regeneration (pntAB, zwf, opcA, gndA, tal)\u201d (Results \u00a72.6, p14)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM0519",
+      "resolved_from": "tal",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "rpoD6",
+      "gene_name": "rpoD6",
+      "identifiers": [
+        "rpoD6"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cHere, rpaA, rpoD6, rpoD7/sigD (PMM0577), and the CopG family regulator are co-regulated\u201d (Results \u00a72.6, p14)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM1289",
+      "resolved_from": "rpoD6",
+      "resolution_method": "multi:v"
     },
     {
       "surface_form": "cp12",
       "gene_name": "cp12",
-      "identifiers": [],
-      "prominence": "central",
-      "evidence": "the MED4 iModulon additionally captures ... a redox-sensing regulator of the Calvin-Benson Cycle (cp12) (Results 2.6, lines 274-276)",
+      "identifiers": [
+        "cp12"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201ca redox-sensing regulator of the Calvin-Benson Cycle (cp12)\u201d (Results \u00a72.6, p14)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0220",
@@ -836,9 +595,11 @@
     {
       "surface_form": "himA",
       "gene_name": "himA",
-      "identifiers": [],
-      "prominence": "central",
-      "evidence": "the MED4 iModulon additionally captures ... a nucleoid protein ... (himA) (Results 2.6, lines 275-276)",
+      "identifiers": [
+        "himA"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201ca nucleoid protein associated with genome supercoiling (himA)\u201d (Results \u00a72.6, p14)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1321",
@@ -848,9 +609,11 @@
     {
       "surface_form": "ndhD",
       "gene_name": "ndhD",
-      "identifiers": [],
-      "prominence": "central",
-      "evidence": "the MED4 iModulon additionally captures ... NDH1 subunit (ndhD) (Results 2.6, lines 276-277)",
+      "identifiers": [
+        "ndhD"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201cNDH1 subunit (ndhD)\u201d (Results \u00a72.6, p14)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": null,
@@ -860,9 +623,11 @@
     {
       "surface_form": "ftsZ",
       "gene_name": "ftsZ",
-      "identifiers": [],
-      "prominence": "central",
-      "evidence": "the MED4 iModulon additionally captures ... cell division proteins (ftsZ, minD) (Results 2.6, lines 276-277)",
+      "identifiers": [
+        "ftsZ"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201ccell division proteins (ftsZ, minD)\u201d (Results \u00a72.6, p14)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1309",
@@ -872,9 +637,11 @@
     {
       "surface_form": "minD",
       "gene_name": "minD",
-      "identifiers": [],
-      "prominence": "central",
-      "evidence": "the MED4 iModulon additionally captures ... cell division proteins (ftsZ, minD) (Results 2.6, lines 276-277)",
+      "identifiers": [
+        "minD"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201ccell division proteins (ftsZ, minD)\u201d (Results \u00a72.6, p14)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0321",
@@ -882,13 +649,108 @@
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "PMM1176",
+      "surface_form": "cytochrome-c oxidase cox operon",
+      "gene_name": "",
+      "identifiers": [
+        "cox",
+        "ctaC",
+        "ctaB",
+        "ctaE",
+        "ctaA",
+        "ctaD"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cIn MED4, the iModulon captures transcriptional control of the cytochrome-c oxidase cox operon\u201d (Results \u00a72.6, p14)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM0446",
+      "resolved_from": "ctaC",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "cytochrome-c oxidase cox operon",
+      "gene_name": "",
+      "identifiers": [
+        "cox",
+        "ctaC",
+        "ctaB",
+        "ctaE",
+        "ctaA",
+        "ctaD"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cIn MED4, the iModulon captures transcriptional control of the cytochrome-c oxidase cox operon\u201d (Results \u00a72.6, p14)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM0448",
+      "resolved_from": "ctaB",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "cytochrome-c oxidase cox operon",
+      "gene_name": "",
+      "identifiers": [
+        "cox",
+        "ctaC",
+        "ctaB",
+        "ctaE",
+        "ctaA",
+        "ctaD"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cIn MED4, the iModulon captures transcriptional control of the cytochrome-c oxidase cox operon\u201d (Results \u00a72.6, p14)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM0444",
+      "resolved_from": "ctaE",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "cytochrome-c oxidase cox operon",
+      "gene_name": "",
+      "identifiers": [
+        "cox",
+        "ctaC",
+        "ctaB",
+        "ctaE",
+        "ctaA",
+        "ctaD"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cIn MED4, the iModulon captures transcriptional control of the cytochrome-c oxidase cox operon\u201d (Results \u00a72.6, p14)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM0447",
+      "resolved_from": "ctaA",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "cytochrome-c oxidase cox operon",
+      "gene_name": "",
+      "identifiers": [
+        "cox",
+        "ctaC",
+        "ctaB",
+        "ctaE",
+        "ctaA",
+        "ctaD"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cIn MED4, the iModulon captures transcriptional control of the cytochrome-c oxidase cox operon\u201d (Results \u00a72.6, p14)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM0445",
+      "resolved_from": "ctaD",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "CopG family regulator",
       "gene_name": "",
       "identifiers": [
         "PMM1176"
       ],
-      "prominence": "central",
-      "evidence": "the CopG family regulator (PMM1176) (Results 2.6, lines 283-284)",
+      "prominence": "peripheral",
+      "evidence": "\u201crpoD6 and the CopG family regulator (PMM1176)\u201d (Results \u00a72.6, p14)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1176",
@@ -897,38 +759,66 @@
     },
     {
       "surface_form": "rpoD7/sigD",
-      "gene_name": "sigD",
+      "gene_name": "rpoD7",
       "identifiers": [
+        "rpoD7",
+        "sigD",
         "PMM0577"
       ],
       "prominence": "central",
-      "evidence": "rpaA, rpoD6, rpoD7/sigD (PMM0577), and the CopG family regulator are co-regulated (Results 2.6, lines 288-289)",
+      "evidence": "\u201cHere, rpaA, rpoD6, rpoD7/sigD (PMM0577), and the CopG family regulator are co-regulated\u201d (Results \u00a72.6, p14)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0577",
-      "resolved_from": "PMM0577",
+      "resolved_from": "rpoD7",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "CopG family transcription factor",
+      "gene_name": "",
+      "identifiers": [
+        "PMM1176"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cThe negative gene coefficients of the putative CopG family transcription factor in both the Sigma and RpaA cox iModulons suggest it may function as an opposing regulatory input\u201d (Discussion, p. 23)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM1176",
+      "resolved_from": "PMM1176",
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "rpoD7/sigD",
-      "gene_name": "rpoD7/sigD",
-      "identifiers": [
-        "PMM0577"
-      ],
+      "surface_form": "rpoD3",
+      "gene_name": "rpoD3",
+      "identifiers": [],
       "prominence": "central",
-      "evidence": "MED4 utilizes a phylogenetically distinct sigma factor RpoD7/SigD and lacks homologs of RpoD5 and RpoD2 (Discussion 3.2, p22)",
+      "evidence": "\u201cthe HLI iModulon includes the type II sigma factor rpoD3\u201d (Discussion, p. 23)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0577",
-      "resolved_from": "PMM0577",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "putative CRP-family redox-responsive regulator",
+      "gene_name": "",
+      "identifiers": [
+        "PMM0806"
+      ],
+      "prominence": "central",
+      "evidence": "\u201ca putative CRP-family redox-responsive regulator (PMM0806)\u201d (Discussion, p. 23)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM0806",
+      "resolved_from": "PMM0806",
       "resolution_method": "locus_tag:v"
     },
     {
       "surface_form": "hemEJ",
-      "gene_name": "hemEJ",
+      "gene_name": "",
       "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "pigment biosynthesis, including genes involved in heme biosynthesis hemEJ (Results 2.8, p19)",
+      "evidence": "\u201cgenes involved in heme biosynthesis (hemEJ)\u201d (Results, p. 19)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": null,
@@ -940,7 +830,7 @@
       "gene_name": "acsF",
       "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "divinyl chlorophyll biosynthesis acsF, chlLNP (Results 2.8, p19)",
+      "evidence": "\u201cdivinyl chlorophyll biosynthesis (acsF, chlLNP)\u201d (Results, p. 19)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0844",
@@ -949,10 +839,10 @@
     },
     {
       "surface_form": "chlLNP",
-      "gene_name": "chlLNP",
+      "gene_name": "",
       "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "divinyl chlorophyll biosynthesis acsF, chlLNP (Results 2.8, p19)",
+      "evidence": "\u201cdivinyl chlorophyll biosynthesis (acsF, chlLNP)\u201d (Results, p. 19)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": null,
@@ -964,7 +854,7 @@
       "gene_name": "crtL2",
       "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "Of the RpaB~P iModulon genes, only one gene is involved in carotenoid biosynthesis crtL2 (Results 2.8, p19)",
+      "evidence": "\u201conly one gene is involved in carotenoid biosynthesis (crtL2)\u201d (Results, p. 19)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0633",
@@ -973,41 +863,53 @@
     },
     {
       "surface_form": "psbIMN",
-      "gene_name": "psbIMN",
+      "gene_name": "psbI",
       "identifiers": [],
-      "prominence": "central",
-      "evidence": "PSII repair and assembly proteins psbIMN (Results 2.8, p19)",
+      "prominence": "peripheral",
+      "evidence": "\u201cPSII repair and assembly proteins (psbIMN)\u201d (Results, p. 19; psbI in Fig. 5b)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
+      "locus_tag": "PMM0253",
+      "resolved_from": "psbI",
+      "resolution_method": "multi:v"
     },
     {
-      "surface_form": "PMM1498",
+      "surface_form": "psbIMN",
+      "gene_name": "psbM",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201cPSII repair and assembly proteins (psbIMN)\u201d (Results, p. 19; psbM in Fig. 5b)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM0317",
+      "resolved_from": "psbM",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "psbIMN",
+      "gene_name": "psbN",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201cPSII repair and assembly proteins (psbIMN)\u201d (Results, p. 19; psbN in Fig. 5b)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM0252",
+      "resolved_from": "psbN",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "PSII high-light adaptation protein PMM1498",
       "gene_name": "",
       "identifiers": [
         "PMM1498"
       ],
-      "prominence": "central",
-      "evidence": "the PSII high-light adaptation protein PMM1498, a homolog of slr0320 (Results 2.8, p19)",
+      "prominence": "peripheral",
+      "evidence": "\u201cthe PSII high-light adaptation protein PMM1498\u201d (Results, p. 19)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1498",
       "resolved_from": "PMM1498",
       "resolution_method": "locus_tag:v"
-    },
-    {
-      "surface_form": "slr0320",
-      "gene_name": "slr0320",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "PMM1498, a homolog of slr0320, previously shown to be crucial for high-light adaptation (Results 2.8, p19)",
-      "mention_strain": "unspecified",
-      "strain": "unspecified",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
     },
     {
       "surface_form": "ferredoxin",
@@ -1016,7 +918,7 @@
         "PMM0316"
       ],
       "prominence": "peripheral",
-      "evidence": "captures the expression of rpaA, ferredoxin PMM0316, carotenoid metabolism ... and ROS defense genes (Results 2.8, p19)",
+      "evidence": "\u201cferredoxin (PMM0316)\u201d (Results, p. 19)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0316",
@@ -1028,7 +930,7 @@
       "gene_name": "sds",
       "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "carotenoid metabolism sds, zds, pds, PMM0280 (Results 2.8, p19)",
+      "evidence": "\u201ccarotenoid metabolism (sds, zds, pds, PMM0280)\u201d (Results, p. 19)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0618",
@@ -1040,7 +942,7 @@
       "gene_name": "zds",
       "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "carotenoid metabolism sds, zds, pds, PMM0280 (Results 2.8, p19)",
+      "evidence": "\u201ccarotenoid metabolism (sds, zds, pds, PMM0280)\u201d (Results, p. 19)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0115",
@@ -1052,7 +954,7 @@
       "gene_name": "pds",
       "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "carotenoid metabolism sds, zds, pds, PMM0280 (Results 2.8, p19)",
+      "evidence": "\u201ccarotenoid metabolism (sds, zds, pds, PMM0280)\u201d (Results, p. 19)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0144",
@@ -1066,7 +968,7 @@
         "PMM0280"
       ],
       "prominence": "peripheral",
-      "evidence": "carotenoid metabolism sds, zds, pds, PMM0280 (Results 2.8, p19)",
+      "evidence": "\u201ccarotenoid metabolism (sds, zds, pds, PMM0280)\u201d (Results, p. 19)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0280",
@@ -1078,7 +980,7 @@
       "gene_name": "flvB",
       "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "ROS defense genes flvB, gst1, btuE, rub, ftsH2 PMM1015, PMM1359, PMM0345 (Results 2.8, p19)",
+      "evidence": "\u201cROS defense genes (flvB, gst1, btuE, rub, ftsH2 PMM1015, PMM1359, PMM0345)\u201d (Results, p. 19)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": null,
@@ -1090,7 +992,7 @@
       "gene_name": "gst1",
       "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "ROS defense genes flvB, gst1, btuE, rub, ftsH2 PMM1015, PMM1359, PMM0345 (Results 2.8, p19)",
+      "evidence": "\u201cROS defense genes (flvB, gst1, btuE, rub, ftsH2 PMM1015, PMM1359, PMM0345)\u201d (Results, p. 19)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": null,
@@ -1102,7 +1004,7 @@
       "gene_name": "btuE",
       "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "ROS defense genes flvB, gst1, btuE, rub, ftsH2 PMM1015, PMM1359, PMM0345 (Results 2.8, p19)",
+      "evidence": "\u201cROS defense genes (flvB, gst1, btuE, rub, ftsH2 PMM1015, PMM1359, PMM0345)\u201d (Results, p. 19)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1006",
@@ -1114,7 +1016,7 @@
       "gene_name": "rub",
       "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "ROS defense genes flvB, gst1, btuE, rub, ftsH2 PMM1015, PMM1359, PMM0345 (Results 2.8, p19)",
+      "evidence": "\u201cROS defense genes (flvB, gst1, btuE, rub, ftsH2 PMM1015, PMM1359, PMM0345)\u201d (Results, p. 19)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0295",
@@ -1124,11 +1026,23 @@
     {
       "surface_form": "ftsH2",
       "gene_name": "ftsH2",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201cROS defense genes (flvB, gst1, btuE, rub, ftsH2 PMM1015, PMM1359, PMM0345)\u201d (Results, p. 19)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM0743",
+      "resolved_from": "ftsH2",
+      "resolution_method": "multi_named:v"
+    },
+    {
+      "surface_form": "PMM1015",
+      "gene_name": "",
       "identifiers": [
         "PMM1015"
       ],
       "prominence": "peripheral",
-      "evidence": "ROS defense genes flvB, gst1, btuE, rub, ftsH2 PMM1015, PMM1359, PMM0345 (Results 2.8, p19)",
+      "evidence": "\u201cROS defense genes (flvB, gst1, btuE, rub, ftsH2 PMM1015, PMM1359, PMM0345)\u201d (Results, p. 19)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1015",
@@ -1142,7 +1056,7 @@
         "PMM1359"
       ],
       "prominence": "peripheral",
-      "evidence": "ROS defense genes flvB, gst1, btuE, rub, ftsH2 PMM1015, PMM1359, PMM0345 (Results 2.8, p19)",
+      "evidence": "\u201cROS defense genes (flvB, gst1, btuE, rub, ftsH2 PMM1015, PMM1359, PMM0345)\u201d (Results, p. 19)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1359",
@@ -1156,7 +1070,7 @@
         "PMM0345"
       ],
       "prominence": "peripheral",
-      "evidence": "ROS defense genes flvB, gst1, btuE, rub, ftsH2 PMM1015, PMM1359, PMM0345 (Results 2.8, p19)",
+      "evidence": "\u201cROS defense genes (flvB, gst1, btuE, rub, ftsH2 PMM1015, PMM1359, PMM0345)\u201d (Results, p. 19)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0345",
@@ -1164,11 +1078,23 @@
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "cbbLS",
-      "gene_name": "cbbLS",
+      "surface_form": "high-light inducible (HLI) proteins",
+      "gene_name": "",
       "identifiers": [],
       "prominence": "central",
-      "evidence": "Type IA RuBisCO cbbLS, with carboxysome shell proteins csoS1,2,4 and carbonic anhydrase csoS3 (Discussion 3.1, p21)",
+      "evidence": "\u201ccaptures the expression of high-light inducible (HLI) proteins\u201d (Results, p. 19)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "cbbLS",
+      "gene_name": "",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cspecificity Type IA RuBisCO (cbbLS), with carboxysome shell proteins (csoS1,2,4)\u201d (Discussion, p. 21)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": null,
@@ -1177,46 +1103,46 @@
     },
     {
       "surface_form": "csoS1,2,4",
-      "gene_name": "csoS1,2,4",
+      "gene_name": "csoS1",
       "identifiers": [],
       "prominence": "central",
-      "evidence": "with carboxysome shell proteins csoS1,2,4 and carbonic anhydrase csoS3 (Discussion 3.1, p21)",
+      "evidence": "\u201ccarboxysome shell proteins (csoS1,2,4) and carbonic anhydrase (csoS3)\u201d (Discussion, p. 21)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0549",
-      "resolved_from": "csoS1,2,4",
+      "resolved_from": "csoS1",
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "rbcLS",
-      "gene_name": "rbcLS",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "PCC 7942 encodes a \u03b2-carboxysome architecture ... using Type IB RuBisCO rbcLS (Discussion 3.1, p21)",
-      "mention_strain": "unspecified",
-      "strain": "unspecified",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
       "surface_form": "csoS2-3",
-      "gene_name": "csoS2-3",
+      "gene_name": "csoS2",
       "identifiers": [],
       "prominence": "central",
-      "evidence": "The iModulon includes csoS2-3 but excludes csoS4A and csoS4B (Discussion 3.1, p22)",
+      "evidence": "\u201cThe iModulon includes csoS2-3 but excludes csoS4A and csoS4B\u201d (Discussion, p. 22)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
+      "locus_tag": "PMM0552",
+      "resolved_from": "csoS2",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "csoS3",
+      "gene_name": "csoS3",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201ccarboxysome shell proteins (csoS1,2,4) and carbonic anhydrase (csoS3)\u201d (Discussion, p. 21)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM0553",
+      "resolved_from": "csoS3",
+      "resolution_method": "multi:v"
     },
     {
       "surface_form": "csoS4A",
       "gene_name": "csoS4A",
       "identifiers": [],
       "prominence": "central",
-      "evidence": "The iModulon includes csoS2-3 but excludes csoS4A and csoS4B (Discussion 3.1, p22)",
+      "evidence": "\u201cThe iModulon includes csoS2-3 but excludes csoS4A and csoS4B\u201d (Discussion, p. 22)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0554",
@@ -1228,7 +1154,7 @@
       "gene_name": "csoS4B",
       "identifiers": [],
       "prominence": "central",
-      "evidence": "The iModulon includes csoS2-3 but excludes csoS4A and csoS4B (Discussion 3.1, p22)",
+      "evidence": "\u201cThe iModulon includes csoS2-3 but excludes csoS4A and csoS4B\u201d (Discussion, p. 22)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0555",
@@ -1236,135 +1162,121 @@
       "resolution_method": "multi_ci:v"
     },
     {
-      "surface_form": "RpoD5",
-      "gene_name": "RpoD5",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "lacks homologs of circadian-coordinating sigma factors ... RpoD5 SigC and RpoD2 SigB (Discussion 3.2, p22)",
-      "mention_strain": "unspecified",
-      "strain": "unspecified",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "SigC",
-      "gene_name": "SigC",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "RpoD5 SigC and RpoD2 SigB (Discussion 3.2, p22)",
-      "mention_strain": "unspecified",
-      "strain": "unspecified",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "RpoD2",
-      "gene_name": "RpoD2",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "RpoD5 SigC and RpoD2 SigB (Discussion 3.2, p22)",
-      "mention_strain": "unspecified",
-      "strain": "unspecified",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "SigB",
-      "gene_name": "SigB",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "RpoD5 SigC and RpoD2 SigB (Discussion 3.2, p22)",
-      "mention_strain": "unspecified",
-      "strain": "unspecified",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "ctaABCDE",
-      "gene_name": "ctaABCDE",
-      "identifiers": [],
-      "prominence": "central",
-      "evidence": "regulatory control of the cox operon ctaABCDE in the RpaA cox iModulon (Discussion 3.2, p22)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "PMM0806",
+      "surface_form": "pyridine nucleotide transhydrogenase (PNT)",
       "gene_name": "",
       "identifiers": [
-        "PMM0806"
+        "pntA-2",
+        "pntB",
+        "pntA-1"
       ],
       "prominence": "central",
-      "evidence": "RpaB~P iModulon includes rpaA and a putative CRP-family redox-responsive regulator PMM0806 (Discussion 3.3, p23)",
+      "evidence": "\u201cpyridine nucleotide transhydrogenase (PNT), and glycogen phosphorylase (GlgP) reflects a shared requirement for coordinated glycogen mobilization and NADPH regeneration\u201d (Discussion, p. 22; Fig. 3)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0806",
-      "resolved_from": "PMM0806",
-      "resolution_method": "locus_tag:v"
+      "locus_tag": "PMM1146",
+      "resolved_from": "pntA-2",
+      "resolution_method": "multi:v"
     },
     {
-      "surface_form": "Pcbs",
-      "gene_name": "Pcbs",
+      "surface_form": "pyridine nucleotide transhydrogenase (PNT)",
+      "gene_name": "",
+      "identifiers": [
+        "pntA-2",
+        "pntB",
+        "pntA-1"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cpyridine nucleotide transhydrogenase (PNT), and glycogen phosphorylase (GlgP) reflects a shared requirement for coordinated glycogen mobilization and NADPH regeneration\u201d (Discussion, p. 22; Fig. 3)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM1145",
+      "resolved_from": "pntB",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "pyridine nucleotide transhydrogenase (PNT)",
+      "gene_name": "",
+      "identifiers": [
+        "pntA-2",
+        "pntB",
+        "pntA-1"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cpyridine nucleotide transhydrogenase (PNT), and glycogen phosphorylase (GlgP) reflects a shared requirement for coordinated glycogen mobilization and NADPH regeneration\u201d (Discussion, p. 22; Fig. 3)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM1147",
+      "resolved_from": "pntA-1",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "cox operon (ctaABCDE)",
+      "gene_name": "ctaA",
       "identifiers": [],
       "prominence": "central",
-      "evidence": "genes encoding its simplified light-harvesting complexes, the prochlorophyte chlorophyll-binding proteins Pcbs (Discussion 3.3, p23)",
+      "evidence": "\u201cconserved is the regulatory control of the cox operon (ctaABCDE) in the RpaA cox iModulon\u201d (Discussion, p. 22; ctaA in Fig. 5d)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
+      "locus_tag": "PMM0447",
+      "resolved_from": "ctaA",
+      "resolution_method": "multi:v"
     },
     {
-      "surface_form": "PipX",
-      "gene_name": "PipX",
+      "surface_form": "cox operon (ctaABCDE)",
+      "gene_name": "ctaB",
       "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "PipX, the coactivator of NtcA, is a global regulator in cyanobacteria (References cited, p30)",
-      "mention_strain": "unspecified",
+      "prominence": "central",
+      "evidence": "\u201cconserved is the regulatory control of the cox operon (ctaABCDE) in the RpaA cox iModulon\u201d (Discussion, p. 22; ctaB in Fig. 5d)",
+      "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0393",
-      "resolved_from": "PipX",
-      "resolution_method": "multi_ci:v"
+      "locus_tag": "PMM0448",
+      "resolved_from": "ctaB",
+      "resolution_method": "multi:v"
     },
     {
-      "surface_form": "RbcR",
-      "gene_name": "RbcR",
+      "surface_form": "cox operon (ctaABCDE)",
+      "gene_name": "ctaC",
       "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "The transcriptional regulator RbcR controls RuBisCO genes in Synechocystis sp. PCC 6803 (References cited, p30)",
-      "mention_strain": "unspecified",
+      "prominence": "central",
+      "evidence": "\u201cconserved is the regulatory control of the cox operon (ctaABCDE) in the RpaA cox iModulon\u201d (Discussion, p. 22; ctaC in Fig. 5d)",
+      "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0147",
-      "resolved_from": "RbcR",
-      "resolution_method": "multi_ci:v"
+      "locus_tag": "PMM0446",
+      "resolved_from": "ctaC",
+      "resolution_method": "multi:v"
     },
     {
-      "surface_form": "LexA",
-      "gene_name": "LexA",
+      "surface_form": "cox operon (ctaABCDE)",
+      "gene_name": "ctaD",
       "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "DNA-binding sites for cyanobacterial TFs NtcA, SphR PhoB, and LexA were obtained from RegPrecise (Methods 5.7, p28)",
-      "mention_strain": "unspecified",
+      "prominence": "central",
+      "evidence": "\u201cconserved is the regulatory control of the cox operon (ctaABCDE) in the RpaA cox iModulon\u201d (Discussion, p. 22; ctaD in Fig. 5d)",
+      "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1262",
-      "resolved_from": "LexA",
-      "resolution_method": "multi_ci:v"
+      "locus_tag": "PMM0445",
+      "resolved_from": "ctaD",
+      "resolution_method": "multi:v"
     },
     {
-      "surface_form": "SphR",
-      "gene_name": "SphR",
+      "surface_form": "cox operon (ctaABCDE)",
+      "gene_name": "ctaE",
       "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "DNA-binding sites for cyanobacterial TFs NtcA, SphR PhoB, and LexA were obtained from RegPrecise (Methods 5.7, p28)",
-      "mention_strain": "unspecified",
-      "strain": "unspecified",
+      "prominence": "central",
+      "evidence": "\u201cconserved is the regulatory control of the cox operon (ctaABCDE) in the RpaA cox iModulon\u201d (Discussion, p. 22; ctaE in Fig. 5d)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM0444",
+      "resolved_from": "ctaE",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "prochlorophyte chlorophyll-binding proteins (Pcbs)",
+      "gene_name": "pcbA",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cthe genes encoding its simplified light-harvesting complexes, the prochlorophyte chlorophyll-binding proteins (Pcbs)\u201d (Discussion, p. 23; pcbA in Fig. 5c)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
       "locus_tag": null,
       "resolved_from": "",
       "resolution_method": "unresolved"
@@ -1372,147 +1284,120 @@
   ],
   "pathways": [
     {
-      "surface_form": "photosynthesis",
+      "surface_form": "Photosynthesis",
       "kegg_pathway_id_raw": "map00195",
       "prominence": "central",
-      "evidence": "conserved modules reveal regulatory programs governing photosynthesis and light responses (Abstract, lines 34-35)",
+      "evidence": "\u201cEnergy metabolism iModulons include photosynthesis (RpaB~P, PSII, ChlB)\u201d (Results \u00a72.2, p5)",
       "pathway_id": "ko00195",
       "pathway_name": "photosynthesis",
       "resolution_method": "id"
     },
     {
-      "surface_form": "oxidative phosphorylation",
+      "surface_form": "Oxidative phosphorylation",
       "kegg_pathway_id_raw": "map00190",
       "prominence": "central",
-      "evidence": "RpaA cox ... Oxidative phosphorylation (KEGG: map00190) (Table 3)",
+      "evidence": "\u201coxidative phosphorylation (RpaA cox, Ribo-2)\u201d (Results \u00a72.2, p5)",
       "pathway_id": "ko00190",
       "pathway_name": "oxidative phosphorylation",
       "resolution_method": "id"
     },
     {
-      "surface_form": "purine metabolism",
-      "kegg_pathway_id_raw": "map00230",
-      "prominence": "peripheral",
-      "evidence": "RpaA~P ... Purine metabolism (KEGG: map00230) (Table 3)",
-      "pathway_id": "ko00230",
-      "pathway_name": "purine metabolism",
+      "surface_form": "Nitrogen metabolism",
+      "kegg_pathway_id_raw": "map00910",
+      "prominence": "central",
+      "evidence": "\u201cNtcA, the global regulator of nitrogen assimilation, is represented by two iModulons in MED4\u201d (Results \u00a72.4, p9)",
+      "pathway_id": "ko00910",
+      "pathway_name": "nitrogen metabolism",
       "resolution_method": "id"
     },
     {
-      "surface_form": "nitrogen assimilation",
-      "kegg_pathway_id_raw": "",
-      "prominence": "central",
-      "evidence": "Transcriptional regulation of nitrogen, phosphorus, and carbon assimilation (section title 2.4)",
-      "pathway_id": null,
-      "pathway_name": null,
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "phosphorus assimilation",
-      "kegg_pathway_id_raw": "",
-      "prominence": "central",
-      "evidence": "Transcriptional regulation of nitrogen, phosphorus, and carbon assimilation (section title 2.4)",
-      "pathway_id": null,
-      "pathway_name": null,
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "carbon fixation",
+      "surface_form": "Carbon fixation by Calvin cycle",
       "kegg_pathway_id_raw": "map00710",
       "prominence": "central",
-      "evidence": "Three distinct iModulons ... correspond to conserved regulators of ... carbon fixation (Results 2.4, lines 180-181)",
+      "evidence": "\u201ca redox-sensing regulator of the Calvin-Benson Cycle (cp12)\u201d (Results \u00a72.6, p14)",
       "pathway_id": "ko00710",
       "pathway_name": "carbon fixation by calvin cycle",
       "resolution_method": "id"
     },
     {
-      "surface_form": "carbon concentrating mechanism",
-      "kegg_pathway_id_raw": "",
+      "surface_form": "ABC transporters",
+      "kegg_pathway_id_raw": "map02010",
       "prominence": "central",
-      "evidence": "Despite its simplified carbon-concentration machinery (CCM), MED4 retains the CCM regulator RbcR (Results 2.4, lines 211-212)",
-      "pathway_id": null,
-      "pathway_name": null,
-      "resolution_method": "unresolved"
+      "evidence": "\u201cNtcA ABC controls nitrate/cyanate and urea assimilation ABC transporters\u201d (Results, Figure 2 caption, p11; also \u00a72.4, p9)",
+      "pathway_id": "ko02010",
+      "pathway_name": "abc transporters",
+      "resolution_method": "id"
     },
     {
-      "surface_form": "ribosome",
-      "kegg_pathway_id_raw": "M00178",
+      "surface_form": "Two-component system",
+      "kegg_pathway_id_raw": "map02020",
+      "prominence": "central",
+      "evidence": "\u201ctwo-component systems (RpaA (6), RpaB (7), PhoB (8))\u201d (Introduction, p2)",
+      "pathway_id": "ko02020",
+      "pathway_name": "two-component system",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "Protein export",
+      "kegg_pathway_id_raw": "map03060",
       "prominence": "peripheral",
-      "evidence": "Ribo-2 ... Ribosome (KEGG: M00178) and Ribo-1 ... Ribosome (KEGG: M00178) (Table 3)",
+      "evidence": "\u201cprotein exporter components (secG, tatA)\u201d (Results, Figure 2 caption, p11; also \u00a72.4, p9)",
+      "pathway_id": "ko03060",
+      "pathway_name": "protein export",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "Ribosome",
+      "kegg_pathway_id_raw": "map03010",
+      "prominence": "peripheral",
+      "evidence": "\u201cthe two associated with ribosome biogenesis (Ribo-1, Ribo-2), which peaked at 2 and 4 h ZT\u201d (Results \u00a72.5, p12)",
       "pathway_id": "ko03010",
       "pathway_name": "ribosome",
-      "resolution_method": "name"
-    },
-    {
-      "surface_form": "F-type ATPase",
-      "kegg_pathway_id_raw": "M00157",
-      "prominence": "peripheral",
-      "evidence": "Ribo-2 ... F-type ATPase (KEGG: M00157) (Table 3)",
-      "pathway_id": null,
-      "pathway_name": null,
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "Calvin-Benson Cycle",
-      "kegg_pathway_id_raw": "",
-      "prominence": "central",
-      "evidence": "a redox-sensing regulator of the Calvin-Benson Cycle (cp12) (Results 2.6, lines 274-276)",
-      "pathway_id": null,
-      "pathway_name": null,
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "amino acid biosynthesis",
-      "kegg_pathway_id_raw": "map01230",
-      "prominence": "peripheral",
-      "evidence": "Genes are linked to ... amino acid biosynthesis AA (Fig. 3c, p17)",
-      "pathway_id": "ko01230",
-      "pathway_name": "biosynthesis of amino acids",
       "resolution_method": "id"
     },
     {
-      "surface_form": "carotenoid biosynthesis",
-      "kegg_pathway_id_raw": "map00906",
+      "surface_form": "Photosynthesis - antenna proteins",
+      "kegg_pathway_id_raw": "map00196",
       "prominence": "central",
-      "evidence": "The broader photoprotection program including carotenoid metabolism, ROS defense, and PSII repair (Results 2.8, p19)",
-      "pathway_id": "ko00906",
-      "pathway_name": "carotenoid biosynthesis",
+      "evidence": "\u201cthe RpaB~P iModulon reveals that transcriptional coordination of PSI and antenna protein genes is conserved as a single co-regulated unit\u201d (Discussion, p. 23)",
+      "pathway_id": "ko00196",
+      "pathway_name": "photosynthesis - antenna proteins",
       "resolution_method": "id"
     },
     {
-      "surface_form": "porphyrin and chlorophyll metabolism",
+      "surface_form": "Porphyrin metabolism (heme and divinyl chlorophyll biosynthesis)",
       "kegg_pathway_id_raw": "map00860",
-      "prominence": "central",
-      "evidence": "pigment biosynthesis, including genes involved in heme biosynthesis hemEJ and divinyl chlorophyll biosynthesis acsF, chlLNP (Results 2.8, p19)",
+      "prominence": "peripheral",
+      "evidence": "\u201cgenes involved in heme biosynthesis (hemEJ) and divinyl chlorophyll biosynthesis (acsF, chlLNP)\u201d (Results, p. 19)",
       "pathway_id": "ko00860",
       "pathway_name": "porphyrin metabolism",
       "resolution_method": "id"
     },
     {
-      "surface_form": "oxidative pentose phosphate pathway",
+      "surface_form": "Carotenoid biosynthesis",
+      "kegg_pathway_id_raw": "map00906",
+      "prominence": "central",
+      "evidence": "\u201cThe broader photoprotection program\u2014including carotenoid metabolism, ROS defense, and PSII repair\u2014is controlled by the iModulons RpaB ROS and HLI.\u201d (Results, p. 19)",
+      "pathway_id": "ko00906",
+      "pathway_name": "carotenoid biosynthesis",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "Pentose phosphate pathway (oxidative branch)",
       "kegg_pathway_id_raw": "map00030",
       "prominence": "central",
-      "evidence": "The conserved co-regulation of the oxidative pentose phosphate pathway OxPPP (Discussion 3.2, p22)",
+      "evidence": "\u201cregulation of the oxidative pentose phosphate pathway (OxPPP)\u201d (Discussion, p. 22)",
       "pathway_id": "ko00030",
       "pathway_name": "pentose phosphate pathway",
       "resolution_method": "id"
     },
     {
-      "surface_form": "glycogen metabolism",
+      "surface_form": "Starch and sucrose metabolism (glycogen mobilization)",
       "kegg_pathway_id_raw": "map00500",
-      "prominence": "central",
-      "evidence": "glycogen phosphorylase GlgP reflects a shared requirement for coordinated glycogen mobilization (Discussion 3.2, p22)",
+      "prominence": "peripheral",
+      "evidence": "\u201cglycogen phosphorylase (GlgP) reflects a shared requirement for coordinated glycogen mobilization and NADPH regeneration\u201d (Discussion, p. 22)",
       "pathway_id": "ko00500",
       "pathway_name": "starch and sucrose metabolism",
-      "resolution_method": "id"
-    },
-    {
-      "surface_form": "one carbon pool by folate",
-      "kegg_pathway_id_raw": "map00670",
-      "prominence": "peripheral",
-      "evidence": "tetrahydrofolate 1-carbon metabolism 1-C (Fig. 3d, p17)",
-      "pathway_id": "ko00670",
-      "pathway_name": "one carbon pool by folate",
       "resolution_method": "id"
     }
   ]

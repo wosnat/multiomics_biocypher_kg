@@ -1,49 +1,60 @@
 Topics resolution report: Doron 2016
-Strains: ['Synechococcus WH7803', 'Phage', 'Synechococcus WH8102', 'Synechococcus WH8109']
+Strains: ['Synechococcus WH7803', 'Synechococcus phage syn9', 'Synechococcus WH8102', 'Synechococcus WH8109']
 
-Genes:    15/42 resolved (35.7%)
-  methods: locus_tag:v=3, multi:v=12, no_mapping=22, unresolved=5
-Pathways: 9/14 resolved (64.3%)
-  methods: id=9, unresolved=5
+Genes:    12/55 resolved (21.8%)
+  methods: locus_tag:v=3, multi:v=9, no_mapping=32, unresolved=8, unspecified_strain=3
+Pathways: 8/8 resolved (100.0%)
+  methods: id=8
 
-Captured identifiers: 7  (truncated/bare-number: 0)
-Unresolved gene reasons: {'lookup_miss': 25, 'descriptive_only': 2}
+Captured identifiers: 27  (truncated/bare-number: 1, e.g. ['75'])
+Unresolved gene reasons: {'no_mapping': 32, 'lookup_miss': 5, 'descriptive_only': 3, 'unspecified_strain': 3}
     descriptive_only = function/enzyme phrase, no symbol or id (paper style)
     truncated_id_only = bare locus number, recoverable via strain prefix
     lookup_miss       = had a name/full id but no mapping match
+    no_mapping        = attributed strain has no gene mapping (e.g. a phage)
+    unspecified_strain = no strain attribution and no strain-specific id
 
-Unresolved gene mentions (27):
-  - psbA  [lookup_miss]  strain=Phage
-  - psbD  [lookup_miss]  strain=Phage
-  - hli  [lookup_miss]  strain=Phage
-  - cpeT  [lookup_miss]  strain=Phage
-  - petE  [lookup_miss]  strain=Phage
-  - PTOX  [lookup_miss]  strain=Phage
-  - CP12  [lookup_miss]  strain=Phage
-  - gnd  [lookup_miss]  strain=Phage
-  - zwf  [lookup_miss]  strain=Phage
-  - talC  [lookup_miss]  strain=Phage
-  - phoH  [lookup_miss]  strain=Phage
-  - mazG  [lookup_miss]  strain=Phage
-  - tryptophan halogenase  [descriptive_only]  strain=Phage
-  - g20  [lookup_miss]  strain=Phage
-  - rnpB  [lookup_miss]  strain=all
-  - g75  [lookup_miss]  strain=Phage  ids=['g75']
-  - g153  [lookup_miss]  strain=Phage  ids=['g153']
-  - cobS  [lookup_miss]  strain=Phage  ids=['g153']
-  - g184  [lookup_miss]  strain=Phage  ids=['g184']
-  - gp55  [lookup_miss]  strain=Phage
-  - regA  [lookup_miss]  strain=Phage
-  - csoS1  [lookup_miss]  strain=all
-  - motA  [lookup_miss]  strain=Phage
-  - asiA  [lookup_miss]  strain=Phage
-  - hli  [lookup_miss]  strain=all
-  - DUF4278 domain-carrying genes  [descriptive_only]  strain=all
-  - pil  [lookup_miss]  strain=unspecified
-
-Unresolved pathway mentions (5):
-  - phosphorus utilization  (raw id=—)
-  - phycoerythrin biosynthesis  (raw id=—)
-  - respiration  (raw id=—)
-  - DNA repair  (raw id=map03400)
-  - heat shock  (raw id=—)
+Unresolved gene mentions (43):
+  - g75 helicase  [no_mapping]  strain=Synechococcus phage syn9  ids=['g75', 'gp75', '75']
+  - cobS  [no_mapping]  strain=Synechococcus phage syn9  ids=['g153']
+  - g184 nucleotidyl transferase domain gene  [no_mapping]  strain=Synechococcus phage syn9  ids=['g184']
+  - DNA polymerase  [no_mapping]  strain=Synechococcus phage syn9
+  - DNA primase subunit  [no_mapping]  strain=Synechococcus phage syn9
+  - middle-class helicase  [no_mapping]  strain=Synechococcus phage syn9
+  - ribonucleotide reductase  [no_mapping]  strain=Synechococcus phage syn9
+  - thymidylate synthase  [no_mapping]  strain=Synechococcus phage syn9
+  - T4 gp55 sigma factor homolog  [no_mapping]  strain=Synechococcus phage syn9  ids=['g144']
+  - g20  [no_mapping]  strain=Synechococcus phage syn9  ids=['g20', 'g129', 'gp129']
+  - major capsid protein  [no_mapping]  strain=Synechococcus phage syn9  ids=['gp133']
+  - large terminase protein  [no_mapping]  strain=Synechococcus phage syn9  ids=['gp126']
+  - tail sheath protein  [no_mapping]  strain=Synechococcus phage syn9  ids=['gp127']
+  - regA  [no_mapping]  strain=Synechococcus phage syn9
+  - psbA  [no_mapping]  strain=Synechococcus phage syn9
+  - psbD  [no_mapping]  strain=Synechococcus phage syn9
+  - hli  [no_mapping]  strain=Synechococcus phage syn9
+  - cpeT  [no_mapping]  strain=Synechococcus phage syn9
+  - petE  [no_mapping]  strain=Synechococcus phage syn9
+  - PTOX  [no_mapping]  strain=Synechococcus phage syn9
+  - CP12  [no_mapping]  strain=Synechococcus phage syn9
+  - gnd  [no_mapping]  strain=Synechococcus phage syn9
+  - zwf  [no_mapping]  strain=Synechococcus phage syn9
+  - talC  [no_mapping]  strain=Synechococcus phage syn9
+  - phoH  [no_mapping]  strain=Synechococcus phage syn9
+  - mazG  [no_mapping]  strain=Synechococcus phage syn9
+  - tryptophan halogenase genes  [no_mapping]  strain=Synechococcus phage syn9
+  - g107  [no_mapping]  strain=Synechococcus phage syn9  ids=['g107', 'gp107']
+  - g213  [no_mapping]  strain=Synechococcus phage syn9  ids=['g213', 'gp213']
+  - g214  [no_mapping]  strain=Synechococcus phage syn9  ids=['g214', 'gp214']
+  - g215  [no_mapping]  strain=Synechococcus phage syn9  ids=['g215', 'gp215']
+  - g125 endonuclease  [no_mapping]  strain=Synechococcus phage syn9  ids=['g125', 'gp125']
+  - ccmK2  [lookup_miss]  strain=Synechococcus WH7803
+  - small heat shock-like chaperone  [descriptive_only]  strain=Synechococcus WH7803
+  - small heat shock-like chaperone  [descriptive_only]  strain=Synechococcus WH8102
+  - small heat shock-like chaperone  [descriptive_only]  strain=Synechococcus WH8109
+  - hli  [lookup_miss]  strain=Synechococcus WH8102
+  - rnpB  [lookup_miss]  strain=Synechococcus WH7803
+  - rnpB  [lookup_miss]  strain=Synechococcus WH8102
+  - rnpB  [lookup_miss]  strain=Synechococcus WH8109
+  - hli  [unspecified_strain]  strain=unspecified  ids=['hli']
+  - phoH  [unspecified_strain]  strain=unspecified  ids=['phoH']
+  - DUF4278 domain-carrying genes  [unspecified_strain]  strain=unspecified

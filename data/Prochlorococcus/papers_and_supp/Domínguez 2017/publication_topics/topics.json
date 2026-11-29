@@ -1,0 +1,302 @@
+{
+  "metadata": {
+    "paper": "Dominguez-Martin 2017",
+    "doi": null,
+    "strains": [
+      "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)"
+    ],
+    "model": "gpt-6.2-sol",
+    "n_chunks": 1,
+    "chunk_pages": 15,
+    "self_assessment": "high",
+    "uncaptured_identifiers": "some",
+    "uncaptured_identifiers_note": "The main text omits from the gene list the MED4 comparison locus PMM0709 (p. 8) and the rabbit standard accession P00489 (p. 13); supplemental tables S1\u2013S4 were not supplied.",
+    "extracted_at": "2026-11-29T10:04:21.486188",
+    "input_tokens": 34027,
+    "output_tokens": 3762
+  },
+  "genes": [
+    {
+      "surface_form": "NtcA",
+      "gene_name": "ntcA",
+      "identifiers": [
+        "Q7VDU1"
+      ],
+      "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
+      "prominence": "central",
+      "evidence": "\u201cThe expression of ntcA was upregulated in good agreement with the results at the protein level.\u201d (Results and Discussion, p. 11)"
+    },
+    {
+      "surface_form": "PII",
+      "gene_name": "glnB",
+      "identifiers": [
+        "Q7VA51"
+      ],
+      "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
+      "prominence": "central",
+      "evidence": "\u201cPII and PipX were downregulated\u201d (Results and Discussion, p. 11)"
+    },
+    {
+      "surface_form": "PipX",
+      "gene_name": "pipX",
+      "identifiers": [
+        "Q7VDI6"
+      ],
+      "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
+      "prominence": "central",
+      "evidence": "\u201cPipX was downregulated at the protein level, but pipX expression was upregulated.\u201d (Results and Discussion, p. 11)"
+    },
+    {
+      "surface_form": "Glutamine synthetase (GS)",
+      "gene_name": "glnA",
+      "identifiers": [
+        "Q7VBQ4"
+      ],
+      "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
+      "prominence": "central",
+      "evidence": "\u201cIn contrast, GS protein concentration decreased after 8 h\u201d (Results and Discussion, p. 4)"
+    },
+    {
+      "surface_form": "Ferredoxin-dependent glutamate synthase (GOGAT)",
+      "gene_name": "glsF",
+      "identifiers": [
+        "Q7VA01"
+      ],
+      "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
+      "prominence": "central",
+      "evidence": "\u201cazaserine, an inhibitor of ferredoxin-dependent glutamate synthase (GOGAT), to simulate extreme nitrogen starvation\u201d (Abstract, p. 1)"
+    },
+    {
+      "surface_form": "Isocitrate dehydrogenase (ICDH)",
+      "gene_name": "icd",
+      "identifiers": [
+        "Q7V9S5"
+      ],
+      "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
+      "prominence": "central",
+      "evidence": "\u201cThe addition of azaserine provoked a threefold, significant increase in ICDH activity after 8 h\u201d (Results and Discussion, p. 4)"
+    },
+    {
+      "surface_form": "Q7VCK3 (porin homolog)",
+      "gene_name": "",
+      "identifiers": [
+        "Q7VCK3"
+      ],
+      "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
+      "prominence": "central",
+      "evidence": "\u201ctwo porins upregulated in our study, Q7VB31 and Q7VCK3, nominating them as members of the carbohydrate-selective porin OprB family\u201d (Results and Discussion, p. 8)"
+    },
+    {
+      "surface_form": "Q7VB31",
+      "gene_name": "",
+      "identifiers": [
+        "Q7VB31"
+      ],
+      "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
+      "prominence": "central",
+      "evidence": "\u201ctwo porins upregulated in our study, Q7VB31 and Q7VCK3\u201d (Results and Discussion, p. 8)"
+    },
+    {
+      "surface_form": "Q7VA90 (phosphate-binding protein)",
+      "gene_name": "",
+      "identifiers": [
+        "Q7VA90"
+      ],
+      "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
+      "prominence": "peripheral",
+      "evidence": "\u201cSeveral upregulated proteins were membrane transporters: Q7VCK3 (porin homolog), Q7VA90 (phosphate-binding protein)\u201d (Results and Discussion, p. 8)"
+    },
+    {
+      "surface_form": "Q7VA33 (Na+/proline symporter)",
+      "gene_name": "",
+      "identifiers": [
+        "Q7VA33"
+      ],
+      "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
+      "prominence": "peripheral",
+      "evidence": "\u201cQ7VA33 (Na+/proline symporter), and some ABC transporters\u201d (Results and Discussion, p. 8)"
+    },
+    {
+      "surface_form": "ATP synthase subunit \u03b1",
+      "gene_name": "",
+      "identifiers": [
+        "ATP6_PROMA"
+      ],
+      "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
+      "prominence": "central",
+      "evidence": "\u201cthe ATP synthase subunit \u03b1 (ATP6_PROMA) (Table S3 and Fig. S4) was ca. 2.3-fold higher in cells treated with azaserine.\u201d (Results and Discussion, p. 8)"
+    },
+    {
+      "surface_form": "Photosystem II reaction center L protein",
+      "gene_name": "",
+      "identifiers": [
+        "PSBL_PROMA"
+      ],
+      "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
+      "prominence": "central",
+      "evidence": "\u201cThese proteins include photosystem II reaction center L protein, subunit 4 of cytochrome b6f\u201d (Results and Discussion, p. 8)"
+    },
+    {
+      "surface_form": "Subunit 4 of cytochrome b6f",
+      "gene_name": "",
+      "identifiers": [
+        "PETD_PROMA"
+      ],
+      "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
+      "prominence": "central",
+      "evidence": "\u201cThese proteins include photosystem II reaction center L protein, subunit 4 of cytochrome b6f\u201d (Results and Discussion, p. 8)"
+    },
+    {
+      "surface_form": "Cytochrome b559 \u03b1 subunit",
+      "gene_name": "",
+      "identifiers": [
+        "PSBE_PROMA"
+      ],
+      "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
+      "prominence": "central",
+      "evidence": "\u201cthe concentrations of \u03b1 and \u03b2 subunits of cytochrome b559 were also increased\u201d (Results and Discussion, p. 8)"
+    },
+    {
+      "surface_form": "Cytochrome b559 \u03b2 subunit",
+      "gene_name": "",
+      "identifiers": [
+        "PSBF_PROMA"
+      ],
+      "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
+      "prominence": "central",
+      "evidence": "\u201cthe concentrations of \u03b1 and \u03b2 subunits of cytochrome b559 were also increased\u201d (Results and Discussion, p. 8)"
+    },
+    {
+      "surface_form": "PcbD",
+      "gene_name": "pcbD",
+      "identifiers": [
+        "PCBD_PROMA"
+      ],
+      "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
+      "prominence": "central",
+      "evidence": "\u201cwe found two divinyl chlorophyll a/b light-harvesting proteins (PcbD and PcbE) upregulated 2.80- and 2.9-fold, respectively\u201d (Results and Discussion, p. 10)"
+    },
+    {
+      "surface_form": "PcbE",
+      "gene_name": "pcbE",
+      "identifiers": [
+        "PCBE_PROMA"
+      ],
+      "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
+      "prominence": "central",
+      "evidence": "\u201cwe found two divinyl chlorophyll a/b light-harvesting proteins (PcbD and PcbE) upregulated 2.80- and 2.9-fold, respectively\u201d (Results and Discussion, p. 10)"
+    },
+    {
+      "surface_form": "Ferredoxin-NADP oxidoreductase",
+      "gene_name": "petH",
+      "identifiers": [
+        "Q7VBH1"
+      ],
+      "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
+      "prominence": "central",
+      "evidence": "\u201cthe ferredoxin-NADP oxidoreductase (Q7VBH1), encoded by petH, which was 1.6-fold higher under azaserine treatment\u201d (Results and Discussion, p. 10)"
+    },
+    {
+      "surface_form": "High-light-inducible protein Hli6",
+      "gene_name": "",
+      "identifiers": [
+        "Q7VAR2"
+      ],
+      "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
+      "prominence": "central",
+      "evidence": "\u201canother photosynthesis-related protein was significantly upregulated, the high-light-inducible protein Hli6\u201d (Results and Discussion, p. 10)"
+    }
+  ],
+  "pathways": [
+    {
+      "surface_form": "Nitrogen metabolism (GS-GOGAT ammonium assimilation)",
+      "kegg_pathway_id": "map00910",
+      "prominence": "central",
+      "evidence": "\u201cThis inhibitor blocks the glutamine synthetase-glutamate synthase (GS-GOGAT) pathway, the main route for incorporation of ammonium ions\u201d (Introduction, p. 2)"
+    },
+    {
+      "surface_form": "Photosynthesis (photosystem II cyclic electron transport)",
+      "kegg_pathway_id": "map00195",
+      "prominence": "central",
+      "evidence": "\u201cthe photosystem II cyclic electron transport was increased as a source of ATP production\u201d (Conclusions, p. 12)"
+    },
+    {
+      "surface_form": "Ribosome",
+      "kegg_pathway_id": "map03010",
+      "prominence": "central",
+      "evidence": "\u201ca 57% decrease in ribosomal protein concentration provoked by azaserine\u201d (Results and Discussion, p. 6)"
+    },
+    {
+      "surface_form": "ABC transporters",
+      "kegg_pathway_id": "map02010",
+      "prominence": "central",
+      "evidence": "\u201cTaking into consideration the upregulation of ABC transporters, which require ATP\u201d (Results and Discussion, p. 8)"
+    },
+    {
+      "surface_form": "Biosynthesis of amino acids",
+      "kegg_pathway_id": "map01230",
+      "prominence": "peripheral",
+      "evidence": "\u201cEnrichment analysis of downregulated proteins (Fig. 3B) revealed pathways related to amino acid biosynthesis\u201d (Results and Discussion, p. 6)"
+    },
+    {
+      "surface_form": "Valine, leucine and isoleucine biosynthesis",
+      "kegg_pathway_id": "map00290",
+      "prominence": "peripheral",
+      "evidence": "\u201cisoleucine, valine, and leucine biosynthesis\u201d (Results and Discussion, p. 6)"
+    },
+    {
+      "surface_form": "Nucleotide metabolism",
+      "kegg_pathway_id": "map01232",
+      "prominence": "peripheral",
+      "evidence": "\u201cAnother downregulated pathway was nucleotide metabolism\u201d (Results and Discussion, p. 6)"
+    },
+    {
+      "surface_form": "Pyrimidine metabolism",
+      "kegg_pathway_id": "map00240",
+      "prominence": "peripheral",
+      "evidence": "\u201cAnother downregulated pathway was nucleotide metabolism (pyrimidine and purine metabolism\u201d (Results and Discussion, p. 6)"
+    },
+    {
+      "surface_form": "Purine metabolism",
+      "kegg_pathway_id": "map00230",
+      "prominence": "peripheral",
+      "evidence": "\u201cpyrimidine and purine metabolism\u201d (Results and Discussion, p. 6)"
+    },
+    {
+      "surface_form": "Carbon metabolism",
+      "kegg_pathway_id": "map01200",
+      "prominence": "central",
+      "evidence": "\u201cSurprisingly, carbon metabolism\u201d and \u201cwas also downregulated\u201d (Results and Discussion, p. 6)"
+    },
+    {
+      "surface_form": "Glycolysis / Gluconeogenesis",
+      "kegg_pathway_id": "map00010",
+      "prominence": "peripheral",
+      "evidence": "\u201ccarbon metabolism (glycolysis and gluconeogenesis, galactose metabolism, carbon fixation\u201d (Results and Discussion, p. 6)"
+    },
+    {
+      "surface_form": "Galactose metabolism",
+      "kegg_pathway_id": "map00052",
+      "prominence": "peripheral",
+      "evidence": "\u201cglycolysis and gluconeogenesis, galactose metabolism, carbon fixation\u201d (Results and Discussion, p. 6)"
+    },
+    {
+      "surface_form": "Carbon fixation in photosynthetic organisms",
+      "kegg_pathway_id": "map00710",
+      "prominence": "peripheral",
+      "evidence": "\u201cgenes involved in various stages of the photosynthesis and carbon fixation processes\u201d (Results and Discussion, pp. 8\u201310)"
+    },
+    {
+      "surface_form": "Fructose and mannose metabolism",
+      "kegg_pathway_id": "map00051",
+      "prominence": "peripheral",
+      "evidence": "\u201cfructose and mannose metabolism, and the pentose phosphate pathways\u201d (Results and Discussion, p. 6)"
+    },
+    {
+      "surface_form": "Pentose phosphate pathway",
+      "kegg_pathway_id": "map00030",
+      "prominence": "peripheral",
+      "evidence": "\u201cfructose and mannose metabolism, and the pentose phosphate pathways\u201d (Results and Discussion, p. 6)"
+    }
+  ]
+}

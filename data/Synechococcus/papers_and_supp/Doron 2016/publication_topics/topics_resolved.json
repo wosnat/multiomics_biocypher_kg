@@ -4,58 +4,250 @@
     "doi": "10.1038/ismej.2015.210",
     "strains": [
       "Synechococcus WH7803",
-      "Phage",
+      "Synechococcus phage syn9",
       "Synechococcus WH8102",
       "Synechococcus WH8109"
     ],
-    "model": "gpt-5.4",
+    "model": "gpt-6.2-sol",
     "n_chunks": 2,
     "chunk_pages": 15,
     "self_assessment": "medium",
-    "uncaptured_identifiers": "some",
-    "uncaptured_identifiers_note": "Many additional explicit phage gp or g numbers appear in figures and supplementary tables, plus P-TIM40 gene numbers and classical T4 gp-like references, but not all were captured because the prose did not substantively discuss each one.",
-    "extracted_at": "2026-08-19T08:40:05.093616",
-    "input_tokens": 28409,
-    "output_tokens": 2970,
+    "uncaptured_identifiers": "many",
+    "uncaptured_identifiers_note": "Figures 2, 4, 5 and especially 6 print additional protein labels and abbreviated locus numbers for genes not individually discussed; the cited supplementary tables were not supplied.; The Acknowledgements mention the pil gene group, which is outside the requested narrative sections.",
+    "extracted_at": "2026-11-29T11:16:14.471320",
+    "input_tokens": 41163,
+    "output_tokens": 6716,
     "resolution": {
-      "gene_records": 42,
-      "genes_resolved": 15,
+      "gene_records": 55,
+      "genes_resolved": 12,
       "gene_methods": {
-        "no_mapping": 22,
-        "multi:v": 12,
-        "unresolved": 5,
-        "locus_tag:v": 3
+        "no_mapping": 32,
+        "unresolved": 8,
+        "multi:v": 9,
+        "locus_tag:v": 3,
+        "unspecified_strain": 3
       },
-      "pathway_records": 14,
-      "pathways_resolved": 9,
+      "pathway_records": 8,
+      "pathways_resolved": 8,
       "pathway_methods": {
-        "id": 9,
-        "unresolved": 5
+        "id": 8
       },
       "paper_strains": [
         "Synechococcus WH7803",
-        "Phage",
+        "Synechococcus phage syn9",
         "Synechococcus WH8102",
         "Synechococcus WH8109"
       ],
-      "captured_identifiers": 7,
-      "truncated_identifiers": 0,
-      "truncated_examples": [],
+      "captured_identifiers": 27,
+      "truncated_identifiers": 1,
+      "truncated_examples": [
+        "75"
+      ],
       "unresolved_reasons": {
-        "lookup_miss": 25,
-        "descriptive_only": 2
+        "no_mapping": 32,
+        "lookup_miss": 5,
+        "descriptive_only": 3,
+        "unspecified_strain": 3
       }
     }
   },
   "genes": [
     {
+      "surface_form": "g75 helicase",
+      "gene_name": "",
+      "identifiers": [
+        "g75",
+        "gp75",
+        "75"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cThese are a helicase (g75)\u201d (Results, p. 1443; Figures 4b and 6a for additional labels)",
+      "mention_strain": "Synechococcus phage syn9",
+      "strain": "Synechococcus phage syn9",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "no_mapping"
+    },
+    {
+      "surface_form": "g153, previously annotated as cobS",
+      "gene_name": "cobS",
+      "identifiers": [
+        "g153"
+      ],
+      "prominence": "central",
+      "evidence": "\u201ca gene with AAA and cbbQ type domains (g153, previously annotated as cobS or a putative porphyrin biosynthesis gene)\u201d (Results, p. 1443)",
+      "mention_strain": "Synechococcus phage syn9",
+      "strain": "Synechococcus phage syn9",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "no_mapping"
+    },
+    {
+      "surface_form": "g184 nucleotidyl transferase domain gene",
+      "gene_name": "",
+      "identifiers": [
+        "g184"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cg184 is found in all T4-like cyanophage genomes, and remains highly expressed for at least 2 h after infection\u201d (Results, p. 1443)",
+      "mention_strain": "Synechococcus phage syn9",
+      "strain": "Synechococcus phage syn9",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "no_mapping"
+    },
+    {
+      "surface_form": "DNA polymerase",
+      "gene_name": "",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201cThese include the DNA polymerase, primase, helicase, ribonucleotide reductase and thymidylate synthase genes\u201d (Results, p. 1443)",
+      "mention_strain": "Synechococcus phage syn9",
+      "strain": "Synechococcus phage syn9",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "no_mapping"
+    },
+    {
+      "surface_form": "DNA primase subunit",
+      "gene_name": "",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201cThese include the DNA polymerase, primase, helicase, ribonucleotide reductase and thymidylate synthase genes\u201d (Results, p. 1443; Figure 6c caption)",
+      "mention_strain": "Synechococcus phage syn9",
+      "strain": "Synechococcus phage syn9",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "no_mapping"
+    },
+    {
+      "surface_form": "middle-class helicase",
+      "gene_name": "",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201cThese include the DNA polymerase, primase, helicase, ribonucleotide reductase and thymidylate synthase genes\u201d (Results, p. 1443, middle-gene paragraph)",
+      "mention_strain": "Synechococcus phage syn9",
+      "strain": "Synechococcus phage syn9",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "no_mapping"
+    },
+    {
+      "surface_form": "ribonucleotide reductase",
+      "gene_name": "",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201cThese include the DNA polymerase, primase, helicase, ribonucleotide reductase and thymidylate synthase genes\u201d (Results, p. 1443)",
+      "mention_strain": "Synechococcus phage syn9",
+      "strain": "Synechococcus phage syn9",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "no_mapping"
+    },
+    {
+      "surface_form": "thymidylate synthase",
+      "gene_name": "",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201cThese include the DNA polymerase, primase, helicase, ribonucleotide reductase and thymidylate synthase genes\u201d (Results, p. 1443)",
+      "mention_strain": "Synechococcus phage syn9",
+      "strain": "Synechococcus phage syn9",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "no_mapping"
+    },
+    {
+      "surface_form": "T4 gp55 sigma factor homolog",
+      "gene_name": "",
+      "identifiers": [
+        "g144"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cThe T4 gp55 sigma factor homolog required for gene expression from late promoters in T4 is also transcribed as a middle gene.\u201d (Results, p. 1443; Figure 6c for Syn9 ID)",
+      "mention_strain": "Synechococcus phage syn9",
+      "strain": "Synechococcus phage syn9",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "no_mapping"
+    },
+    {
+      "surface_form": "g20 portal protein gene",
+      "gene_name": "g20",
+      "identifiers": [
+        "g20",
+        "g129",
+        "gp129"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201cas determined by qPCR targeting the phage g20 portal protein gene\u201d (Figure 1c caption, p. 1442; Figures 4e and 6d for Syn9 labels)",
+      "mention_strain": "Synechococcus phage syn9",
+      "strain": "Synechococcus phage syn9",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "no_mapping"
+    },
+    {
+      "surface_form": "major capsid protein",
+      "gene_name": "",
+      "identifiers": [
+        "gp133"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201cThese include the capsid, tail and putative tail fiber proteins\u201d (Results, p. 1445; Figure 2b identifies the major capsid protein)",
+      "mention_strain": "Synechococcus phage syn9",
+      "strain": "Synechococcus phage syn9",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "no_mapping"
+    },
+    {
+      "surface_form": "large terminase protein",
+      "gene_name": "",
+      "identifiers": [
+        "gp126"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201cOther late genes include the DNA-packaging terminase genes\u201d (Results, p. 1445; Figure 5c identifies the large terminase)",
+      "mention_strain": "Synechococcus phage syn9",
+      "strain": "Synechococcus phage syn9",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "no_mapping"
+    },
+    {
+      "surface_form": "tail sheath protein",
+      "gene_name": "",
+      "identifiers": [
+        "gp127"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201cthe tail sheath protein (T4 gp18-like)\u201d (Figure 6d caption, p. 1448; Figure 5c for Syn9 ID)",
+      "mention_strain": "Synechococcus phage syn9",
+      "strain": "Synechococcus phage syn9",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "no_mapping"
+    },
+    {
+      "surface_form": "regA translational repressor",
+      "gene_name": "regA",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201cas well as the regA translational repressor gene\u201d (Results, p. 1445)",
+      "mention_strain": "Synechococcus phage syn9",
+      "strain": "Synechococcus phage syn9",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "no_mapping"
+    },
+    {
       "surface_form": "psbA",
       "gene_name": "psbA",
       "identifiers": [],
       "prominence": "central",
-      "evidence": "psbA is listed among Syn9 auxiliary metabolic genes and discussed as middle-cluster transcription, Results p10",
-      "mention_strain": "Phage",
-      "strain": "Phage",
+      "evidence": "\u201cThese include the photosystem II core reaction center genes, psbA and psbD\u201d (Results, p. 1446)",
+      "mention_strain": "Synechococcus phage syn9",
+      "strain": "Synechococcus phage syn9",
       "locus_tag": null,
       "resolved_from": "",
       "resolution_method": "no_mapping"
@@ -65,21 +257,21 @@
       "gene_name": "psbD",
       "identifiers": [],
       "prominence": "central",
-      "evidence": "the photosystem II core reaction center genes, psbA and psbD, Results p10",
-      "mention_strain": "Phage",
-      "strain": "Phage",
+      "evidence": "\u201cThese include the photosystem II core reaction center genes, psbA and psbD\u201d (Results, p. 1446)",
+      "mention_strain": "Synechococcus phage syn9",
+      "strain": "Synechococcus phage syn9",
       "locus_tag": null,
       "resolved_from": "",
       "resolution_method": "no_mapping"
     },
     {
-      "surface_form": "hli",
+      "surface_form": "two hli stress-response genes",
       "gene_name": "hli",
       "identifiers": [],
       "prominence": "central",
-      "evidence": "two photosynthesis-related hli stress-response genes, Results p10",
-      "mention_strain": "Phage",
-      "strain": "Phage",
+      "evidence": "\u201ctwo photosynthesis-related hli stress-response genes\u201d (Results, p. 1446)",
+      "mention_strain": "Synechococcus phage syn9",
+      "strain": "Synechococcus phage syn9",
       "locus_tag": null,
       "resolved_from": "",
       "resolution_method": "no_mapping"
@@ -88,10 +280,10 @@
       "surface_form": "cpeT",
       "gene_name": "cpeT",
       "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "the phycoerythrin biosynthesis gene, cpeT, Results p10",
-      "mention_strain": "Phage",
-      "strain": "Phage",
+      "prominence": "central",
+      "evidence": "\u201cthe phycoerythrin biosynthesis gene, cpeT\u201d (Results, p. 1446)",
+      "mention_strain": "Synechococcus phage syn9",
+      "strain": "Synechococcus phage syn9",
       "locus_tag": null,
       "resolved_from": "",
       "resolution_method": "no_mapping"
@@ -100,10 +292,10 @@
       "surface_form": "petE",
       "gene_name": "petE",
       "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "two photosynthetic electron transfer genes petE and PTOX clustered with the late genes, Results p10",
-      "mention_strain": "Phage",
-      "strain": "Phage",
+      "prominence": "central",
+      "evidence": "\u201ctwo photosynthetic electron transfer genes (petE and PTOX) clustered with the late genes\u201d (Results, p. 1446)",
+      "mention_strain": "Synechococcus phage syn9",
+      "strain": "Synechococcus phage syn9",
       "locus_tag": null,
       "resolved_from": "",
       "resolution_method": "no_mapping"
@@ -113,21 +305,21 @@
       "gene_name": "PTOX",
       "identifiers": [],
       "prominence": "central",
-      "evidence": "two photosynthetic electron transfer genes petE and PTOX clustered with the late genes, Results p10",
-      "mention_strain": "Phage",
-      "strain": "Phage",
+      "evidence": "\u201ctwo photosynthetic electron transfer genes (petE and PTOX) clustered with the late genes\u201d (Results, p. 1446)",
+      "mention_strain": "Synechococcus phage syn9",
+      "strain": "Synechococcus phage syn9",
       "locus_tag": null,
       "resolved_from": "",
       "resolution_method": "no_mapping"
     },
     {
-      "surface_form": "CP12",
+      "surface_form": "CP12 Calvin cycle inhibitor gene",
       "gene_name": "CP12",
       "identifiers": [],
       "prominence": "central",
-      "evidence": "the CP12 Calvin cycle inhibitor gene had maximal transcription 1 h after infection, Results p10",
-      "mention_strain": "Phage",
-      "strain": "Phage",
+      "evidence": "\u201cthe CP12 Calvin cycle inhibitor gene, had maximal transcription 1 h after infection and clustered with the middle genes\u201d (Results, p. 1446)",
+      "mention_strain": "Synechococcus phage syn9",
+      "strain": "Synechococcus phage syn9",
       "locus_tag": null,
       "resolved_from": "",
       "resolution_method": "no_mapping"
@@ -137,9 +329,9 @@
       "gene_name": "gnd",
       "identifiers": [],
       "prominence": "central",
-      "evidence": "the three pentose phosphate pathway genes gnd, zwf and talC clustered with the late genes, Results p10",
-      "mention_strain": "Phage",
-      "strain": "Phage",
+      "evidence": "\u201cthe three pentose phosphate pathway genes (gnd, zwf and talC) clustered with the late genes\u201d (Results, p. 1446)",
+      "mention_strain": "Synechococcus phage syn9",
+      "strain": "Synechococcus phage syn9",
       "locus_tag": null,
       "resolved_from": "",
       "resolution_method": "no_mapping"
@@ -149,9 +341,9 @@
       "gene_name": "zwf",
       "identifiers": [],
       "prominence": "central",
-      "evidence": "the three pentose phosphate pathway genes gnd, zwf and talC clustered with the late genes, Results p10",
-      "mention_strain": "Phage",
-      "strain": "Phage",
+      "evidence": "\u201cthe three pentose phosphate pathway genes (gnd, zwf and talC) clustered with the late genes\u201d (Results, p. 1446)",
+      "mention_strain": "Synechococcus phage syn9",
+      "strain": "Synechococcus phage syn9",
       "locus_tag": null,
       "resolved_from": "",
       "resolution_method": "no_mapping"
@@ -161,21 +353,21 @@
       "gene_name": "talC",
       "identifiers": [],
       "prominence": "central",
-      "evidence": "the three pentose phosphate pathway genes gnd, zwf and talC clustered with the late genes, Results p10",
-      "mention_strain": "Phage",
-      "strain": "Phage",
+      "evidence": "\u201cthe three pentose phosphate pathway genes (gnd, zwf and talC) clustered with the late genes\u201d (Results, p. 1446)",
+      "mention_strain": "Synechococcus phage syn9",
+      "strain": "Synechococcus phage syn9",
       "locus_tag": null,
       "resolved_from": "",
       "resolution_method": "no_mapping"
     },
     {
-      "surface_form": "phoH",
+      "surface_form": "phoH-family stress\u2013response gene",
       "gene_name": "phoH",
       "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "the phoH-family stress-response gene, the mazG potential regulatory gene and the tryptophan halogenase genes, Results p10",
-      "mention_strain": "Phage",
-      "strain": "Phage",
+      "evidence": "\u201cthe phoH-family stress\u2013response gene, the mazG potential regulatory gene and the tryptophan halogenase genes, were transcribed with middle genes\u201d (Results, p. 1446)",
+      "mention_strain": "Synechococcus phage syn9",
+      "strain": "Synechococcus phage syn9",
       "locus_tag": null,
       "resolved_from": "",
       "resolution_method": "no_mapping"
@@ -185,171 +377,190 @@
       "gene_name": "mazG",
       "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "the phoH-family stress-response gene, the mazG potential regulatory gene and the tryptophan halogenase genes, Results p10",
-      "mention_strain": "Phage",
-      "strain": "Phage",
+      "evidence": "\u201cthe mazG potential regulatory gene and the tryptophan halogenase genes, were transcribed with middle genes\u201d (Results, p. 1446)",
+      "mention_strain": "Synechococcus phage syn9",
+      "strain": "Synechococcus phage syn9",
       "locus_tag": null,
       "resolved_from": "",
       "resolution_method": "no_mapping"
     },
     {
-      "surface_form": "tryptophan halogenase",
+      "surface_form": "tryptophan halogenase genes",
       "gene_name": "",
       "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "the phoH-family stress-response gene, the mazG potential regulatory gene and the tryptophan halogenase genes, Results p10",
-      "mention_strain": "Phage",
-      "strain": "Phage",
+      "evidence": "\u201cthe mazG potential regulatory gene and the tryptophan halogenase genes, were transcribed with middle genes\u201d (Results, p. 1446)",
+      "mention_strain": "Synechococcus phage syn9",
+      "strain": "Synechococcus phage syn9",
       "locus_tag": null,
       "resolved_from": "",
       "resolution_method": "no_mapping"
     },
     {
-      "surface_form": "g20",
-      "gene_name": "g20",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "Extracellular phage DNA was quantified using qPCR for the g20 gene, Methods p3",
-      "mention_strain": "Phage",
-      "strain": "Phage",
+      "surface_form": "g107",
+      "gene_name": "",
+      "identifiers": [
+        "g107",
+        "gp107"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cOther genes, such as g107 were transcribed from both middle and late promoters\u201d (Results, p. 1446; Figure 5a)",
+      "mention_strain": "Synechococcus phage syn9",
+      "strain": "Synechococcus phage syn9",
       "locus_tag": null,
       "resolved_from": "",
       "resolution_method": "no_mapping"
     },
     {
-      "surface_form": "rbcL",
-      "gene_name": "rbcL",
+      "surface_form": "g213",
+      "gene_name": "",
+      "identifiers": [
+        "g213",
+        "gp213"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cfrom an upstream late promoter at 2 h after infection as a part of the g213 operon\u201d (Figure 5b caption, p. 1447; modular operon example cited in Results)",
+      "mention_strain": "Synechococcus phage syn9",
+      "strain": "Synechococcus phage syn9",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "no_mapping"
+    },
+    {
+      "surface_form": "g214",
+      "gene_name": "",
+      "identifiers": [
+        "g214",
+        "gp214"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cg214 and g215 are transcribed from a middle promoter at 0.5 h after infection\u201d (Figure 5b caption, p. 1447; modular operon example cited in Results)",
+      "mention_strain": "Synechococcus phage syn9",
+      "strain": "Synechococcus phage syn9",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "no_mapping"
+    },
+    {
+      "surface_form": "g215",
+      "gene_name": "",
+      "identifiers": [
+        "g215",
+        "gp215"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cg214 and g215 are transcribed from a middle promoter at 0.5 h after infection\u201d (Figure 5b caption, p. 1447; modular operon example cited in Results)",
+      "mention_strain": "Synechococcus phage syn9",
+      "strain": "Synechococcus phage syn9",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "no_mapping"
+    },
+    {
+      "surface_form": "g125 endonuclease",
+      "gene_name": "",
+      "identifiers": [
+        "g125",
+        "gp125"
+      ],
+      "prominence": "central",
+      "evidence": "\u201ca middle promoter is inside the coding region of g125, potentially giving rise to a shorter protein\u201d (Figure 5c caption, p. 1447; protein variant example cited in Results)",
+      "mention_strain": "Synechococcus phage syn9",
+      "strain": "Synechococcus phage syn9",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "no_mapping"
+    },
+    {
+      "surface_form": "ccmK2 (csoS1)",
+      "gene_name": "ccmK2",
       "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "the rbcL gene was amplified for Synechococcus DNA, Methods p3",
-      "mention_strain": "all",
+      "prominence": "central",
+      "evidence": "\u201cThese were the carboxysome carbon-fixation gene, ccmK2 (csoS1), which functions in concentrating CO\u2082\u201d (Results, p. 1449; shared by all three hosts)",
+      "mention_strain": "Synechococcus WH7803",
       "strain": "Synechococcus WH7803",
-      "locus_tag": "SynWH7803_0678",
-      "resolved_from": "rbcL",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "rbcL",
-      "gene_name": "rbcL",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "the rbcL gene was amplified for Synechococcus DNA, Methods p3",
-      "mention_strain": "all",
-      "strain": "Synechococcus WH8102",
-      "locus_tag": "SYNW1718",
-      "resolved_from": "rbcL",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "rbcL",
-      "gene_name": "rbcL",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "the rbcL gene was amplified for Synechococcus DNA, Methods p3",
-      "mention_strain": "all",
-      "strain": "Synechococcus WH8109",
-      "locus_tag": "Syncc8109_1955",
-      "resolved_from": "rbcL",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "rnpB",
-      "gene_name": "rnpB",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "normalized to host rnpB transcript levels, Methods p4",
-      "mention_strain": "all",
-      "strain": "all",
       "locus_tag": null,
       "resolved_from": "",
       "resolution_method": "unresolved"
     },
     {
-      "surface_form": "g75",
-      "gene_name": "",
-      "identifiers": [
-        "g75"
-      ],
-      "prominence": "peripheral",
-      "evidence": "These are a helicase g75, Results p7",
-      "mention_strain": "Phage",
-      "strain": "Phage",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "no_mapping"
-    },
-    {
-      "surface_form": "g153",
-      "gene_name": "",
-      "identifiers": [
-        "g153"
-      ],
-      "prominence": "peripheral",
-      "evidence": "a gene with AAA and cbbQ type domains g153, previously annotated as cobS, Results p7",
-      "mention_strain": "Phage",
-      "strain": "Phage",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "no_mapping"
-    },
-    {
-      "surface_form": "cobS",
-      "gene_name": "cobS",
-      "identifiers": [
-        "g153"
-      ],
-      "prominence": "peripheral",
-      "evidence": "g153, previously annotated as cobS or a putative porphyrin biosynthesis gene, Results p7",
-      "mention_strain": "Phage",
-      "strain": "Phage",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "no_mapping"
-    },
-    {
-      "surface_form": "g184",
-      "gene_name": "",
-      "identifiers": [
-        "g184"
-      ],
-      "prominence": "central",
-      "evidence": "a gene with a nucleotidyl transferase domain g184... remains highly expressed, Results p7",
-      "mention_strain": "Phage",
-      "strain": "Phage",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "no_mapping"
-    },
-    {
-      "surface_form": "gp55",
-      "gene_name": "gp55",
+      "surface_form": "ccmK2 (csoS1)",
+      "gene_name": "ccmK2",
       "identifiers": [],
       "prominence": "central",
-      "evidence": "The T4 gp55 sigma factor homolog required for gene expression from late promoters, Results p7",
-      "mention_strain": "Phage",
-      "strain": "Phage",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "no_mapping"
+      "evidence": "\u201cThese were the carboxysome carbon-fixation gene, ccmK2 (csoS1), which functions in concentrating CO\u2082\u201d (Results, p. 1449; shared by all three hosts)",
+      "mention_strain": "Synechococcus WH8102",
+      "strain": "Synechococcus WH8102",
+      "locus_tag": "SYNW1712",
+      "resolved_from": "ccmK2",
+      "resolution_method": "multi:v"
     },
     {
-      "surface_form": "regA",
-      "gene_name": "regA",
+      "surface_form": "ccmK2 (csoS1)",
+      "gene_name": "ccmK2",
       "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "Other late genes include... the regA translational repressor gene, Results p9",
-      "mention_strain": "Phage",
-      "strain": "Phage",
+      "prominence": "central",
+      "evidence": "\u201cThese were the carboxysome carbon-fixation gene, ccmK2 (csoS1), which functions in concentrating CO\u2082\u201d (Results, p. 1449; shared by all three hosts)",
+      "mention_strain": "Synechococcus WH8109",
+      "strain": "Synechococcus WH8109",
+      "locus_tag": "Syncc8109_1948",
+      "resolved_from": "ccmK2",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "small heat shock-like chaperone",
+      "gene_name": "",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201ca small heat shock-like chaperone\u201d (Results, p. 1449; one of the two response genes shared by all three hosts)",
+      "mention_strain": "Synechococcus WH7803",
+      "strain": "Synechococcus WH7803",
       "locus_tag": null,
       "resolved_from": "",
-      "resolution_method": "no_mapping"
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "small heat shock-like chaperone",
+      "gene_name": "",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201ca small heat shock-like chaperone\u201d (Results, p. 1449; one of the two response genes shared by all three hosts)",
+      "mention_strain": "Synechococcus WH8102",
+      "strain": "Synechococcus WH8102",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "small heat shock-like chaperone",
+      "gene_name": "",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201ca small heat shock-like chaperone\u201d (Results, p. 1449; one of the two response genes shared by all three hosts)",
+      "mention_strain": "Synechococcus WH8109",
+      "strain": "Synechococcus WH8109",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "two high-light inducible (hli) stress-response genes",
+      "gene_name": "hli",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201ctwo high-light inducible (hli) stress-response genes increased only in Synechococcus WH8102\u201d (Results, p. 1449)",
+      "mention_strain": "Synechococcus WH8102",
+      "strain": "Synechococcus WH8102",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
     },
     {
       "surface_form": "ntcA",
       "gene_name": "ntcA",
       "identifiers": [],
       "prominence": "central",
-      "evidence": "including ntcA itself, which is the major nitrogen transcriptional regulator, Results p14",
+      "evidence": "\u201cMany belong to the NtcA regulon (Su et al., 2006), including ntcA itself, which is the major nitrogen transcriptional regulator in cyanobacteria\u201d (Results, p. 1450)",
       "mention_strain": "Synechococcus WH8102",
       "strain": "Synechococcus WH8102",
       "locus_tag": "SYNW0275",
@@ -361,7 +572,7 @@
       "gene_name": "nirA",
       "identifiers": [],
       "prominence": "central",
-      "evidence": "a few nitrogen-related genes nirA, narB, amt1 increased significantly in WH7803, Results p14",
+      "evidence": "\u201cnitrogen-related genes (nirA, narB, amt1) increased significantly in WH7803 immediately after infection\u201d (Results, p. 1450)",
       "mention_strain": "Synechococcus WH7803",
       "strain": "Synechococcus WH7803",
       "locus_tag": "SynWH7803_2492",
@@ -373,7 +584,7 @@
       "gene_name": "narB",
       "identifiers": [],
       "prominence": "central",
-      "evidence": "a few nitrogen-related genes nirA, narB, amt1 increased significantly in WH7803, Results p14",
+      "evidence": "\u201cnitrogen-related genes (nirA, narB, amt1) increased significantly in WH7803 immediately after infection\u201d (Results, p. 1450)",
       "mention_strain": "Synechococcus WH7803",
       "strain": "Synechococcus WH7803",
       "locus_tag": "SynWH7803_2481",
@@ -385,7 +596,7 @@
       "gene_name": "amt1",
       "identifiers": [],
       "prominence": "central",
-      "evidence": "a few nitrogen-related genes nirA, narB, amt1 increased significantly in WH7803, Results p14",
+      "evidence": "\u201cnitrogen-related genes (nirA, narB, amt1) increased significantly in WH7803 immediately after infection\u201d (Results, p. 1450)",
       "mention_strain": "Synechococcus WH7803",
       "strain": "Synechococcus WH7803",
       "locus_tag": "SynWH7803_0297",
@@ -399,7 +610,7 @@
         "SYNW0071"
       ],
       "prominence": "central",
-      "evidence": "Two of these genes, SYNW0071 and SYNW1946, encode a single-stranded RNA nuclease PIN domain, Results p14",
+      "evidence": "\u201cTwo of these genes, SYNW0071 and SYNW1946, encode a single-stranded RNA nuclease PIN domain\u201d (Results, p. 1450)",
       "mention_strain": "Synechococcus WH8102",
       "strain": "Synechococcus WH8102",
       "locus_tag": "SYNW0071",
@@ -413,7 +624,7 @@
         "SYNW1946"
       ],
       "prominence": "central",
-      "evidence": "Two of these genes, SYNW0071 and SYNW1946, encode a single-stranded RNA nuclease PIN domain, Results p14",
+      "evidence": "\u201cTwo of these genes, SYNW0071 and SYNW1946, encode a single-stranded RNA nuclease PIN domain\u201d (Results, p. 1450; the latter also encodes a PhoH domain)",
       "mention_strain": "Synechococcus WH8102",
       "strain": "Synechococcus WH8102",
       "locus_tag": "SYNW1946",
@@ -427,7 +638,7 @@
         "SYNW1659"
       ],
       "prominence": "central",
-      "evidence": "A third gene, SYNW1659, is a conserved hypothetical protein... associated with type I and type III restriction enzymes, Results p14",
+      "evidence": "\u201cA third gene, SYNW1659, is a conserved hypothetical protein that consists of a domain of unknown function (DUF3387, PF11867)\u201d (Results, p. 1450)",
       "mention_strain": "Synechococcus WH8102",
       "strain": "Synechococcus WH8102",
       "locus_tag": "SYNW1659",
@@ -435,264 +646,190 @@
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "ccmK2",
-      "gene_name": "ccmK2",
+      "surface_form": "rbcL Rubisco gene",
+      "gene_name": "rbcL",
       "identifiers": [],
-      "prominence": "central",
-      "evidence": "only two of them were common to all three hosts. These were the carboxysome carbon-fixation gene, ccmK2 csoS1, Results p13-14",
-      "mention_strain": "all",
+      "prominence": "peripheral",
+      "evidence": "\u201cthe host rbcL Rubisco gene\u201d (Figure 1c caption, p. 1442; host DNA marker)",
+      "mention_strain": "Synechococcus WH7803",
+      "strain": "Synechococcus WH7803",
+      "locus_tag": "SynWH7803_0678",
+      "resolved_from": "rbcL",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "rbcL Rubisco gene",
+      "gene_name": "rbcL",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201cthe host rbcL Rubisco gene\u201d (Figure 1c caption, p. 1442; host DNA marker)",
+      "mention_strain": "Synechococcus WH8102",
       "strain": "Synechococcus WH8102",
-      "locus_tag": "SYNW1712",
-      "resolved_from": "ccmK2",
+      "locus_tag": "SYNW1718",
+      "resolved_from": "rbcL",
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "ccmK2",
-      "gene_name": "ccmK2",
+      "surface_form": "rbcL Rubisco gene",
+      "gene_name": "rbcL",
       "identifiers": [],
-      "prominence": "central",
-      "evidence": "only two of them were common to all three hosts. These were the carboxysome carbon-fixation gene, ccmK2 csoS1, Results p13-14",
-      "mention_strain": "all",
+      "prominence": "peripheral",
+      "evidence": "\u201cthe host rbcL Rubisco gene\u201d (Figure 1c caption, p. 1442; host DNA marker)",
+      "mention_strain": "Synechococcus WH8109",
       "strain": "Synechococcus WH8109",
-      "locus_tag": "Syncc8109_1948",
-      "resolved_from": "ccmK2",
+      "locus_tag": "Syncc8109_1955",
+      "resolved_from": "rbcL",
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "csoS1",
-      "gene_name": "csoS1",
+      "surface_form": "rnpB",
+      "gene_name": "rnpB",
       "identifiers": [],
-      "prominence": "central",
-      "evidence": "the carboxysome carbon-fixation gene, ccmK2 csoS1, Results p13-14",
-      "mention_strain": "all",
-      "strain": "all",
+      "prominence": "peripheral",
+      "evidence": "\u201cnormalized to host rnpB transcript levels\u201d (Figure 2 caption, p. 1443; RNA-seq normalization described in Methods)",
+      "mention_strain": "Synechococcus WH7803",
+      "strain": "Synechococcus WH7803",
       "locus_tag": null,
       "resolved_from": "",
       "resolution_method": "unresolved"
     },
     {
-      "surface_form": "motA",
-      "gene_name": "motA",
+      "surface_form": "rnpB",
+      "gene_name": "rnpB",
       "identifiers": [],
-      "prominence": "central",
-      "evidence": "the lack of T4-like middle promoters and the motA and or asiA genes, Introduction p2",
-      "mention_strain": "Phage",
-      "strain": "Phage",
+      "prominence": "peripheral",
+      "evidence": "\u201cnormalized to host rnpB transcript levels\u201d (Figure 2 caption, p. 1443; RNA-seq normalization described in Methods)",
+      "mention_strain": "Synechococcus WH8102",
+      "strain": "Synechococcus WH8102",
       "locus_tag": null,
       "resolved_from": "",
-      "resolution_method": "no_mapping"
+      "resolution_method": "unresolved"
     },
     {
-      "surface_form": "asiA",
-      "gene_name": "asiA",
+      "surface_form": "rnpB",
+      "gene_name": "rnpB",
       "identifiers": [],
-      "prominence": "central",
-      "evidence": "the lack of T4-like middle promoters and the motA and or asiA genes, Introduction p2",
-      "mention_strain": "Phage",
-      "strain": "Phage",
+      "prominence": "peripheral",
+      "evidence": "\u201cnormalized to host rnpB transcript levels\u201d (Figure 2 caption, p. 1443; RNA-seq normalization described in Methods)",
+      "mention_strain": "Synechococcus WH8109",
+      "strain": "Synechococcus WH8109",
       "locus_tag": null,
       "resolved_from": "",
-      "resolution_method": "no_mapping"
+      "resolution_method": "unresolved"
     },
     {
       "surface_form": "hli",
       "gene_name": "hli",
-      "identifiers": [],
+      "identifiers": [
+        "hli"
+      ],
       "prominence": "peripheral",
-      "evidence": "\"including hli and phoH-family genes, DNA repair and heat shock genes\" (Discussion, p1)",
-      "mention_strain": "all",
-      "strain": "all",
+      "evidence": "\u201chave homologs in phage genomes, including hli and phoH-family genes\u201d (Discussion, p. 1452)",
+      "mention_strain": "unspecified",
+      "strain": "unspecified",
       "locus_tag": null,
       "resolved_from": "",
-      "resolution_method": "unresolved"
+      "resolution_method": "unspecified_strain"
     },
     {
       "surface_form": "phoH-family genes",
       "gene_name": "phoH",
-      "identifiers": [],
+      "identifiers": [
+        "phoH"
+      ],
       "prominence": "peripheral",
-      "evidence": "\"including hli and phoH-family genes, DNA repair and heat shock genes\" (Discussion, p1)",
-      "mention_strain": "all",
-      "strain": "Synechococcus WH7803",
-      "locus_tag": "SynWH7803_1729",
-      "resolved_from": "phoH",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "phoH-family genes",
-      "gene_name": "phoH",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "\"including hli and phoH-family genes, DNA repair and heat shock genes\" (Discussion, p1)",
-      "mention_strain": "all",
-      "strain": "Synechococcus WH8102",
-      "locus_tag": "SYNW1616",
-      "resolved_from": "phoH",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "phoH-family genes",
-      "gene_name": "phoH",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "\"including hli and phoH-family genes, DNA repair and heat shock genes\" (Discussion, p1)",
-      "mention_strain": "all",
-      "strain": "Synechococcus WH8109",
-      "locus_tag": "Syncc8109_1845",
-      "resolved_from": "phoH",
-      "resolution_method": "multi:v"
+      "evidence": "\u201chave homologs in phage genomes, including hli and phoH-family genes\u201d (Discussion, p. 1452)",
+      "mention_strain": "unspecified",
+      "strain": "unspecified",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unspecified_strain"
     },
     {
       "surface_form": "DUF4278 domain-carrying genes",
       "gene_name": "",
       "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "\"genes of unknown function like the conserved DUF4278 domain-carrying genes\" (Discussion, p1)",
-      "mention_strain": "all",
-      "strain": "all",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "pil genes",
-      "gene_name": "pil",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "\"help annotating the pil genes\" (Acknowledgements, p1)",
+      "evidence": "\u201cgenes of unknown function like the conserved DUF4278 domain-carrying genes\u201d (Discussion, p. 1452)",
       "mention_strain": "unspecified",
       "strain": "unspecified",
       "locus_tag": null,
       "resolved_from": "",
-      "resolution_method": "unresolved"
+      "resolution_method": "unspecified_strain"
     }
   ],
   "pathways": [
     {
-      "surface_form": "photosynthesis",
-      "kegg_pathway_id_raw": "ko00195",
+      "surface_form": "Pentose phosphate pathway",
+      "kegg_pathway_id_raw": "map00562",
       "prominence": "central",
-      "evidence": "auxiliary metabolic genes that are of bacterial origin, such as photosynthesis genes, Introduction p2",
+      "evidence": "\u201cThis gene is thought to direct carbon flux to the pentose phosphate pathway (PPP) during infection\u201d (Results, p. 1446)",
+      "pathway_id": "ko00562",
+      "pathway_name": "inositol phosphate metabolism",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "Photosynthesis",
+      "kegg_pathway_id_raw": "map00195",
+      "prominence": "central",
+      "evidence": "\u201cMost of the cyanobacterial-like photosynthesis genes were transcribed in the middle cluster with the DNA replication and metabolism genes\u201d (Results, p. 1446)",
       "pathway_id": "ko00195",
       "pathway_name": "photosynthesis",
       "resolution_method": "id"
     },
     {
-      "surface_form": "carbon metabolism",
-      "kegg_pathway_id_raw": "ko01200",
+      "surface_form": "Carbon fixation in photosynthetic organisms (Calvin cycle)",
+      "kegg_pathway_id_raw": "map00710",
       "prominence": "central",
-      "evidence": "auxiliary metabolic genes that are of bacterial origin, such as carbon metabolism genes, Introduction p2",
-      "pathway_id": "ko01200",
-      "pathway_name": "carbon metabolism",
-      "resolution_method": "id"
-    },
-    {
-      "surface_form": "phosphorus utilization",
-      "kegg_pathway_id_raw": "",
-      "prominence": "peripheral",
-      "evidence": "auxiliary metabolic genes... such as photosynthesis, carbon metabolism and phosphorus utilization genes, Introduction p2",
-      "pathway_id": null,
-      "pathway_name": null,
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "porphyrin biosynthesis",
-      "kegg_pathway_id_raw": "ko00860",
-      "prominence": "peripheral",
-      "evidence": "g153, previously annotated as cobS or a putative porphyrin biosynthesis gene, Results p7",
-      "pathway_id": "ko00860",
-      "pathway_name": "porphyrin metabolism",
-      "resolution_method": "id"
-    },
-    {
-      "surface_form": "nucleotide metabolism",
-      "kegg_pathway_id_raw": "ko01232",
-      "prominence": "central",
-      "evidence": "middle genes include the DNA replication, nucleotide metabolism and recombination repair genes, Results p7",
-      "pathway_id": "ko01232",
-      "pathway_name": "nucleotide metabolism",
-      "resolution_method": "id"
-    },
-    {
-      "surface_form": "DNA replication",
-      "kegg_pathway_id_raw": "ko03030",
-      "prominence": "central",
-      "evidence": "middle genes include the DNA replication... genes, Results p7",
-      "pathway_id": "ko03030",
-      "pathway_name": "dna replication",
-      "resolution_method": "id"
-    },
-    {
-      "surface_form": "homologous recombination and repair",
-      "kegg_pathway_id_raw": "ko03440",
-      "prominence": "peripheral",
-      "evidence": "middle genes include... recombination repair genes, Results p7",
-      "pathway_id": "ko03440",
-      "pathway_name": "homologous recombination",
-      "resolution_method": "id"
-    },
-    {
-      "surface_form": "Calvin cycle",
-      "kegg_pathway_id_raw": "ko00710",
-      "prominence": "central",
-      "evidence": "the CP12 Calvin cycle inhibitor gene, Results p10",
+      "evidence": "\u201cthe CP12 Calvin cycle inhibitor gene, had maximal transcription 1 h after infection and clustered with the middle genes\u201d (Results, p. 1446; host carbon fixation on p. 1449)",
       "pathway_id": "ko00710",
       "pathway_name": "carbon fixation by calvin cycle",
       "resolution_method": "id"
     },
     {
-      "surface_form": "pentose phosphate pathway",
-      "kegg_pathway_id_raw": "ko00030",
+      "surface_form": "Nitrogen metabolism (nitrogen transport and assimilation)",
+      "kegg_pathway_id_raw": "map00910",
       "prominence": "central",
-      "evidence": "direct carbon flux to the pentose phosphate pathway PPP during infection, Results p10",
-      "pathway_id": "ko00030",
-      "pathway_name": "pentose phosphate pathway",
-      "resolution_method": "id"
-    },
-    {
-      "surface_form": "phycoerythrin biosynthesis",
-      "kegg_pathway_id_raw": "",
-      "prominence": "peripheral",
-      "evidence": "the phycoerythrin biosynthesis gene, cpeT, Results p10",
-      "pathway_id": null,
-      "pathway_name": null,
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "nitrogen metabolism",
-      "kegg_pathway_id_raw": "ko00910",
-      "prominence": "central",
-      "evidence": "nitrogen transport and assimilation genes... Many belong to the NtcA regulon, Results p14",
+      "evidence": "\u201cAn example of genes belonging to a similar functional group yet responding differentially to Syn9 infection is found for nitrogen transport and assimilation genes.\u201d (Results, p. 1450)",
       "pathway_id": "ko00910",
       "pathway_name": "nitrogen metabolism",
       "resolution_method": "id"
     },
     {
-      "surface_form": "respiration",
-      "kegg_pathway_id_raw": "",
-      "prominence": "peripheral",
-      "evidence": "host-specific response genes often belonged to the same general functional groups of... respiration, Results p13-14",
-      "pathway_id": null,
-      "pathway_name": null,
-      "resolution_method": "unresolved"
+      "surface_form": "DNA replication",
+      "kegg_pathway_id_raw": "map03030",
+      "prominence": "central",
+      "evidence": "\u201cclassical DNA replication genes belong to the class of middle gene expression\u201d (Discussion, p. 1451)",
+      "pathway_id": "ko03030",
+      "pathway_name": "dna replication",
+      "resolution_method": "id"
     },
     {
-      "surface_form": "DNA repair",
-      "kegg_pathway_id_raw": "map03400",
-      "prominence": "peripheral",
-      "evidence": "\"including hli and phoH-family genes, DNA repair and heat shock genes\" (Discussion, p1)",
-      "pathway_id": null,
-      "pathway_name": null,
-      "resolution_method": "unresolved"
+      "surface_form": "Nucleotide metabolism",
+      "kegg_pathway_id_raw": "map01232",
+      "prominence": "central",
+      "evidence": "\u201cinclude the DNA replication, nucleotide metabolism and recombination/repair genes\u201d (Results, p. 1443)",
+      "pathway_id": "ko01232",
+      "pathway_name": "nucleotide metabolism",
+      "resolution_method": "id"
     },
     {
-      "surface_form": "heat shock",
-      "kegg_pathway_id_raw": "",
+      "surface_form": "Carbon metabolism",
+      "kegg_pathway_id_raw": "map01200",
       "prominence": "peripheral",
-      "evidence": "\"including hli and phoH-family genes, DNA repair and heat shock genes\" (Discussion, p1)",
-      "pathway_id": null,
-      "pathway_name": null,
-      "resolution_method": "unresolved"
+      "evidence": "\u201cA single bacteria-like carbon metabolism gene, the CP12 Calvin cycle inhibitor gene\u201d (Results, p. 1446)",
+      "pathway_id": "ko01200",
+      "pathway_name": "carbon metabolism",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "Porphyrin metabolism (putative porphyrin biosynthesis annotation)",
+      "kegg_pathway_id_raw": "map00860",
+      "prominence": "peripheral",
+      "evidence": "\u201cg153, previously annotated as cobS or a putative porphyrin biosynthesis gene\u201d (Results, p. 1443)",
+      "pathway_id": "ko00860",
+      "pathway_name": "porphyrin metabolism",
+      "resolution_method": "id"
     }
   ]
 }

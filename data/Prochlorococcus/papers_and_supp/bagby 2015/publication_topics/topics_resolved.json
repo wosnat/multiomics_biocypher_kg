@@ -5,36 +5,36 @@
     "strains": [
       "Prochlorococcus MED4"
     ],
-    "model": "gpt-4.1",
+    "model": "gpt-6.2-sol",
+    "n_chunks": 1,
+    "chunk_pages": 15,
     "self_assessment": "high",
-    "assessment_notes": "All genes and pathways were explicitly named and discussed in the narrative. Some gene sets (e.g., photosystem genes) are referenced as groups, but only those with explicit identifiers or clear locus tags are listed individually.",
-    "uncaptured_identifiers": "some",
-    "uncaptured_identifiers_note": "Supplementary Table S1 and figures reference additional differentially expressed genes and abbreviated locus tags not all listed here.",
-    "extracted_at": "2026-06-04T09:59:57.066207",
-    "input_tokens": 23391,
-    "output_tokens": 3385,
+    "uncaptured_identifiers": "many",
+    "uncaptured_identifiers_note": "Figures 3 and 5 print additional gene labels not individually named in the prose; Supplementary Tables S1 and S2 are cited but were not supplied.",
+    "extracted_at": "2026-11-29T09:38:05.260035",
+    "input_tokens": 32152,
+    "output_tokens": 4751,
     "resolution": {
-      "gene_records": 65,
-      "genes_resolved": 61,
+      "gene_records": 30,
+      "genes_resolved": 25,
       "gene_methods": {
-        "multi:v": 34,
-        "locus_tag:v": 27,
-        "unresolved": 4
+        "unresolved": 5,
+        "locus_tag:v": 18,
+        "multi:v": 7
       },
-      "pathway_records": 4,
-      "pathways_resolved": 4,
+      "pathway_records": 10,
+      "pathways_resolved": 10,
       "pathway_methods": {
-        "id": 4
+        "id": 10
       },
       "paper_strains": [
         "Prochlorococcus MED4"
       ],
-      "captured_identifiers": 70,
+      "captured_identifiers": 21,
       "truncated_identifiers": 0,
       "truncated_examples": [],
       "unresolved_reasons": {
-        "lookup_miss": 2,
-        "descriptive_only": 2
+        "lookup_miss": 5
       }
     }
   },
@@ -42,405 +42,14 @@
     {
       "surface_form": "hli gene family",
       "gene_name": "hli",
-      "identifiers": [
-        "hli1",
-        "hli2",
-        "hli3",
-        "hli4",
-        "hli5",
-        "hli8",
-        "hli9",
-        "hli10",
-        "hli11",
-        "hli12",
-        "hli13",
-        "hli14",
-        "hli15",
-        "hli16",
-        "hli17",
-        "hli20",
-        "hli21",
-        "hli22"
-      ],
+      "identifiers": [],
       "prominence": "central",
-      "evidence": "The hli gene family encodes small proteins thought to interact with the photosystems under oxidative stress conditions... expression of six hli genes decreased after t = 0 in the air control (Figure 3), and interpret this drop as a recovery to baseline after upregulation due to sample-handling stresses... By contrast, expression of these hli genes remained at or above t = 0 levels throughout the \u2013CO2/\u2013O2 time course, suggesting that this condition did not permit recovery to a non-stressed state. (Results, p2236-2237)",
+      "evidence": "\u201cthe large majority of differentially expressed hli genes showed a persistent and strong increase in expression with respect to air\u201d (Results and Discussion, p. 2236)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0093",
-      "resolved_from": "hli1",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "hli gene family",
-      "gene_name": "hli",
-      "identifiers": [
-        "hli1",
-        "hli2",
-        "hli3",
-        "hli4",
-        "hli5",
-        "hli8",
-        "hli9",
-        "hli10",
-        "hli11",
-        "hli12",
-        "hli13",
-        "hli14",
-        "hli15",
-        "hli16",
-        "hli17",
-        "hli20",
-        "hli21",
-        "hli22"
-      ],
-      "prominence": "central",
-      "evidence": "The hli gene family encodes small proteins thought to interact with the photosystems under oxidative stress conditions... expression of six hli genes decreased after t = 0 in the air control (Figure 3), and interpret this drop as a recovery to baseline after upregulation due to sample-handling stresses... By contrast, expression of these hli genes remained at or above t = 0 levels throughout the \u2013CO2/\u2013O2 time course, suggesting that this condition did not permit recovery to a non-stressed state. (Results, p2236-2237)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0064",
-      "resolved_from": "hli2",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "hli gene family",
-      "gene_name": "hli",
-      "identifiers": [
-        "hli1",
-        "hli2",
-        "hli3",
-        "hli4",
-        "hli5",
-        "hli8",
-        "hli9",
-        "hli10",
-        "hli11",
-        "hli12",
-        "hli13",
-        "hli14",
-        "hli15",
-        "hli16",
-        "hli17",
-        "hli20",
-        "hli21",
-        "hli22"
-      ],
-      "prominence": "central",
-      "evidence": "The hli gene family encodes small proteins thought to interact with the photosystems under oxidative stress conditions... expression of six hli genes decreased after t = 0 in the air control (Figure 3), and interpret this drop as a recovery to baseline after upregulation due to sample-handling stresses... By contrast, expression of these hli genes remained at or above t = 0 levels throughout the \u2013CO2/\u2013O2 time course, suggesting that this condition did not permit recovery to a non-stressed state. (Results, p2236-2237)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1482",
-      "resolved_from": "hli3",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "hli gene family",
-      "gene_name": "hli",
-      "identifiers": [
-        "hli1",
-        "hli2",
-        "hli3",
-        "hli4",
-        "hli5",
-        "hli8",
-        "hli9",
-        "hli10",
-        "hli11",
-        "hli12",
-        "hli13",
-        "hli14",
-        "hli15",
-        "hli16",
-        "hli17",
-        "hli20",
-        "hli21",
-        "hli22"
-      ],
-      "prominence": "central",
-      "evidence": "The hli gene family encodes small proteins thought to interact with the photosystems under oxidative stress conditions... expression of six hli genes decreased after t = 0 in the air control (Figure 3), and interpret this drop as a recovery to baseline after upregulation due to sample-handling stresses... By contrast, expression of these hli genes remained at or above t = 0 levels throughout the \u2013CO2/\u2013O2 time course, suggesting that this condition did not permit recovery to a non-stressed state. (Results, p2236-2237)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1404",
-      "resolved_from": "hli5",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "hli gene family",
-      "gene_name": "hli",
-      "identifiers": [
-        "hli1",
-        "hli2",
-        "hli3",
-        "hli4",
-        "hli5",
-        "hli8",
-        "hli9",
-        "hli10",
-        "hli11",
-        "hli12",
-        "hli13",
-        "hli14",
-        "hli15",
-        "hli16",
-        "hli17",
-        "hli20",
-        "hli21",
-        "hli22"
-      ],
-      "prominence": "central",
-      "evidence": "The hli gene family encodes small proteins thought to interact with the photosystems under oxidative stress conditions... expression of six hli genes decreased after t = 0 in the air control (Figure 3), and interpret this drop as a recovery to baseline after upregulation due to sample-handling stresses... By contrast, expression of these hli genes remained at or above t = 0 levels throughout the \u2013CO2/\u2013O2 time course, suggesting that this condition did not permit recovery to a non-stressed state. (Results, p2236-2237)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1396",
-      "resolved_from": "hli9",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "hli gene family",
-      "gene_name": "hli",
-      "identifiers": [
-        "hli1",
-        "hli2",
-        "hli3",
-        "hli4",
-        "hli5",
-        "hli8",
-        "hli9",
-        "hli10",
-        "hli11",
-        "hli12",
-        "hli13",
-        "hli14",
-        "hli15",
-        "hli16",
-        "hli17",
-        "hli20",
-        "hli21",
-        "hli22"
-      ],
-      "prominence": "central",
-      "evidence": "The hli gene family encodes small proteins thought to interact with the photosystems under oxidative stress conditions... expression of six hli genes decreased after t = 0 in the air control (Figure 3), and interpret this drop as a recovery to baseline after upregulation due to sample-handling stresses... By contrast, expression of these hli genes remained at or above t = 0 levels throughout the \u2013CO2/\u2013O2 time course, suggesting that this condition did not permit recovery to a non-stressed state. (Results, p2236-2237)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1390",
-      "resolved_from": "hli10",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "hli gene family",
-      "gene_name": "hli",
-      "identifiers": [
-        "hli1",
-        "hli2",
-        "hli3",
-        "hli4",
-        "hli5",
-        "hli8",
-        "hli9",
-        "hli10",
-        "hli11",
-        "hli12",
-        "hli13",
-        "hli14",
-        "hli15",
-        "hli16",
-        "hli17",
-        "hli20",
-        "hli21",
-        "hli22"
-      ],
-      "prominence": "central",
-      "evidence": "The hli gene family encodes small proteins thought to interact with the photosystems under oxidative stress conditions... expression of six hli genes decreased after t = 0 in the air control (Figure 3), and interpret this drop as a recovery to baseline after upregulation due to sample-handling stresses... By contrast, expression of these hli genes remained at or above t = 0 levels throughout the \u2013CO2/\u2013O2 time course, suggesting that this condition did not permit recovery to a non-stressed state. (Results, p2236-2237)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1385",
-      "resolved_from": "hli11",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "hli gene family",
-      "gene_name": "hli",
-      "identifiers": [
-        "hli1",
-        "hli2",
-        "hli3",
-        "hli4",
-        "hli5",
-        "hli8",
-        "hli9",
-        "hli10",
-        "hli11",
-        "hli12",
-        "hli13",
-        "hli14",
-        "hli15",
-        "hli16",
-        "hli17",
-        "hli20",
-        "hli21",
-        "hli22"
-      ],
-      "prominence": "central",
-      "evidence": "The hli gene family encodes small proteins thought to interact with the photosystems under oxidative stress conditions... expression of six hli genes decreased after t = 0 in the air control (Figure 3), and interpret this drop as a recovery to baseline after upregulation due to sample-handling stresses... By contrast, expression of these hli genes remained at or above t = 0 levels throughout the \u2013CO2/\u2013O2 time course, suggesting that this condition did not permit recovery to a non-stressed state. (Results, p2236-2237)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1317",
-      "resolved_from": "hli13",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "hli gene family",
-      "gene_name": "hli",
-      "identifiers": [
-        "hli1",
-        "hli2",
-        "hli3",
-        "hli4",
-        "hli5",
-        "hli8",
-        "hli9",
-        "hli10",
-        "hli11",
-        "hli12",
-        "hli13",
-        "hli14",
-        "hli15",
-        "hli16",
-        "hli17",
-        "hli20",
-        "hli21",
-        "hli22"
-      ],
-      "prominence": "central",
-      "evidence": "The hli gene family encodes small proteins thought to interact with the photosystems under oxidative stress conditions... expression of six hli genes decreased after t = 0 in the air control (Figure 3), and interpret this drop as a recovery to baseline after upregulation due to sample-handling stresses... By contrast, expression of these hli genes remained at or above t = 0 levels throughout the \u2013CO2/\u2013O2 time course, suggesting that this condition did not permit recovery to a non-stressed state. (Results, p2236-2237)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1135",
-      "resolved_from": "hli14",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "hli gene family",
-      "gene_name": "hli",
-      "identifiers": [
-        "hli1",
-        "hli2",
-        "hli3",
-        "hli4",
-        "hli5",
-        "hli8",
-        "hli9",
-        "hli10",
-        "hli11",
-        "hli12",
-        "hli13",
-        "hli14",
-        "hli15",
-        "hli16",
-        "hli17",
-        "hli20",
-        "hli21",
-        "hli22"
-      ],
-      "prominence": "central",
-      "evidence": "The hli gene family encodes small proteins thought to interact with the photosystems under oxidative stress conditions... expression of six hli genes decreased after t = 0 in the air control (Figure 3), and interpret this drop as a recovery to baseline after upregulation due to sample-handling stresses... By contrast, expression of these hli genes remained at or above t = 0 levels throughout the \u2013CO2/\u2013O2 time course, suggesting that this condition did not permit recovery to a non-stressed state. (Results, p2236-2237)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1128",
-      "resolved_from": "hli15",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "hli gene family",
-      "gene_name": "hli",
-      "identifiers": [
-        "hli1",
-        "hli2",
-        "hli3",
-        "hli4",
-        "hli5",
-        "hli8",
-        "hli9",
-        "hli10",
-        "hli11",
-        "hli12",
-        "hli13",
-        "hli14",
-        "hli15",
-        "hli16",
-        "hli17",
-        "hli20",
-        "hli21",
-        "hli22"
-      ],
-      "prominence": "central",
-      "evidence": "The hli gene family encodes small proteins thought to interact with the photosystems under oxidative stress conditions... expression of six hli genes decreased after t = 0 in the air control (Figure 3), and interpret this drop as a recovery to baseline after upregulation due to sample-handling stresses... By contrast, expression of these hli genes remained at or above t = 0 levels throughout the \u2013CO2/\u2013O2 time course, suggesting that this condition did not permit recovery to a non-stressed state. (Results, p2236-2237)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0471",
-      "resolved_from": "hli20",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "hli gene family",
-      "gene_name": "hli",
-      "identifiers": [
-        "hli1",
-        "hli2",
-        "hli3",
-        "hli4",
-        "hli5",
-        "hli8",
-        "hli9",
-        "hli10",
-        "hli11",
-        "hli12",
-        "hli13",
-        "hli14",
-        "hli15",
-        "hli16",
-        "hli17",
-        "hli20",
-        "hli21",
-        "hli22"
-      ],
-      "prominence": "central",
-      "evidence": "The hli gene family encodes small proteins thought to interact with the photosystems under oxidative stress conditions... expression of six hli genes decreased after t = 0 in the air control (Figure 3), and interpret this drop as a recovery to baseline after upregulation due to sample-handling stresses... By contrast, expression of these hli genes remained at or above t = 0 levels throughout the \u2013CO2/\u2013O2 time course, suggesting that this condition did not permit recovery to a non-stressed state. (Results, p2236-2237)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0690",
-      "resolved_from": "hli21",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "hli gene family",
-      "gene_name": "hli",
-      "identifiers": [
-        "hli1",
-        "hli2",
-        "hli3",
-        "hli4",
-        "hli5",
-        "hli8",
-        "hli9",
-        "hli10",
-        "hli11",
-        "hli12",
-        "hli13",
-        "hli14",
-        "hli15",
-        "hli16",
-        "hli17",
-        "hli20",
-        "hli21",
-        "hli22"
-      ],
-      "prominence": "central",
-      "evidence": "The hli gene family encodes small proteins thought to interact with the photosystems under oxidative stress conditions... expression of six hli genes decreased after t = 0 in the air control (Figure 3), and interpret this drop as a recovery to baseline after upregulation due to sample-handling stresses... By contrast, expression of these hli genes remained at or above t = 0 levels throughout the \u2013CO2/\u2013O2 time course, suggesting that this condition did not permit recovery to a non-stressed state. (Results, p2236-2237)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0689",
-      "resolved_from": "hli22",
-      "resolution_method": "multi:v"
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
     },
     {
       "surface_form": "hli3",
@@ -449,7 +58,7 @@
         "PMM1482"
       ],
       "prominence": "central",
-      "evidence": "hli3 (PMM1482) was an intriguing exception... both carbon limitation conditions strongly suppressed hli3 expression (Figure 3). (Results, p2237)",
+      "evidence": "\u201cbut hli3 (PMM1482) was an intriguing exception\u201d (Results and Discussion, p. 2236)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1482",
@@ -458,138 +67,10 @@
     },
     {
       "surface_form": "RNA polymerase genes (rpoABC1C2)",
-      "gene_name": "",
-      "identifiers": [
-        "rpoA",
-        "rpoB",
-        "rpoC1",
-        "rpoC2"
-      ],
-      "prominence": "central",
-      "evidence": "Under both \u2212CO2 and \u2212CO2/\u2212O2 shocks, RNA polymerase genes (rpoABC1C2) were significantly downregulated, likely contributing to a broad suppression of transcription (Figure 1, Supplementary Figure S1). (Results, p2237)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1535",
-      "resolved_from": "rpoA",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "RNA polymerase genes (rpoABC1C2)",
-      "gene_name": "",
-      "identifiers": [
-        "rpoA",
-        "rpoB",
-        "rpoC1",
-        "rpoC2"
-      ],
-      "prominence": "central",
-      "evidence": "Under both \u2212CO2 and \u2212CO2/\u2212O2 shocks, RNA polymerase genes (rpoABC1C2) were significantly downregulated, likely contributing to a broad suppression of transcription (Figure 1, Supplementary Figure S1). (Results, p2237)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1485",
-      "resolved_from": "rpoB",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "RNA polymerase genes (rpoABC1C2)",
-      "gene_name": "",
-      "identifiers": [
-        "rpoA",
-        "rpoB",
-        "rpoC1",
-        "rpoC2"
-      ],
-      "prominence": "central",
-      "evidence": "Under both \u2212CO2 and \u2212CO2/\u2212O2 shocks, RNA polymerase genes (rpoABC1C2) were significantly downregulated, likely contributing to a broad suppression of transcription (Figure 1, Supplementary Figure S1). (Results, p2237)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1484",
-      "resolved_from": "rpoC1",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "RNA polymerase genes (rpoABC1C2)",
-      "gene_name": "",
-      "identifiers": [
-        "rpoA",
-        "rpoB",
-        "rpoC1",
-        "rpoC2"
-      ],
-      "prominence": "central",
-      "evidence": "Under both \u2212CO2 and \u2212CO2/\u2212O2 shocks, RNA polymerase genes (rpoABC1C2) were significantly downregulated, likely contributing to a broad suppression of transcription (Figure 1, Supplementary Figure S1). (Results, p2237)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1483",
-      "resolved_from": "rpoC2",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "groEL and groEL2",
-      "gene_name": "",
-      "identifiers": [
-        "groEL",
-        "groEL2"
-      ],
+      "gene_name": "rpoABC1C2",
+      "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "groEL and groEL2, components of the GroEL chaperone for newly synthesized proteins, were also expressed at lower levels (Supplementary Table S1). (Results, p2237)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1436",
-      "resolved_from": "groEL",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "groEL and groEL2",
-      "gene_name": "",
-      "identifiers": [
-        "groEL",
-        "groEL2"
-      ],
-      "prominence": "peripheral",
-      "evidence": "groEL and groEL2, components of the GroEL chaperone for newly synthesized proteins, were also expressed at lower levels (Supplementary Table S1). (Results, p2237)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0452",
-      "resolved_from": "groEL2",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "PMM1289 (type II alternative sigma factor)",
-      "gene_name": "",
-      "identifiers": [
-        "PMM1289"
-      ],
-      "prominence": "central",
-      "evidence": "The type II alternative sigma factor encoded by PMM1289 has previously been found to show differential responses to nutrient stresses... Here, PMM1289 was significantly upregulated in \u2212CO2 stress only (Supplementary Figure S1). (Results, p2237)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1289",
-      "resolved_from": "PMM1289",
-      "resolution_method": "locus_tag:v"
-    },
-    {
-      "surface_form": "Crp-family gene at locus PMM0806",
-      "gene_name": "",
-      "identifiers": [
-        "PMM0806"
-      ],
-      "prominence": "central",
-      "evidence": "Mean expression of the Crp-family gene at locus PMM0806 showed a >4-fold increase in expression under \u2212CO2 shock, while dropping by nearly 4-fold under both \u2212O2 shock and \u2212CO2/\u2212O2 shock (Figure 4a). (Results, p2237-2238)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0806",
-      "resolved_from": "PMM0806",
-      "resolution_method": "locus_tag:v"
-    },
-    {
-      "surface_form": "Yfr20",
-      "gene_name": "Yfr20",
-      "identifiers": [
-        "Yfr20"
-      ],
-      "prominence": "central",
-      "evidence": "the strongest response observed for any gene was the ~30-fold upregulation of the non-coding RNA Yfr20 under both \u2013CO2 and \u2013CO2/\u2013O2 shock (Figure 4b). (Results, p2238)",
+      "evidence": "\u201cRNA polymerase genes (rpoABC1C2) were significantly downregulated\u201d (Results and Discussion, p. 2237)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": null,
@@ -597,13 +78,79 @@
       "resolution_method": "unresolved"
     },
     {
-      "surface_form": "bicA (Na+/HCO3- symporter)",
+      "surface_form": "groEL",
+      "gene_name": "groEL",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201cgroEL and groEL2, components of the GroEL chaperone for newly synthesized proteins, were also expressed at lower levels\u201d (Results and Discussion, p. 2237)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM1436",
+      "resolved_from": "groEL",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "groEL2",
+      "gene_name": "groEL2",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201cgroEL and groEL2, components of the GroEL chaperone for newly synthesized proteins, were also expressed at lower levels\u201d (Results and Discussion, p. 2237)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM0452",
+      "resolved_from": "groEL2",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "type II alternative sigma factor",
+      "gene_name": "",
+      "identifiers": [
+        "PMM1289"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cPMM1289 was significantly upregulated in \u2212CO2 stress only\u201d (Results and Discussion, p. 2238)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM1289",
+      "resolved_from": "PMM1289",
+      "resolution_method": "locus_tag:v"
+    },
+    {
+      "surface_form": "Crp-family gene",
+      "gene_name": "",
+      "identifiers": [
+        "PMM0806"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cPMM0806 expression responds to a redox-related signal\u201d (Results and Discussion, p. 2239)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM0806",
+      "resolved_from": "PMM0806",
+      "resolution_method": "locus_tag:v"
+    },
+    {
+      "surface_form": "non-coding RNA Yfr20",
+      "gene_name": "Yfr20",
+      "identifiers": [
+        "Yfr20"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cthe strongest response observed for any gene was the ~30-fold upregulation of the non-coding RNA Yfr20 under both \u2013CO2 and \u2013CO2/\u2013O2 shock\u201d (Results and Discussion, p. 2239)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "BicA",
       "gene_name": "bicA",
       "identifiers": [
         "PMM0214"
       ],
       "prominence": "central",
-      "evidence": "MED4\u2019s Ci acquisition is expected to depend primarily on the Na+/HCO3- symporter BicA (PMM0214)... expression of bicA dropped rapidly and remained suppressed under both \u2212CO2 and \u2212CO2/\u2212O2 shock (Supplementary Table S1). (Results, p2238)",
+      "evidence": "\u201cexpression of bicA dropped rapidly and remained suppressed under both \u2212 CO2 and \u2212 CO2/ \u2212 O2 shock\u201d (Results and Discussion, p. 2239)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0214",
@@ -614,543 +161,81 @@
       "surface_form": "ATP synthase complex genes",
       "gene_name": "",
       "identifiers": [
-        "PMM1438",
-        "PMM1439",
-        "PMM1450",
-        "PMM1451",
-        "PMM1452",
-        "PMM1453",
-        "PMM1454",
-        "PMM1455",
-        "PMM1456",
-        "PMM1457"
-      ],
-      "prominence": "central",
-      "evidence": "expression of 9 of the 10 ATP synthase complex genes (at loci PMM1438\u20131439 and PMM1450\u20131457) was significantly decreased (Supplementary Table S1), with similar time course profiles across the two conditions. (Results, p2238)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1438",
-      "resolved_from": "PMM1438",
-      "resolution_method": "locus_tag:v"
-    },
-    {
-      "surface_form": "ATP synthase complex genes",
-      "gene_name": "",
-      "identifiers": [
-        "PMM1438",
-        "PMM1439",
-        "PMM1450",
-        "PMM1451",
-        "PMM1452",
-        "PMM1453",
-        "PMM1454",
-        "PMM1455",
-        "PMM1456",
-        "PMM1457"
-      ],
-      "prominence": "central",
-      "evidence": "expression of 9 of the 10 ATP synthase complex genes (at loci PMM1438\u20131439 and PMM1450\u20131457) was significantly decreased (Supplementary Table S1), with similar time course profiles across the two conditions. (Results, p2238)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1439",
-      "resolved_from": "PMM1439",
-      "resolution_method": "locus_tag:v"
-    },
-    {
-      "surface_form": "ATP synthase complex genes",
-      "gene_name": "",
-      "identifiers": [
-        "PMM1438",
-        "PMM1439",
-        "PMM1450",
-        "PMM1451",
-        "PMM1452",
-        "PMM1453",
-        "PMM1454",
-        "PMM1455",
-        "PMM1456",
-        "PMM1457"
-      ],
-      "prominence": "central",
-      "evidence": "expression of 9 of the 10 ATP synthase complex genes (at loci PMM1438\u20131439 and PMM1450\u20131457) was significantly decreased (Supplementary Table S1), with similar time course profiles across the two conditions. (Results, p2238)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1450",
-      "resolved_from": "PMM1450",
-      "resolution_method": "locus_tag:v"
-    },
-    {
-      "surface_form": "ATP synthase complex genes",
-      "gene_name": "",
-      "identifiers": [
-        "PMM1438",
-        "PMM1439",
-        "PMM1450",
-        "PMM1451",
-        "PMM1452",
-        "PMM1453",
-        "PMM1454",
-        "PMM1455",
-        "PMM1456",
-        "PMM1457"
-      ],
-      "prominence": "central",
-      "evidence": "expression of 9 of the 10 ATP synthase complex genes (at loci PMM1438\u20131439 and PMM1450\u20131457) was significantly decreased (Supplementary Table S1), with similar time course profiles across the two conditions. (Results, p2238)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1451",
-      "resolved_from": "PMM1451",
-      "resolution_method": "locus_tag:v"
-    },
-    {
-      "surface_form": "ATP synthase complex genes",
-      "gene_name": "",
-      "identifiers": [
-        "PMM1438",
-        "PMM1439",
-        "PMM1450",
-        "PMM1451",
-        "PMM1452",
-        "PMM1453",
-        "PMM1454",
-        "PMM1455",
-        "PMM1456",
-        "PMM1457"
-      ],
-      "prominence": "central",
-      "evidence": "expression of 9 of the 10 ATP synthase complex genes (at loci PMM1438\u20131439 and PMM1450\u20131457) was significantly decreased (Supplementary Table S1), with similar time course profiles across the two conditions. (Results, p2238)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1452",
-      "resolved_from": "PMM1452",
-      "resolution_method": "locus_tag:v"
-    },
-    {
-      "surface_form": "ATP synthase complex genes",
-      "gene_name": "",
-      "identifiers": [
-        "PMM1438",
-        "PMM1439",
-        "PMM1450",
-        "PMM1451",
-        "PMM1452",
-        "PMM1453",
-        "PMM1454",
-        "PMM1455",
-        "PMM1456",
-        "PMM1457"
-      ],
-      "prominence": "central",
-      "evidence": "expression of 9 of the 10 ATP synthase complex genes (at loci PMM1438\u20131439 and PMM1450\u20131457) was significantly decreased (Supplementary Table S1), with similar time course profiles across the two conditions. (Results, p2238)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1453",
-      "resolved_from": "PMM1453",
-      "resolution_method": "locus_tag:v"
-    },
-    {
-      "surface_form": "ATP synthase complex genes",
-      "gene_name": "",
-      "identifiers": [
-        "PMM1438",
-        "PMM1439",
-        "PMM1450",
-        "PMM1451",
-        "PMM1452",
-        "PMM1453",
-        "PMM1454",
-        "PMM1455",
-        "PMM1456",
-        "PMM1457"
-      ],
-      "prominence": "central",
-      "evidence": "expression of 9 of the 10 ATP synthase complex genes (at loci PMM1438\u20131439 and PMM1450\u20131457) was significantly decreased (Supplementary Table S1), with similar time course profiles across the two conditions. (Results, p2238)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1454",
-      "resolved_from": "PMM1454",
-      "resolution_method": "locus_tag:v"
-    },
-    {
-      "surface_form": "ATP synthase complex genes",
-      "gene_name": "",
-      "identifiers": [
-        "PMM1438",
-        "PMM1439",
-        "PMM1450",
-        "PMM1451",
-        "PMM1452",
-        "PMM1453",
-        "PMM1454",
-        "PMM1455",
-        "PMM1456",
-        "PMM1457"
-      ],
-      "prominence": "central",
-      "evidence": "expression of 9 of the 10 ATP synthase complex genes (at loci PMM1438\u20131439 and PMM1450\u20131457) was significantly decreased (Supplementary Table S1), with similar time course profiles across the two conditions. (Results, p2238)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1455",
-      "resolved_from": "PMM1455",
-      "resolution_method": "locus_tag:v"
-    },
-    {
-      "surface_form": "ATP synthase complex genes",
-      "gene_name": "",
-      "identifiers": [
-        "PMM1438",
-        "PMM1439",
-        "PMM1450",
-        "PMM1451",
-        "PMM1452",
-        "PMM1453",
-        "PMM1454",
-        "PMM1455",
-        "PMM1456",
-        "PMM1457"
-      ],
-      "prominence": "central",
-      "evidence": "expression of 9 of the 10 ATP synthase complex genes (at loci PMM1438\u20131439 and PMM1450\u20131457) was significantly decreased (Supplementary Table S1), with similar time course profiles across the two conditions. (Results, p2238)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1456",
-      "resolved_from": "PMM1456",
-      "resolution_method": "locus_tag:v"
-    },
-    {
-      "surface_form": "ATP synthase complex genes",
-      "gene_name": "",
-      "identifiers": [
-        "PMM1438",
-        "PMM1439",
-        "PMM1450",
-        "PMM1451",
-        "PMM1452",
-        "PMM1453",
-        "PMM1454",
-        "PMM1455",
-        "PMM1456",
-        "PMM1457"
-      ],
-      "prominence": "central",
-      "evidence": "expression of 9 of the 10 ATP synthase complex genes (at loci PMM1438\u20131439 and PMM1450\u20131457) was significantly decreased (Supplementary Table S1), with similar time course profiles across the two conditions. (Results, p2238)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1457",
-      "resolved_from": "PMM1457",
-      "resolution_method": "locus_tag:v"
-    },
-    {
-      "surface_form": "Calvin cycle enzymes",
-      "gene_name": "",
-      "identifiers": [
-        "cbbA",
-        "cp12",
-        "gap2",
-        "glpX",
-        "prkB",
-        "rbcLS",
-        "rbcR",
-        "rpe",
-        "rpiA",
-        "talB",
-        "tktA",
-        "tpi"
-      ],
-      "prominence": "central",
-      "evidence": "We further observed decreased expression of genes encoding Calvin cycle enzymes (Figure 5)... (Results, p2238-2239)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0781",
-      "resolved_from": "cbbA",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "Calvin cycle enzymes",
-      "gene_name": "",
-      "identifiers": [
-        "cbbA",
-        "cp12",
-        "gap2",
-        "glpX",
-        "prkB",
-        "rbcLS",
-        "rbcR",
-        "rpe",
-        "rpiA",
-        "talB",
-        "tktA",
-        "tpi"
-      ],
-      "prominence": "central",
-      "evidence": "We further observed decreased expression of genes encoding Calvin cycle enzymes (Figure 5)... (Results, p2238-2239)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0220",
-      "resolved_from": "cp12",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "Calvin cycle enzymes",
-      "gene_name": "",
-      "identifiers": [
-        "cbbA",
-        "cp12",
-        "gap2",
-        "glpX",
-        "prkB",
-        "rbcLS",
-        "rbcR",
-        "rpe",
-        "rpiA",
-        "talB",
-        "tktA",
-        "tpi"
-      ],
-      "prominence": "central",
-      "evidence": "We further observed decreased expression of genes encoding Calvin cycle enzymes (Figure 5)... (Results, p2238-2239)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0023",
-      "resolved_from": "gap2",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "Calvin cycle enzymes",
-      "gene_name": "",
-      "identifiers": [
-        "cbbA",
-        "cp12",
-        "gap2",
-        "glpX",
-        "prkB",
-        "rbcLS",
-        "rbcR",
-        "rpe",
-        "rpiA",
-        "talB",
-        "tktA",
-        "tpi"
-      ],
-      "prominence": "central",
-      "evidence": "We further observed decreased expression of genes encoding Calvin cycle enzymes (Figure 5)... (Results, p2238-2239)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0767",
-      "resolved_from": "glpX",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "Calvin cycle enzymes",
-      "gene_name": "",
-      "identifiers": [
-        "cbbA",
-        "cp12",
-        "gap2",
-        "glpX",
-        "prkB",
-        "rbcLS",
-        "rbcR",
-        "rpe",
-        "rpiA",
-        "talB",
-        "tktA",
-        "tpi"
-      ],
-      "prominence": "central",
-      "evidence": "We further observed decreased expression of genes encoding Calvin cycle enzymes (Figure 5)... (Results, p2238-2239)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0785",
-      "resolved_from": "prkB",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "Calvin cycle enzymes",
-      "gene_name": "",
-      "identifiers": [
-        "cbbA",
-        "cp12",
-        "gap2",
-        "glpX",
-        "prkB",
-        "rbcLS",
-        "rbcR",
-        "rpe",
-        "rpiA",
-        "talB",
-        "tktA",
-        "tpi"
-      ],
-      "prominence": "central",
-      "evidence": "We further observed decreased expression of genes encoding Calvin cycle enzymes (Figure 5)... (Results, p2238-2239)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0147",
-      "resolved_from": "rbcR",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "Calvin cycle enzymes",
-      "gene_name": "",
-      "identifiers": [
-        "cbbA",
-        "cp12",
-        "gap2",
-        "glpX",
-        "prkB",
-        "rbcLS",
-        "rbcR",
-        "rpe",
-        "rpiA",
-        "talB",
-        "tktA",
-        "tpi"
-      ],
-      "prominence": "central",
-      "evidence": "We further observed decreased expression of genes encoding Calvin cycle enzymes (Figure 5)... (Results, p2238-2239)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0766",
-      "resolved_from": "rpe",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "Calvin cycle enzymes",
-      "gene_name": "",
-      "identifiers": [
-        "cbbA",
-        "cp12",
-        "gap2",
-        "glpX",
-        "prkB",
-        "rbcLS",
-        "rbcR",
-        "rpe",
-        "rpiA",
-        "talB",
-        "tktA",
-        "tpi"
-      ],
-      "prominence": "central",
-      "evidence": "We further observed decreased expression of genes encoding Calvin cycle enzymes (Figure 5)... (Results, p2238-2239)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1489",
-      "resolved_from": "rpiA",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "Calvin cycle enzymes",
-      "gene_name": "",
-      "identifiers": [
-        "cbbA",
-        "cp12",
-        "gap2",
-        "glpX",
-        "prkB",
-        "rbcLS",
-        "rbcR",
-        "rpe",
-        "rpiA",
-        "talB",
-        "tktA",
-        "tpi"
-      ],
-      "prominence": "central",
-      "evidence": "We further observed decreased expression of genes encoding Calvin cycle enzymes (Figure 5)... (Results, p2238-2239)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1610",
-      "resolved_from": "tktA",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "Calvin cycle enzymes",
-      "gene_name": "",
-      "identifiers": [
-        "cbbA",
-        "cp12",
-        "gap2",
-        "glpX",
-        "prkB",
-        "rbcLS",
-        "rbcR",
-        "rpe",
-        "rpiA",
-        "talB",
-        "tktA",
-        "tpi"
-      ],
-      "prominence": "central",
-      "evidence": "We further observed decreased expression of genes encoding Calvin cycle enzymes (Figure 5)... (Results, p2238-2239)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0829",
-      "resolved_from": "tpi",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "carboxysome components",
-      "gene_name": "",
-      "identifiers": [
-        "csoS1 (PMM0549)",
-        "csoS2 (PMM0552)",
-        "csoSCA (PMM0553)",
-        "csoS4B (PMM0553)"
+        "PMM1438\u20131439",
+        "PMM1450\u20131457"
       ],
       "prominence": "peripheral",
-      "evidence": "decreased expression of genes encoding... several carboxysome components (csoS1 (PMM0549), csoS2 (PMM0552), csoSCA (PMM0553), and csoS4B (PMM0553); Supplementary Table S1) under CO2 limitation. (Results, p2238)",
+      "evidence": "\u201cexpression of 9 of the 10 ATP synthase complex genes (at loci PMM1438\u20131439 and PMM1450\u20131457) was significantly decreased\u201d (Results and Discussion, p. 2239)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "csoS1",
+      "gene_name": "csoS1",
+      "identifiers": [
+        "PMM0549"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201cseveral carboxysome components (csoS1 (PMM0549), csoS2 (PMM0552), csoSCA (PMM0553), and csoS4B (PMM0553)\u201d (Results and Discussion, p. 2239)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0549",
-      "resolved_from": "csoS1 (PMM0549)",
+      "resolved_from": "PMM0549",
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "carboxysome components",
-      "gene_name": "",
+      "surface_form": "csoS2",
+      "gene_name": "csoS2",
       "identifiers": [
-        "csoS1 (PMM0549)",
-        "csoS2 (PMM0552)",
-        "csoSCA (PMM0553)",
-        "csoS4B (PMM0553)"
+        "PMM0552"
       ],
       "prominence": "peripheral",
-      "evidence": "decreased expression of genes encoding... several carboxysome components (csoS1 (PMM0549), csoS2 (PMM0552), csoSCA (PMM0553), and csoS4B (PMM0553); Supplementary Table S1) under CO2 limitation. (Results, p2238)",
+      "evidence": "\u201cseveral carboxysome components (csoS1 (PMM0549), csoS2 (PMM0552), csoSCA (PMM0553), and csoS4B (PMM0553)\u201d (Results and Discussion, p. 2239)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0552",
-      "resolved_from": "csoS2 (PMM0552)",
+      "resolved_from": "PMM0552",
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "carboxysome components",
-      "gene_name": "",
+      "surface_form": "csoSCA",
+      "gene_name": "csoSCA",
       "identifiers": [
-        "csoS1 (PMM0549)",
-        "csoS2 (PMM0552)",
-        "csoSCA (PMM0553)",
-        "csoS4B (PMM0553)"
+        "PMM0553"
       ],
       "prominence": "peripheral",
-      "evidence": "decreased expression of genes encoding... several carboxysome components (csoS1 (PMM0549), csoS2 (PMM0552), csoSCA (PMM0553), and csoS4B (PMM0553); Supplementary Table S1) under CO2 limitation. (Results, p2238)",
+      "evidence": "\u201ccsoSCA (PMM0553), and csoS4B (PMM0553)\u201d (Results and Discussion, p. 2239)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0553",
-      "resolved_from": "csoSCA (PMM0553)",
+      "resolved_from": "PMM0553",
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "glycogen synthesis enzymes (glgABC)",
-      "gene_name": "glgA, glgB, glgC",
+      "surface_form": "csoS4B",
+      "gene_name": "csoS4B",
       "identifiers": [
-        "PMM0609",
-        "PMM0584",
-        "PMM0769"
+        "PMM0553"
       ],
       "prominence": "peripheral",
-      "evidence": "and glycogen synthesis enzymes (glgABC, encoded by PMM0609, PMM0584 and PMM0769, respectively; Supplementary Table S1) under CO2 limitation. (Results, p2238)",
+      "evidence": "\u201ccsoSCA (PMM0553), and csoS4B (PMM0553)\u201d (Results and Discussion, p. 2239)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM0553",
+      "resolved_from": "PMM0553",
+      "resolution_method": "locus_tag:v"
+    },
+    {
+      "surface_form": "glgABC",
+      "gene_name": "glgA",
+      "identifiers": [
+        "PMM0609"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201cglycogen synthesis enzymes (glgABC, encoded by PMM0609, PMM0584 and PMM0769, respectively\u201d (Results and Discussion, p. 2239)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0609",
@@ -1158,15 +243,13 @@
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "glycogen synthesis enzymes (glgABC)",
-      "gene_name": "glgA, glgB, glgC",
+      "surface_form": "glgABC",
+      "gene_name": "glgB",
       "identifiers": [
-        "PMM0609",
-        "PMM0584",
-        "PMM0769"
+        "PMM0584"
       ],
       "prominence": "peripheral",
-      "evidence": "and glycogen synthesis enzymes (glgABC, encoded by PMM0609, PMM0584 and PMM0769, respectively; Supplementary Table S1) under CO2 limitation. (Results, p2238)",
+      "evidence": "\u201cglycogen synthesis enzymes (glgABC, encoded by PMM0609, PMM0584 and PMM0769, respectively\u201d (Results and Discussion, p. 2239)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0584",
@@ -1174,15 +257,13 @@
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "glycogen synthesis enzymes (glgABC)",
-      "gene_name": "glgA, glgB, glgC",
+      "surface_form": "glgABC",
+      "gene_name": "glgC",
       "identifiers": [
-        "PMM0609",
-        "PMM0584",
         "PMM0769"
       ],
       "prominence": "peripheral",
-      "evidence": "and glycogen synthesis enzymes (glgABC, encoded by PMM0609, PMM0584 and PMM0769, respectively; Supplementary Table S1) under CO2 limitation. (Results, p2238)",
+      "evidence": "\u201cglycogen synthesis enzymes (glgABC, encoded by PMM0609, PMM0584 and PMM0769, respectively\u201d (Results and Discussion, p. 2239)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0769",
@@ -1190,14 +271,11 @@
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "Rubisco genes rbcLS",
-      "gene_name": "rbcL, rbcS",
-      "identifiers": [
-        "rbcL",
-        "rbcS"
-      ],
+      "surface_form": "rbcL",
+      "gene_name": "rbcL",
+      "identifiers": [],
       "prominence": "central",
-      "evidence": "This disparity is most striking in the Rubisco genes rbcLS. As discussed below, the minimal disruption of Rubisco expression under \u2013CO2 shock suggests that, with carbon fixation throttled, the availability of molecular oxygen allows Prochlorococcus to buffer light stress via Rubisco\u2019s oxygenation reaction. (Results, p2239)",
+      "evidence": "\u201crbcL expression dropped but rapidly recovered\u201d (Results and Discussion, p. 2242)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0550",
@@ -1205,14 +283,11 @@
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "Rubisco genes rbcLS",
-      "gene_name": "rbcL, rbcS",
-      "identifiers": [
-        "rbcL",
-        "rbcS"
-      ],
+      "surface_form": "rbcS",
+      "gene_name": "rbcS",
+      "identifiers": [],
       "prominence": "central",
-      "evidence": "This disparity is most striking in the Rubisco genes rbcLS. As discussed below, the minimal disruption of Rubisco expression under \u2013CO2 shock suggests that, with carbon fixation throttled, the availability of molecular oxygen allows Prochlorococcus to buffer light stress via Rubisco\u2019s oxygenation reaction. (Results, p2239)",
+      "evidence": "\u201cunder \u2212 CO2 shock, rbcS was not significantly affected\u201d (Results and Discussion, p. 2242)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0551",
@@ -1220,39 +295,11 @@
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "photosystem genes",
-      "gene_name": "",
-      "identifiers": [],
-      "prominence": "central",
-      "evidence": "Two-thirds of the genes encoding proteins in the light-harvesting complex and PSI and PSII were differentially expressed under carbon limitation (\u2013CO2/\u2013O2 shock, 15 of 34 genes; \u2013CO2 shock, 19; total, 22). (Results, p2239)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "cytochrome b6f",
-      "gene_name": "",
+      "surface_form": "pntA1",
+      "gene_name": "pntA1",
       "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "The same pattern marked cytochrome b6f and nicotinamide nucleotide transhydrogenase (pntA1, pntA2 and pntB)... (Results, p2239)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "nicotinamide nucleotide transhydrogenase (pntA1, pntA2, pntB)",
-      "gene_name": "",
-      "identifiers": [
-        "pntA1",
-        "pntA2",
-        "pntB"
-      ],
-      "prominence": "peripheral",
-      "evidence": "The same pattern marked cytochrome b6f and nicotinamide nucleotide transhydrogenase (pntA1, pntA2 and pntB)... (Results, p2239)",
+      "evidence": "\u201cThe same pattern marked cytochrome b6f and nicotinamide nucleotide transhydrogenase (pntA1, pntA2 and pntB)\u201d (Results and Discussion, p. 2239)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1147",
@@ -1260,15 +307,11 @@
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "nicotinamide nucleotide transhydrogenase (pntA1, pntA2, pntB)",
-      "gene_name": "",
-      "identifiers": [
-        "pntA1",
-        "pntA2",
-        "pntB"
-      ],
+      "surface_form": "pntA2",
+      "gene_name": "pntA2",
+      "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "The same pattern marked cytochrome b6f and nicotinamide nucleotide transhydrogenase (pntA1, pntA2 and pntB)... (Results, p2239)",
+      "evidence": "\u201cThe same pattern marked cytochrome b6f and nicotinamide nucleotide transhydrogenase (pntA1, pntA2 and pntB)\u201d (Results and Discussion, p. 2239)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1146",
@@ -1276,15 +319,11 @@
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "nicotinamide nucleotide transhydrogenase (pntA1, pntA2, pntB)",
-      "gene_name": "",
-      "identifiers": [
-        "pntA1",
-        "pntA2",
-        "pntB"
-      ],
+      "surface_form": "pntB",
+      "gene_name": "pntB",
+      "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "The same pattern marked cytochrome b6f and nicotinamide nucleotide transhydrogenase (pntA1, pntA2 and pntB)... (Results, p2239)",
+      "evidence": "\u201cThe same pattern marked cytochrome b6f and nicotinamide nucleotide transhydrogenase (pntA1, pntA2 and pntB)\u201d (Results and Discussion, p. 2239)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1145",
@@ -1292,13 +331,13 @@
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "ferritin (PMM0804)",
+      "surface_form": "ferritin",
       "gene_name": "",
       "identifiers": [
         "PMM0804"
       ],
       "prominence": "peripheral",
-      "evidence": "Expression of the gene encoding the iron sequestration protein ferritin (PMM0804)... increased significantly only under \u2212CO2... (Results, p2239)",
+      "evidence": "\u201cthe gene encoding the iron sequestration protein ferritin (PMM0804)\u201d (Results and Discussion, p. 2240)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0804",
@@ -1306,13 +345,13 @@
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "ferric uptake regulator (Fur) gene (PMM1030)",
-      "gene_name": "fur",
+      "surface_form": "ferric uptake regulator (Fur) gene",
+      "gene_name": "",
       "identifiers": [
         "PMM1030"
       ],
       "prominence": "peripheral",
-      "evidence": "and of one ferric uptake regulator (Fur) gene (PMM1030) increased significantly only under \u2212CO2... (Results, p2239)",
+      "evidence": "\u201cone ferric uptake regulator (Fur) gene (PMM1030) increased significantly only under \u2212 CO2\u201d (Results and Discussion, p. 2240)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1030",
@@ -1320,13 +359,13 @@
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "Fur gene (PMM0637)",
-      "gene_name": "fur",
+      "surface_form": "the other Fur gene",
+      "gene_name": "",
       "identifiers": [
         "PMM0637"
       ],
       "prominence": "peripheral",
-      "evidence": "whereas the other Fur gene (PMM0637) was upregulated more strongly under \u2013CO2 shock than \u2013CO2/\u2013O2 shock (Supplementary Table S1). (Results, p2239)",
+      "evidence": "\u201cthe other Fur gene (PMM0637) was upregulated more strongly under \u2013CO2 shock than \u2013CO2/\u2013O2 shock\u201d (Results and Discussion, p. 2240)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0637",
@@ -1334,13 +373,13 @@
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "class II ribonucleotide reductase nrdJ (PMM0661)",
+      "surface_form": "nrdJ",
       "gene_name": "nrdJ",
       "identifiers": [
         "PMM0661"
       ],
       "prominence": "central",
-      "evidence": "the class II ribonucleotide reductase nrdJ (PMM0661) (Figure 4c)... strong initial decrease in nrdJ transcript abundance under both \u2212CO2 and \u2212CO2/\u2212O2 shocks... then fully recover under \u2212CO2 shock (Results, p2240)",
+      "evidence": "\u201cOne gene related to DNA synthesis also showed oxygen-dependent recovery under carbon limitation: the class II ribonucleotide reductase nrdJ (PMM0661)\u201d (Results and Discussion, p. 2240)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0661",
@@ -1348,25 +387,11 @@
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "PTOX locus PMM0336 (plastoquinol terminal oxidase)",
-      "gene_name": "PTOX",
-      "identifiers": [
-        "PMM0336"
-      ],
-      "prominence": "central",
-      "evidence": "PSII can pass electrons to oxygen instead of cytochrome b6f via the plastoquinol terminal oxidase (PTOX, PMM0336)... Here, PTOX expression increased >11-fold under both \u2212CO2 and \u2212CO2/\u2212O2 shocks (Figure 4d). (Results, p2241)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM0336",
-      "resolved_from": "PMM0336",
-      "resolution_method": "locus_tag:v"
-    },
-    {
       "surface_form": "ndh genes",
       "gene_name": "ndh",
       "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "we find no indication at the transcriptional level that carbon limitation modulates cyclic electron flow or the Mehler reaction, with 13 of 14 ndh genes... unchanged under \u2212CO2 and \u2212CO2/\u2212O2 shocks. (Results, p2241)",
+      "evidence": "\u201c13 of 14 ndh genes, flv1 (PMM0042), and flv3 (PMM0043) unchanged under \u2212 CO2 and \u2212 CO2/ \u2212 O2 shocks\u201d (Results and Discussion, p. 2241)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": null,
@@ -1374,14 +399,13 @@
       "resolution_method": "unresolved"
     },
     {
-      "surface_form": "flv1 (PMM0042), flv3 (PMM0043)",
-      "gene_name": "",
+      "surface_form": "flv1",
+      "gene_name": "flv1",
       "identifiers": [
-        "PMM0042",
-        "PMM0043"
+        "PMM0042"
       ],
       "prominence": "peripheral",
-      "evidence": "flv1 (PMM0042), and flv3 (PMM0043) unchanged under \u2212CO2 and \u2212CO2/\u2212O2 shocks. (Results, p2241)",
+      "evidence": "\u201c13 of 14 ndh genes, flv1 (PMM0042), and flv3 (PMM0043) unchanged under \u2212 CO2 and \u2212 CO2/ \u2212 O2 shocks\u201d (Results and Discussion, p. 2241)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0042",
@@ -1389,56 +413,123 @@
       "resolution_method": "locus_tag:v"
     },
     {
-      "surface_form": "flv1 (PMM0042), flv3 (PMM0043)",
-      "gene_name": "",
+      "surface_form": "flv3",
+      "gene_name": "flv3",
       "identifiers": [
-        "PMM0042",
         "PMM0043"
       ],
       "prominence": "peripheral",
-      "evidence": "flv1 (PMM0042), and flv3 (PMM0043) unchanged under \u2212CO2 and \u2212CO2/\u2212O2 shocks. (Results, p2241)",
+      "evidence": "\u201c13 of 14 ndh genes, flv1 (PMM0042), and flv3 (PMM0043) unchanged under \u2212 CO2 and \u2212 CO2/ \u2212 O2 shocks\u201d (Results and Discussion, p. 2241)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0043",
       "resolved_from": "PMM0043",
+      "resolution_method": "locus_tag:v"
+    },
+    {
+      "surface_form": "plastoquinol terminal oxidase (PTOX)",
+      "gene_name": "",
+      "identifiers": [
+        "PMM0336"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cPSII can pass electrons to oxygen instead of cytochrome b6f via the plastoquinol terminal oxidase (PTOX, PMM0336)\u201d (Results and Discussion, p. 2241)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM0336",
+      "resolved_from": "PMM0336",
       "resolution_method": "locus_tag:v"
     }
   ],
   "pathways": [
     {
       "surface_form": "Calvin cycle",
-      "kegg_pathway_id_raw": "ko00710",
+      "kegg_pathway_id_raw": "map00710",
       "prominence": "central",
-      "evidence": "Carboxylation leads to the Calvin cycle; the energetically wasteful oxygenation reaction typically leads to photorespiration... (Introduction, p2232)",
+      "evidence": "\u201cCalvin cycle gene expression was reduced under both carbon limitation conditions\u201d (Results and Discussion, p. 2239)",
       "pathway_id": "ko00710",
       "pathway_name": "carbon fixation by calvin cycle",
       "resolution_method": "id"
     },
     {
-      "surface_form": "Photorespiration",
-      "kegg_pathway_id_raw": "ko00620",
+      "surface_form": "pentose phosphate pathway",
+      "kegg_pathway_id_raw": "map00030",
       "prominence": "central",
-      "evidence": "the energetically wasteful oxygenation reaction typically leads to photorespiration to clear the cytotoxic product 2-phosphoglycolate from the cell. (Introduction, p2232)",
-      "pathway_id": "ko00620",
-      "pathway_name": "pyruvate metabolism",
-      "resolution_method": "id"
-    },
-    {
-      "surface_form": "Pentose phosphate pathway",
-      "kegg_pathway_id_raw": "ko00030",
-      "prominence": "peripheral",
-      "evidence": "Calvin cycle (green) and pentose phosphate pathway (orange) interlock... expression data (thumbnail plots) for each gene in these pathways... (Figure 5, p2240)",
+      "evidence": "\u201cCO2 starvation broadly downregulates the carbon-fixing Calvin cycle, while leaving the reductive pentose phosphate pathway largely intact\u201d (Results and Discussion, Fig. 5, p. 2240)",
       "pathway_id": "ko00030",
       "pathway_name": "pentose phosphate pathway",
       "resolution_method": "id"
     },
     {
-      "surface_form": "Photosynthesis",
-      "kegg_pathway_id_raw": "ko00195",
+      "surface_form": "photosynthetic electron transport chain",
+      "kegg_pathway_id_raw": "map00195",
       "prominence": "central",
-      "evidence": "the health of the photosynthetic electron transport chain depends on the dynamic balance between oxidized and reduced cofactors... (Introduction, p2232)",
+      "evidence": "\u201cin carbon-limited cells, access to oxygen affects the health of this system\u201d (Results and Discussion, Photosystems, p. 2239)",
       "pathway_id": "ko00195",
       "pathway_name": "photosynthesis",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "light-harvesting complex",
+      "kegg_pathway_id_raw": "map00196",
+      "prominence": "peripheral",
+      "evidence": "\u201cTwo-thirds of the genes encoding proteins in the light-harvesting complex and PSI and PSII were differentially expressed under carbon limitation\u201d (Results and Discussion, p. 2239)",
+      "pathway_id": "ko00196",
+      "pathway_name": "photosynthesis - antenna proteins",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "photorespiration",
+      "kegg_pathway_id_raw": "map00630",
+      "prominence": "central",
+      "evidence": "\u201cthe latter must be either detoxified via photorespiration or expelled\u201d (Results and Discussion, p. 2242)",
+      "pathway_id": "ko00630",
+      "pathway_name": "glyoxylate and dicarboxylate metabolism",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "glycogen synthesis",
+      "kegg_pathway_id_raw": "map00500",
+      "prominence": "peripheral",
+      "evidence": "\u201cglycogen synthesis enzymes (glgABC, encoded by PMM0609, PMM0584 and PMM0769, respectively\u201d (Results and Discussion, p. 2239)",
+      "pathway_id": "ko00500",
+      "pathway_name": "starch and sucrose metabolism",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "aerobic respiration",
+      "kegg_pathway_id_raw": "map00190",
+      "prominence": "peripheral",
+      "evidence": "\u201cATP synthase expression during daytime carbon fixation exceeds expression during nighttime aerobic respiration\u201d (Results and Discussion, p. 2239)",
+      "pathway_id": "ko00190",
+      "pathway_name": "oxidative phosphorylation",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "RNA polymerase",
+      "kegg_pathway_id_raw": "map03020",
+      "prominence": "peripheral",
+      "evidence": "\u201cRNA polymerase genes (rpoABC1C2) were significantly downregulated, likely contributing to a broad suppression of transcription\u201d (Results and Discussion, p. 2237)",
+      "pathway_id": "ko03020",
+      "pathway_name": "rna polymerase",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "ribosome",
+      "kegg_pathway_id_raw": "map03010",
+      "prominence": "peripheral",
+      "evidence": "\u201croughly half the 30S and a third of 50S ribosome genes showing lowered expression\u201d (Results and Discussion, p. 2237)",
+      "pathway_id": "ko03010",
+      "pathway_name": "ribosome",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "DNA replication",
+      "kegg_pathway_id_raw": "map03030",
+      "prominence": "peripheral",
+      "evidence": "\u201cRibonucleotide reductases convert ribonucleotides to deoxyribonucleotides, preparing the cell for DNA replication and cell division\u201d (Results and Discussion, p. 2240)",
+      "pathway_id": "ko03030",
+      "pathway_name": "dna replication",
       "resolution_method": "id"
     }
   ]

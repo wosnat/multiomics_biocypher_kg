@@ -114,8 +114,9 @@
       "genes_resolved": 636,
       "gene_methods": {
         "multi_ci:v": 421,
-        "unresolved": 17,
+        "unresolved": 14,
         "multi:v": 188,
+        "unspecified_strain": 3,
         "multi_named:v": 24,
         "tier1_ci:v": 2,
         "locus_tag:v": 1
@@ -227,7 +228,8 @@
       "truncated_identifiers": 0,
       "truncated_examples": [],
       "unresolved_reasons": {
-        "lookup_miss": 16,
+        "lookup_miss": 13,
+        "unspecified_strain": 3,
         "descriptive_only": 1
       }
     }
@@ -2920,7 +2922,7 @@
       "strain": "unspecified",
       "locus_tag": null,
       "resolved_from": "",
-      "resolution_method": "unresolved"
+      "resolution_method": "unspecified_strain"
     },
     {
       "surface_form": "Ava_0465",
@@ -4992,7 +4994,7 @@
       "strain": "unspecified",
       "locus_tag": null,
       "resolved_from": "",
-      "resolution_method": "unresolved"
+      "resolution_method": "unspecified_strain"
     },
     {
       "surface_form": "HtxB",
@@ -5006,7 +5008,7 @@
       "strain": "unspecified",
       "locus_tag": null,
       "resolved_from": "",
-      "resolution_method": "unresolved"
+      "resolution_method": "unspecified_strain"
     },
     {
       "surface_form": "IdiA",

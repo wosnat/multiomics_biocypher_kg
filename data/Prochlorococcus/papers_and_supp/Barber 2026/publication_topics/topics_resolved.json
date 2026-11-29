@@ -5,66 +5,51 @@
     "strains": [
       "Ruegeria pomeroyi DSS-3"
     ],
-    "model": "gpt-5.4",
+    "model": "gpt-6.2-sol",
     "n_chunks": 1,
     "chunk_pages": 15,
-    "self_assessment": "medium",
+    "self_assessment": "high",
     "uncaptured_identifiers": "some",
-    "uncaptured_identifiers_note": "Figure 2c and Figure 5b print abbreviated locus numbers and partial locus-tag ranges such as SPO: 0590-0598, 3557-3561, and HMPREF0179_0 2149-2143 that were not fully attached to every gene.",
-    "extracted_at": "2026-10-28T23:48:20.969776",
-    "input_tokens": 25661,
-    "output_tokens": 2803,
+    "uncaptured_identifiers_note": "Figures 2 and 5 contain unassigned locus ranges and plot-only identifiers; the Bilophila Results and comparative network also print identifiers for organisms outside the candidate list.",
+    "extracted_at": "2026-11-29T10:21:22.652822",
+    "input_tokens": 41868,
+    "output_tokens": 3405,
     "resolution": {
-      "gene_records": 32,
+      "gene_records": 18,
       "genes_resolved": 16,
       "gene_methods": {
-        "multi:v": 8,
-        "locus_tag:v": 8,
-        "unresolved": 16
+        "multi:v": 14,
+        "unresolved": 2,
+        "locus_tag:v": 2
       },
-      "pathway_records": 10,
-      "pathways_resolved": 2,
+      "pathway_records": 11,
+      "pathways_resolved": 4,
       "pathway_methods": {
-        "unresolved": 8,
-        "id": 2
+        "unresolved": 7,
+        "id": 4
       },
       "paper_strains": [
         "Ruegeria pomeroyi DSS-3"
       ],
-      "captured_identifiers": 15,
-      "truncated_identifiers": 3,
+      "captured_identifiers": 4,
+      "truncated_identifiers": 2,
       "truncated_examples": [
-        "2146",
-        "3187",
-        "3561"
+        "0157",
+        "0158"
       ],
       "unresolved_reasons": {
-        "lookup_miss": 16
+        "lookup_miss": 2
       }
     }
   },
   "genes": [
     {
-      "surface_form": "HpsK",
+      "surface_form": "RpHpsK",
       "gene_name": "hpsK",
       "identifiers": [],
       "prominence": "central",
-      "evidence": "HpsK proteins from the marine bacterium Ruegeria pomeroyi and the gut anaerobe Bilophila wadsworthia (Abstract, p1)",
+      "evidence": "\u201cRpHpsK binds both R- and S-DHPS with low-nanomolar affinity\u201d (Abstract, p. 15566).",
       "mention_strain": "Ruegeria pomeroyi DSS-3",
-      "strain": "Ruegeria pomeroyi DSS-3",
-      "locus_tag": "SPO0591",
-      "resolved_from": "hpsK",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "HpsK",
-      "gene_name": "hpsK",
-      "identifiers": [
-        "2146"
-      ],
-      "prominence": "peripheral",
-      "evidence": "Locus tag HMPREF0179_0 2149 hpsG 2148 hpsH 2147 2146 hpsK hpsL hpsM 2144 2143 (Fig. 5b, p6)",
-      "mention_strain": "unspecified",
       "strain": "Ruegeria pomeroyi DSS-3",
       "locus_tag": "SPO0591",
       "resolved_from": "hpsK",
@@ -73,63 +58,45 @@
     {
       "surface_form": "HpsL",
       "gene_name": "hpsL",
-      "identifiers": [
-        "SPO0596"
-      ],
+      "identifiers": [],
       "prominence": "central",
-      "evidence": "the HpsK-binding protein and TRAP transporter HpsLM (Results, p4)",
+      "evidence": "\u201csubstrate import via the HpsK-binding protein and TRAP transporter HpsLM\u201d (Results and discussion, p. 15569).",
       "mention_strain": "Ruegeria pomeroyi DSS-3",
       "strain": "Ruegeria pomeroyi DSS-3",
-      "locus_tag": "SPO0596",
-      "resolved_from": "SPO0596",
-      "resolution_method": "locus_tag:v"
+      "locus_tag": "SPO0592",
+      "resolved_from": "hpsL",
+      "resolution_method": "multi:v"
     },
     {
       "surface_form": "HpsM",
       "gene_name": "hpsM",
-      "identifiers": [
-        "SPO0597"
-      ],
+      "identifiers": [],
       "prominence": "central",
-      "evidence": "the HpsK-binding protein and TRAP transporter HpsLM (Results, p4)",
+      "evidence": "\u201csubstrate import via the HpsK-binding protein and TRAP transporter HpsLM\u201d (Results and discussion, p. 15569).",
       "mention_strain": "Ruegeria pomeroyi DSS-3",
       "strain": "Ruegeria pomeroyi DSS-3",
-      "locus_tag": "SPO0597",
-      "resolved_from": "SPO0597",
-      "resolution_method": "locus_tag:v"
+      "locus_tag": "SPO0593",
+      "resolved_from": "hpsM",
+      "resolution_method": "multi:v"
     },
     {
       "surface_form": "HpsN",
       "gene_name": "hpsN",
-      "identifiers": [
-        "SPO0598"
-      ],
-      "prominence": "central",
-      "evidence": "subsequent oxidation by a DHPS-3-dehydrogenase HpsN to generate sulfolactate (SL) (Results, p4)",
-      "mention_strain": "Ruegeria pomeroyi DSS-3",
-      "strain": "Ruegeria pomeroyi DSS-3",
-      "locus_tag": "SPO0598",
-      "resolved_from": "SPO0598",
-      "resolution_method": "locus_tag:v"
-    },
-    {
-      "surface_form": "HpsO-HpsP",
-      "gene_name": "hpsO-hpsP",
       "identifiers": [],
       "prominence": "central",
-      "evidence": "facilitated by the two-component racemase HpsO-HpsP (Introduction, p2)",
+      "evidence": "\u201coxidation by a DHPS-3-dehydrogenase HpsN to generate sulfolactate (SL)\u201d (Results and discussion, p. 15569).",
       "mention_strain": "Ruegeria pomeroyi DSS-3",
       "strain": "Ruegeria pomeroyi DSS-3",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
+      "locus_tag": "SPO0594",
+      "resolved_from": "hpsN",
+      "resolution_method": "multi:v"
     },
     {
       "surface_form": "HpsO",
       "gene_name": "hpsO",
       "identifiers": [],
       "prominence": "central",
-      "evidence": "racemisation by the NAD(P)-dependent DHPS-2-oxidoreductases HpsOP (Results, p4)",
+      "evidence": "\u201cracemisation by the NAD(P)-dependent DHPS-2-oxidoreductases HpsOP\u201d (Results and discussion, p. 15569).",
       "mention_strain": "Ruegeria pomeroyi DSS-3",
       "strain": "Ruegeria pomeroyi DSS-3",
       "locus_tag": "SPO0595",
@@ -141,7 +108,7 @@
       "gene_name": "hpsP",
       "identifiers": [],
       "prominence": "central",
-      "evidence": "racemisation by the NAD(P)-dependent DHPS-2-oxidoreductases HpsOP (Results, p4)",
+      "evidence": "\u201cracemisation by the NAD(P)-dependent DHPS-2-oxidoreductases HpsOP\u201d (Results and discussion, p. 15569).",
       "mention_strain": "Ruegeria pomeroyi DSS-3",
       "strain": "Ruegeria pomeroyi DSS-3",
       "locus_tag": "SPO0596",
@@ -149,27 +116,35 @@
       "resolution_method": "multi:v"
     },
     {
+      "surface_form": "HpsQ",
+      "gene_name": "hpsQ",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201cproteins encoded within the hpsKLMNOPQR\u2013slcD, soeABC\u2013pta\u2013xsc, and cuyAZ loci were significantly increased in abundance\u201d (Results and discussion, p. 15569).",
+      "mention_strain": "Ruegeria pomeroyi DSS-3",
+      "strain": "Ruegeria pomeroyi DSS-3",
+      "locus_tag": "SPO0597",
+      "resolved_from": "hpsQ",
+      "resolution_method": "multi:v"
+    },
+    {
       "surface_form": "HpsR",
       "gene_name": "hpsR",
-      "identifiers": [
-        "SPO0590"
-      ],
+      "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "HpsR is the likely transcriptional regulator governing the early steps of DHPS degradation (Results, p4)",
+      "evidence": "\u201cHpsR is the likely transcriptional regulator governing the early steps of DHPS degradation involving HpsNOP\u201d (Results and discussion, p. 15569).",
       "mention_strain": "Ruegeria pomeroyi DSS-3",
       "strain": "Ruegeria pomeroyi DSS-3",
       "locus_tag": "SPO0590",
-      "resolved_from": "SPO0590",
-      "resolution_method": "locus_tag:v"
+      "resolved_from": "hpsR",
+      "resolution_method": "multi:v"
     },
     {
       "surface_form": "slcD",
       "gene_name": "slcD",
-      "identifiers": [
-        "3187"
-      ],
+      "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "proteins encoded within the hpsKLMNOPQR-slcD ... loci were significantly increased (Results, p4)",
+      "evidence": "\u201cproteins encoded within the hpsKLMNOPQR\u2013slcD, soeABC\u2013pta\u2013xsc, and cuyAZ loci were significantly increased in abundance\u201d (Results and discussion, p. 15569).",
       "mention_strain": "Ruegeria pomeroyi DSS-3",
       "strain": "Ruegeria pomeroyi DSS-3",
       "locus_tag": "SPO0598",
@@ -177,67 +152,11 @@
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "CuyA",
-      "gene_name": "cuyA",
-      "identifiers": [
-        "SPOA0158"
-      ],
-      "prominence": "central",
-      "evidence": "The elevated abundance of CuyA during growth on both R- and S-DHPS supports preferential flux through the cysteate-dependent branch (Results, p4)",
-      "mention_strain": "Ruegeria pomeroyi DSS-3",
-      "strain": "Ruegeria pomeroyi DSS-3",
-      "locus_tag": "SPOA0158",
-      "resolved_from": "SPOA0158",
-      "resolution_method": "locus_tag:v"
-    },
-    {
-      "surface_form": "cuyB",
-      "gene_name": "cuyB",
-      "identifiers": [
-        "SPOA0157"
-      ],
-      "prominence": "peripheral",
-      "evidence": "Locus tag: SPOA 0157 0158 ... cuyB cuyZ cuyA (Fig. 2c, p3)",
-      "mention_strain": "Ruegeria pomeroyi DSS-3",
-      "strain": "Ruegeria pomeroyi DSS-3",
-      "locus_tag": "SPOA0157",
-      "resolved_from": "SPOA0157",
-      "resolution_method": "locus_tag:v"
-    },
-    {
-      "surface_form": "cuyZ",
-      "gene_name": "cuyZ",
-      "identifiers": [
-        "SPOA0062"
-      ],
-      "prominence": "peripheral",
-      "evidence": "Locus tag: SPOA 0062 0157 0158 ... cuyB cuyZ cuyA (Fig. 2c, p3)",
-      "mention_strain": "Ruegeria pomeroyi DSS-3",
-      "strain": "Ruegeria pomeroyi DSS-3",
-      "locus_tag": "SPOA0062",
-      "resolved_from": "SPOA0062",
-      "resolution_method": "locus_tag:v"
-    },
-    {
-      "surface_form": "Xsc",
-      "gene_name": "xsc",
-      "identifiers": [
-        "3561"
-      ],
-      "prominence": "peripheral",
-      "evidence": "cleaved by the thiamine diphosphate-dependent enzyme Xsc to generate acetyl phosphate and sulfite (Results, p4)",
-      "mention_strain": "Ruegeria pomeroyi DSS-3",
-      "strain": "Ruegeria pomeroyi DSS-3",
-      "locus_tag": "SPO3561",
-      "resolved_from": "xsc",
-      "resolution_method": "multi:v"
-    },
-    {
       "surface_form": "SoeA",
       "gene_name": "soeA",
       "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "SoeA was also enriched under DHPS growth conditions. SoeA forms part of the SoeABC sulfite dehydrogenase complex (Results, p4)",
+      "evidence": "\u201cSoeA was also enriched under DHPS growth conditions\u201d (Results and discussion, p. 15569).",
       "mention_strain": "Ruegeria pomeroyi DSS-3",
       "strain": "Ruegeria pomeroyi DSS-3",
       "locus_tag": "SPO3559",
@@ -245,16 +164,80 @@
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "SoeABC",
-      "gene_name": "soeABC",
+      "surface_form": "SoeB",
+      "gene_name": "soeB",
       "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "SoeA forms part of the SoeABC sulfite dehydrogenase complex (Results, p4)",
+      "evidence": "\u201cSoeA forms part of the SoeABC sulfite dehydrogenase complex, which oxidizes sulfite to sulfate\u201d (Results and discussion, p. 15569).",
+      "mention_strain": "Ruegeria pomeroyi DSS-3",
+      "strain": "Ruegeria pomeroyi DSS-3",
+      "locus_tag": "SPO3558",
+      "resolved_from": "soeB",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "SoeC",
+      "gene_name": "soeC",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201cSoeA forms part of the SoeABC sulfite dehydrogenase complex, which oxidizes sulfite to sulfate\u201d (Results and discussion, p. 15569).",
+      "mention_strain": "Ruegeria pomeroyi DSS-3",
+      "strain": "Ruegeria pomeroyi DSS-3",
+      "locus_tag": "SPO3557",
+      "resolved_from": "soeC",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "pta",
+      "gene_name": "pta",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201cproteins encoded within the hpsKLMNOPQR\u2013slcD, soeABC\u2013pta\u2013xsc, and cuyAZ loci were significantly increased in abundance\u201d (Results and discussion, p. 15569).",
       "mention_strain": "Ruegeria pomeroyi DSS-3",
       "strain": "Ruegeria pomeroyi DSS-3",
       "locus_tag": null,
       "resolved_from": "",
       "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "Xsc",
+      "gene_name": "xsc",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201cthe thiamine diphosphate\u2013dependent enzyme Xsc to generate acetyl phosphate and sulfite\u201d (Results and discussion, p. 15569).",
+      "mention_strain": "Ruegeria pomeroyi DSS-3",
+      "strain": "Ruegeria pomeroyi DSS-3",
+      "locus_tag": "SPO3561",
+      "resolved_from": "xsc",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "CuyA",
+      "gene_name": "cuyA",
+      "identifiers": [
+        "0158"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cThe elevated abundance of CuyA during growth on both R- and S-DHPS supports preferential flux through the cysteate-dependent branch\u201d (Results and discussion, p. 15569; locus label in Fig. 2c).",
+      "mention_strain": "Ruegeria pomeroyi DSS-3",
+      "strain": "Ruegeria pomeroyi DSS-3",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "CuyZ",
+      "gene_name": "cuyZ",
+      "identifiers": [
+        "0157"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201cproteins encoded within the hpsKLMNOPQR\u2013slcD, soeABC\u2013pta\u2013xsc, and cuyAZ loci were significantly increased in abundance\u201d (Results and discussion, p. 15569; locus label in Fig. 2c).",
+      "mention_strain": "Ruegeria pomeroyi DSS-3",
+      "strain": "Ruegeria pomeroyi DSS-3",
+      "locus_tag": "SPOA0157",
+      "resolved_from": "cuyZ",
+      "resolution_method": "multi:v"
     },
     {
       "surface_form": "NaaA",
@@ -263,7 +246,7 @@
         "SPO0660"
       ],
       "prominence": "peripheral",
-      "evidence": "increased abundance of SPO0660 only under S-DHPS condition ... annotated as an N-acetyltaurine-binding protein NaaA (Results, p5)",
+      "evidence": "\u201cthe increased abundance of SPO0660 only under S-DHPS condition\u201d (Results and discussion, p. 15570).",
       "mention_strain": "Ruegeria pomeroyi DSS-3",
       "strain": "Ruegeria pomeroyi DSS-3",
       "locus_tag": "SPO0660",
@@ -273,282 +256,117 @@
     {
       "surface_form": "NaaS",
       "gene_name": "naaS",
-      "identifiers": [],
+      "identifiers": [
+        "SPO0658"
+      ],
       "prominence": "peripheral",
-      "evidence": "a cluster encoding an ABC transporter and an N-acetyltaurine amidohydrolase NaaS (Results, p5)",
+      "evidence": "\u201ca cluster encoding an ABC transporter and an N-acetyltaurine amidohydrolase (NaaS)\u201d (Results and discussion, p. 15570; locus label in Fig. 2b).",
       "mention_strain": "Ruegeria pomeroyi DSS-3",
       "strain": "Ruegeria pomeroyi DSS-3",
       "locus_tag": "SPO0658",
-      "resolved_from": "naaS",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "HpsG",
-      "gene_name": "hpsG",
-      "identifiers": [],
-      "prominence": "central",
-      "evidence": "the glycyl radical enzyme DHPS sulfo-lyase HpsG, together with its activating protein HpsH (Introduction, p3)",
-      "mention_strain": "unspecified",
-      "strain": "unspecified",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "HpsH",
-      "gene_name": "hpsH",
-      "identifiers": [],
-      "prominence": "central",
-      "evidence": "the glycyl radical enzyme DHPS sulfo-lyase HpsG, together with its activating protein HpsH (Introduction, p3)",
-      "mention_strain": "unspecified",
-      "strain": "unspecified",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "hpsOP",
-      "gene_name": "hpsOP",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "the B. wadsworthia genome lacks the hpsOP epimerase genes (Introduction, p3)",
-      "mention_strain": "unspecified",
-      "strain": "unspecified",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "HpfGH",
-      "gene_name": "hpfGH",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "an alternative GRE-dependent pathway involving HpfGH dehydrates DHPS to sulfopropanaldehyde (Introduction, p3)",
-      "mention_strain": "unspecified",
-      "strain": "unspecified",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "HpfD",
-      "gene_name": "hpfD",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "through reduction by HpfD to hydroxypropanesulfonate (Introduction, p3)",
-      "mention_strain": "unspecified",
-      "strain": "unspecified",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "HpfXYZ",
-      "gene_name": "hpfXYZ",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "or can be oxidized by HpfXYZ to produce sulfopropanoate and ATP (Introduction, p3)",
-      "mention_strain": "unspecified",
-      "strain": "unspecified",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "DsrABC",
-      "gene_name": "dsrABC",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "the liberated sulfite is subsequently reduced to H2S during anaerobic respiration by the cytosolic DsrABC proteins (Results, p9)",
-      "mention_strain": "unspecified",
-      "strain": "unspecified",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "DsrMKJOP",
-      "gene_name": "dsrMKJOP",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "and the DsrMKJOP transmembrane complex (Results, p9)",
-      "mention_strain": "unspecified",
-      "strain": "unspecified",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "HMPREF0179_00063",
-      "gene_name": "",
-      "identifiers": [
-        "HMPREF0179_00063"
-      ],
-      "prominence": "peripheral",
-      "evidence": "HMPREF0179_00063 and HMPREF0179_00064 annotated as associated with TRAP transporters (Fig. 5b, p6)",
-      "mention_strain": "unspecified",
-      "strain": "unspecified",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "HMPREF0179_00064",
-      "gene_name": "",
-      "identifiers": [
-        "HMPREF0179_00064"
-      ],
-      "prominence": "peripheral",
-      "evidence": "HMPREF0179_00063 and HMPREF0179_00064 annotated as associated with TRAP transporters (Fig. 5b, p6)",
-      "mention_strain": "unspecified",
-      "strain": "unspecified",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "HMPREF0179_02569",
-      "gene_name": "",
-      "identifiers": [
-        "HMPREF0179_02569"
-      ],
-      "prominence": "peripheral",
-      "evidence": "HMPREF0179_02569 annotated as associated with an ABC transporter (Fig. 5b, p6)",
-      "mention_strain": "unspecified",
-      "strain": "unspecified",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "IseP",
-      "gene_name": "iseP",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "characterised isethionate-binding proteins IseP from Desulfovibrio piger and Oleidesulfovibrio alaskensis (Results, p10)",
-      "mention_strain": "unspecified",
-      "strain": "unspecified",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "IslAB",
-      "gene_name": "islAB",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "the isethionate-specific IslAB pathway (Results, p10)",
-      "mention_strain": "unspecified",
-      "strain": "unspecified",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "SAR11_0864",
-      "gene_name": "",
-      "identifiers": [
-        "SAR11_0864"
-      ],
-      "prominence": "peripheral",
-      "evidence": "the SAR11 Candidatus Pelagibacter ubique isethionate and R- and S-DHPS binding protein SAR11_0864 (Results, p10)",
-      "mention_strain": "unspecified",
-      "strain": "unspecified",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
+      "resolved_from": "SPO0658",
+      "resolution_method": "locus_tag:v"
     }
   ],
   "pathways": [
     {
-      "surface_form": "DHPS utilisation",
+      "surface_form": "Oxidative DHPS catabolism (HpsNOP pathway)",
       "kegg_pathway_id_raw": "",
       "prominence": "central",
-      "evidence": "Aerobic DHPS utilisation in the marine bacterium Ruegeria pomeroyi DSS-3 (Fig. 1a, p2)",
+      "evidence": "\u201cThese data support operation of the previously proposed DHPS catabolic pathway in R. pomeroyi\u201d (Results and discussion, p. 15569).",
       "pathway_id": null,
       "pathway_name": null,
       "resolution_method": "unresolved"
     },
     {
-      "surface_form": "DHPS catabolic pathway",
+      "surface_form": "Glycyl radical enzyme-linked DHPS catabolism (HpsGH pathway)",
       "kegg_pathway_id_raw": "",
       "prominence": "central",
-      "evidence": "previously proposed DHPS catabolic pathway in R. pomeroyi (Results, p4)",
+      "evidence": "\u201cHpsG catalyzes C\u2013S bond cleavage of S-DHPS to yield sulfite and hydroxyacetone\u201d (Results and discussion, p. 15574).",
       "pathway_id": null,
       "pathway_name": null,
       "resolution_method": "unresolved"
     },
     {
-      "surface_form": "sulfoglycolysis",
+      "surface_form": "Alternative glycyl radical enzyme-dependent DHPS degradation (HpfGH pathway)",
       "kegg_pathway_id_raw": "",
       "prominence": "central",
-      "evidence": "S-DHPS through bacterial sulfoglycolysis pathways (Abstract, p1)",
+      "evidence": "\u201can alternative GRE-dependent pathway involving HpfGH dehydrates DHPS to sulfopropanaldehyde\u201d (Introduction, p. 15568).",
       "pathway_id": null,
       "pathway_name": null,
       "resolution_method": "unresolved"
     },
     {
-      "surface_form": "sulfoglycolytic Embden-Meyerhof-Parnas pathway",
-      "kegg_pathway_id_raw": "map00010",
-      "prominence": "peripheral",
-      "evidence": "use sulfoglycolytic Embden-Meyerhof-Parnas pathways ... to generate S-DHPS (Introduction, p2)",
-      "pathway_id": "ko00010",
-      "pathway_name": "glycolysis / gluconeogenesis",
+      "surface_form": "Tripartite ATP-independent periplasmic (TRAP) transport",
+      "kegg_pathway_id_raw": "",
+      "prominence": "central",
+      "evidence": "\u201cUptake is achieved via tripartite ATP-independent periplasmic (TRAP) transporters that employ periplasmic substrate-binding proteins (HpsK)\u201d (Abstract, p. 15566).",
+      "pathway_id": null,
+      "pathway_name": null,
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "Sulfur metabolism",
+      "kegg_pathway_id_raw": "map00920",
+      "prominence": "central",
+      "evidence": "\u201cDHPS is oxidized to R-sulfolactate and subsequently converted to sulfite and sulfate\u201d (Introduction, p. 15567).",
+      "pathway_id": "ko00920",
+      "pathway_name": "sulfur metabolism",
       "resolution_method": "id"
     },
     {
-      "surface_form": "sulfofructose transaldolase pathway",
+      "surface_form": "Sulfoglycolytic Embden\u2013Meyerhof\u2013Parnas pathway",
       "kegg_pathway_id_raw": "",
       "prominence": "peripheral",
-      "evidence": "and sulfofructose transaldolase pathways, respectively, to generate S-DHPS (Introduction, p2)",
+      "evidence": "\u201cuse sulfoglycolytic Embden\u2013Meyerhof\u2013Parnas and sulfofructose transaldolase pathways, respectively, to generate S-DHPS\u201d (Introduction, p. 15567).",
       "pathway_id": null,
       "pathway_name": null,
       "resolution_method": "unresolved"
     },
     {
-      "surface_form": "dissimilatory respiration",
+      "surface_form": "Sulfofructose transaldolase pathway",
       "kegg_pathway_id_raw": "",
-      "prominence": "central",
-      "evidence": "DHPS functions as a terminal electron acceptor in dissimilatory respiration (Results, p8)",
+      "prominence": "peripheral",
+      "evidence": "\u201cuse sulfoglycolytic Embden\u2013Meyerhof\u2013Parnas and sulfofructose transaldolase pathways, respectively, to generate S-DHPS\u201d (Introduction, p. 15567).",
       "pathway_id": null,
       "pathway_name": null,
       "resolution_method": "unresolved"
     },
     {
-      "surface_form": "oxidative phosphorylation",
+      "surface_form": "Isethionate degradation (IslAB pathway)",
+      "kegg_pathway_id_raw": "",
+      "prominence": "peripheral",
+      "evidence": "\u201cmembers are primarily linked to glycyl radical enzyme (GRE) loci corresponding to the isethionate-specific IslAB pathway\u201d (Results and discussion, p. 15576).",
+      "pathway_id": null,
+      "pathway_name": null,
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "Oxidative phosphorylation",
       "kegg_pathway_id_raw": "map00190",
       "prominence": "peripheral",
-      "evidence": "thereby supporting ATP generation via oxidative phosphorylation (Results, p5)",
+      "evidence": "\u201ccoenzyme Q, thereby supporting ATP generation via oxidative phosphorylation\u201d (Results and discussion, p. 15570).",
       "pathway_id": "ko00190",
       "pathway_name": "oxidative phosphorylation",
       "resolution_method": "id"
     },
     {
-      "surface_form": "sulfite oxidation to sulfate",
-      "kegg_pathway_id_raw": "",
+      "surface_form": "ABC transporters",
+      "kegg_pathway_id_raw": "map02010",
       "prominence": "peripheral",
-      "evidence": "SoeABC sulfite dehydrogenase complex, which oxidizes sulfite to sulfate (Results, p4)",
-      "pathway_id": null,
-      "pathway_name": null,
-      "resolution_method": "unresolved"
+      "evidence": "\u201cresides within a cluster encoding an ABC transporter and an N-acetyltaurine amidohydrolase (NaaS)\u201d (Results and discussion, p. 15570).",
+      "pathway_id": "ko02010",
+      "pathway_name": "abc transporters",
+      "resolution_method": "id"
     },
     {
-      "surface_form": "cysteate-dependent branch",
-      "kegg_pathway_id_raw": "",
+      "surface_form": "Carbon fixation in photosynthetic organisms",
+      "kegg_pathway_id_raw": "map00710",
       "prominence": "peripheral",
-      "evidence": "supports preferential flux through the cysteate-dependent branch (Results, p4)",
-      "pathway_id": null,
-      "pathway_name": null,
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "isethionate-specific IslAB pathway",
-      "kegg_pathway_id_raw": "",
-      "prominence": "peripheral",
-      "evidence": "corresponding to the isethionate-specific IslAB pathway (Results, p10)",
-      "pathway_id": null,
-      "pathway_name": null,
-      "resolution_method": "unresolved"
+      "evidence": "\u201cDHPS functions as an osmolyte and metabolic overflow product of photosynthetic carbon fixation\u201d (Introduction, p. 15566).",
+      "pathway_id": "ko00710",
+      "pathway_name": "carbon fixation by calvin cycle",
+      "resolution_method": "id"
     }
   ]
 }

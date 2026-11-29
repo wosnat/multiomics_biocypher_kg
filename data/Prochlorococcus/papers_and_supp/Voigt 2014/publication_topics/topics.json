@@ -6,100 +6,153 @@
       "Prochlorococcus MED4",
       "Prochlorococcus MIT9313"
     ],
-    "model": "gpt-5.4",
+    "model": "gpt-6.2-sol",
     "n_chunks": 1,
     "chunk_pages": 15,
     "self_assessment": "medium",
     "uncaptured_identifiers": "some",
-    "uncaptured_identifiers_note": "Additional locus tags and per-strain IDs likely appear in supplementary tables/figures, especially for procA homologs and ncRNA/TSS lists, but were not all attachable from the prose shown.",
-    "extracted_at": "2026-08-19T08:37:09.452342",
-    "input_tokens": 21238,
-    "output_tokens": 4483
+    "uncaptured_identifiers_note": "Table 1 and Figures 4\u20135 contain identifiers for targets or transcripts not individually named in the prose; the cited supplementary tables and files were not supplied.",
+    "extracted_at": "2026-11-29T10:16:20.419264",
+    "input_tokens": 29883,
+    "output_tokens": 6656
   },
   "genes": [
     {
-      "surface_form": "Yfr1",
-      "gene_name": "Yfr1",
+      "surface_form": "16S rRNA",
+      "gene_name": "",
       "identifiers": [],
-      "strain": "Prochlorococcus MED4",
-      "prominence": "peripheral",
-      "evidence": "For the ncRNA Yfr1, a function in the control of major outer-membrane proteins PMM1119 and PMM121 was shown (Introduction, p2)"
+      "strain": "all",
+      "prominence": "central",
+      "evidence": "\u201cthe 16S rRNA sequence of Prochlorococcus carries the same anti-SD sequence as described for E. coli\u201d (Results and discussion, p. 2061)"
     },
     {
-      "surface_form": "PMM1119",
+      "surface_form": "Yfr1",
+      "gene_name": "Yfr1",
+      "identifiers": [
+        "Yfr1"
+      ],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "peripheral",
+      "evidence": "\u201cFor the ncRNA Yfr1, a function in the control of major outer-membrane proteins PMM1119 and PMM121 was shown\u201d (Introduction, p. 2057)"
+    },
+    {
+      "surface_form": "major outer-membrane protein PMM1119",
       "gene_name": "",
       "identifiers": [
         "PMM1119"
       ],
       "strain": "Prochlorococcus MED4",
       "prominence": "peripheral",
-      "evidence": "For the ncRNA Yfr1, a function in the control of major outer-membrane proteins PMM1119 and PMM121 was shown (Introduction, p2)"
+      "evidence": "\u201ccontrol of major outer-membrane proteins PMM1119 and PMM121\u201d (Introduction, p. 2057)"
     },
     {
-      "surface_form": "PMM121",
+      "surface_form": "major outer-membrane protein PMM121",
       "gene_name": "",
       "identifiers": [
         "PMM121"
       ],
       "strain": "Prochlorococcus MED4",
       "prominence": "peripheral",
-      "evidence": "For the ncRNA Yfr1, a function in the control of major outer-membrane proteins PMM1119 and PMM121 was shown (Introduction, p2)"
+      "evidence": "\u201ccontrol of major outer-membrane proteins PMM1119 and PMM121\u201d (Introduction, p. 2057)"
     },
     {
       "surface_form": "cpeB",
       "gene_name": "cpeB",
       "identifiers": [],
-      "strain": "all",
+      "strain": "Prochlorococcus MED4",
       "prominence": "peripheral",
-      "evidence": "mapping of the TSS of cpeB ... there is no information on promoters that are actually utilized in Prochlorococcus (Introduction, p2)"
-    },
-    {
-      "surface_form": "psbA",
-      "gene_name": "psbA",
-      "identifiers": [],
-      "strain": "all",
-      "prominence": "central",
-      "evidence": "mapping of the TSS of ... psbA, psbC, psbD and pcbA genes (Introduction, p2)"
+      "evidence": "\u201cthe mapping of the TSS of cpeB\u201d (Introduction, p. 2057)"
     },
     {
       "surface_form": "psbC",
       "gene_name": "psbC",
       "identifiers": [],
-      "strain": "all",
+      "strain": "unspecified",
       "prominence": "peripheral",
-      "evidence": "mapping of the TSS of ... psbA, psbC, psbD and pcbA genes (Introduction, p2)"
+      "evidence": "\u201cpsbA, psbC, psbD and pcbA genes\u201d (Introduction, p. 2057)"
     },
     {
       "surface_form": "psbD",
       "gene_name": "psbD",
-      "identifiers": [],
-      "strain": "all",
-      "prominence": "central",
-      "evidence": "Among the photosynthesis-related genes ... photosystem II psbA, psbB, psbE, psbH, psbO and psb28 are found (Results, p6)"
+      "identifiers": [
+        "P9313_14931"
+      ],
+      "strain": "Prochlorococcus MIT9313",
+      "prominence": "peripheral",
+      "evidence": "\u201cpsbA, psbC, psbD and pcbA genes\u201d (Introduction, p. 2057; MIT9313 locus in Table 1)"
     },
     {
       "surface_form": "pcbA",
       "gene_name": "pcbA",
       "identifiers": [],
-      "strain": "all",
+      "strain": "unspecified",
       "prominence": "peripheral",
-      "evidence": "mapping of the TSS of cpeB, psbA, psbC, psbD and pcbA genes (Introduction, p2)"
+      "evidence": "\u201cpsbA, psbC, psbD and pcbA genes\u201d (Introduction, p. 2057)"
     },
     {
       "surface_form": "NtcA",
       "gene_name": "ntcA",
       "identifiers": [],
-      "strain": "all",
+      "strain": "unspecified",
       "prominence": "peripheral",
-      "evidence": "restricted on the knowledge of the NtcA regulon (Introduction, p2)"
+      "evidence": "\u201cthe knowledge of the NtcA regulon\u201d (Introduction, p. 2057)"
     },
     {
-      "surface_form": "psbEFLJ operon",
+      "surface_form": "LexA",
+      "gene_name": "lexA",
+      "identifiers": [],
+      "strain": "unspecified",
+      "prominence": "peripheral",
+      "evidence": "\u201ccomputational modeling studies of the cyanobacterial Pho, LexA and cAMP receptor protein regulons\u201d (Introduction, p. 2057)"
+    },
+    {
+      "surface_form": "cAMP receptor protein",
+      "gene_name": "",
+      "identifiers": [],
+      "strain": "unspecified",
+      "prominence": "peripheral",
+      "evidence": "\u201cthe cyanobacterial Pho, LexA and cAMP receptor protein regulons\u201d (Introduction, p. 2057)"
+    },
+    {
+      "surface_form": "transfer-messenger RNA",
       "gene_name": "",
       "identifiers": [],
       "strain": "all",
+      "prominence": "peripheral",
+      "evidence": "\u201cincluding transfer-messenger RNA\u2014 the only nTSS shared between both strains among the top 20\u201d (Results and discussion, p. 2060)"
+    },
+    {
+      "surface_form": "Yfr23",
+      "gene_name": "Yfr23",
+      "identifiers": [
+        "Yfr23",
+        "yfr23"
+      ],
+      "strain": "Prochlorococcus MED4",
       "prominence": "central",
-      "evidence": "The only gTSS in the top 20 list that occurs in both strains is driving transcription of the psbEFLJ operon (Results, p5)"
+      "evidence": "\u201cthe newly verified ncRNAs Yfr23 (MED4), Yfr102 and Yfr103 (MIT9313)\u201d (Results and discussion, p. 2060)"
+    },
+    {
+      "surface_form": "Yfr102",
+      "gene_name": "Yfr102",
+      "identifiers": [
+        "Yfr102",
+        "yfr102"
+      ],
+      "strain": "Prochlorococcus MIT9313",
+      "prominence": "central",
+      "evidence": "\u201cthe newly verified ncRNAs Yfr23 (MED4), Yfr102 and Yfr103 (MIT9313)\u201d (Results and discussion, p. 2060)"
+    },
+    {
+      "surface_form": "Yfr103",
+      "gene_name": "Yfr103",
+      "identifiers": [
+        "Yfr103",
+        "yfr103"
+      ],
+      "strain": "Prochlorococcus MIT9313",
+      "prominence": "central",
+      "evidence": "\u201cThe only exception is Yfr103, which also exists in Synechococcus strains CC9311, CC9605 and CC9902.\u201d (Results and discussion, p. 2066)"
     },
     {
       "surface_form": "psbE",
@@ -107,7 +160,31 @@
       "identifiers": [],
       "strain": "all",
       "prominence": "central",
-      "evidence": "the conserved gTSS upstream of psbE, in fact driving the transcription of psbEFLJ (Results, p6)"
+      "evidence": "\u201cthe conserved gTSS upstream of psbE, in fact driving the transcription of psbEFLJ\u201d (Results and discussion, p. 2061)"
+    },
+    {
+      "surface_form": "psbEFLJ operon, cytochrome b559 beta subunit",
+      "gene_name": "psbF",
+      "identifiers": [],
+      "strain": "all",
+      "prominence": "central",
+      "evidence": "\u201cthe psbEFLJ operon, encoding the cytochrome b559 alpha and beta subunits and the L and J proteins of PSII\u201d (Results and discussion, p. 2060)"
+    },
+    {
+      "surface_form": "psbEFLJ operon, L protein of PSII",
+      "gene_name": "psbL",
+      "identifiers": [],
+      "strain": "all",
+      "prominence": "central",
+      "evidence": "\u201cthe psbEFLJ operon, encoding the cytochrome b559 alpha and beta subunits and the L and J proteins of PSII\u201d (Results and discussion, p. 2060)"
+    },
+    {
+      "surface_form": "psbEFLJ operon, J protein of PSII",
+      "gene_name": "psbJ",
+      "identifiers": [],
+      "strain": "all",
+      "prominence": "central",
+      "evidence": "\u201cthe psbEFLJ operon, encoding the cytochrome b559 alpha and beta subunits and the L and J proteins of PSII\u201d (Results and discussion, p. 2060)"
     },
     {
       "surface_form": "pcb",
@@ -115,7 +192,7 @@
       "identifiers": [],
       "strain": "Prochlorococcus MED4",
       "prominence": "peripheral",
-      "evidence": "genes such as pcb or hli10 in MED4, which encode the single light harvesting protein and one of the high-light-inducible proteins (Results, p5)"
+      "evidence": "\u201cgenes such as pcb or hli10 in MED4, which encode the single light harvesting protein and one of the high-light-inducible proteins\u201d (Results and discussion, p. 2060)"
     },
     {
       "surface_form": "hli10",
@@ -123,135 +200,7 @@
       "identifiers": [],
       "strain": "Prochlorococcus MED4",
       "prominence": "peripheral",
-      "evidence": "genes such as pcb or hli10 in MED4 (Results, p5)"
-    },
-    {
-      "surface_form": "PMED4_11782",
-      "gene_name": "",
-      "identifiers": [
-        "PMED4_11782"
-      ],
-      "strain": "Prochlorococcus MED4",
-      "prominence": "peripheral",
-      "evidence": "gTSS with most reads PMED4_11782 (cons. hyp., 482 reads) (Table 1, p5)"
-    },
-    {
-      "surface_form": "groES",
-      "gene_name": "groES",
-      "identifiers": [
-        "PMED4_16461"
-      ],
-      "strain": "Prochlorococcus MED4",
-      "prominence": "peripheral",
-      "evidence": "PMED4_16461 (groES, 93 670 reads) (Table 1, p5)"
-    },
-    {
-      "surface_form": "P9313_14931",
-      "gene_name": "psbD",
-      "identifiers": [
-        "P9313_14931"
-      ],
-      "strain": "Prochlorococcus MIT9313",
-      "prominence": "central",
-      "evidence": "P9313_14931 (psbD, 263 reads) (Table 1, p5)"
-    },
-    {
-      "surface_form": "smc",
-      "gene_name": "smc",
-      "identifiers": [
-        "P9313_20011"
-      ],
-      "strain": "Prochlorococcus MIT9313",
-      "prominence": "peripheral",
-      "evidence": "P9313_20011 (smc, 124 649 reads) (Table 1, p5)"
-    },
-    {
-      "surface_form": "clpB",
-      "gene_name": "clpB",
-      "identifiers": [
-        "PMED4_06291"
-      ],
-      "strain": "Prochlorococcus MED4",
-      "prominence": "peripheral",
-      "evidence": "aTSS with most reads asPMED4_06291 (clpB, 52 reads) (Table 1, p5)"
-    },
-    {
-      "surface_form": "PMED4_04671",
-      "gene_name": "",
-      "identifiers": [
-        "PMED4_04671"
-      ],
-      "strain": "Prochlorococcus MED4",
-      "prominence": "peripheral",
-      "evidence": "asPMED4_04671 (cons. hyp., 21 506 reads) (Table 1, p5)"
-    },
-    {
-      "surface_form": "priA",
-      "gene_name": "priA",
-      "identifiers": [
-        "P9313_16021"
-      ],
-      "strain": "Prochlorococcus MIT9313",
-      "prominence": "peripheral",
-      "evidence": "asP9313_16021 (priA, 184 reads) (Table 1, p5)"
-    },
-    {
-      "surface_form": "recG",
-      "gene_name": "recG",
-      "identifiers": [
-        "P9313_06941"
-      ],
-      "strain": "Prochlorococcus MIT9313",
-      "prominence": "peripheral",
-      "evidence": "asP9313_06941 (recG, 3542 reads) (Table 1, p5)"
-    },
-    {
-      "surface_form": "Yfr11",
-      "gene_name": "Yfr11",
-      "identifiers": [],
-      "strain": "Prochlorococcus MED4",
-      "prominence": "peripheral",
-      "evidence": "nTSS with most reads Yfr11 (1700 reads) (Table 1, p5)"
-    },
-    {
-      "surface_form": "Yfr16",
-      "gene_name": "Yfr16",
-      "identifiers": [],
-      "strain": "Prochlorococcus MED4",
-      "prominence": "peripheral",
-      "evidence": "nTSS with most reads Yfr16 (1 184 303 reads) (Table 1, p5)"
-    },
-    {
-      "surface_form": "Yfr103",
-      "gene_name": "Yfr103",
-      "identifiers": [],
-      "strain": "Prochlorococcus MIT9313",
-      "prominence": "peripheral",
-      "evidence": "nTSS with most reads Yfr103 (413 reads) (Table 1, p5)"
-    },
-    {
-      "surface_form": "Yfr2-5",
-      "gene_name": "Yfr2-5",
-      "identifiers": [],
-      "strain": "Prochlorococcus MIT9313",
-      "prominence": "peripheral",
-      "evidence": "nTSS with most reads Yfr2-5 (48 227 reads) (Table 1, p5)"
-    },
-    {
-      "surface_form": "Yfr23",
-      "gene_name": "Yfr23",
-      "identifiers": [],
-      "strain": "Prochlorococcus MED4",
-      "prominence": "peripheral",
-      "evidence": "including transfer-messenger RNA ... and the newly verified ncRNAs Yfr23 (MED4), Yfr102 and Yfr103 (MIT9313) (Results, p5)"
-    },
-    {
-      "surface_form": "Yfr102",
-      "gene_name": "Yfr102",
-      "identifiers": [],
-      "strain": "Prochlorococcus MIT9313",
-      "prominence": "peripheral",
-      "evidence": "the newly verified ncRNAs Yfr23 (MED4), Yfr102 and Yfr103 (MIT9313) (Results, p5)"
+      "evidence": "\u201cgenes such as pcb or hli10 in MED4\u201d (Results and discussion, p. 2060)"
     },
     {
       "surface_form": "psaC",
@@ -259,7 +208,7 @@
       "identifiers": [],
       "strain": "all",
       "prominence": "central",
-      "evidence": "photosynthesis-related genes ... photosystem I (psaC, psaD, psaE and psaF) (Results, p6)"
+      "evidence": "\u201cphotosystem I (psaC, psaD, psaE and psaF)\u201d (Conserved transcriptional start sites, p. 2061)"
     },
     {
       "surface_form": "psaD",
@@ -267,7 +216,7 @@
       "identifiers": [],
       "strain": "all",
       "prominence": "central",
-      "evidence": "photosystem I (psaC, psaD, psaE and psaF) (Results, p6)"
+      "evidence": "\u201cphotosystem I (psaC, psaD, psaE and psaF)\u201d (Conserved transcriptional start sites, p. 2061)"
     },
     {
       "surface_form": "psaE",
@@ -275,7 +224,7 @@
       "identifiers": [],
       "strain": "all",
       "prominence": "central",
-      "evidence": "photosystem I (psaC, psaD, psaE and psaF) (Results, p6)"
+      "evidence": "\u201cphotosystem I (psaC, psaD, psaE and psaF)\u201d (Conserved transcriptional start sites, p. 2061)"
     },
     {
       "surface_form": "psaF",
@@ -283,7 +232,15 @@
       "identifiers": [],
       "strain": "all",
       "prominence": "central",
-      "evidence": "photosystem I (psaC, psaD, psaE and psaF) (Results, p6)"
+      "evidence": "\u201cphotosystem I (psaC, psaD, psaE and psaF)\u201d (Conserved transcriptional start sites, p. 2061)"
+    },
+    {
+      "surface_form": "psbA",
+      "gene_name": "psbA",
+      "identifiers": [],
+      "strain": "all",
+      "prominence": "central",
+      "evidence": "\u201cphotosystem II (psbA, psbB, psbE, psbH, psbO and psb28)\u201d (Conserved transcriptional start sites, p. 2061)"
     },
     {
       "surface_form": "psbB",
@@ -291,7 +248,7 @@
       "identifiers": [],
       "strain": "all",
       "prominence": "central",
-      "evidence": "photosystem II (psbA, psbB, psbE, psbH, psbO and psb28) are found (Results, p6)"
+      "evidence": "\u201cphotosystem II (psbA, psbB, psbE, psbH, psbO and psb28)\u201d (Conserved transcriptional start sites, p. 2061)"
     },
     {
       "surface_form": "psbH",
@@ -299,7 +256,7 @@
       "identifiers": [],
       "strain": "all",
       "prominence": "central",
-      "evidence": "photosystem II (psbA, psbB, psbE, psbH, psbO and psb28) are found (Results, p6)"
+      "evidence": "\u201cphotosystem II (psbA, psbB, psbE, psbH, psbO and psb28)\u201d (Conserved transcriptional start sites, p. 2061)"
     },
     {
       "surface_form": "psbO",
@@ -307,7 +264,7 @@
       "identifiers": [],
       "strain": "all",
       "prominence": "central",
-      "evidence": "photosystem II (psbA, psbB, psbE, psbH, psbO and psb28) are found (Results, p6)"
+      "evidence": "\u201cphotosystem II (psbA, psbB, psbE, psbH, psbO and psb28)\u201d (Conserved transcriptional start sites, p. 2061)"
     },
     {
       "surface_form": "psb28",
@@ -315,7 +272,7 @@
       "identifiers": [],
       "strain": "all",
       "prominence": "central",
-      "evidence": "photosystem II (psbA, psbB, psbE, psbH, psbO and psb28) are found (Results, p6)"
+      "evidence": "\u201cphotosystem II (psbA, psbB, psbE, psbH, psbO and psb28)\u201d (Conserved transcriptional start sites, p. 2061)"
     },
     {
       "surface_form": "petE",
@@ -323,7 +280,7 @@
       "identifiers": [],
       "strain": "all",
       "prominence": "central",
-      "evidence": "Other genes in this category encode electron transfer proteins (petE, petH) (Results, p6)"
+      "evidence": "\u201cOther genes in this category encode electron transfer proteins (petE, petH)\u201d (Conserved transcriptional start sites, p. 2061)"
     },
     {
       "surface_form": "petH",
@@ -331,7 +288,7 @@
       "identifiers": [],
       "strain": "all",
       "prominence": "central",
-      "evidence": "Other genes in this category encode electron transfer proteins (petE, petH) (Results, p6)"
+      "evidence": "\u201cOther genes in this category encode electron transfer proteins (petE, petH)\u201d (Conserved transcriptional start sites, p. 2061)"
     },
     {
       "surface_form": "petB",
@@ -339,23 +296,27 @@
       "identifiers": [],
       "strain": "all",
       "prominence": "central",
-      "evidence": "and cytochrome b6/f complex components (petB) (Results, p6)"
+      "evidence": "\u201ccytochrome b6/f complex components (petB)\u201d (Conserved transcriptional start sites, p. 2061)"
     },
     {
       "surface_form": "Rps1a",
-      "gene_name": "rps1a",
-      "identifiers": [],
+      "gene_name": "Rps1a",
+      "identifiers": [
+        "Rps1a"
+      ],
       "strain": "all",
       "prominence": "central",
-      "evidence": "In many cyanobacteria, two homologous ribosomal S1 proteins Rps1a and Rps1b exist (Results, p6)"
+      "evidence": "\u201cRps1a proteins are more closely related to their orthologs than to their paralogous Rps1b protein.\u201d (Results and discussion, p. 2061)"
     },
     {
       "surface_form": "Rps1b",
-      "gene_name": "rps1b",
-      "identifiers": [],
+      "gene_name": "Rps1b",
+      "identifiers": [
+        "Rps1b"
+      ],
       "strain": "all",
       "prominence": "central",
-      "evidence": "In many cyanobacteria, two homologous ribosomal S1 proteins Rps1a and Rps1b exist (Results, p6)"
+      "evidence": "\u201cThe conservation of duplicated S1 proteins among cyanobacteria indicates an important role of Rps1b\u201d (Results and discussion, p. 2061)"
     },
     {
       "surface_form": "ruvB",
@@ -363,7 +324,7 @@
       "identifiers": [],
       "strain": "all",
       "prominence": "central",
-      "evidence": "The only exceptions are the ruvB, degT and the PMED4_05961/P9313_15281 homologs (Results, p6)"
+      "evidence": "\u201cThe only exceptions are the ruvB, degT and the PMED4_05961/P9313_15281 homologs\u201d (Leaderless transcripts, p. 2061)"
     },
     {
       "surface_form": "degT",
@@ -371,60 +332,98 @@
       "identifiers": [],
       "strain": "all",
       "prominence": "central",
-      "evidence": "The only exceptions are the ruvB, degT and the PMED4_05961/P9313_15281 homologs (Results, p6)"
+      "evidence": "\u201cThe only exceptions are the ruvB, degT and the PMED4_05961/P9313_15281 homologs\u201d (Leaderless transcripts, p. 2061)"
     },
     {
-      "surface_form": "PMED4_05961/P9313_15281",
-      "gene_name": "",
+      "surface_form": "carboxysome shell protein CsoS1d",
+      "gene_name": "CsoS1d",
       "identifiers": [
         "PMED4_05961",
-        "P9313_15281"
+        "CsoS1d"
       ],
-      "strain": "all",
+      "strain": "Prochlorococcus MED4",
       "prominence": "central",
-      "evidence": "PMED4_05961/P9313_15281 homologs, encoding ... carboxysome shell protein CsoS1d (Results, p6)"
+      "evidence": "\u201cthe PMED4_05961/P9313_15281 homologs\u201d and \u201ccarboxysome shell protein CsoS1d\u201d (Leaderless transcripts, pp. 2061\u20132062)"
     },
     {
-      "surface_form": "CsoS1d",
-      "gene_name": "csoS1d",
+      "surface_form": "carboxysome shell protein CsoS1d",
+      "gene_name": "CsoS1d",
       "identifiers": [
-        "PMED4_05961",
-        "P9313_15281"
+        "P9313_15281",
+        "CsoS1d"
       ],
-      "strain": "all",
+      "strain": "Prochlorococcus MIT9313",
       "prominence": "central",
-      "evidence": "PMED4_05961/P9313_15281 homologs, encoding ... carboxysome shell protein CsoS1d (Results, p6)"
+      "evidence": "\u201cthe PMED4_05961/P9313_15281 homologs\u201d and \u201ccarboxysome shell protein CsoS1d\u201d (Leaderless transcripts, pp. 2061\u20132062)"
     },
     {
-      "surface_form": "procA",
+      "surface_form": "prochlorosin (procA) genes",
       "gene_name": "procA",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9313",
+      "prominence": "central",
+      "evidence": "\u201c16 procA homologs possess a gTSS and at least one additional iTSS\u201d (Results and discussion, p. 2062)"
+    },
+    {
+      "surface_form": "procA1.4",
+      "gene_name": "procA1.4",
       "identifiers": [
-        "P9313_02811",
+        "procA1.4",
+        "P9313_02811"
+      ],
+      "strain": "Prochlorococcus MIT9313",
+      "prominence": "central",
+      "evidence": "\u201cthe N-terminal region of procA1.4 or the C-terminus including the iTSS gave distinct signals\u201d (Results and discussion, p. 2062; locus in Fig. 3)"
+    },
+    {
+      "surface_form": "procA2.3",
+      "gene_name": "procA2.3",
+      "identifiers": [
+        "procA2.3",
         "P9313_26751"
       ],
       "strain": "Prochlorococcus MIT9313",
       "prominence": "central",
-      "evidence": "Among those are TSS that are located within prochlorosin (procA) genes, of which 29 homologs exist in MIT9313 (Results, p7)"
+      "evidence": "\u201cThere are two procA genes\u2014procA2.3 and procA4.1\u2014that are transcribed from an iTSS only.\u201d (Results and discussion, p. 2063; locus in Fig. 3)"
     },
     {
-      "surface_form": "cynS",
+      "surface_form": "procA4.1",
+      "gene_name": "procA4.1",
+      "identifiers": [
+        "procA4.1"
+      ],
+      "strain": "Prochlorococcus MIT9313",
+      "prominence": "central",
+      "evidence": "\u201cThere are two procA genes\u2014procA2.3 and procA4.1\u2014that are transcribed from an iTSS only.\u201d (Results and discussion, p. 2063)"
+    },
+    {
+      "surface_form": "bifunctional lanthionine synthetase",
+      "gene_name": "",
+      "identifiers": [],
+      "strain": "unspecified",
+      "prominence": "peripheral",
+      "evidence": "\u201cposttranslational modification of the precursor peptide by the bifunctional lanthionine synthetase\u201d (Results and discussion, p. 2063)"
+    },
+    {
+      "surface_form": "CynS",
       "gene_name": "cynS",
       "identifiers": [
         "PMM0373"
       ],
       "strain": "Prochlorococcus MED4",
       "prominence": "central",
-      "evidence": "CynS (PMM0373) encodes a cyanase ... under nitrogen-limiting conditions, an asRNA of ~300 nt is induced (Results, p10)"
+      "evidence": "\u201cCynS (PMM0373) encodes a cyanase that converts cyanate to carbon dioxide and ammonia\u201d (Results and discussion, p. 2065)"
     },
     {
-      "surface_form": "YocE",
-      "gene_name": "desA",
+      "surface_form": "YocE (PMM1378, desA)",
+      "gene_name": "yocE",
       "identifiers": [
-        "PMM1378"
+        "PMM1378",
+        "desA"
       ],
       "strain": "Prochlorococcus MED4",
       "prominence": "central",
-      "evidence": "YocE (PMM1378, desA) encodes a fatty acid desaturase, type II (Results, p10)"
+      "evidence": "\u201cYocE (PMM1378, desA) encodes a fatty acid desaturase, type II\u201d (Results and discussion, p. 2065)"
     },
     {
       "surface_form": "psbY",
@@ -432,7 +431,7 @@
       "identifiers": [],
       "strain": "Prochlorococcus MIT9313",
       "prominence": "central",
-      "evidence": "The mRNA of the manganese-binding photosystem II protein Y, encoded by psbY, is covered by a 120-nt-long asRNA (Results, p10)"
+      "evidence": "\u201cThe mRNA of the manganese-binding photosystem II protein Y, encoded by psbY, is covered by a 120-nt-long asRNA\u201d (Results and discussion, p. 2065)"
     },
     {
       "surface_form": "gidA",
@@ -442,7 +441,7 @@
       ],
       "strain": "Prochlorococcus MIT9313",
       "prominence": "central",
-      "evidence": "PsbY and the gene immediately downstream, gidA (PMT1049, containing a NAD-binding domain), appear to be organized in a dicistron (Results, p10)"
+      "evidence": "\u201cPsbY and the gene immediately downstream, gidA (PMT1049, containing a NAD-binding domain), appear to be organized in a dicistron\u201d (Results and discussion, p. 2065)"
     },
     {
       "surface_form": "P9313_10131",
@@ -452,71 +451,45 @@
       ],
       "strain": "Prochlorococcus MIT9313",
       "prominence": "central",
-      "evidence": "An ~130-nt asRNA covers the 3 region of P9313_10131 ... decrease in the asRNA abundance under nitrogen starvation (Results, p10)"
-    },
-    {
-      "surface_form": "Yfr22",
-      "gene_name": "Yfr22",
-      "identifiers": [],
-      "strain": "Prochlorococcus MED4",
-      "prominence": "peripheral",
-      "evidence": "Verification of ncRNA candidates by northern blot hybridization ... yfr22 (Figure 5, p11)"
-    },
-    {
-      "surface_form": "Yfr24",
-      "gene_name": "Yfr24",
-      "identifiers": [],
-      "strain": "Prochlorococcus MED4",
-      "prominence": "peripheral",
-      "evidence": "Verification of ncRNA candidates ... yfr24 (Figure 5, p11)"
-    },
-    {
-      "surface_form": "Yfr25",
-      "gene_name": "Yfr25",
-      "identifiers": [],
-      "strain": "Prochlorococcus MED4",
-      "prominence": "peripheral",
-      "evidence": "Verification of ncRNA candidates ... yfr25 (Figure 5, p11)"
+      "evidence": "\u201cThe specific decrease in the asRNA abundance under nitrogen starvation suggests its involvement in the gene expression regulation of P9313_10131.\u201d (Results and discussion, p. 2065)"
     },
     {
       "surface_form": "Yfr26",
       "gene_name": "Yfr26",
-      "identifiers": [],
+      "identifiers": [
+        "Yfr26",
+        "yfr26"
+      ],
       "strain": "Prochlorococcus MED4",
-      "prominence": "peripheral",
-      "evidence": "homologs of the newly detected MED4 ncRNAs are restricted to the high-light clade ... for example, Yfr26 and Yfr27 (Results, p11)"
+      "prominence": "central",
+      "evidence": "\u201cor exclusively occur in MED4\u2014for example, Yfr26 and Yfr27.\u201d (Results and discussion, p. 2066)"
     },
     {
       "surface_form": "Yfr27",
       "gene_name": "Yfr27",
-      "identifiers": [],
+      "identifiers": [
+        "Yfr27",
+        "yfr27"
+      ],
       "strain": "Prochlorococcus MED4",
-      "prominence": "peripheral",
-      "evidence": "homologs of the newly detected MED4 ncRNAs ... Yfr26 and Yfr27 (Results, p11)"
+      "prominence": "central",
+      "evidence": "\u201cor exclusively occur in MED4\u2014for example, Yfr26 and Yfr27.\u201d (Results and discussion, p. 2066)"
     },
     {
-      "surface_form": "Yfr101",
-      "gene_name": "Yfr101",
+      "surface_form": "ribonuclease III",
+      "gene_name": "",
       "identifiers": [],
-      "strain": "Prochlorococcus MIT9313",
+      "strain": "all",
       "prominence": "peripheral",
-      "evidence": "Verification of ncRNA candidates by northern blot hybridization ... yfr101 (Figure 5, p11)"
+      "evidence": "\u201cperfect substrates for ribonuclease III, which recognizes double-stranded RNA\u201d (Conclusions, p. 2066)"
     },
     {
-      "surface_form": "Yfr104",
-      "gene_name": "Yfr104",
+      "surface_form": "ribonuclease E",
+      "gene_name": "",
       "identifiers": [],
-      "strain": "Prochlorococcus MIT9313",
+      "strain": "all",
       "prominence": "peripheral",
-      "evidence": "Verification of ncRNA candidates by northern blot hybridization ... yfr104 (Figure 5, p11)"
-    },
-    {
-      "surface_form": "Yfr105",
-      "gene_name": "Yfr105",
-      "identifiers": [],
-      "strain": "Prochlorococcus MIT9313",
-      "prominence": "peripheral",
-      "evidence": "Verification of ncRNA candidates by northern blot hybridization ... yfr105 (Figure 5, p11)"
+      "evidence": "\u201cribonuclease E (Stazic et al., 2011), which is the major ribonuclease in regulated mRNA ribolysis\u201d (Conclusions, p. 2066)"
     }
   ],
   "pathways": [
@@ -524,37 +497,43 @@
       "surface_form": "Photosynthesis",
       "kegg_pathway_id": "map00195",
       "prominence": "central",
-      "evidence": "photosynthesis-related genes were highly overrepresented in this group (Results, p6)"
-    },
-    {
-      "surface_form": "Nitrogen metabolism",
-      "kegg_pathway_id": "map00910",
-      "prominence": "peripheral",
-      "evidence": "genes that are involved in nutrient uptake, assimilation and metabolic functions (Introduction, p2)"
+      "evidence": "\u201cphotosynthesis-related genes were highly overrepresented in this group (enrichment score 7.54)\u201d (Conserved transcriptional start sites, p. 2061)"
     },
     {
       "surface_form": "Histidine metabolism",
       "kegg_pathway_id": "map00340",
       "prominence": "peripheral",
-      "evidence": "These classes include histidine metabolism (Results, p6)"
+      "evidence": "\u201cThese classes include histidine metabolism, aminoacyl-tRNA biosynthesis\u201d (Conserved transcriptional start sites, p. 2061)"
     },
     {
       "surface_form": "Aminoacyl-tRNA biosynthesis",
       "kegg_pathway_id": "map00970",
       "prominence": "peripheral",
-      "evidence": "These classes include histidine metabolism, aminoacyl-tRNA biosynthesis (Results, p6)"
-    },
-    {
-      "surface_form": "Oxidative phosphorylation",
-      "kegg_pathway_id": "map00190",
-      "prominence": "peripheral",
-      "evidence": "genes encoding subunits of the NAD(P)H-quinone oxidoreductase (Results, p6)"
+      "evidence": "\u201cThese classes include histidine metabolism, aminoacyl-tRNA biosynthesis\u201d (Conserved transcriptional start sites, p. 2061)"
     },
     {
       "surface_form": "Terpenoid backbone biosynthesis",
       "kegg_pathway_id": "map00900",
       "prominence": "peripheral",
-      "evidence": "and terpenoid backbone biosynthesis (Results, p6)"
+      "evidence": "\u201cterpenoid backbone biosynthesis, which reached enrichment scores between 3.5 and 1.4\u201d (Conserved transcriptional start sites, p. 2061)"
+    },
+    {
+      "surface_form": "Ribosome",
+      "kegg_pathway_id": "map03010",
+      "prominence": "central",
+      "evidence": "\u201cEspecially for the ribosomal proteins, the number of genes with similar transcript initiation is even higher\u201d (Conserved transcriptional start sites, p. 2061)"
+    },
+    {
+      "surface_form": "Prochlorosin maturation pathway",
+      "kegg_pathway_id": "",
+      "prominence": "central",
+      "evidence": "\u201cthe common maturation pathway starts with the posttranslational modification of the precursor peptide\u201d (Results and discussion, p. 2063)"
+    },
+    {
+      "surface_form": "RNA degradation",
+      "kegg_pathway_id": "map03018",
+      "prominence": "peripheral",
+      "evidence": "\u201ca high substrate availability for ribonuclease might lead to enhanced RNA turnover rates\u201d (Conclusions, p. 2066)"
     }
   ]
 }

@@ -6,49 +6,84 @@
       "Synechococcus WH7803",
       "Ruegeria pomeroyi DSS-3"
     ],
-    "model": "gpt-4.1",
-    "self_assessment": "high",
-    "assessment_notes": "All gene and pathway mentions are directly from the main text and tables. Some gene names (e.g., glnA, gltB, gdhA) are inferred from standard nomenclature but are explicitly referenced in the figure legend.",
-    "uncaptured_identifiers": "some",
-    "uncaptured_identifiers_note": "Supplementary tables may contain additional locus tags and protein IDs not discussed in the main text or Table 2.",
-    "extracted_at": "2026-06-04T10:13:19.559322",
-    "input_tokens": 20692,
-    "output_tokens": 2396,
+    "model": "gpt-6.2-sol",
+    "n_chunks": 1,
+    "chunk_pages": 15,
+    "self_assessment": "medium",
+    "uncaptured_identifiers": "many",
+    "uncaptured_identifiers_note": "Table 2 prints numerous RefSeq accessions and locus tags for proteins not named in the narrative; Figure 5 also contains figure-only protein labels.",
+    "extracted_at": "2026-11-29T11:10:26.201765",
+    "input_tokens": 33269,
+    "output_tokens": 3967,
     "resolution": {
-      "gene_records": 17,
-      "genes_resolved": 11,
+      "gene_records": 21,
+      "genes_resolved": 13,
       "gene_methods": {
-        "multi:v": 11,
-        "unresolved": 6
+        "locus_tag:v": 2,
+        "multi:v": 10,
+        "unresolved": 8,
+        "multi_ci:v": 1
       },
-      "pathway_records": 9,
-      "pathways_resolved": 4,
+      "pathway_records": 14,
+      "pathways_resolved": 12,
       "pathway_methods": {
-        "id": 4,
-        "unresolved": 5
+        "id": 12,
+        "unresolved": 2
       },
       "paper_strains": [
         "Synechococcus WH7803",
         "Ruegeria pomeroyi DSS-3"
       ],
-      "captured_identifiers": 9,
+      "captured_identifiers": 16,
       "truncated_identifiers": 0,
       "truncated_examples": [],
       "unresolved_reasons": {
-        "lookup_miss": 2,
-        "descriptive_only": 4
+        "descriptive_only": 6,
+        "lookup_miss": 2
       }
     }
   },
   "genes": [
     {
-      "surface_form": "Pyruvate kinase",
+      "surface_form": "P1017",
+      "gene_name": "",
+      "identifiers": [
+        "P1017",
+        "SynWH7803_1017",
+        "YP_001224740.1"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cthe two most abundantly increased proteins, P1017 and P1706\u201d (Results, p. 3; identifiers in Table 2, p. 4)",
+      "mention_strain": "Synechococcus WH7803",
+      "strain": "Synechococcus WH7803",
+      "locus_tag": "SynWH7803_1017",
+      "resolved_from": "SynWH7803_1017",
+      "resolution_method": "locus_tag:v"
+    },
+    {
+      "surface_form": "P1706",
+      "gene_name": "",
+      "identifiers": [
+        "P1706",
+        "SynWH7803_1706",
+        "YP_001225429.1"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cP1017 and P1706 (38.7- and 6.3-fold increase in co-culture, respectively)\u201d (Results, p. 3; identifiers in Table 2, p. 4)",
+      "mention_strain": "Synechococcus WH7803",
+      "strain": "Synechococcus WH7803",
+      "locus_tag": "SynWH7803_1706",
+      "resolved_from": "SynWH7803_1706",
+      "resolution_method": "locus_tag:v"
+    },
+    {
+      "surface_form": "pyruvate kinase",
       "gene_name": "",
       "identifiers": [
         "YP_001224941.1"
       ],
-      "prominence": "peripheral",
-      "evidence": "increase in proteins involved in pyruvate and oxaloacetate biosynthesis from phosphoenolpyruvate (that is, pyruvate kinase and phosphoenolpyruvate carboxylase), favouring the citric acid cycle (Results, p3)",
+      "prominence": "central",
+      "evidence": "\u201cpyruvate kinase and phosphoenolpyruvate carboxylase), favouring the citric acid cycle\u201d (Results, p. 3; identifier in Table 2, p. 4)",
       "mention_strain": "Synechococcus WH7803",
       "strain": "Synechococcus WH7803",
       "locus_tag": "SynWH7803_1218",
@@ -56,13 +91,13 @@
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "Phosphoenolpyruvate carboxylase",
+      "surface_form": "phosphoenolpyruvate carboxylase",
       "gene_name": "",
       "identifiers": [
         "YP_001224177.1"
       ],
-      "prominence": "peripheral",
-      "evidence": "increase in proteins involved in pyruvate and oxaloacetate biosynthesis from phosphoenolpyruvate (that is, pyruvate kinase and phosphoenolpyruvate carboxylase), favouring the citric acid cycle (Results, p3)",
+      "prominence": "central",
+      "evidence": "\u201cpyruvate kinase and phosphoenolpyruvate carboxylase), favouring the citric acid cycle\u201d (Results, p. 3; identifier in Table 2, p. 4)",
       "mention_strain": "Synechococcus WH7803",
       "strain": "Synechococcus WH7803",
       "locus_tag": "SynWH7803_0454",
@@ -70,27 +105,13 @@
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "Putative multicopper oxidase",
-      "gene_name": "",
-      "identifiers": [
-        "YP_001224671.1"
-      ],
-      "prominence": "peripheral",
-      "evidence": "Other proteins with an increased abundance in the presence of R. pomeroyi included ... a multi-copper oxidase (Table 2, Results, p3)",
-      "mention_strain": "Synechococcus WH7803",
-      "strain": "Synechococcus WH7803",
-      "locus_tag": "SynWH7803_0948",
-      "resolved_from": "YP_001224671.1",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "Twitching motility protein",
+      "surface_form": "twitching motility protein",
       "gene_name": "",
       "identifiers": [
         "YP_001225564.1"
       ],
       "prominence": "peripheral",
-      "evidence": "Other proteins with an increased abundance in the presence of R. pomeroyi included those involved in twitching motility (Table 2, Results, p3)",
+      "evidence": "\u201cincluded those involved in twitching motility, amino-acid transport\u201d (Results, p. 3; identifier in Table 2, p. 4)",
       "mention_strain": "Synechococcus WH7803",
       "strain": "Synechococcus WH7803",
       "locus_tag": "SynWH7803_1841",
@@ -98,13 +119,65 @@
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "ABC-type amino acid transport system",
+      "surface_form": "glucose-methanol-choline-like oxidoreductase",
+      "gene_name": "",
+      "identifiers": [
+        "YP_001224435.1"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201ca glucose-methanol-choline-like oxidoreductase and a multi-copper oxidase\u201d (Results, p. 3; identifier in Table 2, p. 4)",
+      "mention_strain": "Synechococcus WH7803",
+      "strain": "Synechococcus WH7803",
+      "locus_tag": "SynWH7803_0712",
+      "resolved_from": "YP_001224435.1",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "multi-copper oxidase",
+      "gene_name": "",
+      "identifiers": [
+        "YP_001224671.1"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201ca glucose-methanol-choline-like oxidoreductase and a multi-copper oxidase\u201d (Results, p. 3; identifier in Table 2, p. 4)",
+      "mention_strain": "Synechococcus WH7803",
+      "strain": "Synechococcus WH7803",
+      "locus_tag": "SynWH7803_0948",
+      "resolved_from": "YP_001224671.1",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "glutamate synthase",
+      "gene_name": "",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cammonium assimilation via glutamate synthase and ammonium ligase\u201d (Results, p. 3)",
+      "mention_strain": "Synechococcus WH7803",
+      "strain": "Synechococcus WH7803",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "ammonium ligase",
+      "gene_name": "",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cammonium assimilation via glutamate synthase and ammonium ligase\u201d (Results, p. 3)",
+      "mention_strain": "Synechococcus WH7803",
+      "strain": "Synechococcus WH7803",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "ABC-type amino-acid transporter",
       "gene_name": "",
       "identifiers": [
         "YP_001225795.1"
       ],
       "prominence": "central",
-      "evidence": "The 3.6-fold increase in abundance of a Synechococcus ABC-type amino-acid transporter ... in the presence of the heterotroph (Results, p3)",
+      "evidence": "\u201cThe 3.6-fold increase in abundance of a Synechococcus ABC-type amino-acid transporter\u201d (Results, p. 3; identifier in Table 2, p. 4)",
       "mention_strain": "Synechococcus WH7803",
       "strain": "Synechococcus WH7803",
       "locus_tag": "SynWH7803_2072",
@@ -112,125 +185,11 @@
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "Glutamine synthase",
-      "gene_name": "glnA",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "increase in proteins involved in ammonium assimilation via glutamate synthase and ammonium ligase (Results, p3; Fig. 5 legend)",
-      "mention_strain": "Synechococcus WH7803",
-      "strain": "Synechococcus WH7803",
-      "locus_tag": "SynWH7803_1347",
-      "resolved_from": "glnA",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "Glutamate synthase",
-      "gene_name": "gltB",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "increase in proteins involved in ammonium assimilation via glutamate synthase and ammonium ligase (Results, p3; Fig. 5 legend)",
-      "mention_strain": "Synechococcus WH7803",
-      "strain": "Synechococcus WH7803",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "Glutamate dehydrogenase",
-      "gene_name": "gdhA",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "Fig. 5 schematic: GdhA, glutamate dehydrogenase, involved in nitrogen assimilation (Fig. 5 legend)",
-      "mention_strain": "Synechococcus WH7803",
-      "strain": "Synechococcus WH7803",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "PhoB regulon",
-      "gene_name": "phoB",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "R. pomeroyi showed increased production of the PhoB regulon (24\u00d7), alkaline phosphatases (PhoD, 31\u00d7; PhoX, 2\u00d7), phosphate ABC transporter (3\u20137\u00d7) (Results, p5)",
-      "mention_strain": "Ruegeria pomeroyi DSS-3",
-      "strain": "Ruegeria pomeroyi DSS-3",
-      "locus_tag": "SPO1953",
-      "resolved_from": "phoB",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "Alkaline phosphatases (PhoD, PhoX)",
+      "surface_form": "iron-specific periplasmic binding protein",
       "gene_name": "",
       "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "R. pomeroyi showed increased production of the PhoB regulon (24\u00d7), alkaline phosphatases (PhoD, 31\u00d7; PhoX, 2\u00d7) (Results, p5)",
-      "mention_strain": "Ruegeria pomeroyi DSS-3",
-      "strain": "Ruegeria pomeroyi DSS-3",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "Phosphate ABC transporter",
-      "gene_name": "",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "R. pomeroyi showed increased production of ... phosphate ABC transporter (3\u20137\u00d7) (Results, p5)",
-      "mention_strain": "Ruegeria pomeroyi DSS-3",
-      "strain": "Ruegeria pomeroyi DSS-3",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "Phosphonate transport and metabolism",
-      "gene_name": "",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "R. pomeroyi showed increased production of ... phosphonate transport and metabolism (up to 57\u00d7) (Results, p5)",
-      "mention_strain": "Ruegeria pomeroyi DSS-3",
-      "strain": "Ruegeria pomeroyi DSS-3",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "Potential phosphorus stress-induced porins",
-      "gene_name": "",
-      "identifiers": [
-        "YP_001225958.1",
-        "YP_001225959.1"
-      ],
-      "prominence": "peripheral",
-      "evidence": "high amounts of potential phosphorus stress-induced porins (YP_001225958.1 and YP_001225959.1, 5.3% and 1.0%, respectively) (Results, p5)",
-      "mention_strain": "Synechococcus WH7803",
-      "strain": "Synechococcus WH7803",
-      "locus_tag": "SynWH7803_2235",
-      "resolved_from": "YP_001225958.1",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "Potential phosphorus stress-induced porins",
-      "gene_name": "",
-      "identifiers": [
-        "YP_001225958.1",
-        "YP_001225959.1"
-      ],
-      "prominence": "peripheral",
-      "evidence": "high amounts of potential phosphorus stress-induced porins (YP_001225958.1 and YP_001225959.1, 5.3% and 1.0%, respectively) (Results, p5)",
-      "mention_strain": "Synechococcus WH7803",
-      "strain": "Synechococcus WH7803",
-      "locus_tag": "SynWH7803_2236",
-      "resolved_from": "YP_001225959.1",
-      "resolution_method": "multi:v"
-    },
-    {
-      "surface_form": "Periplasmic binding protein component of an ABC transport system for phosphate",
-      "gene_name": "",
-      "identifiers": [],
-      "prominence": "peripheral",
-      "evidence": "a periplasmic binding protein component of an ABC transport system for phosphate (0.9%; Supplementary Table 5) (Results, p5)",
+      "evidence": "\u201ctwo periplasmic binding proteins specific for amino acids and iron\u201d (Results, p. 3)",
       "mention_strain": "Synechococcus WH7803",
       "strain": "Synechococcus WH7803",
       "locus_tag": null,
@@ -243,8 +202,8 @@
       "identifiers": [
         "YP_165509.1"
       ],
-      "prominence": "peripheral",
-      "evidence": "sn-glycerol-3-phosphate ABC transporter (YP_165509.1) was also highly represented (over 2% NSAF) (Results, p3)",
+      "prominence": "central",
+      "evidence": "\u201cthe sn-glycerol-3-phosphate ABC transporter (YP_165509.1) was also highly represented\u201d (Results, p. 3)",
       "mention_strain": "Ruegeria pomeroyi DSS-3",
       "strain": "Ruegeria pomeroyi DSS-3",
       "locus_tag": "SPO0240",
@@ -252,101 +211,246 @@
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "Major outer membrane porin",
+      "surface_form": "major outer membrane porin",
       "gene_name": "",
       "identifiers": [
         "YP_168626.1"
       ],
       "prominence": "peripheral",
-      "evidence": "major outer membrane porin (YP_168626.1, 16.2% NSAF) (Results, p3)",
+      "evidence": "\u201cthe major outer membrane porin (YP_168626.1, 16.2% NSAF)\u201d (Results, p. 3)",
       "mention_strain": "Ruegeria pomeroyi DSS-3",
       "strain": "Ruegeria pomeroyi DSS-3",
       "locus_tag": "SPO3430",
       "resolved_from": "YP_168626.1",
       "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "potential phosphorus stress-induced porin YP_001225958.1",
+      "gene_name": "",
+      "identifiers": [
+        "YP_001225958.1"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cpotential phosphorus stress-induced porins (YP_001225958.1 and YP_001225959.1, 5.3% and 1.0%, respectively)\u201d (Results, p. 5)",
+      "mention_strain": "Synechococcus WH7803",
+      "strain": "Synechococcus WH7803",
+      "locus_tag": "SynWH7803_2235",
+      "resolved_from": "YP_001225958.1",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "potential phosphorus stress-induced porin YP_001225959.1",
+      "gene_name": "",
+      "identifiers": [
+        "YP_001225959.1"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cpotential phosphorus stress-induced porins (YP_001225958.1 and YP_001225959.1, 5.3% and 1.0%, respectively)\u201d (Results, p. 5)",
+      "mention_strain": "Synechococcus WH7803",
+      "strain": "Synechococcus WH7803",
+      "locus_tag": "SynWH7803_2236",
+      "resolved_from": "YP_001225959.1",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "periplasmic binding protein component of an ABC transport system for phosphate",
+      "gene_name": "",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201ca periplasmic binding protein component of an ABC transport system for phosphate\u201d (Results, p. 5)",
+      "mention_strain": "Synechococcus WH7803",
+      "strain": "Synechococcus WH7803",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "PhoB regulon",
+      "gene_name": "PhoB",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201cR. pomeroyi showed increased production of the PhoB regulon\u201d (Results, p. 5)",
+      "mention_strain": "Ruegeria pomeroyi DSS-3",
+      "strain": "Ruegeria pomeroyi DSS-3",
+      "locus_tag": "SPO1953",
+      "resolved_from": "PhoB",
+      "resolution_method": "multi_ci:v"
+    },
+    {
+      "surface_form": "alkaline phosphatase PhoD",
+      "gene_name": "PhoD",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201calkaline phosphatases (PhoD, 31\u00d7; PhoX, 2\u00d7)\u201d (Results, p. 5)",
+      "mention_strain": "Ruegeria pomeroyi DSS-3",
+      "strain": "Ruegeria pomeroyi DSS-3",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "alkaline phosphatase PhoX",
+      "gene_name": "PhoX",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201calkaline phosphatases (PhoD, 31\u00d7; PhoX, 2\u00d7)\u201d (Results, p. 5)",
+      "mention_strain": "Ruegeria pomeroyi DSS-3",
+      "strain": "Ruegeria pomeroyi DSS-3",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "formate dehydrogenase",
+      "gene_name": "",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201cC1 metabolism (formate dehydrogenase, up to 337\u00d7 and carbon monoxide dehydrogenase, 3\u00d7)\u201d (Results, p. 7)",
+      "mention_strain": "Ruegeria pomeroyi DSS-3",
+      "strain": "Ruegeria pomeroyi DSS-3",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "carbon monoxide dehydrogenase",
+      "gene_name": "",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201cC1 metabolism (formate dehydrogenase, up to 337\u00d7 and carbon monoxide dehydrogenase, 3\u00d7)\u201d (Results, p. 7)",
+      "mention_strain": "Ruegeria pomeroyi DSS-3",
+      "strain": "Ruegeria pomeroyi DSS-3",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
     }
   ],
   "pathways": [
     {
       "surface_form": "Photosynthesis",
-      "kegg_pathway_id_raw": "ko00195",
+      "kegg_pathway_id_raw": "map00195",
       "prominence": "central",
-      "evidence": "Almost 45% of Synechococcus sp. WH7803 protein abundance has a direct role in photosynthesis or CO2 fixation (Results, p2)",
+      "evidence": "\u201c43.5% of the cellular proteins dedicated to photosynthesis and CO\u2082 fixation\u201d (Results, p. 5)",
       "pathway_id": "ko00195",
       "pathway_name": "photosynthesis",
       "resolution_method": "id"
     },
     {
-      "surface_form": "Carbon fixation",
-      "kegg_pathway_id_raw": "ko00710",
+      "surface_form": "Carbon fixation in photosynthetic organisms",
+      "kegg_pathway_id_raw": "map00710",
       "prominence": "central",
-      "evidence": "Almost 45% of Synechococcus sp. WH7803 protein abundance has a direct role in photosynthesis or CO2 fixation (Results, p2)",
+      "evidence": "\u201cphotosynthesis and CO\u2082 fixation (\u223c50% of the proteome) under all culture conditions tested\u201d (Discussion, p. 8)",
       "pathway_id": "ko00710",
       "pathway_name": "carbon fixation by calvin cycle",
       "resolution_method": "id"
     },
     {
-      "surface_form": "Citric acid cycle (TCA cycle)",
-      "kegg_pathway_id_raw": "ko00020",
-      "prominence": "peripheral",
-      "evidence": "increase in proteins involved in pyruvate and oxaloacetate biosynthesis from phosphoenolpyruvate ... favouring the citric acid cycle (Results, p3)",
-      "pathway_id": "ko00020",
-      "pathway_name": "citrate cycle (tca cycle)",
-      "resolution_method": "id"
-    },
-    {
       "surface_form": "Oxidative phosphorylation",
-      "kegg_pathway_id_raw": "ko00190",
+      "kegg_pathway_id_raw": "map00190",
       "prominence": "peripheral",
-      "evidence": "This percentage increases when other processes directly linked to photosynthesis and CO2 fixation are included (for example, ATP synthase complex, oxidative phosphorylation...) (Results, p2)",
+      "evidence": "\u201cATP synthase complex, oxidative phosphorylation or biosynthetic pathways of tetrapyrrole ring systems\u201d (Results, p. 2)",
       "pathway_id": "ko00190",
       "pathway_name": "oxidative phosphorylation",
       "resolution_method": "id"
     },
     {
-      "surface_form": "Biosynthetic pathways of tetrapyrrole ring systems",
+      "surface_form": "Porphyrin metabolism",
+      "kegg_pathway_id_raw": "map00860",
+      "prominence": "peripheral",
+      "evidence": "\u201cbiosynthetic pathways of tetrapyrrole ring systems\u201d (Results, p. 2)",
+      "pathway_id": "ko00860",
+      "pathway_name": "porphyrin metabolism",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "Citrate cycle (TCA cycle)",
+      "kegg_pathway_id_raw": "map00020",
+      "prominence": "central",
+      "evidence": "\u201cfavouring the citric acid cycle, when R. pomeroyi was present\u201d (Results, p. 3)",
+      "pathway_id": "ko00020",
+      "pathway_name": "citrate cycle (tca cycle)",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "Nitrogen metabolism",
+      "kegg_pathway_id_raw": "map00910",
+      "prominence": "central",
+      "evidence": "\u201cammonium assimilation via glutamate synthase and ammonium ligase, the shutdown of alternative pathways for acquiring nitrogen\u201d (Results, p. 3)",
+      "pathway_id": "ko00910",
+      "pathway_name": "nitrogen metabolism",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "ABC transporters",
+      "kegg_pathway_id_raw": "map02010",
+      "prominence": "central",
+      "evidence": "\u201cperiplasmic binding protein component of an ABC transport system for phosphate\u201d (Results, p. 5)",
+      "pathway_id": "ko02010",
+      "pathway_name": "abc transporters",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "Biosynthesis of cofactors",
+      "kegg_pathway_id_raw": "map01240",
+      "prominence": "central",
+      "evidence": "\u201ca reduction in the abundance of enzymes involved in vitamin and cofactor biosynthesis was observed in the presence of the heterotroph\u201d (Results, p. 5)",
+      "pathway_id": "ko01240",
+      "pathway_name": "biosynthesis of cofactors",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "nucleic acid metabolism",
       "kegg_pathway_id_raw": "",
       "prominence": "peripheral",
-      "evidence": "This percentage increases when other processes directly linked to photosynthesis and CO2 fixation are included (for example, ATP synthase complex, oxidative phosphorylation or biosynthetic pathways of tetrapyrrole ring systems) (Results, p2)",
+      "evidence": "\u201cvitamin/cofactor and nucleic acid metabolism was observed in co-culture\u201d (Results, p. 3)",
       "pathway_id": null,
       "pathway_name": null,
       "resolution_method": "unresolved"
     },
     {
-      "surface_form": "Amino acid transport",
+      "surface_form": "Phosphonate and phosphinate metabolism",
+      "kegg_pathway_id_raw": "map00440",
+      "prominence": "central",
+      "evidence": "\u201cphosphate ABC transporter (3\u20137\u00d7) and phosphonate transport and metabolism (up to 57\u00d7)\u201d (Results, p. 5)",
+      "pathway_id": "ko00440",
+      "pathway_name": "phosphonate and phosphinate metabolism",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "C1 metabolism",
       "kegg_pathway_id_raw": "",
       "prominence": "peripheral",
-      "evidence": "increase in abundance of two periplasmic binding proteins specific for amino acids and iron (Results, p3)",
+      "evidence": "\u201cC1 metabolism (formate dehydrogenase, up to 337\u00d7 and carbon monoxide dehydrogenase, 3\u00d7)\u201d (Results, p. 7)",
       "pathway_id": null,
       "pathway_name": null,
       "resolution_method": "unresolved"
     },
     {
-      "surface_form": "Iron transport",
-      "kegg_pathway_id_raw": "",
+      "surface_form": "Benzoate degradation",
+      "kegg_pathway_id_raw": "map00362",
       "prominence": "peripheral",
-      "evidence": "increase in abundance of two periplasmic binding proteins specific for amino acids and iron (Results, p3)",
-      "pathway_id": null,
-      "pathway_name": null,
-      "resolution_method": "unresolved"
+      "evidence": "\u201cor benzoate catabolism (3\u20138\u00d7)\u201d (Results, p. 7)",
+      "pathway_id": "ko00362",
+      "pathway_name": "benzoate degradation",
+      "resolution_method": "id"
     },
     {
-      "surface_form": "Vitamin/cofactor biosynthesis",
-      "kegg_pathway_id_raw": "",
-      "prominence": "peripheral",
-      "evidence": "reduction in the abundance of enzymes involved in vitamin and cofactor biosynthesis was observed in the presence of the heterotroph (Results, p5)",
-      "pathway_id": null,
-      "pathway_name": null,
-      "resolution_method": "unresolved"
+      "surface_form": "Thiamine metabolism",
+      "kegg_pathway_id_raw": "map00730",
+      "prominence": "central",
+      "evidence": "\u201cthe anabolic pathways for thiamine and biotin were strongly decreased (up to 59\u00d7 and 4\u00d7, respectively)\u201d (Results, p. 7)",
+      "pathway_id": "ko00730",
+      "pathway_name": "thiamine metabolism",
+      "resolution_method": "id"
     },
     {
-      "surface_form": "Phosphonate transport and metabolism",
-      "kegg_pathway_id_raw": "",
-      "prominence": "peripheral",
-      "evidence": "R. pomeroyi showed increased production of ... phosphonate transport and metabolism (up to 57\u00d7) (Results, p5)",
-      "pathway_id": null,
-      "pathway_name": null,
-      "resolution_method": "unresolved"
+      "surface_form": "Biotin metabolism",
+      "kegg_pathway_id_raw": "map00780",
+      "prominence": "central",
+      "evidence": "\u201cthe anabolic pathways for thiamine and biotin were strongly decreased (up to 59\u00d7 and 4\u00d7, respectively)\u201d (Results, p. 7)",
+      "pathway_id": "ko00780",
+      "pathway_name": "biotin metabolism",
+      "resolution_method": "id"
     }
   ]
 }

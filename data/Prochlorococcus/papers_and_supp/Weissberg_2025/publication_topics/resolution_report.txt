@@ -1,17 +1,28 @@
 Topics resolution report: Weissberg 2025
 Strains: ['Alteromonas macleodii HOT1A3', 'Prochlorococcus MED4']
 
-Genes:    16/16 resolved (100.0%)
-  methods: multi:v=1, tier1:v=15
-Pathways: 9/11 resolved (81.8%)
-  methods: id=9, unresolved=2
+Genes:    5/8 resolved (62.5%)
+  methods: multi:v=1, tier1:v=4, unresolved=3
+Pathways: 16/24 resolved (66.7%)
+  methods: id=15, name=1, unresolved=8
 
-Captured identifiers: 15  (truncated/bare-number: 0)
-Unresolved gene reasons: {}
+Captured identifiers: 4  (truncated/bare-number: 0)
+Unresolved gene reasons: {'lookup_miss': 1, 'descriptive_only': 2}
     descriptive_only = function/enzyme phrase, no symbol or id (paper style)
     truncated_id_only = bare locus number, recoverable via strain prefix
     lookup_miss       = had a name/full id but no mapping match
 
-Unresolved pathway mentions (2):
+Unresolved gene mentions (3):
+  - katG  [lookup_miss]  strain=Prochlorococcus MED4
+  - High-light inducible proteins  [descriptive_only]  strain=Prochlorococcus MED4
+  - HLIP  [descriptive_only]  strain=Prochlorococcus MED4
+
+Unresolved pathway mentions (8):
   - Translation  (raw id=—)
-  - Transporters  (raw id=ko02000)
+  - Genetic information processing  (raw id=—)
+  - Membrane transport  (raw id=—)
+  - Cell motility  (raw id=—)
+  - Carbohydrate metabolism  (raw id=—)
+  - Amino acid metabolism  (raw id=—)
+  - Glycan biosynthesis and metabolism  (raw id=—)
+  - amino acids  (raw id=—)

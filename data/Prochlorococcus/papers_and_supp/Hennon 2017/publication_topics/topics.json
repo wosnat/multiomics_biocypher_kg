@@ -6,58 +6,80 @@
       "Prochlorococcus MIT9312",
       "Alteromonas macleodii EZ55"
     ],
-    "model": "gpt-4.1",
+    "model": "gpt-6.2-sol",
     "n_chunks": 1,
     "chunk_pages": 15,
     "self_assessment": "high",
     "uncaptured_identifiers": "some",
-    "uncaptured_identifiers_note": "Supplementary Tables 2-4 may list additional locus tags or gene IDs not included here; main text and figures do not provide all locus tags.",
-    "extracted_at": "2026-06-04T15:54:20.210586",
-    "input_tokens": 18121,
-    "output_tokens": 1622
+    "uncaptured_identifiers_note": "Figure 2b prints the abbreviated locus number 0548 for a gene not individually discussed in the prose; the cited supplementary tables were not supplied.",
+    "extracted_at": "2026-11-29T09:46:54.449844",
+    "input_tokens": 27643,
+    "output_tokens": 2992
   },
   "genes": [
-    {
-      "surface_form": "catalase",
-      "gene_name": "",
-      "identifiers": [],
-      "strain": "Alteromonas macleodii EZ55",
-      "prominence": "central",
-      "evidence": "Transcriptome analysis of Alteromonas in co-culture with Prochlorococcus revealed decreased expression of the catalase gene, known to be critical in relieving oxidative stress in Prochlorococcus by removing hydrogen peroxide. (Abstract, p1)"
-    },
     {
       "surface_form": "high light inducible (hli) genes",
       "gene_name": "hli",
       "identifiers": [],
       "strain": "Prochlorococcus MIT9312",
       "prominence": "central",
-      "evidence": "significant expression changes of high light inducible (hli) genes resulted from shifts in O2:CO2 ratio (Bagby and Chisholm, 2015) (Introduction, p2)"
+      "evidence": "\u201cThere were significant decreases in expression of high light inducible (hli) genes from genomic islands in response to elevated CO2\u201d (Results and Discussion, p. 525)"
     },
     {
-      "surface_form": "carbon fixation operon",
-      "gene_name": "",
-      "identifiers": [
-        "csoS1D",
-        "csoS1",
-        "RbcL",
-        "RbcS",
-        "csoS2",
-        "csoSCA",
-        "csoS4A",
-        "csoS4B",
-        "0548"
-      ],
+      "surface_form": "csoS1D",
+      "gene_name": "csoS1D",
+      "identifiers": [],
       "strain": "Prochlorococcus MIT9312",
       "prominence": "central",
-      "evidence": "Whole-transcriptome analysis of Prochlorococcus revealed decreased expression of the carbon fixation operon, including carboxysome subunits (Abstract, p1; Results, p6; Figure 2b)"
+      "evidence": "\u201cdecreased expression of the carboxysome subunits csoS1D, csoS1, and csoS2 and csoSCA were statistically significant\u201d (Results and Discussion, p. 525)"
+    },
+    {
+      "surface_form": "csoS1",
+      "gene_name": "csoS1",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9312",
+      "prominence": "central",
+      "evidence": "\u201cdecreased expression of the carboxysome subunits csoS1D, csoS1, and csoS2 and csoSCA were statistically significant\u201d (Results and Discussion, p. 525)"
+    },
+    {
+      "surface_form": "csoS2",
+      "gene_name": "csoS2",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9312",
+      "prominence": "central",
+      "evidence": "\u201cdecreased expression of the carboxysome subunits csoS1D, csoS1, and csoS2 and csoSCA were statistically significant\u201d (Results and Discussion, p. 525)"
+    },
+    {
+      "surface_form": "csoSCA",
+      "gene_name": "csoSCA",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9312",
+      "prominence": "central",
+      "evidence": "\u201cOne of the significantly differentially expressed carboxysome subunit genes, csoSCA, also functions as a carbonic anhydrase\u201d (Results and Discussion, p. 525)"
+    },
+    {
+      "surface_form": "Rubisco large subunit (RbcL)",
+      "gene_name": "RbcL",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9312",
+      "prominence": "central",
+      "evidence": "\u201cNot all genes in the carbon fixation operon met our threshold for significant differential expression, including the Rubisco subunits\u201d (Results and Discussion, p. 525; Fig. 2b names RbcL)"
+    },
+    {
+      "surface_form": "Rubisco small subunit (RbcS)",
+      "gene_name": "RbcS",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9312",
+      "prominence": "central",
+      "evidence": "\u201cNot all genes in the carbon fixation operon met our threshold for significant differential expression, including the Rubisco subunits\u201d (Results and Discussion, p. 525; Fig. 2b names RbcS)"
     },
     {
       "surface_form": "bicarbonate transporter genes",
       "gene_name": "",
       "identifiers": [],
       "strain": "Prochlorococcus MIT9312",
-      "prominence": "peripheral",
-      "evidence": "There was no significant change in expression of the bicarbonate transporter genes (Supplementary Table 2) (Results, p6)"
+      "prominence": "central",
+      "evidence": "\u201cThere was no significant change in expression of the bicarbonate transporter genes\u201d (Results and Discussion, p. 525)"
     },
     {
       "surface_form": "co-culture responsive gene 1 (CCRG1)",
@@ -65,88 +87,123 @@
       "identifiers": [],
       "strain": "Prochlorococcus MIT9312",
       "prominence": "central",
-      "evidence": "A Prochlorococcus gene of unknown function, termed co-culture responsive gene 1 (CCRG1)...had the highest fold increase under elevated CO2 (Results, p7)"
+      "evidence": "\u201cco-culture responsive gene 1 (CCRG1) by Aharonovich and Sher (2016), had the highest fold increase under elevated CO2\u201d (Results and Discussion, p. 526)"
+    },
+    {
+      "surface_form": "catalase gene",
+      "gene_name": "",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9312",
+      "prominence": "central",
+      "evidence": "\u201cMIT9312 lacks the catalase gene\u201d (Introduction, p. 521; explicitly reported as absent)"
+    },
+    {
+      "surface_form": "catalase",
+      "gene_name": "",
+      "identifiers": [],
+      "strain": "Alteromonas macleodii EZ55",
+      "prominence": "central",
+      "evidence": "\u201ccatalase, had significantly lower expression in Alteromonas in co-culture with Prochlorococcus under elevated CO2\u201d (Results and Discussion, p. 529)"
     },
     {
       "surface_form": "Ohr family peroxiredoxin",
       "gene_name": "",
       "identifiers": [],
       "strain": "Alteromonas macleodii EZ55",
-      "prominence": "peripheral",
-      "evidence": "there was a significant decrease in the expression of the Ohr family peroxiredoxin (Supplementary Tables 3 and 4), which is thought to degrade organic peroxides (Results, p10)"
+      "prominence": "central",
+      "evidence": "\u201cthere was a significant decrease in the expression of the Ohr family peroxiredoxin\u201d (Results and Discussion, p. 529)"
     },
     {
-      "surface_form": "superoxide dismutase genes (Cu/Zn SOD and Ni SOD)",
-      "gene_name": "",
-      "identifiers": [
-        "Cu/Zn SOD",
-        "Ni SOD"
-      ],
-      "strain": "Alteromonas macleodii EZ55",
-      "prominence": "peripheral",
-      "evidence": "two superoxide dismutase genes (Cu/Zn SOD and Ni SOD) responsible for the conversion of superoxide to hydrogen peroxide...had significantly increased expression in Alteromonas in co-culture with Prochlorococcus (Results, p10)"
-    },
-    {
-      "surface_form": "tryptophan biosynthesis operon",
+      "surface_form": "Cu/Zn SOD",
       "gene_name": "",
       "identifiers": [],
       "strain": "Alteromonas macleodii EZ55",
-      "prominence": "peripheral",
-      "evidence": "only certain amino-acid metabolic pathways in Alteromonas had lower expression, including putative tryptophan, histidine and glutamate biosynthesis operons (Results, p9; Figure 4a)"
+      "prominence": "central",
+      "evidence": "\u201ctwo superoxide dismutase genes (Cu/Zn SOD and Ni SOD) responsible for the conversion of superoxide to hydrogen peroxide\u201d (Results and Discussion, p. 529)"
     },
     {
-      "surface_form": "histidine biosynthesis operon",
+      "surface_form": "Ni SOD",
       "gene_name": "",
       "identifiers": [],
       "strain": "Alteromonas macleodii EZ55",
-      "prominence": "peripheral",
-      "evidence": "only certain amino-acid metabolic pathways in Alteromonas had lower expression, including putative tryptophan, histidine and glutamate biosynthesis operons (Results, p9; Figure 4a)"
+      "prominence": "central",
+      "evidence": "\u201ctwo superoxide dismutase genes (Cu/Zn SOD and Ni SOD) responsible for the conversion of superoxide to hydrogen peroxide\u201d (Results and Discussion, p. 529)"
     },
     {
-      "surface_form": "glutamate biosynthesis operon",
-      "gene_name": "",
+      "surface_form": "TonB-dependent transporters and related genes (tonB)",
+      "gene_name": "tonB",
       "identifiers": [],
       "strain": "Alteromonas macleodii EZ55",
-      "prominence": "peripheral",
-      "evidence": "only certain amino-acid metabolic pathways in Alteromonas had lower expression, including putative tryptophan, histidine and glutamate biosynthesis operons (Results, p9; Figure 4a)"
+      "prominence": "central",
+      "evidence": "\u201cchemotaxis-related genes and TonB-dependent transporters were overrepresented in genes with significantly increased transcript abundance under elevated CO2\u201d (Results and Discussion, p. 528; symbol in Fig. 5)"
     }
   ],
   "pathways": [
     {
-      "surface_form": "carbon fixation",
-      "kegg_pathway_id": "ko00710",
+      "surface_form": "Carbon fixation in photosynthetic organisms",
+      "kegg_pathway_id": "map00710",
       "prominence": "central",
-      "evidence": "decreased expression of the carbon fixation operon, including carboxysome subunits (Abstract, p1; Results, p6)"
+      "evidence": "\u201cthere was an approximately twofold decrease in transcripts of an apparent carbon fixation operon\u201d (Results and Discussion, p. 525)"
     },
     {
-      "surface_form": "amino acid metabolism",
-      "kegg_pathway_id": "ko00250",
+      "surface_form": "Photorespiration",
+      "kegg_pathway_id": "",
       "prominence": "peripheral",
-      "evidence": "Gene sets with lower expression under elevated CO2 included carbon, fatty acid and amino-acid metabolism (Results, p9; Figure 4b)"
+      "evidence": "\u201cThe functions of these genes are not known, but are potentially involved in photorespiration or the oxidative stress response\u201d (Results and Discussion, p. 525)"
     },
     {
-      "surface_form": "fatty acid metabolism",
-      "kegg_pathway_id": "ko00071",
-      "prominence": "peripheral",
-      "evidence": "Gene sets with lower expression under elevated CO2 included carbon, fatty acid and amino-acid metabolism (Results, p9; Figure 4b)"
+      "surface_form": "Carbon metabolism",
+      "kegg_pathway_id": "map01200",
+      "prominence": "central",
+      "evidence": "\u201cGene sets with lower expression under elevated CO2 included carbon, fatty acid and amino-acid metabolism\u201d (Results and Discussion, pp. 527\u2013528)"
     },
     {
-      "surface_form": "ribosome",
-      "kegg_pathway_id": "ko03010",
-      "prominence": "peripheral",
-      "evidence": "Ribosomal genes...were overrepresented in genes with significantly increased transcript abundance under elevated CO2 (Results, p9; Figure 4b)"
+      "surface_form": "Fatty acid metabolism",
+      "kegg_pathway_id": "map01212",
+      "prominence": "central",
+      "evidence": "\u201cGene sets with lower expression under elevated CO2 included carbon, fatty acid and amino-acid metabolism\u201d (Results and Discussion, pp. 527\u2013528)"
     },
     {
-      "surface_form": "chemotaxis",
-      "kegg_pathway_id": "ko02030",
-      "prominence": "peripheral",
-      "evidence": "chemotaxis-related genes...were overrepresented in genes with significantly increased transcript abundance under elevated CO2 (Results, p9; Figure 4b)"
+      "surface_form": "Amino acid metabolism",
+      "kegg_pathway_id": "",
+      "prominence": "central",
+      "evidence": "\u201cGene sets with lower expression under elevated CO2 included carbon, fatty acid and amino-acid metabolism\u201d (Results and Discussion, pp. 527\u2013528)"
     },
     {
-      "surface_form": "flagellar assembly",
-      "kegg_pathway_id": "ko02040",
+      "surface_form": "Tryptophan biosynthesis",
+      "kegg_pathway_id": "map00400",
       "prominence": "peripheral",
-      "evidence": "flagellar genes...were overrepresented in genes with significantly increased transcript abundance under elevated CO2 (Results, p9; Figure 4b)"
+      "evidence": "\u201cincluding putative tryptophan, histidine and glutamate biosynthesis operons\u201d (Results and Discussion, p. 528)"
+    },
+    {
+      "surface_form": "Histidine biosynthesis",
+      "kegg_pathway_id": "map00340",
+      "prominence": "peripheral",
+      "evidence": "\u201cincluding putative tryptophan, histidine and glutamate biosynthesis operons\u201d (Results and Discussion, p. 528)"
+    },
+    {
+      "surface_form": "Glutamate biosynthesis",
+      "kegg_pathway_id": "map00250",
+      "prominence": "peripheral",
+      "evidence": "\u201cincluding putative tryptophan, histidine and glutamate biosynthesis operons\u201d (Results and Discussion, p. 528)"
+    },
+    {
+      "surface_form": "Ribosome",
+      "kegg_pathway_id": "map03010",
+      "prominence": "central",
+      "evidence": "\u201cRibosomal genes, chemotaxis-related genes and TonB-dependent transporters were overrepresented in genes with significantly increased transcript abundance under elevated CO2\u201d (Results and Discussion, p. 528)"
+    },
+    {
+      "surface_form": "Bacterial chemotaxis",
+      "kegg_pathway_id": "map02030",
+      "prominence": "central",
+      "evidence": "\u201cribosomes for protein assembly, and chemotaxis and flagellar genes for motility\u201d (Results and Discussion, p. 530)"
+    },
+    {
+      "surface_form": "Flagellar assembly",
+      "kegg_pathway_id": "map02040",
+      "prominence": "central",
+      "evidence": "\u201cribosomes for protein assembly, and chemotaxis and flagellar genes for motility\u201d (Results and Discussion, p. 530)"
     }
   ]
 }

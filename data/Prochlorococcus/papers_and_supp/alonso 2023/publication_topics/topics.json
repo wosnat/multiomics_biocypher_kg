@@ -1,0 +1,848 @@
+{
+  "metadata": {
+    "paper": "Alonso-Saez 2023",
+    "doi": null,
+    "strains": [
+      "Prochlorococcus MIT9301"
+    ],
+    "model": "gpt-6.2-sol",
+    "n_chunks": 1,
+    "chunk_pages": 15,
+    "self_assessment": "high",
+    "uncaptured_identifiers": "some",
+    "uncaptured_identifiers_note": "Figure 3A\u2013B prints five locus tags for figure-only regulators; the supplementary gene tables are referenced but not included in the supplied text.",
+    "extracted_at": "2026-11-29T10:02:43.236587",
+    "input_tokens": 31138,
+    "output_tokens": 8065
+  },
+  "genes": [
+    {
+      "surface_form": "psbA",
+      "gene_name": "psbA",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "central",
+      "evidence": "\u201cthe high expression of psbA transcripts under all temperature conditions\u201d (Discussion, p. 9)"
+    },
+    {
+      "surface_form": "psbC",
+      "gene_name": "psbC",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "central",
+      "evidence": "\u201cother PSII components (psbACD [described above]), which were not differentially expressed during daytime\u201d (Results, p. 7)"
+    },
+    {
+      "surface_form": "psbD",
+      "gene_name": "psbD",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "central",
+      "evidence": "\u201cactively expressed genes of PS II (psbA and psbD) did not show any significant trend along the in situ thermal gradient\u201d (Results, p. 8)"
+    },
+    {
+      "surface_form": "psbBJH",
+      "gene_name": "psbB",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "central",
+      "evidence": "\u201cincluding psbBJH and the oxygen-evolving complex protein psbO\u201d (Results, p. 7, on declining expression toward Tmin)"
+    },
+    {
+      "surface_form": "psbJ",
+      "gene_name": "psbJ",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "central",
+      "evidence": "\u201cother PS II components (psbJ) were positively correlated with temperature in both the experimental and in situ data sets\u201d (Results, p. 8)"
+    },
+    {
+      "surface_form": "psbBJH",
+      "gene_name": "psbH",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "central",
+      "evidence": "\u201cincluding psbBJH and the oxygen-evolving complex protein psbO\u201d (Results, p. 7, on declining expression toward Tmin)"
+    },
+    {
+      "surface_form": "psbO",
+      "gene_name": "psbO",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "central",
+      "evidence": "\u201cthe oxygen-evolving complex protein psbO) showed a gradual decrease in expression\u201d (Results, p. 7)"
+    },
+    {
+      "surface_form": "psaABDEFKL",
+      "gene_name": "psaA",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "central",
+      "evidence": "\u201cthe downregulation of PS I genes at cold temperature was clearly observed both in the experimental and in situ data sets\u201d (Results, p. 8; psaA in Fig. 5)"
+    },
+    {
+      "surface_form": "psaABDEFKL",
+      "gene_name": "psaB",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "central",
+      "evidence": "\u201cthe downregulation of PS I genes at cold temperature was clearly observed both in the experimental and in situ data sets\u201d (Results, p. 8; psaB in Fig. 5)"
+    },
+    {
+      "surface_form": "psaABDEFKL",
+      "gene_name": "psaD",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "central",
+      "evidence": "\u201cthe expression of all components of the PS I complex (psaABDEFKL)\u201d (Results, p. 7, on declining expression toward Tmin)"
+    },
+    {
+      "surface_form": "psaABDEFKL",
+      "gene_name": "psaE",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "central",
+      "evidence": "\u201cthe expression of all components of the PS I complex (psaABDEFKL)\u201d (Results, p. 7, on declining expression toward Tmin)"
+    },
+    {
+      "surface_form": "psaABDEFKL",
+      "gene_name": "psaF",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "central",
+      "evidence": "\u201cthe downregulation of PS I genes at cold temperature was clearly observed both in the experimental and in situ data sets\u201d (Results, p. 8; psaF in Fig. 5)"
+    },
+    {
+      "surface_form": "psaABDEFKL",
+      "gene_name": "psaK",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "central",
+      "evidence": "\u201cthe expression of all components of the PS I complex (psaABDEFKL)\u201d (Results, p. 7, on declining expression toward Tmin)"
+    },
+    {
+      "surface_form": "psaABDEFKL",
+      "gene_name": "psaL",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "central",
+      "evidence": "\u201cthe expression of all components of the PS I complex (psaABDEFKL)\u201d (Results, p. 7, on declining expression toward Tmin)"
+    },
+    {
+      "surface_form": "petACGNM",
+      "gene_name": "petA",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "central",
+      "evidence": "\u201ceither cluster B (petACGNM) or cluster A (petBEDH), implying a nonuniform transcriptional thermal response\u201d (Results, p. 7)"
+    },
+    {
+      "surface_form": "petACGNM",
+      "gene_name": "petC",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "central",
+      "evidence": "\u201ceither cluster B (petACGNM) or cluster A (petBEDH), implying a nonuniform transcriptional thermal response\u201d (Results, p. 7)"
+    },
+    {
+      "surface_form": "petACGNM",
+      "gene_name": "petG",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "central",
+      "evidence": "\u201ceither cluster B (petACGNM) or cluster A (petBEDH), implying a nonuniform transcriptional thermal response\u201d (Results, p. 7)"
+    },
+    {
+      "surface_form": "petACGNM",
+      "gene_name": "petN",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "central",
+      "evidence": "\u201ceither cluster B (petACGNM) or cluster A (petBEDH), implying a nonuniform transcriptional thermal response\u201d (Results, p. 7)"
+    },
+    {
+      "surface_form": "petACGNM",
+      "gene_name": "petM",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "central",
+      "evidence": "\u201ceither cluster B (petACGNM) or cluster A (petBEDH), implying a nonuniform transcriptional thermal response\u201d (Results, p. 7)"
+    },
+    {
+      "surface_form": "petBEDH",
+      "gene_name": "petB",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "central",
+      "evidence": "\u201ceither cluster B (petACGNM) or cluster A (petBEDH), implying a nonuniform transcriptional thermal response\u201d (Results, p. 7)"
+    },
+    {
+      "surface_form": "petBEDH",
+      "gene_name": "petE",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "central",
+      "evidence": "\u201ceither cluster B (petACGNM) or cluster A (petBEDH), implying a nonuniform transcriptional thermal response\u201d (Results, p. 7)"
+    },
+    {
+      "surface_form": "petBEDH",
+      "gene_name": "petD",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "central",
+      "evidence": "\u201ceither cluster B (petACGNM) or cluster A (petBEDH), implying a nonuniform transcriptional thermal response\u201d (Results, p. 7)"
+    },
+    {
+      "surface_form": "petBEDH",
+      "gene_name": "petH",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "central",
+      "evidence": "\u201ceither cluster B (petACGNM) or cluster A (petBEDH), implying a nonuniform transcriptional thermal response\u201d (Results, p. 7)"
+    },
+    {
+      "surface_form": "plastoquinol terminal oxidase (PTOX)",
+      "gene_name": "",
+      "identifiers": [
+        "PTOX"
+      ],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "central",
+      "evidence": "\u201cMIT9301 also upregulated the plastoquinol terminal oxidase (PTOX) at the Tmin\u201d (Discussion, p. 9)"
+    },
+    {
+      "surface_form": "rbcL",
+      "gene_name": "rbcL",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "central",
+      "evidence": "\u201cthe RuBisCO enzyme (rbcL) or an ammonium transporter (amt), which reached average values above two mRNA transcripts per cell\u201d (Results, p. 4)"
+    },
+    {
+      "surface_form": "rbcLS",
+      "gene_name": "rbcS",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "peripheral",
+      "evidence": "\u201cCluster A included genes related to C fixation and assimilation, such as RuBisCO (rbcLS)\u201d (Results, p. 4)"
+    },
+    {
+      "surface_form": "csoS2",
+      "gene_name": "csoS2",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "peripheral",
+      "evidence": "\u201cCO2 transporters (csoS2), carboxysome shell proteins (ccmK)\u201d (Results, p. 4)"
+    },
+    {
+      "surface_form": "ccmK",
+      "gene_name": "ccmK",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "peripheral",
+      "evidence": "\u201ccarboxysome shell proteins (ccmK)\u201d (Results, p. 4, Cluster A)"
+    },
+    {
+      "surface_form": "gap2",
+      "gene_name": "gap2",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "peripheral",
+      "evidence": "\u201cthe Calvin cycle (e.g., gap2, tktA, glpX, pgk, and cbbA)\u201d (Results, p. 4)"
+    },
+    {
+      "surface_form": "tktA",
+      "gene_name": "tktA",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "peripheral",
+      "evidence": "\u201cthe Calvin cycle (e.g., gap2, tktA, glpX, pgk, and cbbA)\u201d (Results, p. 4)"
+    },
+    {
+      "surface_form": "glpX",
+      "gene_name": "glpX",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "peripheral",
+      "evidence": "\u201cthe Calvin cycle (e.g., gap2, tktA, glpX, pgk, and cbbA)\u201d (Results, p. 4)"
+    },
+    {
+      "surface_form": "pgk",
+      "gene_name": "pgk",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "peripheral",
+      "evidence": "\u201cthe Calvin cycle (e.g., gap2, tktA, glpX, pgk, and cbbA)\u201d (Results, p. 4)"
+    },
+    {
+      "surface_form": "cbbA",
+      "gene_name": "cbbA",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "peripheral",
+      "evidence": "\u201cthe Calvin cycle (e.g., gap2, tktA, glpX, pgk, and cbbA)\u201d (Results, p. 4)"
+    },
+    {
+      "surface_form": "glgABC",
+      "gene_name": "glgA",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "peripheral",
+      "evidence": "\u201cglycogen synthesis (glgABC), consistently expressed during daytime along the thermal gradient\u201d (Results, p. 4)"
+    },
+    {
+      "surface_form": "glgABC",
+      "gene_name": "glgB",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "peripheral",
+      "evidence": "\u201cglycogen synthesis (glgABC), consistently expressed during daytime along the thermal gradient\u201d (Results, p. 4)"
+    },
+    {
+      "surface_form": "glgABC",
+      "gene_name": "glgC",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "peripheral",
+      "evidence": "\u201cglycogen synthesis (glgABC), consistently expressed during daytime along the thermal gradient\u201d (Results, p. 4)"
+    },
+    {
+      "surface_form": "glgP",
+      "gene_name": "glgP",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "peripheral",
+      "evidence": "\u201cthe mobilization of energy storage (i.e., glycogen degradation, glgP)\u201d (Results, pp. 4\u20135, on cold upregulation)"
+    },
+    {
+      "surface_form": "atpADE",
+      "gene_name": "atpA",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "peripheral",
+      "evidence": "\u201cThis cluster also included ATP synthesis genes (atpADE)\u201d (Results, p. 4, Cluster A)"
+    },
+    {
+      "surface_form": "atpADE",
+      "gene_name": "atpD",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "peripheral",
+      "evidence": "\u201cThis cluster also included ATP synthesis genes (atpADE)\u201d (Results, p. 4, Cluster A)"
+    },
+    {
+      "surface_form": "atpADE",
+      "gene_name": "atpE",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "peripheral",
+      "evidence": "\u201cThis cluster also included ATP synthesis genes (atpADE)\u201d (Results, p. 4, Cluster A)"
+    },
+    {
+      "surface_form": "cyoB",
+      "gene_name": "cyoB",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "peripheral",
+      "evidence": "\u201cCluster E included genes related to catabolic consumption (cyoB and ndhD)\u201d (Results, p. 4)"
+    },
+    {
+      "surface_form": "ndhD",
+      "gene_name": "ndhD",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "peripheral",
+      "evidence": "\u201cCluster E included genes related to catabolic consumption (cyoB and ndhD)\u201d (Results, p. 4)"
+    },
+    {
+      "surface_form": "dnaA",
+      "gene_name": "dnaA",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "peripheral",
+      "evidence": "\u201cDNA replication (dnaA, nrdJ, and gyrB)\u201d (Results, p. 4, Cluster E)"
+    },
+    {
+      "surface_form": "nrdJ",
+      "gene_name": "nrdJ",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "peripheral",
+      "evidence": "\u201cDNA replication (dnaA, nrdJ, and gyrB)\u201d (Results, p. 4, Cluster E)"
+    },
+    {
+      "surface_form": "gyrB",
+      "gene_name": "gyrB",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "peripheral",
+      "evidence": "\u201cDNA replication (dnaA, nrdJ, and gyrB)\u201d (Results, p. 4, Cluster E)"
+    },
+    {
+      "surface_form": "ftsZYQ",
+      "gene_name": "ftsZ",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "peripheral",
+      "evidence": "\u201ccell division (ftsZYQ)\u201d (Results, p. 4, Cluster E)"
+    },
+    {
+      "surface_form": "ftsZYQ",
+      "gene_name": "ftsY",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "peripheral",
+      "evidence": "\u201ccell division (ftsZYQ)\u201d (Results, p. 4, Cluster E)"
+    },
+    {
+      "surface_form": "ftsZYQ",
+      "gene_name": "ftsQ",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "peripheral",
+      "evidence": "\u201ccell division (ftsZYQ)\u201d (Results, p. 4, Cluster E)"
+    },
+    {
+      "surface_form": "tal",
+      "gene_name": "tal",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "peripheral",
+      "evidence": "\u201cthe pentose phosphate pathway (tal, gnd, and zwf), all of them upregulated at nighttime\u201d (Results, p. 4)"
+    },
+    {
+      "surface_form": "gnd",
+      "gene_name": "gnd",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "peripheral",
+      "evidence": "\u201cthe pentose phosphate pathway (tal, gnd, and zwf), all of them upregulated at nighttime\u201d (Results, p. 4)"
+    },
+    {
+      "surface_form": "zwf",
+      "gene_name": "zwf",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "peripheral",
+      "evidence": "\u201cthe pentose phosphate pathway (tal, gnd, and zwf), all of them upregulated at nighttime\u201d (Results, p. 4)"
+    },
+    {
+      "surface_form": "groEL/groES",
+      "gene_name": "groEL",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "central",
+      "evidence": "\u201cthe expression of the chaperones groEL/groES, grpE, and htpG was strongly upregulated at the Tmin only during daytime\u201d (Results, p. 4)"
+    },
+    {
+      "surface_form": "groEL/groES",
+      "gene_name": "groES",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "central",
+      "evidence": "\u201cthe expression of the chaperones groEL/groES, grpE, and htpG was strongly upregulated at the Tmin only during daytime\u201d (Results, p. 4)"
+    },
+    {
+      "surface_form": "grpE",
+      "gene_name": "grpE",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "central",
+      "evidence": "\u201cthe expression of the chaperones groEL/groES, grpE, and htpG was strongly upregulated at the Tmin only during daytime\u201d (Results, p. 4)"
+    },
+    {
+      "surface_form": "htpG",
+      "gene_name": "htpG",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "central",
+      "evidence": "\u201cthe expression of the chaperones groEL/groES, grpE, and htpG was strongly upregulated at the Tmin only during daytime\u201d (Results, p. 4)"
+    },
+    {
+      "surface_form": "dnaK",
+      "gene_name": "dnaK",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "peripheral",
+      "evidence": "\u201ccellular chaperones (groES/groES, dnaK, and clpBCP)\u201d (Results, p. 4)"
+    },
+    {
+      "surface_form": "clpBCP",
+      "gene_name": "clpB",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "peripheral",
+      "evidence": "\u201ccellular chaperones (groES/groES, dnaK, and clpBCP)\u201d (Results, p. 4)"
+    },
+    {
+      "surface_form": "clpBCP",
+      "gene_name": "clpC",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "peripheral",
+      "evidence": "\u201ccellular chaperones (groES/groES, dnaK, and clpBCP)\u201d (Results, p. 4)"
+    },
+    {
+      "surface_form": "clpBCP",
+      "gene_name": "clpP",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "peripheral",
+      "evidence": "\u201ccellular chaperones (groES/groES, dnaK, and clpBCP)\u201d (Results, p. 4)"
+    },
+    {
+      "surface_form": "desA",
+      "gene_name": "desA",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "peripheral",
+      "evidence": "\u201cfatty acid desaturases (desA and desC)\u201d (Results, p. 4, cold stress clusters)"
+    },
+    {
+      "surface_form": "desC",
+      "gene_name": "desC",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "peripheral",
+      "evidence": "\u201cfatty acid desaturases (desA and desC)\u201d (Results, p. 4, cold stress clusters)"
+    },
+    {
+      "surface_form": "recA",
+      "gene_name": "recA",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "peripheral",
+      "evidence": "\u201cmechanisms against oxidative damage, such as DNA repair (recA and ruvB)\u201d (Results, p. 4)"
+    },
+    {
+      "surface_form": "ruvB",
+      "gene_name": "ruvB",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "peripheral",
+      "evidence": "\u201cmechanisms against oxidative damage, such as DNA repair (recA and ruvB)\u201d (Results, p. 4)"
+    },
+    {
+      "surface_form": "sod",
+      "gene_name": "sod",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "peripheral",
+      "evidence": "\u201csuperoxide dismutase (sod)\u201d (Results, p. 4, on defenses against oxidative damage)"
+    },
+    {
+      "surface_form": "pds",
+      "gene_name": "pds",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "peripheral",
+      "evidence": "\u201cthe synthesis of antioxidant compounds like carotenoids (pds and crtBH) and rubredoxin (rub)\u201d (Results, p. 4)"
+    },
+    {
+      "surface_form": "crtBH",
+      "gene_name": "crtB",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "peripheral",
+      "evidence": "\u201cthe synthesis of antioxidant compounds like carotenoids (pds and crtBH) and rubredoxin (rub)\u201d (Results, p. 4)"
+    },
+    {
+      "surface_form": "crtBH",
+      "gene_name": "crtH",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "peripheral",
+      "evidence": "\u201cthe synthesis of antioxidant compounds like carotenoids (pds and crtBH) and rubredoxin (rub)\u201d (Results, p. 4)"
+    },
+    {
+      "surface_form": "rub",
+      "gene_name": "rub",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "peripheral",
+      "evidence": "\u201cthe synthesis of antioxidant compounds like carotenoids (pds and crtBH) and rubredoxin (rub)\u201d (Results, p. 4)"
+    },
+    {
+      "surface_form": "glyA",
+      "gene_name": "glyA",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "peripheral",
+      "evidence": "\u201cthe increase in the [mRNA] of amino acid synthesis genes (glyA, serA, and leuA)\u201d (Results, p. 5)"
+    },
+    {
+      "surface_form": "serA",
+      "gene_name": "serA",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "peripheral",
+      "evidence": "\u201cthe increase in the [mRNA] of amino acid synthesis genes (glyA, serA, and leuA)\u201d (Results, p. 5)"
+    },
+    {
+      "surface_form": "leuA",
+      "gene_name": "leuA",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "peripheral",
+      "evidence": "\u201cthe increase in the [mRNA] of amino acid synthesis genes (glyA, serA, and leuA)\u201d (Results, p. 5)"
+    },
+    {
+      "surface_form": "infABC",
+      "gene_name": "infA",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "peripheral",
+      "evidence": "\u201ctranslation initiation factors (infABC) and N acquisition genes\u201d (Results, p. 5, on cold upregulation)"
+    },
+    {
+      "surface_form": "infABC",
+      "gene_name": "infB",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "peripheral",
+      "evidence": "\u201ctranslation initiation factors (infABC) and N acquisition genes\u201d (Results, p. 5, on cold upregulation)"
+    },
+    {
+      "surface_form": "infABC",
+      "gene_name": "infC",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "peripheral",
+      "evidence": "\u201ctranslation initiation factors (infABC) and N acquisition genes\u201d (Results, p. 5, on cold upregulation)"
+    },
+    {
+      "surface_form": "ntcA",
+      "gene_name": "ntcA",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "central",
+      "evidence": "\u201cthe global nitrogen regulatory protein gene ntcA, glnA, and urea transporter genes\u201d (Results, p. 7, on daytime cold upregulation)"
+    },
+    {
+      "surface_form": "glnA",
+      "gene_name": "glnA",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "central",
+      "evidence": "\u201cthe global nitrogen regulatory protein gene ntcA, glnA, and urea transporter genes\u201d (Results, p. 7, on daytime cold upregulation)"
+    },
+    {
+      "surface_form": "urea transporter genes",
+      "gene_name": "urtA",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "peripheral",
+      "evidence": "\u201cthe global nitrogen regulatory protein gene ntcA, glnA, and urea transporter genes\u201d (Results, p. 7; urtA is the transporter gene labeled in Fig. 3D)"
+    },
+    {
+      "surface_form": "amt",
+      "gene_name": "amt",
+      "identifiers": [
+        "amtB"
+      ],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "central",
+      "evidence": "\u201cthe ammonium transporter (amt) and urease (ureABC) genes\u201d (Results, p. 7, on daytime cold upregulation; ammonium transporter labeled amtB in Fig. 2)"
+    },
+    {
+      "surface_form": "ureABC",
+      "gene_name": "ureA",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "peripheral",
+      "evidence": "\u201cthe ammonium transporter (amt) and urease (ureABC) genes\u201d (Results, p. 7, on daytime cold upregulation)"
+    },
+    {
+      "surface_form": "ureABC",
+      "gene_name": "ureB",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "peripheral",
+      "evidence": "\u201cthe ammonium transporter (amt) and urease (ureABC) genes\u201d (Results, p. 7, on daytime cold upregulation)"
+    },
+    {
+      "surface_form": "ureABC",
+      "gene_name": "ureC",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "peripheral",
+      "evidence": "\u201cthe ammonium transporter (amt) and urease (ureABC) genes\u201d (Results, p. 7, on daytime cold upregulation)"
+    },
+    {
+      "surface_form": "pstABC",
+      "gene_name": "pstA",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "peripheral",
+      "evidence": "\u201cthe high-affinity ABC transporter pstABC genes were upregulated under cold conditions at night\u201d (Results, p. 7)"
+    },
+    {
+      "surface_form": "pstABC",
+      "gene_name": "pstB",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "peripheral",
+      "evidence": "\u201cthe high-affinity ABC transporter pstABC genes were upregulated under cold conditions at night\u201d (Results, p. 7)"
+    },
+    {
+      "surface_form": "pstABC",
+      "gene_name": "pstC",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "peripheral",
+      "evidence": "\u201cthe high-affinity ABC transporter pstABC genes were upregulated under cold conditions at night\u201d (Results, p. 7)"
+    },
+    {
+      "surface_form": "pstS",
+      "gene_name": "pstS",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "peripheral",
+      "evidence": "\u201cboth copies of the periplasmic phosphate binding protein (pstS) showed maximum expression values around the Topt during daytime\u201d (Results, p. 7)"
+    },
+    {
+      "surface_form": "kaiBC",
+      "gene_name": "kaiB",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "central",
+      "evidence": "\u201cthe day-night expression patterns of the circadian clock kaiBC genes were also impaired at the Tmin\u201d (Results, p. 7)"
+    },
+    {
+      "surface_form": "kaiBC",
+      "gene_name": "kaiC",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "central",
+      "evidence": "\u201cthe day-night expression patterns of the circadian clock kaiBC genes were also impaired at the Tmin\u201d (Results, p. 7)"
+    },
+    {
+      "surface_form": "rpoD",
+      "gene_name": "rpoD",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "central",
+      "evidence": "\u201cregulatory proteins that modulate the cellular response to daily light fluctuations in cyanobacteria, including sigma factors (rpoD)\u201d (Discussion, p. 9)"
+    },
+    {
+      "surface_form": "NblS",
+      "gene_name": "nblS",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "central",
+      "evidence": "\u201cthe NblS-RpaB two-component system\u201d (Discussion, p. 9, on variable expression at Tmin; gene symbol in Fig. 3B)"
+    },
+    {
+      "surface_form": "RpaB",
+      "gene_name": "rpaB",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "central",
+      "evidence": "\u201cthe NblS-RpaB two-component system\u201d (Discussion, p. 9, on variable expression at Tmin; gene symbol in Fig. 3B)"
+    },
+    {
+      "surface_form": "SasA",
+      "gene_name": "sasA",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "central",
+      "evidence": "\u201cthe SasA-RpaA clock output system\u201d (Discussion, p. 9, on variable expression at Tmin; gene symbol in Fig. 3B)"
+    },
+    {
+      "surface_form": "RpaA",
+      "gene_name": "rpaA",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "central",
+      "evidence": "\u201cthe SasA-RpaA clock output system\u201d (Discussion, p. 9, on variable expression at Tmin; gene symbol in Fig. 3B)"
+    },
+    {
+      "surface_form": "rne",
+      "gene_name": "rne",
+      "identifiers": [],
+      "strain": "Prochlorococcus MIT9301",
+      "prominence": "central",
+      "evidence": "\u201cthe upregulation of the RNase rne gene at the Tmin\u201d (Discussion, p. 9)"
+    }
+  ],
+  "pathways": [
+    {
+      "surface_form": "Photosynthesis",
+      "kegg_pathway_id": "map00195",
+      "prominence": "central",
+      "evidence": "\u201cwe found a clear suppression of the expression of most photosynthetic genes under cold conditions\u201d (Discussion, p. 8)"
+    },
+    {
+      "surface_form": "Carbon fixation in photosynthetic organisms (Calvin cycle)",
+      "kegg_pathway_id": "map00710",
+      "prominence": "central",
+      "evidence": "\u201cthe Calvin cycle (e.g., gap2, tktA, glpX, pgk, and cbbA), and glycogen synthesis (glgABC), consistently expressed during daytime along the thermal gradient\u201d (Results, p. 4)"
+    },
+    {
+      "surface_form": "Pentose phosphate pathway",
+      "kegg_pathway_id": "map00030",
+      "prominence": "peripheral",
+      "evidence": "\u201cthe pentose phosphate pathway (tal, gnd, and zwf), all of them upregulated at nighttime\u201d (Results, p. 4)"
+    },
+    {
+      "surface_form": "Starch and sucrose metabolism (glycogen synthesis and degradation)",
+      "kegg_pathway_id": "map00500",
+      "prominence": "peripheral",
+      "evidence": "\u201cthe mobilization of energy storage (i.e., glycogen degradation, glgP)\u201d (Results, pp. 4\u20135; glycogen synthesis is also discussed on p. 4)"
+    },
+    {
+      "surface_form": "Oxidative phosphorylation (respiratory electron transport)",
+      "kegg_pathway_id": "map00190",
+      "prominence": "peripheral",
+      "evidence": "\u201cCluster E included genes related to catabolic consumption (cyoB and ndhD)\u201d (Results, p. 4; respiratory branch in Fig. 4)"
+    },
+    {
+      "surface_form": "DNA replication",
+      "kegg_pathway_id": "map03030",
+      "prominence": "peripheral",
+      "evidence": "\u201cDNA replication (dnaA, nrdJ, and gyrB)\u201d (Results, p. 4, Cluster E)"
+    },
+    {
+      "surface_form": "Carotenoid biosynthesis",
+      "kegg_pathway_id": "map00906",
+      "prominence": "peripheral",
+      "evidence": "\u201cthe synthesis of antioxidant compounds like carotenoids (pds and crtBH)\u201d (Results, p. 4)"
+    },
+    {
+      "surface_form": "Biosynthesis of unsaturated fatty acids (fatty acid desaturation)",
+      "kegg_pathway_id": "map01040",
+      "prominence": "peripheral",
+      "evidence": "\u201cfatty acid desaturases critical for maintaining the fluidity of cellular membranes\u201d (Discussion, p. 10)"
+    },
+    {
+      "surface_form": "Biosynthesis of amino acids",
+      "kegg_pathway_id": "map01230",
+      "prominence": "peripheral",
+      "evidence": "\u201cthe increase in the [mRNA] of amino acid synthesis genes (glyA, serA, and leuA)\u201d (Results, p. 5)"
+    },
+    {
+      "surface_form": "Nitrogen metabolism (nitrogen acquisition and assimilation)",
+      "kegg_pathway_id": "map00910",
+      "prominence": "central",
+      "evidence": "\u201cThe strong upregulation of N acquisition mechanisms at the Tmin under light conditions\u201d (Results, p. 7)"
+    },
+    {
+      "surface_form": "ABC transporters (high-affinity phosphate uptake)",
+      "kegg_pathway_id": "map02010",
+      "prominence": "peripheral",
+      "evidence": "\u201cthe high-affinity ABC transporter pstABC genes were upregulated under cold conditions at night\u201d (Results, p. 7)"
+    },
+    {
+      "surface_form": "Two-component system",
+      "kegg_pathway_id": "map02020",
+      "prominence": "central",
+      "evidence": "\u201cthe NblS-RpaB two-component system (58), and the SasA-RpaA clock output system\u201d (Discussion, p. 9)"
+    },
+    {
+      "surface_form": "Cyanobacterial circadian clock",
+      "kegg_pathway_id": "",
+      "prominence": "central",
+      "evidence": "\u201cthe day-night expression patterns of the circadian clock kaiBC genes were also impaired at the Tmin\u201d (Results, p. 7)"
+    }
+  ]
+}

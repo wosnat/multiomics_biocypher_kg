@@ -1,21 +1,23 @@
 Topics resolution report: Fuszard 2012
 Strains: ['Prochlorococcus MIT9312', 'Prochlorococcus NATL2A', 'Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)']
 
-Genes:    28/30 resolved (93.3%)
-  methods: multi:v=25, multi_named:v=3, unresolved=2
-Pathways: 3/5 resolved (60.0%)
-  methods: id=3, unresolved=2
+Genes:    35/42 resolved (83.3%)
+  methods: multi:v=32, multi_named:v=3, unresolved=6, unspecified_strain=1
+Pathways: 8/8 resolved (100.0%)
+  methods: id=8
 
 Captured identifiers: 0  (truncated/bare-number: 0)
-Unresolved gene reasons: {'lookup_miss': 2}
+Unresolved gene reasons: {'lookup_miss': 3, 'descriptive_only': 3, 'unspecified_strain': 1}
     descriptive_only = function/enzyme phrase, no symbol or id (paper style)
     truncated_id_only = bare locus number, recoverable via strain prefix
     lookup_miss       = had a name/full id but no mapping match
+    unspecified_strain = no strain attribution and no strain-specific id
 
-Unresolved gene mentions (2):
+Unresolved gene mentions (7):
   - pstS  [lookup_miss]  strain=Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)
-  - phoBR  [lookup_miss]  strain=all
-
-Unresolved pathway mentions (2):
-  - aerobic vitamin B12 biosynthesis pathway  (raw id=—)
-  - chlorophyll biosynthetic pathway  (raw id=—)
+  - phoBR  [descriptive_only]  strain=Prochlorococcus MIT9312
+  - phoBR  [descriptive_only]  strain=Prochlorococcus NATL2A
+  - phoBR  [descriptive_only]  strain=Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)
+  - pcb  [lookup_miss]  strain=Prochlorococcus MIT9312
+  - luxI  [lookup_miss]  strain=Prochlorococcus NATL2A
+  - 16S rRNA  [unspecified_strain]  strain=unspecified

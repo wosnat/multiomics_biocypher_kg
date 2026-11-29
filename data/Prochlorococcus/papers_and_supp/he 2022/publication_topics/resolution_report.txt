@@ -1,20 +1,16 @@
 Topics resolution report: He 2022
 Strains: ['Prochlorococcus NATL1A', 'Prochlorococcus MED4']
 
-Genes:    38/38 resolved (100.0%)
-  methods: locus_tag:v=3, multi:v=23, multi_named:v=5, tier1:v=7
-Pathways: 1/6 resolved (16.7%)
-  methods: id=1, unresolved=5
+Genes:    51/51 resolved (100.0%)
+  methods: locus_tag:v=14, multi:v=6, tier1:v=31
+Pathways: 6/7 resolved (85.7%)
+  methods: id=6, unresolved=1
 
-Captured identifiers: 59  (truncated/bare-number: 0)
+Captured identifiers: 49  (truncated/bare-number: 0)
 Unresolved gene reasons: {}
     descriptive_only = function/enzyme phrase, no symbol or id (paper style)
     truncated_id_only = bare locus number, recoverable via strain prefix
     lookup_miss       = had a name/full id but no mapping match
 
-Unresolved pathway mentions (5):
-  - translation, ribosomal structure and biogenesis  (raw id=—)
-  - ATP-production  (raw id=—)
-  - energy production and conversion  (raw id=—)
-  - compatible solute biosynthesis  (raw id=—)
-  - iron transport  (raw id=—)
+Unresolved pathway mentions (1):
+  - Glucosylglycerate (GGA) biosynthesis  (raw id=—)

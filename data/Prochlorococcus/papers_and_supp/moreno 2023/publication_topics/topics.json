@@ -11,80 +11,34 @@
       "Marinobacter (MarRef v6)",
       "Alteromonas (MarRef v6)"
     ],
-    "model": "gpt-4.1",
+    "model": "gpt-6.2-sol",
     "n_chunks": 2,
     "chunk_pages": 15,
-    "self_assessment": "high",
+    "self_assessment": "medium",
     "uncaptured_identifiers": "some",
-    "uncaptured_identifiers_note": "Table 1 and figures may contain additional locus tags or protein IDs not listed in the narrative.; Supplementary files may contain locus tags or additional gene IDs not mentioned in the main text.",
-    "extracted_at": "2026-06-04T15:57:39.135321",
-    "input_tokens": 32405,
-    "output_tokens": 5626
+    "uncaptured_identifiers_note": "Table 1 on pp6\u20137 contains gene labels for proteins not individually named in the prose, including tpiA, gdh, gnd, gap1, pdhC, acs, pulA, pgm, KaiA, and CpmA; supplemental Tables S1\u2013S4 were referenced but not supplied.",
+    "extracted_at": "2026-11-29T10:08:39.963065",
+    "input_tokens": 51280,
+    "output_tokens": 16082
   },
   "genes": [
     {
       "surface_form": "glcH",
       "gene_name": "glcH",
-      "identifiers": [],
-      "strain": "all",
+      "identifiers": [
+        "Pro1404"
+      ],
+      "strain": "unspecified",
       "prominence": "central",
-      "evidence": "glucose addition induced changes in the expression of some genes related to glucose utilization, including glcH (9) (Introduction, p2)"
+      "evidence": "\u201cThe gene glcH encodes a very-high-affinity, biphasic glucose transporter\u201d (Introduction, p2)"
     },
     {
-      "surface_form": "glucokinase",
-      "gene_name": "glk",
-      "identifiers": [],
-      "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
-      "prominence": "central",
-      "evidence": "we observed a strong increase for glucokinase in SS120, with a 5.35-fold increase under darkness (Results, p8)"
-    },
-    {
-      "surface_form": "glucokinase",
-      "gene_name": "glk",
-      "identifiers": [],
-      "strain": "Synechococcus WH8102",
-      "prominence": "peripheral",
-      "evidence": "glucokinase showed no significant changes after glucose addition (Results, p8)"
-    },
-    {
-      "surface_form": "glucose-6-phosphate isomerase",
-      "gene_name": "pgi",
-      "identifiers": [],
-      "strain": "Synechococcus WH8102",
-      "prominence": "central",
-      "evidence": "G6P isomerase also showed an increase after glucose addition in WH8102 (1.67-fold in the light and 1.40-fold in the dark after 5 mM glucose addition) (Results, p8)"
-    },
-    {
-      "surface_form": "fructose-1,6-bisphosphate aldolase",
-      "gene_name": "fba",
-      "identifiers": [],
-      "strain": "Synechococcus WH8102",
-      "prominence": "central",
-      "evidence": "we also observed a 2-fold increase in fructose-1,6-bisphosphate aldolase ... in Synechococcus WH8102 (Results, p8)"
-    },
-    {
-      "surface_form": "fructose-1,6-bisphosphatase",
-      "gene_name": "fbp",
-      "identifiers": [],
-      "strain": "Synechococcus WH8102",
-      "prominence": "central",
-      "evidence": "we also observed a 2-fold increase in ... fructose-1,6-bisphosphatase in Synechococcus WH8102 (Results, p8)"
-    },
-    {
-      "surface_form": "glucose-6-phosphate dehydrogenase",
-      "gene_name": "zwf",
-      "identifiers": [],
-      "strain": "Synechococcus WH8102",
-      "prominence": "central",
-      "evidence": "G6PDH showed the maximum fold change (4.92 times) when glucose in millimolar concentrations was added to cultures growing under darkness (Results, p7)"
-    },
-    {
-      "surface_form": "OpcA protein",
+      "surface_form": "phosphofructokinase",
       "gene_name": "",
       "identifiers": [],
-      "strain": "Synechococcus WH8102",
+      "strain": "unspecified",
       "prominence": "central",
-      "evidence": "OpcA increased 2.47-fold when glucose was added in millimolar concentrations to cultures growing under standard light conditions (Results, p7)"
+      "evidence": "\u201cboth genera lack the genes encoding phosphofructokinase\u201d (Results, p5)"
     },
     {
       "surface_form": "2-keto-3-deoxyphosphogluconate aldolase",
@@ -94,7 +48,39 @@
       ],
       "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
       "prominence": "central",
-      "evidence": "we could only detect 2-keto-3-deoxyphosphogluconate aldolase ... in Prochlorococcus strain SS120 (Q7VDW4), and surprisingly, it decreased 0.025-fold upon glucose addition (Results, p7)"
+      "evidence": "\u201cwe could only detect 2-keto-3-deoxyphosphogluconate aldolase (an enzyme specific to this pathway) in Prochlorococcus strain SS120 (Q7VDW4)\u201d (Results, p7)"
+    },
+    {
+      "surface_form": "Glucose-6-phosphate dehydrogenase (G6PDH)",
+      "gene_name": "zwf",
+      "identifiers": [],
+      "strain": "Synechococcus WH8102",
+      "prominence": "central",
+      "evidence": "\u201cBoth the OpcA protein, the G6PDH effector, and G6PDH itself increased in abundance in strain WH8102\u201d (Results, p7)"
+    },
+    {
+      "surface_form": "G6PDH",
+      "gene_name": "zwf",
+      "identifiers": [],
+      "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
+      "prominence": "central",
+      "evidence": "\u201cG6PDH abundance showed no significant changes in Prochlorococcus SS120\u201d (Results, p7)"
+    },
+    {
+      "surface_form": "OpcA",
+      "gene_name": "OpcA",
+      "identifiers": [],
+      "strain": "Synechococcus WH8102",
+      "prominence": "central",
+      "evidence": "\u201cBoth the OpcA protein, the G6PDH effector, and G6PDH itself increased in abundance in strain WH8102\u201d (Results, p7)"
+    },
+    {
+      "surface_form": "ribose-5-phosphate isomerase",
+      "gene_name": "rpi",
+      "identifiers": [],
+      "strain": "Synechococcus WH7803",
+      "prominence": "central",
+      "evidence": "\u201cribose-5-phosphate isomerase (increases of 1.50-fold in WH7803 and 1.67-fold in WH8102)\u201d (Results, p7)"
     },
     {
       "surface_form": "ribose-5-phosphate isomerase",
@@ -102,7 +88,15 @@
       "identifiers": [],
       "strain": "Synechococcus WH8102",
       "prominence": "central",
-      "evidence": "ribose-5-phosphate isomerase (increases of 1.50-fold in WH7803 and 1.67-fold in WH8102) (Results, p7)"
+      "evidence": "\u201cribose-5-phosphate isomerase (increases of 1.50-fold in WH7803 and 1.67-fold in WH8102)\u201d (Results, p7)"
+    },
+    {
+      "surface_form": "ribose-5-phosphate epimerase",
+      "gene_name": "rpe",
+      "identifiers": [],
+      "strain": "Synechococcus WH7803",
+      "prominence": "central",
+      "evidence": "\u201cribose-5-phosphate epimerase (increases of 1.32-fold in WH7803 and 1.59-fold in WH8102)\u201d (Results, p7)"
     },
     {
       "surface_form": "ribose-5-phosphate epimerase",
@@ -110,7 +104,7 @@
       "identifiers": [],
       "strain": "Synechococcus WH8102",
       "prominence": "central",
-      "evidence": "ribose-5-phosphate epimerase (increases of 1.32-fold in WH7803 and 1.59-fold in WH8102) (Results, p7)"
+      "evidence": "\u201cribose-5-phosphate epimerase (increases of 1.32-fold in WH7803 and 1.59-fold in WH8102)\u201d (Results, p7; strain as stated in prose)"
     },
     {
       "surface_form": "transaldolase",
@@ -118,7 +112,39 @@
       "identifiers": [],
       "strain": "Synechococcus WH8102",
       "prominence": "central",
-      "evidence": "transaldolase (about 2-fold increase in all three strains) (Results, p7)"
+      "evidence": "\u201ctransaldolase (about 2-fold increase in all three strains)\u201d (Results, p7; Synechococcus comparison)"
+    },
+    {
+      "surface_form": "transaldolase",
+      "gene_name": "tal",
+      "identifiers": [],
+      "strain": "Synechococcus WH7803",
+      "prominence": "central",
+      "evidence": "\u201ctransaldolase (about 2-fold increase in all three strains)\u201d (Results, p7; Synechococcus comparison)"
+    },
+    {
+      "surface_form": "transaldolase",
+      "gene_name": "tal",
+      "identifiers": [],
+      "strain": "Synechococcus sp. BL107",
+      "prominence": "central",
+      "evidence": "\u201ctransaldolase (about 2-fold increase in all three strains)\u201d (Results, p7; Synechococcus comparison)"
+    },
+    {
+      "surface_form": "transaldolase",
+      "gene_name": "tal",
+      "identifiers": [],
+      "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
+      "prominence": "central",
+      "evidence": "\u201ctransaldolase showed small (but statistically significant) increases in SS120\u201d (Results, p9)"
+    },
+    {
+      "surface_form": "transaldolase",
+      "gene_name": "tal",
+      "identifiers": [],
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cwhile in MED 4 we observed a decrease (0.69-fold in light)\u201d (Results, p9; transaldolase comparison)"
     },
     {
       "surface_form": "transketolase",
@@ -126,55 +152,79 @@
       "identifiers": [],
       "strain": "Synechococcus WH8102",
       "prominence": "central",
-      "evidence": "transketolase (1.91-fold in WH8102 and 2.53-fold in BL107) (Results, p7)"
+      "evidence": "\u201ctransketolase (1.91-fold in WH8102 and 2.53-fold in BL107)\u201d (Results, p7)"
     },
     {
-      "surface_form": "glyceraldehyde-3-phosphate dehydrogenase gap2",
-      "gene_name": "gap2",
+      "surface_form": "transketolase",
+      "gene_name": "cbbT/tkt",
       "identifiers": [],
-      "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
+      "strain": "Synechococcus sp. BL107",
       "prominence": "central",
-      "evidence": "glyceraldehyde-3-phosphate dehydrogenase gap2 decreased in abundance (0.47-fold in light and 0.67-fold in darkness) (Results, p9)"
+      "evidence": "\u201ctransketolase (1.91-fold in WH8102 and 2.53-fold in BL107)\u201d (Results, p7)"
     },
     {
-      "surface_form": "glyceraldehyde-3-phosphate dehydrogenase gap3",
-      "gene_name": "gap3",
-      "identifiers": [],
-      "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
-      "prominence": "central",
-      "evidence": "glyceraldehyde-3-phosphate dehydrogenase gap3 showed a strong increase upon glucose addition (10.16-fold in light and 7.16-fold in darkness) (Results, p9)"
-    },
-    {
-      "surface_form": "phosphoglycerate mutase",
-      "gene_name": "gpm",
-      "identifiers": [],
-      "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
-      "prominence": "central",
-      "evidence": "phosphoglycerate mutase ... increased in both Prochlorococcus and Synechococcus strains (Results, p9)"
-    },
-    {
-      "surface_form": "enolase",
-      "gene_name": "eno",
-      "identifiers": [],
-      "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
-      "prominence": "central",
-      "evidence": "enolase ... increased in both Prochlorococcus and Synechococcus strains (Results, p9)"
-    },
-    {
-      "surface_form": "pyruvate dehydrogenase a subunit",
-      "gene_name": "pdhA",
+      "surface_form": "fructose-1,6-bisphosphate aldolase",
+      "gene_name": "fba",
       "identifiers": [],
       "strain": "Synechococcus WH8102",
       "prominence": "central",
-      "evidence": "the a and b subunits of pyruvate dehydrogenase increased in both Prochlorococcus and Synechococcus strains (Results, p9)"
+      "evidence": "\u201ca 2-fold increase in fructose-1,6-bisphosphate aldolase and fructose-1,6-bisphosphatase in Synechococcus WH8102\u201d (Results, pp7\u20138)"
     },
     {
-      "surface_form": "pyruvate dehydrogenase b subunit",
-      "gene_name": "pdhB",
+      "surface_form": "fructose-1,6-bisphosphate aldolase",
+      "gene_name": "fba",
+      "identifiers": [],
+      "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
+      "prominence": "central",
+      "evidence": "\u201cThe concentration of both enzymes decreased in SS120 upon glucose addition\u201d (Results, p8; aldolase and bisphosphatase comparison)"
+    },
+    {
+      "surface_form": "fructose-1,6-bisphosphatase",
+      "gene_name": "fbp",
       "identifiers": [],
       "strain": "Synechococcus WH8102",
       "prominence": "central",
-      "evidence": "the a and b subunits of pyruvate dehydrogenase increased in both Prochlorococcus and Synechococcus strains (Results, p9)"
+      "evidence": "\u201ca 2-fold increase in fructose-1,6-bisphosphate aldolase and fructose-1,6-bisphosphatase in Synechococcus WH8102\u201d (Results, pp7\u20138)"
+    },
+    {
+      "surface_form": "fructose-1,6-bisphosphatase",
+      "gene_name": "fbp",
+      "identifiers": [],
+      "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
+      "prominence": "central",
+      "evidence": "\u201cThe concentration of both enzymes decreased in SS120 upon glucose addition\u201d (Results, p8; aldolase and bisphosphatase comparison)"
+    },
+    {
+      "surface_form": "G6P isomerase",
+      "gene_name": "pgi",
+      "identifiers": [],
+      "strain": "Synechococcus WH8102",
+      "prominence": "central",
+      "evidence": "\u201cG6P isomerase also showed an increase after glucose addition in WH8102\u201d (Results, p8)"
+    },
+    {
+      "surface_form": "glucokinase",
+      "gene_name": "glk",
+      "identifiers": [],
+      "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
+      "prominence": "central",
+      "evidence": "\u201cwe observed a strong increase for glucokinase in SS120, with a 5.35-fold increase under darkness\u201d (Results, p8)"
+    },
+    {
+      "surface_form": "glucokinase",
+      "gene_name": "glk",
+      "identifiers": [],
+      "strain": "Synechococcus WH8102",
+      "prominence": "central",
+      "evidence": "\u201cin sharp contrast with Synechococcus WH8102, where glucokinase showed no significant changes after glucose addition\u201d (Results, p8)"
+    },
+    {
+      "surface_form": "alpha-1,4-glucan phosphorylase",
+      "gene_name": "glgP",
+      "identifiers": [],
+      "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
+      "prominence": "central",
+      "evidence": "\u201calpha-1,4-glucan phosphorylase increased in abundance in the presence of 5 mM glucose in both Prochlorococcus SS120 (2.37-fold) and Synechococcus WH8102 (4.82-fold)\u201d (Results, p8)"
     },
     {
       "surface_form": "alpha-1,4-glucan phosphorylase",
@@ -182,7 +232,7 @@
       "identifiers": [],
       "strain": "Synechococcus WH8102",
       "prominence": "central",
-      "evidence": "the enzyme alpha-1,4-glucan phosphorylase increased in abundance in the presence of 5 mM glucose in both Prochlorococcus SS120 (2.37-fold) and Synechococcus WH8102 (4.82-fold) (Results, p8)"
+      "evidence": "\u201calpha-1,4-glucan phosphorylase increased in abundance in the presence of 5 mM glucose in both Prochlorococcus SS120 (2.37-fold) and Synechococcus WH8102 (4.82-fold)\u201d (Results, p8)"
     },
     {
       "surface_form": "glycogen synthase",
@@ -190,15 +240,23 @@
       "identifiers": [],
       "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
       "prominence": "central",
-      "evidence": "glycogen synthase and the branching enzyme increased in abundance about 2-fold (Results, p8)"
+      "evidence": "\u201cboth glycogen synthase and the branching enzyme increased in abundance about 2-fold\u201d (Results, p8; SS120 in darkness)"
     },
     {
-      "surface_form": "glycogen branching enzyme",
+      "surface_form": "branching enzyme",
       "gene_name": "glgB",
       "identifiers": [],
       "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
       "prominence": "central",
-      "evidence": "glycogen synthase and the branching enzyme increased in abundance about 2-fold (Results, p8)"
+      "evidence": "\u201cboth glycogen synthase and the branching enzyme increased in abundance about 2-fold\u201d (Results, p8; SS120 in darkness)"
+    },
+    {
+      "surface_form": "6-phospho-gluconolactonase",
+      "gene_name": "pgl",
+      "identifiers": [],
+      "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
+      "prominence": "central",
+      "evidence": "\u201cin SS120, we found a strong upregulation for 6-phospho-gluconolactonase under darkness (2.64-fold)\u201d (Results, p8)"
     },
     {
       "surface_form": "phosphoribulokinase",
@@ -206,53 +264,175 @@
       "identifiers": [],
       "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
       "prominence": "central",
-      "evidence": "increase in the abundance of phosphoribulokinase and the small and large subunits from RubisCO (Results, p9)"
+      "evidence": "\u201cwe observed an increase in the abundance of phosphoribulokinase and the small and large subunits from RubisCO\u201d (Results, p9; strain resolved by Table 1)"
     },
     {
-      "surface_form": "RubisCO large subunit",
-      "gene_name": "",
+      "surface_form": "phosphoribulokinase",
+      "gene_name": "prk",
       "identifiers": [],
-      "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
+      "strain": "Synechococcus WH8102",
       "prominence": "central",
-      "evidence": "increase in the abundance of phosphoribulokinase and the small and large subunits from RubisCO (Results, p9)"
+      "evidence": "\u201cwe observed an increase in the abundance of phosphoribulokinase and the small and large subunits from RubisCO\u201d (Results, p9; strain resolved by Table 1)"
     },
     {
-      "surface_form": "RubisCO small subunit",
-      "gene_name": "",
+      "surface_form": "phosphoribulokinase",
+      "gene_name": "prk",
       "identifiers": [],
-      "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
+      "strain": "Synechococcus WH7803",
       "prominence": "central",
-      "evidence": "increase in the abundance of phosphoribulokinase and the small and large subunits from RubisCO (Results, p9)"
+      "evidence": "\u201cwe observed an increase in the abundance of phosphoribulokinase and the small and large subunits from RubisCO\u201d (Results, p9; strain resolved by Table 1)"
+    },
+    {
+      "surface_form": "phosphoribulokinase",
+      "gene_name": "prk",
+      "identifiers": [],
+      "strain": "Synechococcus sp. BL107",
+      "prominence": "central",
+      "evidence": "\u201cwe observed an increase in the abundance of phosphoribulokinase and the small and large subunits from RubisCO\u201d (Results, p9; strain resolved by Table 1)"
+    },
+    {
+      "surface_form": "small subunit from RubisCO",
+      "gene_name": "rbcS",
+      "identifiers": [],
+      "strain": "Synechococcus WH8102",
+      "prominence": "central",
+      "evidence": "\u201cwe observed an increase in the abundance of phosphoribulokinase and the small and large subunits from RubisCO\u201d (Results, p9; Fig. 2 labels rbcS)"
+    },
+    {
+      "surface_form": "small subunit from RubisCO",
+      "gene_name": "rbcS",
+      "identifiers": [],
+      "strain": "Synechococcus WH7803",
+      "prominence": "central",
+      "evidence": "\u201cwe observed an increase in the abundance of phosphoribulokinase and the small and large subunits from RubisCO\u201d (Results, p9; strain resolved by Table 1)"
+    },
+    {
+      "surface_form": "small subunit from RubisCO",
+      "gene_name": "rbcS",
+      "identifiers": [],
+      "strain": "Synechococcus sp. BL107",
+      "prominence": "central",
+      "evidence": "\u201cwe observed an increase in the abundance of phosphoribulokinase and the small and large subunits from RubisCO\u201d (Results, p9; strain resolved by Table 1)"
+    },
+    {
+      "surface_form": "large subunit from RubisCO",
+      "gene_name": "rbcL",
+      "identifiers": [],
+      "strain": "Synechococcus WH8102",
+      "prominence": "central",
+      "evidence": "\u201cwe observed an increase in the abundance of phosphoribulokinase and the small and large subunits from RubisCO\u201d (Results, p9; Fig. 2 labels rbcL)"
     },
     {
       "surface_form": "RubisCO operon transcriptional regulator",
-      "gene_name": "",
+      "gene_name": "rbcR",
       "identifiers": [],
       "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
       "prominence": "central",
-      "evidence": "RubisCO operon transcriptional regulator increased in abundance 6 times when glucose was present under light conditions for strain SS120 (Results, p9)"
+      "evidence": "\u201cthe RubisCO operon transcriptional regulator increased in abundance 6 times\u201d (Results, p9; SS120, Fig. 3 labels rbcR)"
+    },
+    {
+      "surface_form": "glyceraldehyde-3-phosphate dehydrogenase gap2",
+      "gene_name": "gap2",
+      "identifiers": [],
+      "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
+      "prominence": "central",
+      "evidence": "\u201cIn Prochlorococcus SS120, glyceraldehyde-3-phosphate dehydrogenase gap2 decreased in abundance\u201d (Results, p9)"
+    },
+    {
+      "surface_form": "glyceraldehyde-3-phosphate dehydrogenase gap3",
+      "gene_name": "gap3",
+      "identifiers": [],
+      "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
+      "prominence": "central",
+      "evidence": "\u201cglyceraldehyde-3-phosphate dehydrogenase gap3 showed a strong increase upon glucose addition\u201d (Results, p9; SS120)"
+    },
+    {
+      "surface_form": "Phosphoglycerate mutase",
+      "gene_name": "gpm",
+      "identifiers": [],
+      "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
+      "prominence": "peripheral",
+      "evidence": "\u201cPhosphoglycerate mutase, enolase, and the \u03b1 and \u03b2 subunits of pyruvate dehydrogenase increased in both Prochlorococcus and Synechococcus strains\u201d (Results, p9; Table 1 resolves mutase to SS120)"
+    },
+    {
+      "surface_form": "enolase",
+      "gene_name": "eno",
+      "identifiers": [],
+      "strain": "Synechococcus WH8102",
+      "prominence": "peripheral",
+      "evidence": "\u201cPhosphoglycerate mutase, enolase, and the \u03b1 and \u03b2 subunits of pyruvate dehydrogenase increased in both Prochlorococcus and Synechococcus strains\u201d (Results, p9; Table 1 shows enolase increased in WH8102)"
+    },
+    {
+      "surface_form": "\u03b1 subunit of pyruvate dehydrogenase",
+      "gene_name": "pdhA",
+      "identifiers": [],
+      "strain": "Synechococcus WH8102",
+      "prominence": "peripheral",
+      "evidence": "\u201cthe \u03b1 and \u03b2 subunits of pyruvate dehydrogenase increased in both Prochlorococcus and Synechococcus strains\u201d (Results, p9; strain resolved by Table 1)"
+    },
+    {
+      "surface_form": "\u03b1 subunit of pyruvate dehydrogenase",
+      "gene_name": "pdhA",
+      "identifiers": [],
+      "strain": "Synechococcus WH7803",
+      "prominence": "peripheral",
+      "evidence": "\u201cthe \u03b1 and \u03b2 subunits of pyruvate dehydrogenase increased in both Prochlorococcus and Synechococcus strains\u201d (Results, p9; strain resolved by Table 1)"
+    },
+    {
+      "surface_form": "\u03b1 subunit of pyruvate dehydrogenase",
+      "gene_name": "pdhA",
+      "identifiers": [],
+      "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
+      "prominence": "peripheral",
+      "evidence": "\u201cthe \u03b1 and \u03b2 subunits of pyruvate dehydrogenase increased in both Prochlorococcus and Synechococcus strains\u201d (Results, p9; strain resolved by Table 1)"
+    },
+    {
+      "surface_form": "\u03b2 subunit of pyruvate dehydrogenase",
+      "gene_name": "pdhB",
+      "identifiers": [],
+      "strain": "Synechococcus WH8102",
+      "prominence": "peripheral",
+      "evidence": "\u201cthe \u03b1 and \u03b2 subunits of pyruvate dehydrogenase increased in both Prochlorococcus and Synechococcus strains\u201d (Results, p9; Table 1 shows the \u03b2 subunit increased in WH8102)"
     },
     {
       "surface_form": "citrate synthase",
       "gene_name": "gltA",
       "identifiers": [
-        "Q7VE29",
-        "Q7U401"
+        "Q7VE29"
       ],
       "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
       "prominence": "central",
-      "evidence": "citrate synthase in both strain SS120 (Q7VE29; 2.61-fold) and strain WH8102 (Q7U401; 1.49-fold) grown under light conditions (Results, p9)"
+      "evidence": "\u201ccitrate synthase in both strain SS120 (Q7VE29; 2.61-fold) and strain WH8102 (Q7U401; 1.49-fold)\u201d (Results, p9)"
+    },
+    {
+      "surface_form": "citrate synthase",
+      "gene_name": "gltA",
+      "identifiers": [
+        "Q7U401"
+      ],
+      "strain": "Synechococcus WH8102",
+      "prominence": "central",
+      "evidence": "\u201ccitrate synthase in both strain SS120 (Q7VE29; 2.61-fold) and strain WH8102 (Q7U401; 1.49-fold)\u201d (Results, p9)"
     },
     {
       "surface_form": "malate:quinone oxidoreductase",
       "gene_name": "",
       "identifiers": [
-        "Q7VDF8",
-        "Q7U5L7"
+        "Q7VDF8"
       ],
       "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
       "prominence": "central",
-      "evidence": "malate:quinone oxidoreductase ... strong increase in both SS120 (Q7VDF8; 49.1-fold under light and 29.3-fold under darkness conditions) and WH8102 (Q7U5L7; 19.68-fold under light conditions) (Results, p9)"
+      "evidence": "\u201cmalate:quinone oxidoreductase, which showed a strong increase in both SS120 (Q7VDF8\u201d (Results, p9)"
+    },
+    {
+      "surface_form": "malate:quinone oxidoreductase",
+      "gene_name": "",
+      "identifiers": [
+        "Q7U5L7"
+      ],
+      "strain": "Synechococcus WH8102",
+      "prominence": "central",
+      "evidence": "\u201cand WH8102 (Q7U5L7; 19.68-fold under light conditions)\u201d (Results, p9; malate:quinone oxidoreductase)"
     },
     {
       "surface_form": "phosphoenolpyruvate carboxylase",
@@ -262,42 +442,252 @@
       ],
       "strain": "Synechococcus WH8102",
       "prominence": "central",
-      "evidence": "phosphoenolpyruvate carboxylase showed an increase that was particularly strong in strain WH8102 ... (Q7U4M0; 27.55-fold increase when grown under dark conditions) (Results, p10)"
+      "evidence": "\u201cthe enzyme phosphoenolpyruvate carboxylase showed an increase that was particularly strong in strain WH8102 of Synechococcus (Q7U4M0\u201d (Results, pp9\u201310)"
+    },
+    {
+      "surface_form": "phosphoenolpyruvate carboxylase",
+      "gene_name": "ppc",
+      "identifiers": [],
+      "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
+      "prominence": "central",
+      "evidence": "\u201cthe enzyme phosphoenolpyruvate carboxylase showed an increase that was particularly strong in strain WH8102\u201d (Results, pp9\u201310; Table 1 also shows an increase in SS120)"
     },
     {
       "surface_form": "sugar fermentation stimulation protein",
       "gene_name": "",
       "identifiers": [
-        "Q7VDS4",
-        "Q7U9K2"
+        "Q7VDS4"
       ],
       "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
       "prominence": "central",
-      "evidence": "abundances of the sugar fermentation stimulation proteins were elevated under darkness in both Prochlorococcus SS120 (Q7VDS4; 1.72-fold) and Synechococcus WH8102 (Q7U9K2; 2-fold) (Results, p10)"
+      "evidence": "\u201cthe abundances of the sugar fermentation stimulation proteins were elevated under darkness in both Prochlorococcus SS120 (Q7VDS4; 1.72-fold) and Synechococcus WH8102 (Q7U9K2; 2-fold)\u201d (Results, p10)"
+    },
+    {
+      "surface_form": "sugar fermentation stimulation protein",
+      "gene_name": "",
+      "identifiers": [
+        "Q7U9K2"
+      ],
+      "strain": "Synechococcus WH8102",
+      "prominence": "central",
+      "evidence": "\u201cthe abundances of the sugar fermentation stimulation proteins were elevated under darkness in both Prochlorococcus SS120 (Q7VDS4; 1.72-fold) and Synechococcus WH8102 (Q7U9K2; 2-fold)\u201d (Results, p10)"
     },
     {
       "surface_form": "L-lactate dehydrogenase",
       "gene_name": "",
       "identifiers": [],
-      "strain": "unspecified",
+      "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
       "prominence": "central",
-      "evidence": "L-lactate dehydrogenase was about 9 times more abundant when glucose 5 mM was added under light conditions (Results, p10)"
+      "evidence": "\u201cL-lactate dehydrogenase was about 9 times more abundant when glucose 5 mM was added under light conditions\u201d (Results, p10; Fig. 3 supports SS120 attribution)"
+    },
+    {
+      "surface_form": "12-kDa extrinsic protein",
+      "gene_name": "",
+      "identifiers": [
+        "Q05YG2"
+      ],
+      "strain": "Synechococcus sp. BL107",
+      "prominence": "peripheral",
+      "evidence": "\u201cthe 12-kDa extrinsic protein (Q05YG2) from Synechococcus BL107\u201d (Results, p10)"
+    },
+    {
+      "surface_form": "lipoprotein Psb27",
+      "gene_name": "Psb27",
+      "identifiers": [
+        "Q7VD76"
+      ],
+      "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
+      "prominence": "peripheral",
+      "evidence": "\u201cthe lipoprotein Psb27 (Q7VD76) in SS120\u201d (Results, p10)"
+    },
+    {
+      "surface_form": "Psb28 protein",
+      "gene_name": "Psb28",
+      "identifiers": [
+        "Q066J5"
+      ],
+      "strain": "Synechococcus sp. BL107",
+      "prominence": "peripheral",
+      "evidence": "\u201cthe Psb28 protein in BL107 (Q066J5)\u201d (Results, p10)"
+    },
+    {
+      "surface_form": "manganese-stabilizing polypeptide PsbO",
+      "gene_name": "PsbO",
+      "identifiers": [
+        "Q7VDW1"
+      ],
+      "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
+      "prominence": "peripheral",
+      "evidence": "\u201cthe manganese-stabilizing polypeptide PsbO from both Prochlorococcus sp. SS120 (Q7VDW1) and Synechococcus WH8102 (Q7U9F5)\u201d (Results, p10)"
+    },
+    {
+      "surface_form": "manganese-stabilizing polypeptide PsbO",
+      "gene_name": "PsbO",
+      "identifiers": [
+        "Q7U9F5"
+      ],
+      "strain": "Synechococcus WH8102",
+      "prominence": "peripheral",
+      "evidence": "\u201cthe manganese-stabilizing polypeptide PsbO from both Prochlorococcus sp. SS120 (Q7VDW1) and Synechococcus WH8102 (Q7U9F5)\u201d (Results, p10)"
+    },
+    {
+      "surface_form": "C-phycoerythrin",
+      "gene_name": "",
+      "identifiers": [
+        "Q05ZA5",
+        "Q05Z96"
+      ],
+      "strain": "Synechococcus sp. BL107",
+      "prominence": "peripheral",
+      "evidence": "\u201cC-phycoerythrin in BL107 (Q05ZA5 and Q05Z96) and WH7803 (A5GJ03)\u201d (Results, p10)"
+    },
+    {
+      "surface_form": "C-phycoerythrin",
+      "gene_name": "",
+      "identifiers": [
+        "A5GJ03"
+      ],
+      "strain": "Synechococcus WH7803",
+      "prominence": "peripheral",
+      "evidence": "\u201cC-phycoerythrin in BL107 (Q05ZA5 and Q05Z96) and WH7803 (A5GJ03)\u201d (Results, p10)"
+    },
+    {
+      "surface_form": "R-phycoerythrin subunit beta",
+      "gene_name": "",
+      "identifiers": [
+        "Q7VDN2"
+      ],
+      "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
+      "prominence": "peripheral",
+      "evidence": "\u201cR-phycoerythrin subunit beta (Q7VDN2) in strain SS120\u201d (Results, p10)"
+    },
+    {
+      "surface_form": "R-phycocyanin alpha subunit",
+      "gene_name": "",
+      "identifiers": [],
+      "strain": "Synechococcus WH7803",
+      "prominence": "peripheral",
+      "evidence": "\u201cR-phycocyanin (subunits alpha and beta) increased about 1.75-fold in WH7803\u201d (Results, p10)"
+    },
+    {
+      "surface_form": "R-phycocyanin beta subunit",
+      "gene_name": "",
+      "identifiers": [],
+      "strain": "Synechococcus WH7803",
+      "prominence": "peripheral",
+      "evidence": "\u201cR-phycocyanin (subunits alpha and beta) increased about 1.75-fold in WH7803\u201d (Results, p10)"
+    },
+    {
+      "surface_form": "phycobilisome linker polypeptide",
+      "gene_name": "",
+      "identifiers": [
+        "A5GJ12"
+      ],
+      "strain": "Synechococcus WH7803",
+      "prominence": "peripheral",
+      "evidence": "\u201cphycobilisome linker polypeptide in Synechococcus strain WH7803 [A5GJ12]\u201d (Results, p10)"
+    },
+    {
+      "surface_form": "phycobilisome linker polypeptide",
+      "gene_name": "",
+      "identifiers": [
+        "Q05Z87"
+      ],
+      "strain": "Synechococcus sp. BL107",
+      "prominence": "peripheral",
+      "evidence": "\u201cthe phycobilisome linker polypeptide in Synechococcus BL107 [Q05Z87]\u201d (Results, p10)"
+    },
+    {
+      "surface_form": "phycobilisome linker polypeptide CpeC",
+      "gene_name": "CpeC",
+      "identifiers": [
+        "Q7U4R5"
+      ],
+      "strain": "Synechococcus WH8102",
+      "prominence": "peripheral",
+      "evidence": "\u201cthe phycobilisome linker polypeptide CpeC [Q7U4R5] in WH8102\u201d (Results, p10)"
+    },
+    {
+      "surface_form": "phycobilisome rod-core linker polypeptide CpcG",
+      "gene_name": "CpcG",
+      "identifiers": [
+        "Q7U9E4"
+      ],
+      "strain": "Synechococcus WH8102",
+      "prominence": "peripheral",
+      "evidence": "\u201cthe phycobilisome rod-core linker polypeptide CpcG in Synechococcus WH8102 [Q7U9E4] and WH7803 [A5GNR7]\u201d (Results, p10)"
+    },
+    {
+      "surface_form": "phycobilisome rod-core linker polypeptide CpcG",
+      "gene_name": "CpcG",
+      "identifiers": [
+        "A5GNR7"
+      ],
+      "strain": "Synechococcus WH7803",
+      "prominence": "peripheral",
+      "evidence": "\u201cthe phycobilisome rod-core linker polypeptide CpcG in Synechococcus WH8102 [Q7U9E4] and WH7803 [A5GNR7]\u201d (Results, p10)"
+    },
+    {
+      "surface_form": "allophycocyanin",
+      "gene_name": "",
+      "identifiers": [
+        "A5GND7"
+      ],
+      "strain": "Synechococcus WH7803",
+      "prominence": "peripheral",
+      "evidence": "\u201callophycocyanin also increased in abundance in all three strains of Synechococcus: WH7803 (A5GND7), WH8102 (Q7U6V7), and BL107 (Q064Q2)\u201d (Results, p10)"
+    },
+    {
+      "surface_form": "allophycocyanin",
+      "gene_name": "",
+      "identifiers": [
+        "Q7U6V7"
+      ],
+      "strain": "Synechococcus WH8102",
+      "prominence": "peripheral",
+      "evidence": "\u201callophycocyanin also increased in abundance in all three strains of Synechococcus: WH7803 (A5GND7), WH8102 (Q7U6V7), and BL107 (Q064Q2)\u201d (Results, p10)"
+    },
+    {
+      "surface_form": "allophycocyanin",
+      "gene_name": "",
+      "identifiers": [
+        "Q064Q2"
+      ],
+      "strain": "Synechococcus sp. BL107",
+      "prominence": "peripheral",
+      "evidence": "\u201callophycocyanin also increased in abundance in all three strains of Synechococcus: WH7803 (A5GND7), WH8102 (Q7U6V7), and BL107 (Q064Q2)\u201d (Results, p10)"
     },
     {
       "surface_form": "KaiB",
-      "gene_name": "kaiB",
+      "gene_name": "KaiB",
       "identifiers": [],
       "strain": "Synechococcus WH8102",
       "prominence": "central",
-      "evidence": "We found increases in the circadian proteins KaiB and KaiC (roughly 3-fold for both) in Synechococcus sp. strain WH8102 (Results, p10)"
+      "evidence": "\u201cWe found increases in the circadian proteins KaiB and KaiC (roughly 3-fold for both) in Synechococcus sp. strain WH8102\u201d (Results, p10)"
     },
     {
       "surface_form": "KaiC",
-      "gene_name": "kaiC",
+      "gene_name": "KaiC",
       "identifiers": [],
       "strain": "Synechococcus WH8102",
       "prominence": "central",
-      "evidence": "We found increases in the circadian proteins KaiB and KaiC (roughly 3-fold for both) in Synechococcus sp. strain WH8102 (Results, p10)"
+      "evidence": "\u201cWe found increases in the circadian proteins KaiB and KaiC (roughly 3-fold for both) in Synechococcus sp. strain WH8102\u201d (Results, p10)"
+    },
+    {
+      "surface_form": "KaiB",
+      "gene_name": "KaiB",
+      "identifiers": [],
+      "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
+      "prominence": "central",
+      "evidence": "\u201cthe concentrations of both proteins did not show significant changes in Prochlorococcus SS120\u201d (Results, p10; refers to KaiB and KaiC)"
+    },
+    {
+      "surface_form": "KaiC",
+      "gene_name": "KaiC",
+      "identifiers": [],
+      "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
+      "prominence": "central",
+      "evidence": "\u201cthe concentrations of both proteins did not show significant changes in Prochlorococcus SS120\u201d (Results, p10; refers to KaiB and KaiC)"
     },
     {
       "surface_form": "signal recognition particle protein",
@@ -306,40 +696,240 @@
         "Q7VAU4"
       ],
       "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
-      "prominence": "peripheral",
-      "evidence": "signal recognition particle protein Q7VAU4 ... showed an increased concentration with the high glucose concentration (Results, p10)"
+      "prominence": "central",
+      "evidence": "\u201cIn SS120, the signal recognition particle protein Q7VAU4, which is present in most strains of Prochlorococcus and Synechococcus, showed an increased concentration\u201d (Results, p10)"
     },
     {
       "surface_form": "phosphate-binding protein PstS",
-      "gene_name": "pstS",
+      "gene_name": "PstS",
       "identifiers": [],
       "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
-      "prominence": "peripheral",
-      "evidence": "phosphate-binding protein PstS ... showed a strong increase in abundance (almost 15-fold in the SS120) under darkness (Results, p11)"
+      "prominence": "central",
+      "evidence": "\u201cthe phosphate-binding protein PstS, which is also widely distributed among Prochlorococcus and Synechococcus, showed a strong increase in abundance (almost 15-fold in the SS120)\u201d (Results, p11)"
     },
     {
-      "surface_form": "phosphate import ATP-binding protein PstB",
-      "gene_name": "pstB",
+      "surface_form": "PstB",
+      "gene_name": "PstB",
       "identifiers": [],
       "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
       "prominence": "peripheral",
-      "evidence": "PstB, a phosphate import ATP-binding protein, also increased in abundance (9-fold in SS120) (Results, p11)"
+      "evidence": "\u201cPstB, a phosphate import ATP-binding protein, also increased in abundance (9-fold in SS120)\u201d (Results, p11)"
     },
     {
       "surface_form": "phosphate starvation-inducible protein PhoH",
-      "gene_name": "phoH",
+      "gene_name": "PhoH",
       "identifiers": [],
       "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
       "prominence": "peripheral",
-      "evidence": "phosphate starvation-inducible protein PhoH, suggesting that the transport of phosphate is stimulated in the presence of glucose (Results, p11)"
+      "evidence": "\u201calso increased in abundance (9-fold in SS120) as did the phosphate starvation-inducible protein PhoH\u201d (Results, p11)"
     },
     {
-      "surface_form": "glucose transporter (GlcH)",
-      "gene_name": "glcH",
+      "surface_form": "phosphoglycerate kinase",
+      "gene_name": "",
       "identifiers": [],
-      "strain": "Prochlorococcus MED4",
+      "strain": "Alteromonas (MarRef v6)",
+      "prominence": "peripheral",
+      "evidence": "\u201cphosphoglycerate kinase, transketolase, transaldolase pyruvate kinase, and glucose-6-phosphate isomerase were upregulated in Alteromonas\u201d (Results, p11)"
+    },
+    {
+      "surface_form": "transketolase",
+      "gene_name": "",
+      "identifiers": [],
+      "strain": "Alteromonas (MarRef v6)",
+      "prominence": "peripheral",
+      "evidence": "\u201cphosphoglycerate kinase, transketolase, transaldolase pyruvate kinase, and glucose-6-phosphate isomerase were upregulated in Alteromonas\u201d (Results, p11)"
+    },
+    {
+      "surface_form": "transaldolase",
+      "gene_name": "",
+      "identifiers": [],
+      "strain": "Alteromonas (MarRef v6)",
+      "prominence": "peripheral",
+      "evidence": "\u201cphosphoglycerate kinase, transketolase, transaldolase pyruvate kinase, and glucose-6-phosphate isomerase were upregulated in Alteromonas\u201d (Results, p11)"
+    },
+    {
+      "surface_form": "pyruvate kinase",
+      "gene_name": "",
+      "identifiers": [],
+      "strain": "Alteromonas (MarRef v6)",
+      "prominence": "peripheral",
+      "evidence": "\u201cphosphoglycerate kinase, transketolase, transaldolase pyruvate kinase, and glucose-6-phosphate isomerase were upregulated in Alteromonas\u201d (Results, p11)"
+    },
+    {
+      "surface_form": "glucose-6-phosphate isomerase",
+      "gene_name": "",
+      "identifiers": [],
+      "strain": "Alteromonas (MarRef v6)",
+      "prominence": "peripheral",
+      "evidence": "\u201cglucose-6-phosphate isomerase were upregulated in Alteromonas from Synechococcus WH8102 and BL107\u201d (Results, p11)"
+    },
+    {
+      "surface_form": "malate dehydrogenase",
+      "gene_name": "",
+      "identifiers": [],
+      "strain": "Alteromonas (MarRef v6)",
+      "prominence": "peripheral",
+      "evidence": "\u201cmalate dehydrogenase increased in Alteromonas from all tested Synechococcus strains\u201d (Results, p11)"
+    },
+    {
+      "surface_form": "glutamine synthetase",
+      "gene_name": "",
+      "identifiers": [],
+      "strain": "Alteromonas (MarRef v6)",
+      "prominence": "peripheral",
+      "evidence": "\u201cEnzymes linking carbon and nitrogen metabolism (glutamine synthetase and isocitrate dehydrogenase) were also upregulated\u201d (Results, p11; Alteromonas)"
+    },
+    {
+      "surface_form": "isocitrate dehydrogenase",
+      "gene_name": "",
+      "identifiers": [],
+      "strain": "Alteromonas (MarRef v6)",
+      "prominence": "peripheral",
+      "evidence": "\u201cEnzymes linking carbon and nitrogen metabolism (glutamine synthetase and isocitrate dehydrogenase) were also upregulated\u201d (Results, p11; Alteromonas)"
+    },
+    {
+      "surface_form": "phosphogluconate dehydratase",
+      "gene_name": "",
+      "identifiers": [],
+      "strain": "Alteromonas (MarRef v6)",
+      "prominence": "peripheral",
+      "evidence": "\u201cG6P isomerase, phosphogluconate dehydratase, isocitrate dehydrogenase, phosphoglycerate kinase, phosphoribulokinase, malate dehydrogenase, and pyruvate kinase increased\u201d (Results, p11; Alteromonas)"
+    },
+    {
+      "surface_form": "phosphoribulokinase",
+      "gene_name": "",
+      "identifiers": [],
+      "strain": "Alteromonas (MarRef v6)",
+      "prominence": "peripheral",
+      "evidence": "\u201cIn Alteromonas grown in MED4 cultures, phosphoribulokinase was the most affected protein\u201d (Results, p11)"
+    },
+    {
+      "surface_form": "G6P dehydrogenase",
+      "gene_name": "",
+      "identifiers": [],
+      "strain": "Alteromonas (MarRef v6)",
+      "prominence": "peripheral",
+      "evidence": "\u201cshowing increases as well for G6P dehydrogenase, citrate synthase, phosphoglycerate kinase, and malate dehydrogenase\u201d (Results, p11; Alteromonas in MED4 cultures)"
+    },
+    {
+      "surface_form": "citrate synthase",
+      "gene_name": "",
+      "identifiers": [],
+      "strain": "Alteromonas (MarRef v6)",
+      "prominence": "peripheral",
+      "evidence": "\u201cshowing increases as well for G6P dehydrogenase, citrate synthase, phosphoglycerate kinase, and malate dehydrogenase\u201d (Results, p11; Alteromonas in MED4 cultures)"
+    },
+    {
+      "surface_form": "isocitrate dehydrogenase",
+      "gene_name": "",
+      "identifiers": [],
+      "strain": "Marinobacter (MarRef v6)",
+      "prominence": "peripheral",
+      "evidence": "\u201cwe observed increases in isocitrate dehydrogenase and the PII protein, which is involved in the control of C/N metabolism\u201d (Results, p11; Marinobacter)"
+    },
+    {
+      "surface_form": "PII protein",
+      "gene_name": "",
+      "identifiers": [],
+      "strain": "Marinobacter (MarRef v6)",
+      "prominence": "peripheral",
+      "evidence": "\u201cwe observed increases in isocitrate dehydrogenase and the PII protein, which is involved in the control of C/N metabolism\u201d (Results, p11; Marinobacter)"
+    },
+    {
+      "surface_form": "phosphoglycerate kinase",
+      "gene_name": "",
+      "identifiers": [],
+      "strain": "Marinobacter (MarRef v6)",
+      "prominence": "peripheral",
+      "evidence": "\u201cphosphoglycerate kinase, glyceraldehyde-3-phosphate dehydrogenase, 6-phosphogluconolactonase, isocitrate dehydrogenase\u201d (Results, p11; Marinobacter in SS120 cultures)"
+    },
+    {
+      "surface_form": "glyceraldehyde-3-phosphate dehydrogenase",
+      "gene_name": "",
+      "identifiers": [],
+      "strain": "Marinobacter (MarRef v6)",
+      "prominence": "peripheral",
+      "evidence": "\u201cphosphoglycerate kinase, glyceraldehyde-3-phosphate dehydrogenase, 6-phosphogluconolactonase, isocitrate dehydrogenase\u201d (Results, p11; Marinobacter in SS120 cultures)"
+    },
+    {
+      "surface_form": "6-phosphogluconolactonase",
+      "gene_name": "",
+      "identifiers": [],
+      "strain": "Marinobacter (MarRef v6)",
+      "prominence": "peripheral",
+      "evidence": "\u201cphosphoglycerate kinase, glyceraldehyde-3-phosphate dehydrogenase, 6-phosphogluconolactonase, isocitrate dehydrogenase\u201d (Results, p11; Marinobacter in SS120 cultures)"
+    },
+    {
+      "surface_form": "G6P dehydrogenase",
+      "gene_name": "",
+      "identifiers": [],
+      "strain": "Marinobacter (MarRef v6)",
+      "prominence": "peripheral",
+      "evidence": "\u201cG6P dehydrogenase, transketolase, citrate synthase, and malate dehydrogenase increased more than 4-fold\u201d (Results, p11; Marinobacter in SS120 cultures)"
+    },
+    {
+      "surface_form": "transketolase",
+      "gene_name": "",
+      "identifiers": [],
+      "strain": "Marinobacter (MarRef v6)",
+      "prominence": "peripheral",
+      "evidence": "\u201cG6P dehydrogenase, transketolase, citrate synthase, and malate dehydrogenase increased more than 4-fold\u201d (Results, p11; Marinobacter in SS120 cultures)"
+    },
+    {
+      "surface_form": "citrate synthase",
+      "gene_name": "",
+      "identifiers": [],
+      "strain": "Marinobacter (MarRef v6)",
+      "prominence": "peripheral",
+      "evidence": "\u201cG6P dehydrogenase, transketolase, citrate synthase, and malate dehydrogenase increased more than 4-fold\u201d (Results, p11; Marinobacter in SS120 cultures)"
+    },
+    {
+      "surface_form": "malate dehydrogenase",
+      "gene_name": "",
+      "identifiers": [],
+      "strain": "Marinobacter (MarRef v6)",
+      "prominence": "peripheral",
+      "evidence": "\u201cG6P dehydrogenase, transketolase, citrate synthase, and malate dehydrogenase increased more than 4-fold\u201d (Results, p11; Marinobacter in SS120 cultures)"
+    },
+    {
+      "surface_form": "6-phosphogluconate-dehydratase",
+      "gene_name": "",
+      "identifiers": [],
+      "strain": "unspecified",
       "prominence": "central",
-      "evidence": "Glucose uptake was discovered in Prochlorococcus (9), where the glucose transporter (GlcH) was identified. (Introduction, p16)"
+      "evidence": "\u201cno signs of direct participation of Entner-Doudoroff pathway-specific enzymes (6-phosphogluconate-dehydratase and 2-keto-3-deoxy-phosphogluconate aldolase)\u201d (Discussion, p. 17)"
+    },
+    {
+      "surface_form": "2-keto-3-deoxy-phosphogluconate aldolase",
+      "gene_name": "",
+      "identifiers": [],
+      "strain": "unspecified",
+      "prominence": "central",
+      "evidence": "\u201cno signs of direct participation of Entner-Doudoroff pathway-specific enzymes (6-phosphogluconate-dehydratase and 2-keto-3-deoxy-phosphogluconate aldolase)\u201d (Discussion, p. 17)"
+    },
+    {
+      "surface_form": "fructose bisphosphate aldolase",
+      "gene_name": "",
+      "identifiers": [],
+      "strain": "unspecified",
+      "prominence": "central",
+      "evidence": "\u201cthe enzymes fructose bisphosphate aldolase and triose isomerase work in a direction opposite to glycolysis\u201d (Discussion, p. 17)"
+    },
+    {
+      "surface_form": "triose isomerase",
+      "gene_name": "",
+      "identifiers": [],
+      "strain": "unspecified",
+      "prominence": "central",
+      "evidence": "\u201cthe enzymes fructose bisphosphate aldolase and triose isomerase work in a direction opposite to glycolysis\u201d (Discussion, p. 17)"
+    },
+    {
+      "surface_form": "fructose 1,6-bisphosphatase",
+      "gene_name": "",
+      "identifiers": [],
+      "strain": "unspecified",
+      "prominence": "central",
+      "evidence": "\u201cthe participation of fructose 1,6-bisphosphatase, allows closure of the cyclic pathway of pentose phosphate\u201d (Discussion, p. 17)"
     },
     {
       "surface_form": "lactate dehydrogenase",
@@ -347,101 +937,209 @@
       "identifiers": [],
       "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
       "prominence": "central",
-      "evidence": "the upregulation observed for lactate dehydrogenase in Prochlorococcus SS120. (Results, p17)"
+      "evidence": "\u201cthe expression of the gene encoding lactate dehydrogenase also increases upon glucose addition in Prochlorococcus SS120\u201d (Discussion, p. 18)"
     },
     {
-      "surface_form": "psbA",
+      "surface_form": "psbA; D1 protein of photosystem II",
       "gene_name": "psbA",
       "identifiers": [],
       "strain": "Prochlorococcus MED4",
       "prominence": "peripheral",
-      "evidence": "addition of glucose to Prochlorococcus sp. strains SS120 and MED4 subjected to continuous darkness provoked a decrease in psbA transcript levels (the gene encoding the D1 protein of photosystem II) (27). (Results, p18)"
+      "evidence": "\u201cSS120 and MED4 subjected to continuous darkness provoked a decrease in psbA transcript levels\u201d (Discussion, p. 18, citing prior work)"
     },
     {
-      "surface_form": "KaiB and KaiC",
+      "surface_form": "psbA; D1 protein of photosystem II",
+      "gene_name": "psbA",
+      "identifiers": [],
+      "strain": "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)",
+      "prominence": "peripheral",
+      "evidence": "\u201cSS120 and MED4 subjected to continuous darkness provoked a decrease in psbA transcript levels\u201d (Discussion, p. 18, citing prior work)"
+    },
+    {
+      "surface_form": "glucokinase",
       "gene_name": "",
       "identifiers": [],
-      "strain": "all",
-      "prominence": "peripheral",
-      "evidence": "The observed changes in the circadian proteins KaiB and KaiC were especially interesting, since these proteins constitute the core of the circadian clock in cyanobacteria (45). (Results, p19)"
+      "strain": "unspecified",
+      "prominence": "central",
+      "evidence": "\u201cstronger increases in glucokinase and smaller increases in glucose-6-phosphate dehydrogenase for Prochlorococcus\u201d (Discussion, p. 19)"
     },
     {
-      "surface_form": "kai genes",
-      "gene_name": "kai",
+      "surface_form": "glucose-6-phosphate dehydrogenase",
+      "gene_name": "",
       "identifiers": [],
-      "strain": "all",
-      "prominence": "peripheral",
-      "evidence": "glucose addition increases the expression of kai genes and it might induce a delay in the circadian rhythms. (Results, p19)"
+      "strain": "unspecified",
+      "prominence": "central",
+      "evidence": "\u201cstronger increases in glucokinase and smaller increases in glucose-6-phosphate dehydrogenase for Prochlorococcus\u201d (Discussion, p. 19)"
+    },
+    {
+      "surface_form": "KaiB",
+      "gene_name": "KaiB",
+      "identifiers": [],
+      "strain": "unspecified",
+      "prominence": "central",
+      "evidence": "\u201cThe observed changes in the circadian proteins KaiB and KaiC were especially interesting\u201d (Discussion, p. 19)"
+    },
+    {
+      "surface_form": "KaiC",
+      "gene_name": "KaiC",
+      "identifiers": [],
+      "strain": "unspecified",
+      "prominence": "central",
+      "evidence": "\u201cThe observed changes in the circadian proteins KaiB and KaiC were especially interesting\u201d (Discussion, p. 19)"
     },
     {
       "surface_form": "PstS",
-      "gene_name": "pstS",
+      "gene_name": "PstS",
       "identifiers": [],
-      "strain": "all",
+      "strain": "Prochlorococcus MED4",
+      "prominence": "central",
+      "evidence": "\u201cthe strong increase in the concentration of PstS in all strains but BL107\u201d (Discussion, p. 19, cyanobacterial proteomics)"
+    },
+    {
+      "surface_form": "PstS",
+      "gene_name": "PstS",
+      "identifiers": [],
+      "strain": "Synechococcus WH7803",
+      "prominence": "central",
+      "evidence": "\u201cthe strong increase in the concentration of PstS in all strains but BL107\u201d (Discussion, p. 19, cyanobacterial proteomics)"
+    },
+    {
+      "surface_form": "PstS",
+      "gene_name": "PstS",
+      "identifiers": [],
+      "strain": "Synechococcus WH8102",
+      "prominence": "central",
+      "evidence": "\u201cthe strong increase in the concentration of PstS in all strains but BL107\u201d (Discussion, p. 19, cyanobacterial proteomics)"
+    },
+    {
+      "surface_form": "glyceraldehyde-3P-dehydrogenase; glyceraldehyde-3-phosphate dehydrogenase",
+      "gene_name": "",
+      "identifiers": [],
+      "strain": "unspecified",
+      "prominence": "central",
+      "evidence": "\u201cenhanced flow of glucose metabolism through the lower parts of the glycolytic pathways (due to the action of glyceraldehyde-3P-dehydrogenase)\u201d (Discussion, p. 20)"
+    },
+    {
+      "surface_form": "6-phosphogluconate dehydrogenase",
+      "gene_name": "",
+      "identifiers": [],
+      "strain": "unspecified",
       "prominence": "peripheral",
-      "evidence": "we were very surprised to see the strong increase in the concentration of PstS in all strains but BL107. (Results, p19)"
+      "evidence": "\u201cmeasurement of glucose-6-phosphate and 6-phosphogluconate dehydrogenase activities suggested that the enzymatic activities themselves were not upregulated\u201d (Discussion, p. 20)"
+    },
+    {
+      "surface_form": "phosphoribulokinase",
+      "gene_name": "",
+      "identifiers": [],
+      "strain": "unspecified",
+      "prominence": "peripheral",
+      "evidence": "\u201ccaused by the repression of the activities of phosphoribulokinase and glyceraldehyde-3-phosphate dehydrogenase\u201d (Discussion, p. 21, Synechocystis PCC 6803 comparison)"
+    },
+    {
+      "surface_form": "succinate dehydrogenase",
+      "gene_name": "",
+      "identifiers": [],
+      "strain": "unspecified",
+      "prominence": "central",
+      "evidence": "\u201cDecrease of succinate dehydrogenase activity could be the cause of succinate increase under photomixotrophic conditions.\u201d (Discussion, p. 21)"
     }
   ],
   "pathways": [
     {
-      "surface_form": "oxidative pentose phosphate pathway",
+      "surface_form": "Pentose phosphate pathway (oxidative branch)",
       "kegg_pathway_id": "map00030",
       "prominence": "central",
-      "evidence": "glucose is metabolized by these cyanobacteria, using primarily the oxidative pentoses and Calvin pathways (Abstract, p1)"
+      "evidence": "\u201cThose changes suggested the involvement of the pentose phosphate pathway in the metabolism of glucose in Synechococcus\u201d (Results, p7)"
     },
     {
-      "surface_form": "Calvin cycle",
+      "surface_form": "Carbon fixation in photosynthetic organisms (Calvin cycle)",
       "kegg_pathway_id": "map00710",
       "prominence": "central",
-      "evidence": "glucose is metabolized by these cyanobacteria, using primarily the oxidative pentoses and Calvin pathways (Abstract, p1)"
+      "evidence": "\u201cSome ribulose-5-phosphate metabolism seems to deviate to the Calvin cycle in both Prochlorococcus and Synechococcus\u201d (Results, p9)"
     },
     {
       "surface_form": "Entner-Doudoroff pathway",
-      "kegg_pathway_id": "map00053",
+      "kegg_pathway_id": "",
       "prominence": "central",
-      "evidence": "no proof was found for the involvement of the Entner-Doudoroff pathway in this process (Abstract, p1)"
+      "evidence": "\u201cthe lack of evidence supporting the involvement of the Entner-Doudoroff pathway in the glucose metabolism by marine picocyanobacteria\u201d (Results, p7)"
     },
     {
-      "surface_form": "glycolysis",
+      "surface_form": "Glycolysis / Gluconeogenesis",
       "kegg_pathway_id": "map00010",
       "prominence": "central",
-      "evidence": "Prochlorococcus and marine Synechococcus strains possess genes encoding the enzymes required to assimilate glucose by using the pentoses phosphate pathway, but not by the glycolysis pathway (Results, p6)"
+      "evidence": "\u201cbut not by the glycolysis pathway (since both genera lack the genes encoding phosphofructokinase)\u201d (Results, p5)"
     },
     {
-      "surface_form": "Krebs cycle",
+      "surface_form": "Citrate cycle (TCA cycle)",
       "kegg_pathway_id": "map00020",
       "prominence": "central",
-      "evidence": "Some enzymes from the Krebs cycle also showed significant increases (Results, p9)"
+      "evidence": "\u201cSome enzymes from the Krebs cycle also showed significant increases\u201d (Results, p9)"
     },
     {
-      "surface_form": "glycogen metabolism",
-      "kegg_pathway_id": "",
-      "prominence": "central",
-      "evidence": "With respect to glycogen metabolism, we observed that the enzyme alpha-1,4-glucan phosphorylase increased in abundance (Results, p8)"
-    },
-    {
-      "surface_form": "fermentation",
+      "surface_form": "Pyruvate metabolism (lactate fermentation)",
       "kegg_pathway_id": "map00620",
       "prominence": "central",
-      "evidence": "We found evidence for fermentation in Prochlorococcus sp. strain SS120 and Synechococcus sp. strain WH8102 after 5 mM glucose addition (Abstract, p1)"
+      "evidence": "\u201cFermentation of glucose seemed to be stimulated in our experiments\u201d (Results, p10; accompanying lactate dehydrogenase result)"
     },
     {
-      "surface_form": "photosynthesis",
-      "kegg_pathway_id": "map00195",
-      "prominence": "peripheral",
-      "evidence": "Photosynthesis was one of the pathways affected by the availability of glucose in all analyzed strains (Results, p10)"
-    },
-    {
-      "surface_form": "circadian rhythm",
-      "kegg_pathway_id": "map04710",
+      "surface_form": "Starch and sucrose metabolism (glycogen synthesis and degradation)",
+      "kegg_pathway_id": "map00500",
       "prominence": "central",
-      "evidence": "KaiB and KaiC proteins were also affected in Synechococcus sp. WH8102, pointing to a direct link between glucose assimilation and circadian rhythms (Abstract, p1)"
+      "evidence": "\u201cglycogen degradation seems to be activated in the presence of glucose when cultures are grown in light\u201d (Results, p8)"
     },
     {
-      "surface_form": "lactic acid fermentation",
+      "surface_form": "Circadian rhythms in cyanobacteria",
       "kegg_pathway_id": "",
+      "prominence": "central",
+      "evidence": "\u201cour results suggest that glucose addition might affect the circadian regulation of metabolism in these microorganisms\u201d (Results, p10)"
+    },
+    {
+      "surface_form": "Photosynthesis",
+      "kegg_pathway_id": "map00195",
+      "prominence": "central",
+      "evidence": "\u201cPhotosynthesis was one of the pathways affected by the availability of glucose in all analyzed strains\u201d (Results, p10)"
+    },
+    {
+      "surface_form": "Photosynthesis - antenna proteins",
+      "kegg_pathway_id": "map00196",
+      "prominence": "central",
+      "evidence": "\u201csome phycobilisome proteins increased in abundance in the presence of glucose\u201d (Results, p10)"
+    },
+    {
+      "surface_form": "Ribosome",
+      "kegg_pathway_id": "map03010",
       "prominence": "peripheral",
-      "evidence": "the presence of lactate dehydrogenase in Prochlorococcus sp. strain SS120 allows regeneration of NADH, and thus the continuous transformation of glucose into pyruvate. (Results, p17)"
+      "evidence": "\u201ccluster 1 was related to the term ribosome proteins\u201d (Results, p5; functional enrichment)"
+    },
+    {
+      "surface_form": "Biosynthesis of amino acids",
+      "kegg_pathway_id": "map01230",
+      "prominence": "peripheral",
+      "evidence": "\u201camino acid synthesis (enrichment score, 2.17)\u201d (Results, p5; functional enrichment)"
+    },
+    {
+      "surface_form": "Pantothenate and CoA biosynthesis",
+      "kegg_pathway_id": "map00770",
+      "prominence": "peripheral",
+      "evidence": "\u201cintermediates in the biosynthetic pathway for coenzyme A (CoA) showed very dramatic induction in the high-glucose samples\u201d (Results, p13)"
+    },
+    {
+      "surface_form": "Purine metabolism (biosynthesis)",
+      "kegg_pathway_id": "map00230",
+      "prominence": "peripheral",
+      "evidence": "\u201cBiosynthetic precursors for both purines and pyrimidines were strongly induced by high glucose in all cyanobacterial strains\u201d (Results, p13)"
+    },
+    {
+      "surface_form": "Pyrimidine metabolism (biosynthesis)",
+      "kegg_pathway_id": "map00240",
+      "prominence": "peripheral",
+      "evidence": "\u201cBiosynthetic precursors for both purines and pyrimidines were strongly induced by high glucose in all cyanobacterial strains\u201d (Results, p13)"
+    },
+    {
+      "surface_form": "Lactic acid fermentation",
+      "kegg_pathway_id": "",
+      "prominence": "central",
+      "evidence": "\u201clactic acid fermentation seems to be an important feature in some relevant clades of marine picocyanobacteria\u201d (Discussion, p. 18)"
     }
   ]
 }

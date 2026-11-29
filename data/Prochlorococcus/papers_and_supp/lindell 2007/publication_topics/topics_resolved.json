@@ -4,98 +4,102 @@
     "doi": null,
     "strains": [
       "Prochlorococcus MED4",
-      "Phage"
+      "Prochlorococcus phage P-SSP7"
     ],
-    "model": "gpt-4.1",
-    "self_assessment": "high",
-    "assessment_notes": "All genes and pathways are explicitly named in the text. Strain attribution is clear from context.",
-    "uncaptured_identifiers": "some",
-    "uncaptured_identifiers_note": "Supplementary tables may list additional locus tags or abbreviated ids not included here.",
-    "extracted_at": "2026-06-04T10:04:15.944341",
-    "input_tokens": 10037,
-    "output_tokens": 2438,
+    "model": "gpt-6.2-sol",
+    "n_chunks": 1,
+    "chunk_pages": 15,
+    "self_assessment": "medium",
+    "uncaptured_identifiers": "many",
+    "uncaptured_identifiers_note": "Figure 2 prints numbered phage ORFs and cluster ranges for genes not individually named in the prose; the cited supplementary tables were not supplied.",
+    "extracted_at": "2026-11-29T09:48:50.221528",
+    "input_tokens": 16554,
+    "output_tokens": 4148,
     "resolution": {
-      "gene_records": 26,
-      "genes_resolved": 14,
+      "gene_records": 31,
+      "genes_resolved": 16,
       "gene_methods": {
-        "no_mapping": 6,
-        "multi:v": 14,
-        "unresolved": 6
+        "no_mapping": 9,
+        "unresolved": 6,
+        "multi:v": 15,
+        "multi_ci:v": 1
       },
-      "pathway_records": 1,
-      "pathways_resolved": 1,
+      "pathway_records": 7,
+      "pathways_resolved": 7,
       "pathway_methods": {
-        "id": 1
+        "id": 7
       },
       "paper_strains": [
         "Prochlorococcus MED4",
-        "Phage"
+        "Prochlorococcus phage P-SSP7"
       ],
-      "captured_identifiers": 31,
+      "captured_identifiers": 15,
       "truncated_identifiers": 0,
       "truncated_examples": [],
       "unresolved_reasons": {
-        "lookup_miss": 12
+        "no_mapping": 9,
+        "lookup_miss": 3,
+        "descriptive_only": 3
       }
     }
   },
   "genes": [
     {
-      "surface_form": "psbA",
-      "gene_name": "psbA",
-      "identifiers": [
-        "psbA",
-        "ORF 027"
-      ],
-      "prominence": "central",
-      "evidence": "These genes\u2014encoding photosystem II D1 (psbA)... are transcribed together with phage DNA replication genes (Abstract, p1)",
-      "mention_strain": "Phage",
-      "strain": "Phage",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "no_mapping"
-    },
-    {
-      "surface_form": "hli",
-      "gene_name": "hli",
-      "identifiers": [
-        "hli",
-        "ORF 026"
-      ],
-      "prominence": "central",
-      "evidence": "These genes\u2014encoding photosystem II D1 (psbA), high-light inducible protein (hli)... (Abstract, p1)",
-      "mention_strain": "Phage",
-      "strain": "Phage",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "no_mapping"
-    },
-    {
-      "surface_form": "talC",
-      "gene_name": "talC",
-      "identifiers": [
-        "talC",
-        "ORF 054"
-      ],
-      "prominence": "central",
-      "evidence": "These genes\u2014encoding photosystem II D1 (psbA), high-light inducible protein (hli), transaldolase (talC)... (Abstract, p1)",
-      "mention_strain": "Phage",
-      "strain": "Phage",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "no_mapping"
-    },
-    {
-      "surface_form": "nrd",
+      "surface_form": "nrd (ORF 020)",
       "gene_name": "nrd",
       "identifiers": [
-        "nrd",
-        "ORF 020"
+        "ORF 020",
+        "nrd-020"
       ],
       "prominence": "central",
-      "evidence": "These genes\u2014encoding photosystem II D1 (psbA), high-light inducible protein (hli), transaldolase (talC) and ribonucleotide reductase (nrd)... (Abstract, p1)",
-      "mention_strain": "Phage",
-      "strain": "Phage",
+      "evidence": "\u201cthe ribonucleotide reductase gene nrd (ORF 020)\u201d (Results, p. 84)",
+      "mention_strain": "Prochlorococcus phage P-SSP7",
+      "strain": "Prochlorococcus phage P-SSP7",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "no_mapping"
+    },
+    {
+      "surface_form": "hli (ORF 026)",
+      "gene_name": "hli",
+      "identifiers": [
+        "ORF 026",
+        "hli-026"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cthe high-light-inducible stress response gene hli (ORF 026)\u201d (Results, p. 84)",
+      "mention_strain": "Prochlorococcus phage P-SSP7",
+      "strain": "Prochlorococcus phage P-SSP7",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "no_mapping"
+    },
+    {
+      "surface_form": "psbA (ORF 027)",
+      "gene_name": "psbA",
+      "identifiers": [
+        "ORF 027",
+        "psbA-027"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cthe photosystem II gene psbA (ORF 027)\u201d (Results, p. 84)",
+      "mention_strain": "Prochlorococcus phage P-SSP7",
+      "strain": "Prochlorococcus phage P-SSP7",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "no_mapping"
+    },
+    {
+      "surface_form": "talC (ORF 054)",
+      "gene_name": "talC",
+      "identifiers": [
+        "ORF 054",
+        "talC-054"
+      ],
+      "prominence": "central",
+      "evidence": "\u201cthe transaldolase gene talC (ORF 054)\u201d (Results, p. 84)",
+      "mention_strain": "Prochlorococcus phage P-SSP7",
+      "strain": "Prochlorococcus phage P-SSP7",
       "locus_tag": null,
       "resolved_from": "",
       "resolution_method": "no_mapping"
@@ -103,40 +107,128 @@
     {
       "surface_form": "marR",
       "gene_name": "marR",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201cThe first cluster contains a putative marR transcriptional regulator gene\u201d (Results, p. 84)",
+      "mention_strain": "Prochlorococcus phage P-SSP7",
+      "strain": "Prochlorococcus phage P-SSP7",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "no_mapping"
+    },
+    {
+      "surface_form": "T7 homologue (g0.7)",
+      "gene_name": "",
       "identifiers": [
-        "marR"
+        "g0.7"
       ],
       "prominence": "peripheral",
-      "evidence": "The first cluster contains a putative marR transcriptional regulator gene, a T7 homologue (g0.7)... (p2)",
-      "mention_strain": "Phage",
-      "strain": "Phage",
+      "evidence": "\u201ca T7 homologue (g0.7) suggesting a role in redirecting transcription from the host towards the phage\u201d (Results, p. 84)",
+      "mention_strain": "Prochlorococcus phage P-SSP7",
+      "strain": "Prochlorococcus phage P-SSP7",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "no_mapping"
+    },
+    {
+      "surface_form": "RNA polymerase (RNAP)",
+      "gene_name": "",
+      "identifiers": [
+        "RNAP"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201cas well as RNA polymerase (RNAP), which may be involved in RNA transcription and/or DNA replication\u201d (Results, p. 84)",
+      "mention_strain": "Prochlorococcus phage P-SSP7",
+      "strain": "Prochlorococcus phage P-SSP7",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "no_mapping"
+    },
+    {
+      "surface_form": "ORF 052",
+      "gene_name": "",
+      "identifiers": [
+        "ORF 052"
+      ],
+      "prominence": "peripheral",
+      "evidence": "\u201cdetected host-like RNAP promoters upstream of each phage expression cluster, and ORF 052\u201d (Results, p. 84)",
+      "mention_strain": "Prochlorococcus phage P-SSP7",
+      "strain": "Prochlorococcus phage P-SSP7",
       "locus_tag": null,
       "resolved_from": "",
       "resolution_method": "no_mapping"
     },
     {
       "surface_form": "DNA polymerase gene (gene 5/DNApol)",
-      "gene_name": "",
+      "gene_name": "DNApol",
       "identifiers": [
         "gene 5",
         "DNApol"
       ],
       "prominence": "peripheral",
-      "evidence": "quantifying the phage DNA polymerase gene (gene 5/DNApol gene copy number) (Fig. 1 legend, p1)",
-      "mention_strain": "Phage",
-      "strain": "Phage",
+      "evidence": "\u201cquantifying the phage DNA polymerase gene (gene 5/DNApol gene copy number)\u201d (Fig. 1 caption, p. 83)",
+      "mention_strain": "Prochlorococcus phage P-SSP7",
+      "strain": "Prochlorococcus phage P-SSP7",
       "locus_tag": null,
       "resolved_from": "",
       "resolution_method": "no_mapping"
     },
     {
-      "surface_form": "rbcL",
-      "gene_name": "rbcL",
+      "surface_form": "hli",
+      "gene_name": "hli",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201chli genes are upregulated in the host in response to phage infection\u201d (Discussion, p. 85)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "hli10",
+      "gene_name": "hli10",
       "identifiers": [
-        "rbcL"
+        "hli10"
       ],
+      "prominence": "central",
+      "evidence": "\u201cthe nitrogen transcriptional regulator NtcA upstream of the nitrogen-regulated hli10 gene\u201d (Discussion, p. 85)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM1390",
+      "resolved_from": "hli10",
+      "resolution_method": "multi:v"
+    },
+    {
+      "surface_form": "nitrogen transcriptional regulator NtcA",
+      "gene_name": "NtcA",
+      "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "Host gDNA degradation (intracellular host DNA) was determined by disappearance of the host rbcL gene (Fig. 1 legend, p1)",
+      "evidence": "\u201cthe presence of a binding site for the nitrogen transcriptional regulator NtcA upstream of the nitrogen-regulated hli10 gene\u201d (Discussion, p. 85)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": "PMM0246",
+      "resolved_from": "NtcA",
+      "resolution_method": "multi_ci:v"
+    },
+    {
+      "surface_form": "rbcLS",
+      "gene_name": "rbcLS",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201chigh-light-inducible stress response (hli), carbon metabolism (rbcLS)\u201d (Results, p. 84)",
+      "mention_strain": "Prochlorococcus MED4",
+      "strain": "Prochlorococcus MED4",
+      "locus_tag": null,
+      "resolved_from": "",
+      "resolution_method": "unresolved"
+    },
+    {
+      "surface_form": "host rbcL gene",
+      "gene_name": "rbcL",
+      "identifiers": [],
+      "prominence": "peripheral",
+      "evidence": "\u201cHost gDNA degradation (intracellular host DNA) was determined by disappearance of the host rbcL gene.\u201d (Fig. 1 caption, p. 83)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0550",
@@ -144,41 +236,11 @@
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "hli",
-      "gene_name": "hli",
-      "identifiers": [
-        "hli"
-      ],
-      "prominence": "central",
-      "evidence": "hli genes are upregulated in the host in response to phage infection (p3)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
-      "surface_form": "rbcLS",
-      "gene_name": "",
-      "identifiers": [
-        "rbcLS"
-      ],
-      "prominence": "peripheral",
-      "evidence": "The first was transiently upregulated... and consists of high-light-inducible stress response (hli), carbon metabolism (rbcLS)... (p2)",
-      "mention_strain": "Prochlorococcus MED4",
-      "strain": "Prochlorococcus MED4",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
-    },
-    {
       "surface_form": "rpoC2",
       "gene_name": "rpoC2",
-      "identifiers": [
-        "rpoC2"
-      ],
+      "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "transcription (rpoC2, rpoD) and ribosome (rpl5, rpl6, rps8, rps11, rps17) genes (p2)",
+      "evidence": "\u201ctranscription (rpoC2, rpoD)\u201d (Results, p. 84)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1483",
@@ -188,11 +250,9 @@
     {
       "surface_form": "rpoD",
       "gene_name": "rpoD",
-      "identifiers": [
-        "rpoD"
-      ],
+      "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "transcription (rpoC2, rpoD) and ribosome (rpl5, rpl6, rps8, rps11, rps17) genes (p2)",
+      "evidence": "\u201ctranscription (rpoC2, rpoD)\u201d (Results, p. 84)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0496",
@@ -202,11 +262,9 @@
     {
       "surface_form": "rpl5",
       "gene_name": "rpl5",
-      "identifiers": [
-        "rpl5"
-      ],
+      "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "ribosome (rpl5, rpl6, rps8, rps11, rps17) genes (p2)",
+      "evidence": "\u201cribosome (rpl5, rpl6, rps8, rps11, rps17) genes\u201d (Results, p. 84)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1546",
@@ -216,11 +274,9 @@
     {
       "surface_form": "rpl6",
       "gene_name": "rpl6",
-      "identifiers": [
-        "rpl6"
-      ],
+      "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "ribosome (rpl5, rpl6, rps8, rps11, rps17) genes (p2)",
+      "evidence": "\u201cribosome (rpl5, rpl6, rps8, rps11, rps17) genes\u201d (Results, p. 84)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1544",
@@ -230,11 +286,9 @@
     {
       "surface_form": "rps8",
       "gene_name": "rps8",
-      "identifiers": [
-        "rps8"
-      ],
+      "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "ribosome (rpl5, rpl6, rps8, rps11, rps17) genes (p2)",
+      "evidence": "\u201cribosome (rpl5, rpl6, rps8, rps11, rps17) genes\u201d (Results, p. 84)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1545",
@@ -244,11 +298,9 @@
     {
       "surface_form": "rps11",
       "gene_name": "rps11",
-      "identifiers": [
-        "rps11"
-      ],
+      "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "ribosome (rpl5, rpl6, rps8, rps11, rps17) genes (p2)",
+      "evidence": "\u201cribosome (rpl5, rpl6, rps8, rps11, rps17) genes\u201d (Results, p. 84)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1536",
@@ -258,11 +310,9 @@
     {
       "surface_form": "rps17",
       "gene_name": "rps17",
-      "identifiers": [
-        "rps17"
-      ],
+      "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "ribosome (rpl5, rpl6, rps8, rps11, rps17) genes (p2)",
+      "evidence": "\u201cribosome (rpl5, rpl6, rps8, rps11, rps17) genes\u201d (Results, p. 84)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1549",
@@ -270,13 +320,13 @@
       "resolution_method": "multi:v"
     },
     {
-      "surface_form": "rne",
+      "surface_form": "rne (encoding RNase E)",
       "gene_name": "rne",
       "identifiers": [
-        "rne"
+        "RNase E"
       ],
       "prominence": "central",
-      "evidence": "It is perhaps not coincidental that rne (encoding RNase E) is one of the upregulated genes in Prochlorococcus during infection (p3)",
+      "evidence": "\u201crne (encoding RNase E) is one of the upregulated genes in Prochlorococcus during infection\u201d (Discussion, p. 85)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1501",
@@ -286,11 +336,9 @@
     {
       "surface_form": "rnhB",
       "gene_name": "rnhB",
-      "identifiers": [
-        "rnhB"
-      ],
+      "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "included genes involved in RNA degradation and modification (rne, rnhB, dus and sun) (p2)",
+      "evidence": "\u201cRNA degradation and modification (rne, rnhB, dus and sun)\u201d (Results, p. 84)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1502",
@@ -300,11 +348,9 @@
     {
       "surface_form": "dus",
       "gene_name": "dus",
-      "identifiers": [
-        "dus"
-      ],
+      "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "included genes involved in RNA degradation and modification (rne, rnhB, dus and sun) (p2)",
+      "evidence": "\u201cRNA degradation and modification (rne, rnhB, dus and sun)\u201d (Results, p. 84)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": null,
@@ -314,11 +360,9 @@
     {
       "surface_form": "sun",
       "gene_name": "sun",
-      "identifiers": [
-        "sun"
-      ],
+      "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "included genes involved in RNA degradation and modification (rne, rnhB, dus and sun) (p2)",
+      "evidence": "\u201cRNA degradation and modification (rne, rnhB, dus and sun)\u201d (Results, p. 84)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0426",
@@ -328,11 +372,9 @@
     {
       "surface_form": "clpS",
       "gene_name": "clpS",
-      "identifiers": [
-        "clpS"
-      ],
+      "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "protein turnover (clpS, and an AAA ATPase family gene) (p2)",
+      "evidence": "\u201cprotein turnover (clpS, and an AAA ATPase family gene)\u201d (Results, p. 84)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1499",
@@ -342,11 +384,9 @@
     {
       "surface_form": "AAA ATPase family gene",
       "gene_name": "",
-      "identifiers": [
-        "AAA ATPase family gene"
-      ],
+      "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "protein turnover (clpS, and an AAA ATPase family gene) (p2)",
+      "evidence": "\u201cprotein turnover (clpS, and an AAA ATPase family gene)\u201d (Results, p. 84)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": null,
@@ -356,11 +396,9 @@
     {
       "surface_form": "umuD",
       "gene_name": "umuD",
-      "identifiers": [
-        "umuD"
-      ],
+      "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "stress responses (umuD and phoH), and those of unknown function (p2)",
+      "evidence": "\u201cstress responses (umuD and phoH)\u201d (Results, p. 84)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM0936",
@@ -370,11 +408,9 @@
     {
       "surface_form": "phoH",
       "gene_name": "phoH",
-      "identifiers": [
-        "phoH"
-      ],
-      "prominence": "peripheral",
-      "evidence": "stress responses (umuD and phoH), and those of unknown function (p2)",
+      "identifiers": [],
+      "prominence": "central",
+      "evidence": "\u201chomologues of a number of these host genes are found in phage genomes, including hli, phoH\u201d (Discussion, p. 85)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": "PMM1284",
@@ -384,11 +420,9 @@
     {
       "surface_form": "HNH endonuclease",
       "gene_name": "",
-      "identifiers": [
-        "HNH endonuclease"
-      ],
+      "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "homologues of a number of these host genes are found in phage genomes, including hli, phoH, and HNH endonuclease and sigma factor genes (p3)",
+      "evidence": "\u201chomologues of a number of these host genes are found in phage genomes, including hli, phoH, and HNH endonuclease and sigma factor genes\u201d (Discussion, p. 85)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": null,
@@ -396,13 +430,11 @@
       "resolution_method": "unresolved"
     },
     {
-      "surface_form": "sigma factor genes",
+      "surface_form": "heat-shock genes",
       "gene_name": "",
-      "identifiers": [
-        "sigma factor genes"
-      ],
+      "identifiers": [],
       "prominence": "peripheral",
-      "evidence": "homologues of a number of these host genes are found in phage genomes, including hli, phoH, and HNH endonuclease and sigma factor genes (p3)",
+      "evidence": "\u201cas well as RNase H and heat-shock genes\u201d (Discussion, p. 85, host genes with phage homologues)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
       "locus_tag": null,
@@ -412,12 +444,66 @@
   ],
   "pathways": [
     {
-      "surface_form": "pentose phosphate pathway",
+      "surface_form": "Photosynthesis",
+      "kegg_pathway_id_raw": "map00195",
+      "prominence": "central",
+      "evidence": "\u201cThe photosynthesis genes found in this cluster are thought to be involved in the production of energy\u201d (Results, p. 84)",
+      "pathway_id": "ko00195",
+      "pathway_name": "photosynthesis",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "Pentose phosphate pathway",
       "kegg_pathway_id_raw": "map00030",
-      "prominence": "peripheral",
-      "evidence": "transaldolase may function in the host\u2019s pentose phosphate pathway to produce reducing power (NADPH) and/or ribose substrates for nucleotide synthesis (p2)",
+      "prominence": "central",
+      "evidence": "\u201ctransaldolase may function in the host\u2019s pentose phosphate pathway to produce reducing power (NADPH) and/or ribose substrates for nucleotide synthesis\u201d (Results, p. 84)",
       "pathway_id": "ko00030",
       "pathway_name": "pentose phosphate pathway",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "DNA replication",
+      "kegg_pathway_id_raw": "map03030",
+      "prominence": "central",
+      "evidence": "\u201cthese genes are transcribed together with DNA replication genes\u201d (Results, p. 84)",
+      "pathway_id": "ko03030",
+      "pathway_name": "dna replication",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "Nucleotide metabolism (nucleotide synthesis)",
+      "kegg_pathway_id_raw": "map01232",
+      "prominence": "central",
+      "evidence": "\u201cinclude ribonucleotide reductase, which converts host ribonucleotides, recycled from degraded RNA (see below), to deoxynucleotides\u201d (Results, p. 84)",
+      "pathway_id": "ko01232",
+      "pathway_name": "nucleotide metabolism",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "RNA degradation",
+      "kegg_pathway_id_raw": "map03018",
+      "prominence": "central",
+      "evidence": "\u201cdegrade host RNA for use as substrates for phage deoxynucleotide synthesis\u201d (Discussion, p. 85)",
+      "pathway_id": "ko03018",
+      "pathway_name": "rna degradation",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "Carbon metabolism",
+      "kegg_pathway_id_raw": "map01200",
+      "prominence": "peripheral",
+      "evidence": "\u201ccarbon metabolism (rbcLS)\u201d (Results, p. 84)",
+      "pathway_id": "ko01200",
+      "pathway_name": "carbon metabolism",
+      "resolution_method": "id"
+    },
+    {
+      "surface_form": "Ribosome",
+      "kegg_pathway_id_raw": "map03010",
+      "prominence": "peripheral",
+      "evidence": "\u201cribosome (rpl5, rpl6, rps8, rps11, rps17) genes\u201d (Results, p. 84)",
+      "pathway_id": "ko03010",
+      "pathway_name": "ribosome",
       "resolution_method": "id"
     }
   ]

@@ -4,58 +4,171 @@
     "doi": "10.1002/mbo3.1150",
     "strains": [
       "Synechococcus WH7803",
-      "Phage"
+      "Synechococcus phage S-SBP1"
     ],
-    "model": "gpt-5.4",
+    "model": "gpt-6.2-sol",
     "n_chunks": 1,
     "chunk_pages": 15,
     "self_assessment": "medium",
-    "uncaptured_identifiers": "some",
-    "uncaptured_identifiers_note": "Table 3 prints many WH7803 locus tags for upregulated genes whose gene symbols are not named in the prose; I captured only explicitly discussed/named genes, not every table-listed hypothetical or ribosomal locus tag.",
-    "extracted_at": "2026-08-19T08:40:44.221510",
-    "input_tokens": 21212,
-    "output_tokens": 1690
+    "uncaptured_identifiers": "many",
+    "uncaptured_identifiers_note": "Figures 3 and 5 print additional ORF numbers and phage gene IDs, and Table 3 prints locus tags for host genes not individually discussed in the prose.",
+    "extracted_at": "2026-11-29T11:14:37.024321",
+    "input_tokens": 43704,
+    "output_tokens": 5287
   },
   "genes": [
     {
-      "surface_form": "DNA polymerase gene pol",
-      "gene_name": "pol",
-      "identifiers": [],
-      "strain": "Phage",
-      "prominence": "peripheral",
-      "evidence": "DNA polymerase gene pol as previously described (Materials and Methods, p2)"
-    },
-    {
-      "surface_form": "photosystem II D1 psbA",
-      "gene_name": "psbA",
-      "identifiers": [],
-      "strain": "Phage",
-      "prominence": "central",
-      "evidence": "Some of these genes, such as those encoding photosystem II D1 psbA (Introduction, p2)"
-    },
-    {
-      "surface_form": "high-light inducible protein hli",
-      "gene_name": "hli",
-      "identifiers": [],
-      "strain": "Phage",
-      "prominence": "central",
-      "evidence": "Some of these genes, such as those encoding ... high-light inducible protein hli (Introduction, p2)"
-    },
-    {
-      "surface_form": "transaldolase talC",
-      "gene_name": "talC",
-      "identifiers": [],
-      "strain": "Phage",
-      "prominence": "central",
-      "evidence": "Some of these genes, such as those encoding ... transaldolase talC (Introduction, p2)"
-    },
-    {
       "surface_form": "thyX",
       "gene_name": "thyX",
-      "identifiers": [],
-      "strain": "Phage",
+      "identifiers": [
+        "S-SBP1_gp55",
+        "55"
+      ],
+      "strain": "Synechococcus phage S-SBP1",
       "prominence": "central",
-      "evidence": "The thymidylate synthase gene thyX located at the right end of the genome map (Results, p8)"
+      "evidence": "\u201cThe thymidylate synthase gene thyX located at the right end of the genome map was also clustered with the middle class.\u201d (Results and Discussion, p. 8; Fig. 5)"
+    },
+    {
+      "surface_form": "psbA",
+      "gene_name": "psbA",
+      "identifiers": [
+        "S-SBP1_gp30",
+        "30"
+      ],
+      "strain": "Synechococcus phage S-SBP1",
+      "prominence": "peripheral",
+      "evidence": "\u201cIsland II was adjacent to the psbA gene and contained two genes\u201d (Results and Discussion, p. 6; Fig. 5)"
+    },
+    {
+      "surface_form": "hli",
+      "gene_name": "hli",
+      "identifiers": [
+        "S-SBP1_gp26"
+      ],
+      "strain": "Synechococcus phage S-SBP1",
+      "prominence": "peripheral",
+      "evidence": "\u201chigh-light inducible protein (hli)\u201d (Introduction, p. 2; S-SBP1 annotation in Fig. 5, p. 7)"
+    },
+    {
+      "surface_form": "talC",
+      "gene_name": "talC",
+      "identifiers": [],
+      "strain": "unspecified",
+      "prominence": "central",
+      "evidence": "\u201ccorresponding to the talC locus in P-SSP7\u201d (Results and Discussion, p. 8)"
+    },
+    {
+      "surface_form": "nrd",
+      "gene_name": "nrd",
+      "identifiers": [],
+      "strain": "unspecified",
+      "prominence": "peripheral",
+      "evidence": "\u201cthe ribonucleotide reductase gene nrd\u201d (Results and Discussion, p. 8, P-SSP7 comparison)"
+    },
+    {
+      "surface_form": "Tail tube A",
+      "gene_name": "",
+      "identifiers": [
+        "34",
+        "S-SBP1_gp34"
+      ],
+      "strain": "Synechococcus phage S-SBP1",
+      "prominence": "central",
+      "evidence": "\u201cfive phage structural genes (genes 34, 35, 37, 38, and 39) belonged to the middle class of S-SBP1\u201d (Results and Discussion, p. 8; Fig. 5)"
+    },
+    {
+      "surface_form": "Tail tube B",
+      "gene_name": "",
+      "identifiers": [
+        "35",
+        "S-SBP1_gp35"
+      ],
+      "strain": "Synechococcus phage S-SBP1",
+      "prominence": "central",
+      "evidence": "\u201cfive phage structural genes (genes 34, 35, 37, 38, and 39) belonged to the middle class of S-SBP1\u201d (Results and Discussion, p. 8; Fig. 5)"
+    },
+    {
+      "surface_form": "gene 37",
+      "gene_name": "",
+      "identifiers": [
+        "37",
+        "S-SBP1_gp37"
+      ],
+      "strain": "Synechococcus phage S-SBP1",
+      "prominence": "central",
+      "evidence": "\u201cfive phage structural genes (genes 34, 35, 37, 38, and 39) belonged to the middle class of S-SBP1\u201d (Results and Discussion, p. 8)"
+    },
+    {
+      "surface_form": "gene 38",
+      "gene_name": "",
+      "identifiers": [
+        "38",
+        "S-SBP1_gp38"
+      ],
+      "strain": "Synechococcus phage S-SBP1",
+      "prominence": "central",
+      "evidence": "\u201cfive phage structural genes (genes 34, 35, 37, 38, and 39) belonged to the middle class of S-SBP1\u201d (Results and Discussion, p. 8)"
+    },
+    {
+      "surface_form": "Internal core protein",
+      "gene_name": "",
+      "identifiers": [
+        "39",
+        "S-SBP1_gp39"
+      ],
+      "strain": "Synechococcus phage S-SBP1",
+      "prominence": "central",
+      "evidence": "\u201ccoded for phage tail tube proteins and internal core proteins\u201d (Results and Discussion, p. 8; Figs. 3 and 5)"
+    },
+    {
+      "surface_form": "tail fibers",
+      "gene_name": "",
+      "identifiers": [
+        "40",
+        "S-SBP1_gp40",
+        "41",
+        "S-SBP1_gp41",
+        "43",
+        "S-SBP1_gp43",
+        "44",
+        "S-SBP1_gp44"
+      ],
+      "strain": "Synechococcus phage S-SBP1",
+      "prominence": "central",
+      "evidence": "\u201cisland III encompassed four genes coding for tail fibers\u201d (Results and Discussion, p. 6; Fig. 5)"
+    },
+    {
+      "surface_form": "SNV-bearing gene 9",
+      "gene_name": "",
+      "identifiers": [
+        "9",
+        "S-SBP1_gp09"
+      ],
+      "strain": "Synechococcus phage S-SBP1",
+      "prominence": "central",
+      "evidence": "\u201cSNVs were found in three genes after performing SNV calling with the transcriptome sequencing data (Table 2).\u201d (Results and Discussion, p. 6; Fig. 5)"
+    },
+    {
+      "surface_form": "SNV-bearing gene 47",
+      "gene_name": "",
+      "identifiers": [
+        "47",
+        "S-SBP1_gp47"
+      ],
+      "strain": "Synechococcus phage S-SBP1",
+      "prominence": "central",
+      "evidence": "\u201cSNVs were found in three genes after performing SNV calling with the transcriptome sequencing data (Table 2).\u201d (Results and Discussion, p. 6; Fig. 5)"
+    },
+    {
+      "surface_form": "SNV-bearing gene 50",
+      "gene_name": "",
+      "identifiers": [
+        "50",
+        "S-SBP1_gp50"
+      ],
+      "strain": "Synechococcus phage S-SBP1",
+      "prominence": "central",
+      "evidence": "\u201cSNVs were found in three genes after performing SNV calling with the transcriptome sequencing data (Table 2).\u201d (Results and Discussion, p. 6; Fig. 5)"
     },
     {
       "surface_form": "ccmK",
@@ -65,7 +178,7 @@
       ],
       "strain": "Synechococcus WH7803",
       "prominence": "central",
-      "evidence": "such as ccmK, rbcL, rbcS, and csoS, which were immediately upregulated (Results, p8; Table 3, p9)"
+      "evidence": "\u201csuch as ccmK, rbcL, rbcS, and csoS, which were immediately upregulated after phage addition\u201d (Results and Discussion, p. 8; Table 3)"
     },
     {
       "surface_form": "rbcL",
@@ -75,7 +188,7 @@
       ],
       "strain": "Synechococcus WH7803",
       "prominence": "central",
-      "evidence": "such as ccmK, rbcL, rbcS, and csoS, which were immediately upregulated (Results, p8; Table 3, p9)"
+      "evidence": "\u201csuch as ccmK, rbcL, rbcS, and csoS, which were immediately upregulated after phage addition\u201d (Results and Discussion, p. 8; Table 3)"
     },
     {
       "surface_form": "rbcS",
@@ -85,7 +198,7 @@
       ],
       "strain": "Synechococcus WH7803",
       "prominence": "central",
-      "evidence": "such as ccmK, rbcL, rbcS, and csoS, which were immediately upregulated (Results, p8; Table 3, p9)"
+      "evidence": "\u201csuch as ccmK, rbcL, rbcS, and csoS, which were immediately upregulated after phage addition\u201d (Results and Discussion, p. 8; Table 3)"
     },
     {
       "surface_form": "csoS",
@@ -95,7 +208,45 @@
       ],
       "strain": "Synechococcus WH7803",
       "prominence": "central",
-      "evidence": "such as ccmK, rbcL, rbcS, and csoS, which were immediately upregulated (Results, p8; Table 3, p9)"
+      "evidence": "\u201csuch as ccmK, rbcL, rbcS, and csoS, which were immediately upregulated after phage addition\u201d (Results and Discussion, p. 8; Table 3)"
+    },
+    {
+      "surface_form": "rpl",
+      "gene_name": "rpl",
+      "identifiers": [
+        "SYNWH7803_RS02060",
+        "SYNWH7803_RS02070",
+        "SYNWH7803_RS02075",
+        "SYNWH7803_RS02085",
+        "SYNWH7803_RS02090",
+        "SYNWH7803_RS02095",
+        "SYNWH7803_RS02110",
+        "SYNWH7803_RS02120",
+        "SYNWH7803_RS02130",
+        "SYNWH7803_RS02135",
+        "SYNWH7803_RS02140",
+        "SYNWH7803_RS02145",
+        "SYNWH7803_RS11725",
+        "SYNWH7803_RS11730",
+        "SYNWH7803_RS11735"
+      ],
+      "strain": "Synechococcus WH7803",
+      "prominence": "central",
+      "evidence": "\u201cribosome components (rpl and rps) during the early period of infection\u201d (Results and Discussion, p. 8; Table 3, 50S entries)"
+    },
+    {
+      "surface_form": "rps",
+      "gene_name": "rps",
+      "identifiers": [
+        "SYNWH7803_RS02065",
+        "SYNWH7803_RS02080",
+        "SYNWH7803_RS02100",
+        "SYNWH7803_RS02115",
+        "SYNWH7803_RS02995"
+      ],
+      "strain": "Synechococcus WH7803",
+      "prominence": "central",
+      "evidence": "\u201cribosome components (rpl and rps) during the early period of infection\u201d (Results and Discussion, p. 8; Table 3, 30S entries)"
     },
     {
       "surface_form": "umuC",
@@ -105,7 +256,7 @@
       ],
       "strain": "Synechococcus WH7803",
       "prominence": "central",
-      "evidence": "including umuC, umuD, and one unknown gene, that were upregulated during the late period (Results, p8; Table 3, p9)"
+      "evidence": "\u201cGroup 2 contains three genes, including umuC, umuD, and one unknown gene\u201d (Results and Discussion, p. 8; Table 3)"
     },
     {
       "surface_form": "umuD",
@@ -115,7 +266,17 @@
       ],
       "strain": "Synechococcus WH7803",
       "prominence": "central",
-      "evidence": "including umuC, umuD, and one unknown gene, that were upregulated during the late period (Results, p8; Table 3, p9)"
+      "evidence": "\u201cstress responses (umuD) during the late period of infection\u201d (Results and Discussion, p. 8; Table 3)"
+    },
+    {
+      "surface_form": "one unknown gene",
+      "gene_name": "",
+      "identifiers": [
+        "SYNWH7803_RS00835"
+      ],
+      "strain": "Synechococcus WH7803",
+      "prominence": "peripheral",
+      "evidence": "\u201cGroup 2 contains three genes, including umuC, umuD, and one unknown gene\u201d (Results and Discussion, p. 8; Table 3)"
     },
     {
       "surface_form": "rpoC2",
@@ -123,7 +284,7 @@
       "identifiers": [],
       "strain": "unspecified",
       "prominence": "peripheral",
-      "evidence": "such as those involved in transcription rpoC2, rpoD ... were not upregulated (Results, p8)"
+      "evidence": "\u201cthose involved in transcription (rpoC2, rpoD)\u201d (Results and Discussion, p. 8, Prochlorococcus host comparison)"
     },
     {
       "surface_form": "rpoD",
@@ -131,7 +292,7 @@
       "identifiers": [],
       "strain": "unspecified",
       "prominence": "peripheral",
-      "evidence": "such as those involved in transcription rpoC2, rpoD ... were not upregulated (Results, p8)"
+      "evidence": "\u201cthose involved in transcription (rpoC2, rpoD)\u201d (Results and Discussion, p. 8, Prochlorococcus host comparison)"
     },
     {
       "surface_form": "rne",
@@ -139,7 +300,7 @@
       "identifiers": [],
       "strain": "unspecified",
       "prominence": "peripheral",
-      "evidence": "RNA degradation and modification rne, rnhB, dus, and sun (Results, p8)"
+      "evidence": "\u201cRNA degradation and modification (rne, rnhB, dus, and sun)\u201d (Results and Discussion, p. 8, Prochlorococcus host comparison)"
     },
     {
       "surface_form": "rnhB",
@@ -147,7 +308,7 @@
       "identifiers": [],
       "strain": "unspecified",
       "prominence": "peripheral",
-      "evidence": "RNA degradation and modification rne, rnhB, dus, and sun (Results, p8)"
+      "evidence": "\u201cRNA degradation and modification (rne, rnhB, dus, and sun)\u201d (Results and Discussion, p. 8, Prochlorococcus host comparison)"
     },
     {
       "surface_form": "dus",
@@ -155,7 +316,7 @@
       "identifiers": [],
       "strain": "unspecified",
       "prominence": "peripheral",
-      "evidence": "RNA degradation and modification rne, rnhB, dus, and sun (Results, p8)"
+      "evidence": "\u201cRNA degradation and modification (rne, rnhB, dus, and sun)\u201d (Results and Discussion, p. 8, Prochlorococcus host comparison)"
     },
     {
       "surface_form": "sun",
@@ -163,7 +324,7 @@
       "identifiers": [],
       "strain": "unspecified",
       "prominence": "peripheral",
-      "evidence": "RNA degradation and modification rne, rnhB, dus, and sun (Results, p8)"
+      "evidence": "\u201cRNA degradation and modification (rne, rnhB, dus, and sun)\u201d (Results and Discussion, p. 8, Prochlorococcus host comparison)"
     },
     {
       "surface_form": "clpS",
@@ -171,7 +332,15 @@
       "identifiers": [],
       "strain": "unspecified",
       "prominence": "peripheral",
-      "evidence": "protein turnover clpS (Results, p8)"
+      "evidence": "\u201cprotein turnover (clpS)\u201d (Results and Discussion, p. 8, Prochlorococcus host comparison)"
+    },
+    {
+      "surface_form": "hli",
+      "gene_name": "hli",
+      "identifiers": [],
+      "strain": "unspecified",
+      "prominence": "peripheral",
+      "evidence": "\u201cstress responses (hli, phoH)\u201d (Results and Discussion, p. 8, Prochlorococcus host comparison)"
     },
     {
       "surface_form": "phoH",
@@ -179,51 +348,51 @@
       "identifiers": [],
       "strain": "unspecified",
       "prominence": "peripheral",
-      "evidence": "stress responses hli, phoH (Results, p8)"
+      "evidence": "\u201cstress responses (hli, phoH)\u201d (Results and Discussion, p. 8, Prochlorococcus host comparison)"
     }
   ],
   "pathways": [
     {
-      "surface_form": "photosynthesis",
-      "kegg_pathway_id": "ko00195",
+      "surface_form": "Carbon metabolism",
+      "kegg_pathway_id": "map01200",
       "prominence": "central",
-      "evidence": "Cyanophages also encode several auxiliary metabolic genes AMGs involved in photosynthesis (Introduction, p2)"
+      "evidence": "\u201cwhich were immediately upregulated after phage addition and appear to be associated with carbon metabolism\u201d (Results and Discussion, p. 8)"
     },
     {
-      "surface_form": "carbon metabolism",
-      "kegg_pathway_id": "ko01200",
+      "surface_form": "Ribosome",
+      "kegg_pathway_id": "map03010",
       "prominence": "central",
-      "evidence": "AMGs involved in ... carbon metabolism (Introduction, p2); host genes were upregulated including those involved in carbon metabolism (Abstract, p1)"
+      "evidence": "\u201cGenes of group 1b code for ribosomal proteins and were upregulated within 1\u20133 h after phage addition.\u201d (Results and Discussion, p. 8)"
     },
     {
-      "surface_form": "pentose phosphate pathway",
-      "kegg_pathway_id": "ko00030",
+      "surface_form": "DNA replication",
+      "kegg_pathway_id": "map03030",
       "prominence": "central",
-      "evidence": "AMGs involved in ... the pentose phosphate pathway (Introduction, p2)"
+      "evidence": "\u201cThe middle expression class contained 23 genes (Figure 5c), most of which were involved in DNA replication\u201d (Results and Discussion, p. 8)"
     },
     {
-      "surface_form": "phosphorus acquisition",
-      "kegg_pathway_id": "",
+      "surface_form": "Nucleotide metabolism",
+      "kegg_pathway_id": "map01232",
+      "prominence": "central",
+      "evidence": "\u201cboth talC and thyX genes are thought to facilitate the biosynthesis of deoxynucleotides for phage DNA replication\u201d (Results and Discussion, p. 8)"
+    },
+    {
+      "surface_form": "Photosynthesis",
+      "kegg_pathway_id": "map00195",
       "prominence": "peripheral",
-      "evidence": "AMGs involved in ... phosphorus acquisition (Introduction, p2)"
+      "evidence": "\u201cauxiliary metabolic genes (AMGs) involved in photosynthesis, carbon metabolism, the pentose phosphate pathway, and phosphorus acquisition\u201d (Introduction, p. 2)"
     },
     {
-      "surface_form": "ribosome",
-      "kegg_pathway_id": "ko03010",
-      "prominence": "central",
-      "evidence": "Thirty-two host genes were upregulated during phage infection, including those involved in ... ribosome components (Abstract, p1)"
+      "surface_form": "Pentose phosphate pathway",
+      "kegg_pathway_id": "map00030",
+      "prominence": "peripheral",
+      "evidence": "\u201cauxiliary metabolic genes (AMGs) involved in photosynthesis, carbon metabolism, the pentose phosphate pathway, and phosphorus acquisition\u201d (Introduction, p. 2)"
     },
     {
-      "surface_form": "carbon fixation in photosynthetic organisms",
-      "kegg_pathway_id": "ko00710",
-      "prominence": "central",
-      "evidence": "genes such as ccmK, rbcL, rbcS, and csoS ... appear to be associated with carbon metabolism (Results, p8)"
-    },
-    {
-      "surface_form": "SOS response",
-      "kegg_pathway_id": "",
-      "prominence": "central",
-      "evidence": "umuC, umuD ... putatively associated with stress responses (Results, p8)"
+      "surface_form": "RNA degradation",
+      "kegg_pathway_id": "map03018",
+      "prominence": "peripheral",
+      "evidence": "\u201cRNA degradation and modification (rne, rnhB, dus, and sun)\u201d (Results and Discussion, p. 8)"
     }
   ]
 }

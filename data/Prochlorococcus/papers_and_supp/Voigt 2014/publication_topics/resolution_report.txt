@@ -1,33 +1,40 @@
 Topics resolution report: Voigt 2014
 Strains: ['Prochlorococcus MED4', 'Prochlorococcus MIT9313']
 
-Genes:    63/81 resolved (77.8%)
-  methods: locus_tag:v=4, multi:v=40, tier1:v=15, tier1_ci:v=4, unresolved=18
-Pathways: 6/6 resolved (100.0%)
-  methods: id=6
+Genes:    49/70 resolved (70.0%)
+  methods: locus_tag:v=4, multi:v=36, tier1:v=6, tier1_ci:v=3, unresolved=15, unspecified_strain=6
+Pathways: 6/7 resolved (85.7%)
+  methods: id=6, unresolved=1
 
-Captured identifiers: 20  (truncated/bare-number: 0)
-Unresolved gene reasons: {'lookup_miss': 17, 'descriptive_only': 1}
+Captured identifiers: 30  (truncated/bare-number: 0)
+Unresolved gene reasons: {'descriptive_only': 4, 'lookup_miss': 11, 'unspecified_strain': 6}
     descriptive_only = function/enzyme phrase, no symbol or id (paper style)
     truncated_id_only = bare locus number, recoverable via strain prefix
     lookup_miss       = had a name/full id but no mapping match
+    unspecified_strain = no strain attribution and no strain-specific id
 
-Unresolved gene mentions (18):
-  - Yfr1  [lookup_miss]  strain=Prochlorococcus MED4
-  - PMM121  [lookup_miss]  strain=Prochlorococcus MED4  ids=['PMM121']
-  - pcbA  [lookup_miss]  strain=all
-  - psbEFLJ operon  [descriptive_only]  strain=all
-  - Yfr11  [lookup_miss]  strain=Prochlorococcus MED4
-  - Yfr16  [lookup_miss]  strain=Prochlorococcus MED4
-  - Yfr103  [lookup_miss]  strain=Prochlorococcus MIT9313
-  - Yfr2-5  [lookup_miss]  strain=Prochlorococcus MIT9313
-  - Yfr23  [lookup_miss]  strain=Prochlorococcus MED4
-  - Yfr102  [lookup_miss]  strain=Prochlorococcus MIT9313
-  - Yfr22  [lookup_miss]  strain=Prochlorococcus MED4
-  - Yfr24  [lookup_miss]  strain=Prochlorococcus MED4
-  - Yfr25  [lookup_miss]  strain=Prochlorococcus MED4
-  - Yfr26  [lookup_miss]  strain=Prochlorococcus MED4
-  - Yfr27  [lookup_miss]  strain=Prochlorococcus MED4
-  - Yfr101  [lookup_miss]  strain=Prochlorococcus MIT9313
-  - Yfr104  [lookup_miss]  strain=Prochlorococcus MIT9313
-  - Yfr105  [lookup_miss]  strain=Prochlorococcus MIT9313
+Unresolved gene mentions (21):
+  - 16S rRNA  [descriptive_only]  strain=all
+  - Yfr1  [lookup_miss]  strain=Prochlorococcus MED4  ids=['Yfr1']
+  - major outer-membrane protein PMM121  [lookup_miss]  strain=Prochlorococcus MED4  ids=['PMM121']
+  - psbC  [unspecified_strain]  strain=unspecified
+  - pcbA  [unspecified_strain]  strain=unspecified
+  - ntcA  [unspecified_strain]  strain=unspecified
+  - lexA  [unspecified_strain]  strain=unspecified
+  - cAMP receptor protein  [unspecified_strain]  strain=unspecified
+  - transfer-messenger RNA  [descriptive_only]  strain=all
+  - Yfr23  [lookup_miss]  strain=Prochlorococcus MED4  ids=['Yfr23', 'yfr23']
+  - Yfr102  [lookup_miss]  strain=Prochlorococcus MIT9313  ids=['Yfr102', 'yfr102']
+  - Yfr103  [lookup_miss]  strain=Prochlorococcus MIT9313  ids=['Yfr103', 'yfr103']
+  - Rps1a  [lookup_miss]  strain=all  ids=['Rps1a']
+  - Rps1b  [lookup_miss]  strain=all  ids=['Rps1b']
+  - procA  [lookup_miss]  strain=Prochlorococcus MIT9313
+  - procA4.1  [lookup_miss]  strain=Prochlorococcus MIT9313  ids=['procA4.1']
+  - bifunctional lanthionine synthetase  [unspecified_strain]  strain=unspecified
+  - Yfr26  [lookup_miss]  strain=Prochlorococcus MED4  ids=['Yfr26', 'yfr26']
+  - Yfr27  [lookup_miss]  strain=Prochlorococcus MED4  ids=['Yfr27', 'yfr27']
+  - ribonuclease III  [descriptive_only]  strain=all
+  - ribonuclease E  [descriptive_only]  strain=all
+
+Unresolved pathway mentions (1):
+  - Prochlorosin maturation pathway  (raw id=—)

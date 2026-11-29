@@ -1,0 +1,24 @@
+Topics resolution report: Alonso-Saez 2023
+Strains: ['Prochlorococcus MIT9301']
+
+Genes:    87/93 resolved (93.5%)
+  methods: multi:v=61, multi_named:v=1, tier1:v=1, tier1_ci:v=24, unresolved=6
+Pathways: 12/13 resolved (92.3%)
+  methods: id=12, unresolved=1
+
+Captured identifiers: 2  (truncated/bare-number: 0)
+Unresolved gene reasons: {'lookup_miss': 6}
+    descriptive_only = function/enzyme phrase, no symbol or id (paper style)
+    truncated_id_only = bare locus number, recoverable via strain prefix
+    lookup_miss       = had a name/full id but no mapping match
+
+Unresolved gene mentions (6):
+  - dnaK  [lookup_miss]  strain=Prochlorococcus MIT9301
+  - clpP  [lookup_miss]  strain=Prochlorococcus MIT9301
+  - desA  [lookup_miss]  strain=Prochlorococcus MIT9301
+  - desC  [lookup_miss]  strain=Prochlorococcus MIT9301
+  - sod  [lookup_miss]  strain=Prochlorococcus MIT9301
+  - pstS  [lookup_miss]  strain=Prochlorococcus MIT9301
+
+Unresolved pathway mentions (1):
+  - Cyanobacterial circadian clock  (raw id=—)

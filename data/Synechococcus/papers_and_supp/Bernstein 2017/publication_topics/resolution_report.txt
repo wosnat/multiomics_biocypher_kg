@@ -1,17 +1,21 @@
 Topics resolution report: Bernstein 2017
 Strains: ['Thermosynechococcus vestitus BP-1', 'Meiothermus ruber']
 
-Genes:    50/50 resolved (100.0%)
-  methods: locus_tag:v=13, multi:v=37
-Pathways: 6/8 resolved (75.0%)
-  methods: id=6, unresolved=2
+Genes:    92/98 resolved (93.9%)
+  methods: locus_tag:v=53, multi:v=2, tier1:v=37, unresolved=6
+Pathways: 17/17 resolved (100.0%)
+  methods: id=17
 
-Captured identifiers: 91  (truncated/bare-number: 0)
-Unresolved gene reasons: {}
+Captured identifiers: 97  (truncated/bare-number: 0)
+Unresolved gene reasons: {'descriptive_only': 2, 'lookup_miss': 4}
     descriptive_only = function/enzyme phrase, no symbol or id (paper style)
     truncated_id_only = bare locus number, recoverable via strain prefix
     lookup_miss       = had a name/full id but no mapping match
 
-Unresolved pathway mentions (2):
-  - nitrate/nitrite uptake system  (raw id=—)
-  - Fe-S cluster biogenesis  (raw id=—)
+Unresolved gene mentions (6):
+  - 16S rRNA gene  [descriptive_only]  strain=Meiothermus ruber
+  - prpBCDF  [lookup_miss]  strain=Meiothermus ruber  ids=['prpBCDF']
+  - cobC  [lookup_miss]  strain=Thermosynechococcus vestitus BP-1  ids=['tll0390']
+  - nuoDFGHIJKN  [lookup_miss]  strain=Meiothermus ruber  ids=['nuoDFGHIJKN']
+  - RuBisCO  [descriptive_only]  strain=Thermosynechococcus vestitus BP-1
+  - F1/F0 ATPase AtpABCDEFGH  [lookup_miss]  strain=Thermosynechococcus vestitus BP-1  ids=['AtpABCDEFGH']

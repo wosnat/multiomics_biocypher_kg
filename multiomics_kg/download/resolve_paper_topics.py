@@ -8,9 +8,11 @@ Stage 2 of the discuss-edges pipeline (extract -> resolve -> adapter), wired as
   - GENE mentions to strain-specific locus tags via the per-strain
     ``gene_id_mapping`` (identifiers first via Tier-1 ``specific_lookup``,
     gene_name as a Tier-3 singleton fallback). Strain-aware: a mention
-    attributed to a specific strain resolves there; an ``all`` / ``unspecified``
-    mention resolves against every paper strain and emits one record per strain
-    that resolves (bounded to the paper's strains, never all 23).
+    attributed to a specific strain resolves there; an ``all`` mention
+    resolves against every paper strain and emits one record per strain that
+    resolves (bounded to the paper's strains, never all 23). An
+    ``unspecified`` mention resolves only through a strain-specific identifier
+    (locus tag, protein accession), never through a gene symbol.
   - KEGG PATHWAY mentions to ``ko*`` pathway ids via a GLOBAL lookup built from
     ``kegg_data.json['pathways']`` — the exact set the kegg adapter turns into
     ``KeggTerm`` pathway nodes, so anything that resolves is guaranteed to be a
@@ -175,9 +177,24 @@ def _resolve_in_strain(mention: dict, mapping_data: MappingData) -> list[tuple[s
     return [(lt, m, src) for lt, (m, src) in resolved.items()]
 
 
+# Labels the extraction prompt allows for "no single strain". Only "all" fans
+# a gene symbol out across every paper strain; "unspecified" (the LLM could not
+# tell) resolves through strain-specific identifiers only -- in a phage paper an
+# unattributed psbA is as likely the phage's as the host's.
+GENERIC_STRAIN_LABELS = frozenset({"", "all", "unspecified"})
+FAN_OUT_STRAIN_LABELS = frozenset({"all"})
+
+
 def _match_strain(mention_strain: str, paper_strains: list[str]) -> str | None:
-    """Match a mention's strain to one of the paper's strains (exact, then ci)."""
-    if not mention_strain:
+    """Match a mention's strain to one of the paper's strains.
+
+    Exact, then case-insensitive, then a unique case-insensitive substring
+    match. The substring step keeps a ``topics.json`` written against an older
+    strain list usable after an organism is renamed: ``Phage`` (the retired
+    generic phage organism) matches ``Prochlorococcus phage P-HM2`` when that is
+    the paper's only phage. Generic labels never match.
+    """
+    if mention_strain.strip().lower() in GENERIC_STRAIN_LABELS:
         return None
     for s in paper_strains:
         if s == mention_strain:
@@ -186,6 +203,9 @@ def _match_strain(mention_strain: str, paper_strains: list[str]) -> str | None:
     for s in paper_strains:
         if s.lower() == low:
             return s
+    contains = [s for s in paper_strains if low in s.lower()]
+    if len(contains) == 1:
+        return contains[0]
     return None
 
 
@@ -197,9 +217,13 @@ def resolve_gene_mention(
     """Resolve a gene mention into one or more strain-specific records.
 
     - specific strain -> one record (resolved or unresolved)
-    - 'all' / 'unspecified' / unknown -> resolve in each paper strain; emit one
-      record per strain that RESOLVES. If none resolve anywhere, emit a single
-      unresolved record (for audit) with the original strain label.
+    - 'all' -> resolve in each paper strain; emit one record per strain that
+      RESOLVES. If none resolve anywhere, emit a single unresolved record (for
+      audit) with the original strain label.
+    - 'unspecified' / empty, or a label that matches no paper strain (stale
+      ``topics.json`` after a strain rename/retirement) -> resolve through
+      strain-specific identifiers only; otherwise one ``unspecified_strain`` /
+      ``stale_strain`` record. A gene symbol is never fanned out on a guess.
     """
     raw_strain = (mention.get("strain") or "").strip()
     matched = _match_strain(raw_strain, paper_strains)
@@ -228,7 +252,43 @@ def resolve_gene_mention(
             return [_record(matched, lt, m, src) for lt, m, src in hits]
         return [_record(matched, None, "unresolved")]
 
-    # Generic / unknown → try every paper strain.
+    # Unspecified or unrecognized strain → do not guess an organism from a gene
+    # symbol. An explicit strain-specific id (locus tag, protein accession)
+    # still identifies its own genome, so it may resolve in a paper strain.
+    if raw_strain.lower() not in FAN_OUT_STRAIN_LABELS:
+        stale = raw_strain.lower() not in GENERIC_STRAIN_LABELS
+        identifiers = [str(i).strip() for i in (mention.get("identifiers") or [])
+                       if str(i).strip()]
+        records = []
+        for strain in paper_strains:
+            md = _load_strain_mapping(strain, mapping_cache)
+            if md is None:
+                continue
+            ids = [i for i in identifiers if _is_strain_specific_id(i, md)]
+            if not ids:
+                continue
+            for lt, m, src in _resolve_in_strain({**mention, "identifiers": ids,
+                                                  "gene_name": "", "surface_form": ""}, md):
+                records.append(_record(strain, lt, m, src))
+        if records:
+            if stale:
+                logger.warning(
+                    "Gene mention %r attributed to strain %r (not a paper strain); "
+                    "its identifier resolved in %s instead",
+                    mention.get("gene_name") or mention.get("surface_form"),
+                    raw_strain, sorted({r["strain"] for r in records}))
+            return records
+        if not stale:
+            return [_record(raw_strain or "unspecified", None, "unspecified_strain")]
+        logger.warning(
+            "Gene mention %r attributed to strain %r, which matches none of the "
+            "paper strains %s -- left unresolved (stale topics.json? re-extract "
+            "or fix the strain label)",
+            mention.get("gene_name") or mention.get("surface_form"),
+            raw_strain, paper_strains)
+        return [_record(raw_strain, None, "stale_strain")]
+
+    # Generic → try every paper strain.
     records: list[dict] = []
     for strain in paper_strains:
         md = _load_strain_mapping(strain, mapping_cache)
@@ -240,6 +300,17 @@ def resolve_gene_mention(
         return records
     # Nothing resolved anywhere — keep one unresolved record for audit.
     return [_record(raw_strain or "all", None, "unresolved")]
+
+
+def _is_strain_specific_id(ident: str, mapping_data: MappingData) -> bool:
+    """True for an id that names one gene in this strain's genome only.
+
+    Locus tags, other Tier-1 ids and protein accessions (Tier 2) qualify; gene
+    symbols do not -- ``psbA`` exists in every cyanobacterium (and its phages).
+    """
+    return (ident in mapping_data.locus_tags
+            or ident in mapping_data.specific_lookup
+            or ident in mapping_data.tier2_tokens)
 
 
 # ─── Truncation quantification (best-effort visibility, not a fix) ──────────────
@@ -255,6 +326,8 @@ def is_truncated_id(value: str) -> bool:
 
 def _unresolved_reason(rec: dict) -> str:
     """Classify why an unresolved gene record failed (for the report)."""
+    if rec.get("resolution_method") in ("stale_strain", "no_mapping", "unspecified_strain"):
+        return rec["resolution_method"]
     ids = [str(i).strip() for i in (rec.get("identifiers") or []) if str(i).strip()]
     has_name = bool((rec.get("gene_name") or "").strip())
     if not ids and not has_name:
@@ -370,8 +443,14 @@ def _write_resolution_report(
         "    descriptive_only = function/enzyme phrase, no symbol or id (paper style)",
         "    truncated_id_only = bare locus number, recoverable via strain prefix",
         "    lookup_miss       = had a name/full id but no mapping match",
-        "",
     ]
+    if "no_mapping" in r["unresolved_reasons"]:
+        lines.append("    no_mapping        = attributed strain has no gene mapping (e.g. a phage)")
+    if "unspecified_strain" in r["unresolved_reasons"]:
+        lines.append("    unspecified_strain = no strain attribution and no strain-specific id")
+    if "stale_strain" in r["unresolved_reasons"]:
+        lines.append("    stale_strain      = attributed strain is not in the paper^s strain list")
+    lines.append("")
 
     unresolved = [g for g in gene_records if not g["locus_tag"]]
     if unresolved:
