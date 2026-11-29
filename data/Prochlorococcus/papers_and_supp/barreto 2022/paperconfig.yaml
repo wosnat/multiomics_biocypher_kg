@@ -98,7 +98,13 @@ publication:
         in exponential growth; the axenic EZ55 and MIT9312 coculture libraries are from Hennon 2017, the
         Synechococcus cocultures were grown later. adjusted_p_value on these edges is the unadjusted p-value reported by the paper (no multiple-testing correction).
       data_caveats: []
-      data_caveats_reviewed_on: "2026-11-19"
+      data_notes: >-
+        116 of the 132 rows in Table S2 have a negative logFC. The table lists only genes with p below 0.05, so the
+        sign split describes the significant set, not the transcriptome. The paper reports the same direction: all
+        significant genes in the three most over-represented KEGG categories were downregulated, while two
+        alpha-amylase genes of starch and sucrose catabolism went up. The Hennon 2017
+        analysis of the same axenic libraries gives the same split (111 of 125 down).
+      data_caveats_reviewed_on: "2026-11-30"
     coculture_prochlorococcus_mit9312_at_400_ez55_rnaseq:
       name: EZ55 Coculture with Prochlorococcus MIT9312 vs Mean Coculture Response across Three Partners at 400 ppm pCO2 (RNASEQ)
       organism: Alteromonas macleodii EZ55

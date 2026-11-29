@@ -16,10 +16,10 @@
     "output_tokens": 8972,
     "resolution": {
       "gene_records": 97,
-      "genes_resolved": 84,
+      "genes_resolved": 85,
       "gene_methods": {
-        "unresolved": 13,
-        "multi:v": 68,
+        "unresolved": 12,
+        "multi:v": 69,
         "locus_tag:v": 13,
         "multi_ci:v": 3
       },
@@ -36,7 +36,7 @@
       "truncated_identifiers": 0,
       "truncated_examples": [],
       "unresolved_reasons": {
-        "lookup_miss": 13
+        "lookup_miss": 12
       }
     }
   },
@@ -563,9 +563,9 @@
       "evidence": "\u201cand many even at night (e.g. hli2 and hli4)\u201d (Results and Discussion, p. 7)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
+      "locus_tag": "PMM1118",
+      "resolved_from": "hli4",
+      "resolution_method": "multi:v"
     },
     {
       "surface_form": "hli10",

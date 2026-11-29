@@ -1,19 +1,13 @@
 Topics resolution report: Steglich 2006
 Strains: ['Prochlorococcus MED4']
 
-Genes:    47/51 resolved (92.2%)
-  methods: locus_tag:v=27, multi:v=19, multi_named:v=1, unresolved=4
+Genes:    51/51 resolved (100.0%)
+  methods: locus_tag:v=27, multi:v=24
 Pathways: 5/5 resolved (100.0%)
   methods: id=5
 
 Captured identifiers: 35  (truncated/bare-number: 0)
-Unresolved gene reasons: {'lookup_miss': 4}
+Unresolved gene reasons: {}
     descriptive_only = function/enzyme phrase, no symbol or id (paper style)
     truncated_id_only = bare locus number, recoverable via strain prefix
     lookup_miss       = had a name/full id but no mapping match
-
-Unresolved gene mentions (4):
-  - hli4  [lookup_miss]  strain=Prochlorococcus MED4
-  - hli7  [lookup_miss]  strain=Prochlorococcus MED4
-  - hli12  [lookup_miss]  strain=Prochlorococcus MED4
-  - hli18  [lookup_miss]  strain=Prochlorococcus MED4

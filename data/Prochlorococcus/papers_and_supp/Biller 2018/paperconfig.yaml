@@ -4,7 +4,7 @@ publication:
   control_timing: matched
   experiments:
     darkness_extended_darkness_natl2a_rnaseq_axenic:
-      name: NATL2A Extended darkness vs 13:11 diel light:dark cycle control (RNASEQ)
+      name: Axenic NATL2A Extended darkness vs 13:11 diel light:dark cycle control (RNASEQ)
       organism: Prochlorococcus NATL2A
       treatment_condition: Extended darkness
       control_condition: 13:11 diel light:dark cycle control
@@ -29,7 +29,7 @@ publication:
         their size is set by the empty arm, not measured.
       data_caveats_reviewed_on: "2026-11-19"
     darkness_extended_darkness_natl2a_rnaseq_coculture:
-      name: NATL2A Extended darkness vs 13:11 diel light:dark cycle control (RNASEQ)
+      name: NATL2A in coculture with MIT1002, Extended darkness vs 13:11 diel light:dark cycle control (RNASEQ)
       organism: Prochlorococcus NATL2A
       treatment_condition: Extended darkness
       control_condition: 13:11 diel light:dark cycle control

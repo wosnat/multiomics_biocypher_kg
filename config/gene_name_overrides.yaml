@@ -1,0 +1,51 @@
+# Curated gene-name overrides, applied by the step-2 merge (build_gene_annotations.py,
+# AnnotationBuilder.build_merged) before gene_summary / all_identifiers are computed and
+# before step 3 reads the names into gene_id_mapping.json.
+#
+# Use only when a numbered gene family is mislabelled by the merged sources and a published
+# locus-tag -> number table exists. One block per strain (strain_name in
+# cyanobacteria_genomes.csv), one entry per family:
+#   pattern  - regex (case-insensitive, full match) for the family's numbered symbols
+#   members  - locus_tag -> the one numbered symbol that gene carries
+#   source / reason - where the table comes from and what was wrong
+# For each gene of the strain, every token matching `pattern` is removed from gene_name,
+# gene_synonyms and gene_name_synonyms, except the gene's own member symbol, which is added
+# to both synonym lists. A gene_name that matches the pattern is replaced by the member
+# symbol (or dropped, for a non-member). Unnumbered family names (bare "hli") are untouched.
+# After editing: prepare_data.sh --steps 2 3 4 8 --strains <strain> --force, then rebuild.
+
+MED4:
+  - pattern: 'hli\d+'
+    source: >-
+      Original MED4 annotation numbering (Rocap 2003), as listed in the Tolonen 2006 Goldenspike
+      master_gene_table.txt (18 of 22 genes) and the MED4 BioCyc gene table
+      (data/Prochlorococcus/genomes/MED4/MED4_biocyc_pathways.txt, all 22); the two agree on every
+      shared gene, and Steglich 2006 Table S1 matches both for its 10 hli genes.
+    reason: >-
+      Twin copies that encode one identical protein (PMM0816/PMM1397, PMM0817/PMM1398,
+      PMM0818/PMM1399, PMM1118/PMM1384) share one UniProt entry, so each copy got both numbers,
+      and Cyanorak names PMM1317 hli6 (it is hli13; hli6 is PMM1399). Narrative mentions of hli6
+      resolved to PMM1317, and hli4, hli7, hli8, hli12, hli16, hli17, hli18 were ambiguous.
+    members:
+      PMM0093: hli1
+      PMM0064: hli2
+      PMM1482: hli3
+      PMM1118: hli4
+      PMM1404: hli5
+      PMM1399: hli6
+      PMM1398: hli7
+      PMM1397: hli8
+      PMM1396: hli9
+      PMM1390: hli10
+      PMM1385: hli11
+      PMM1384: hli12
+      PMM1317: hli13
+      PMM1135: hli14
+      PMM1128: hli15
+      PMM0818: hli16
+      PMM0817: hli17
+      PMM0816: hli18
+      PMM0815: hli19
+      PMM0471: hli20
+      PMM0690: hli21
+      PMM0689: hli22

@@ -1,20 +1,20 @@
 Topics resolution report: Thompson 2016
 Strains: ['Prochlorococcus MED4', 'Prochlorococcus phage P-HM2']
 
-Genes:    20/45 resolved (44.4%)
-  methods: multi:v=19, multi_named:v=1, no_mapping=9, unresolved=14, unspecified_strain=2
+Genes:    22/45 resolved (48.9%)
+  methods: multi:v=22, no_mapping=9, unresolved=12, unspecified_strain=2
 Pathways: 5/5 resolved (100.0%)
   methods: id=5
 
 Captured identifiers: 12  (truncated/bare-number: 6, e.g. ['11', '14', '17', '19', '6', '7'])
-Unresolved gene reasons: {'no_mapping': 9, 'unspecified_strain': 2, 'descriptive_only': 7, 'lookup_miss': 7}
+Unresolved gene reasons: {'no_mapping': 9, 'unspecified_strain': 2, 'descriptive_only': 7, 'lookup_miss': 5}
     descriptive_only = function/enzyme phrase, no symbol or id (paper style)
     truncated_id_only = bare locus number, recoverable via strain prefix
     lookup_miss       = had a name/full id but no mapping match
     no_mapping        = attributed strain has no gene mapping (e.g. a phage)
     unspecified_strain = no strain attribution and no strain-specific id
 
-Unresolved gene mentions (25):
+Unresolved gene mentions (23):
   - cp12  [no_mapping]  strain=Prochlorococcus phage P-HM2
   - talC  [no_mapping]  strain=Prochlorococcus phage P-HM2
   - psbA  [no_mapping]  strain=Prochlorococcus phage P-HM2
@@ -28,8 +28,6 @@ Unresolved gene mentions (25):
   - zwf  [unspecified_strain]  strain=unspecified
   - ferredoxin–NADP+ reductase (FNR)  [descriptive_only]  strain=Prochlorococcus MED4
   - COX subunit VIb-like  [descriptive_only]  strain=Prochlorococcus MED4
-  - hli7  [lookup_miss]  strain=Prochlorococcus MED4  ids=['7']
-  - hli17  [lookup_miss]  strain=Prochlorococcus MED4  ids=['17']
   - copG  [lookup_miss]  strain=Prochlorococcus MED4  ids=['CyCOG 3686']
   - ftsK  [lookup_miss]  strain=Prochlorococcus MED4
   - proline iminopeptidase  [descriptive_only]  strain=Prochlorococcus MED4

@@ -17,13 +17,12 @@
     "output_tokens": 5076,
     "resolution": {
       "gene_records": 45,
-      "genes_resolved": 20,
+      "genes_resolved": 22,
       "gene_methods": {
         "no_mapping": 9,
         "unspecified_strain": 2,
-        "unresolved": 14,
-        "multi:v": 19,
-        "multi_named:v": 1
+        "unresolved": 12,
+        "multi:v": 22
       },
       "pathway_records": 5,
       "pathways_resolved": 5,
@@ -48,7 +47,7 @@
         "no_mapping": 9,
         "unspecified_strain": 2,
         "descriptive_only": 7,
-        "lookup_miss": 7
+        "lookup_miss": 5
       }
     }
   },
@@ -295,9 +294,9 @@
       "evidence": "\u201chigh-light inducible genes (hli5,6,7,11,14,17,19)\u201d (Results, p. 8)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
-      "locus_tag": "PMM1317",
+      "locus_tag": "PMM1399",
       "resolved_from": "hli6",
-      "resolution_method": "multi_named:v"
+      "resolution_method": "multi:v"
     },
     {
       "surface_form": "hli7",
@@ -309,9 +308,9 @@
       "evidence": "\u201chigh-light inducible genes (hli5,6,7,11,14,17,19)\u201d (Results, p. 8)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
+      "locus_tag": "PMM1398",
+      "resolved_from": "hli7",
+      "resolution_method": "multi:v"
     },
     {
       "surface_form": "hli11",
@@ -351,9 +350,9 @@
       "evidence": "\u201chigh-light inducible genes (hli5,6,7,11,14,17,19)\u201d (Results, p. 8)",
       "mention_strain": "Prochlorococcus MED4",
       "strain": "Prochlorococcus MED4",
-      "locus_tag": null,
-      "resolved_from": "",
-      "resolution_method": "unresolved"
+      "locus_tag": "PMM0817",
+      "resolved_from": "hli17",
+      "resolution_method": "multi:v"
     },
     {
       "surface_form": "hli19",

@@ -475,6 +475,13 @@ was deferred out of it on 2026-11-19. Done since: the caveat backfill reviewed a
 experiments (spec §3.4 suspects included), and low-signal level columns are declared in 10
 papers. Zero-count fold-change magnitudes stay under KG semantics.
 
+- [ ] **Control-arm growth phase is not queryable (spock hli_light_stress re-check, 2026-11-30).**
+      Per-time-point `growth_phase` describes the treatment arm only; on `baseline` / `mixed`
+      experiments the control arm's state is only in `design_notes` (Weissberg 2025 MED4 coculture
+      vs axenic: day-18 control is axenic day 14, `death`). A parallel `control_growth_phase` on the
+      edge / `time_point_control_growth_phases` on the Experiment would make it filterable.
+      Deferred: schema + paperconfig field + curation over the 22 non-`matched` experiments, not
+      needed for the synced release. → `plans/per_arm_sampling_and_shared_model.md`
 - [ ] **Two table rows → one gene: 14 edges left over 3 papers (2026-11-25).** Root-caused and
       fixed where the second row was a resolution error (85 → 14 colliding edges; step-4
       `enforce_one_row_per_gene` + Domínguez / Ferrer / Coe builder fixes, CHANGELOG `### Data`).

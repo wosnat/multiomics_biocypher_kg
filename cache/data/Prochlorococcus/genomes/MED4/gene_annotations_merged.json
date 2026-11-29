@@ -189218,7 +189218,8 @@
   },
   "PMM0815": {
     "all_identifiers": [
-      "CK_Pro_MED4_00815"
+      "CK_Pro_MED4_00815",
+      "hli19"
     ],
     "alternate_functional_descriptions": [
       "[cyanorak] high light inducible protein",
@@ -189247,7 +189248,13 @@
     "gene_category": "Stress response and adaptation",
     "gene_name": "hli",
     "gene_name_source": "cyanorak",
+    "gene_name_synonyms": [
+      "hli19"
+    ],
     "gene_summary": "hli :: high light inducible protein",
+    "gene_synonyms": [
+      "hli19"
+    ],
     "go_term_descriptions": [
       "response to high light intensity",
       "response to high light intensity",
@@ -189305,8 +189312,7 @@
       "Q7TTI0",
       "TX50_RS04370",
       "WP_011132450.1",
-      "hli18",
-      "hli8"
+      "hli18"
     ],
     "alternate_functional_descriptions": [
       "[cyanorak] high light inducible protein",
@@ -189354,15 +189360,13 @@
     "gene_name": "hli",
     "gene_name_source": "cyanorak",
     "gene_name_synonyms": [
-      "hli18",
-      "hli8"
+      "hli18"
     ],
     "gene_summary": "hli :: high light inducible protein",
     "gene_synonyms": [
       "TX50_RS04370",
       "PMM0816",
       "hli18",
-      "hli8",
       "PMM1397"
     ],
     "go_term_descriptions": [
@@ -189456,8 +189460,7 @@
       "Q7TTH5",
       "TX50_RS04375",
       "WP_011132451.1",
-      "hli17",
-      "hli7"
+      "hli17"
     ],
     "alternate_functional_descriptions": [
       "[cyanorak] high light inducible protein",
@@ -189519,15 +189522,13 @@
     "gene_name": "hli",
     "gene_name_source": "cyanorak",
     "gene_name_synonyms": [
-      "hli17",
-      "hli7"
+      "hli17"
     ],
     "gene_summary": "hli :: high light inducible protein",
     "gene_synonyms": [
       "TX50_RS04375",
       "PMM0817",
       "hli17",
-      "hli7",
       "PMM1398"
     ],
     "go_term_descriptions": [
@@ -189635,8 +189636,7 @@
       "Q7TTL5",
       "TX50_RS04380",
       "WP_011132452.1",
-      "hli16",
-      "hli6"
+      "hli16"
     ],
     "alternate_functional_descriptions": [
       "[cyanorak] high light inducible protein",
@@ -189684,15 +189684,13 @@
     "gene_name": "hli",
     "gene_name_source": "cyanorak",
     "gene_name_synonyms": [
-      "hli16",
-      "hli6"
+      "hli16"
     ],
     "gene_summary": "hli :: high light inducible protein",
     "gene_synonyms": [
       "TX50_RS04380",
       "PMM0818",
       "hli16",
-      "hli6",
       "PMM1399"
     ],
     "go_term_descriptions": [
@@ -257400,7 +257398,6 @@
       "Q7TTL7",
       "TX50_RS05995",
       "WP_011132751.1",
-      "hli12",
       "hli4"
     ],
     "alternate_functional_descriptions": [
@@ -257449,15 +257446,13 @@
     "gene_name": "hli",
     "gene_name_source": "cyanorak",
     "gene_name_synonyms": [
-      "hli4",
-      "hli12"
+      "hli4"
     ],
     "gene_summary": "hli :: high light inducible protein",
     "gene_synonyms": [
       "TX50_RS05995",
       "PMM1118",
       "hli4",
-      "hli12",
       "PMM1384"
     ],
     "go_term_descriptions": [
@@ -301356,8 +301351,7 @@
       "CK_Pro_MED4_01317",
       "Q7V0E8",
       "TX50_RS07065",
-      "WP_011132951.1",
-      "hli13"
+      "WP_011132951.1"
     ],
     "alternate_functional_descriptions": [
       "[cyanorak] high light inducible protein",
@@ -301402,16 +301396,12 @@
     "end": 1270442,
     "end_cyanorak": 1270442,
     "gene_category": "Stress response and adaptation",
-    "gene_name": "hli6",
+    "gene_name": "hli13",
     "gene_name_source": "cyanorak",
-    "gene_name_synonyms": [
-      "hli13"
-    ],
-    "gene_summary": "hli6 :: high light inducible protein",
+    "gene_summary": "hli13 :: high light inducible protein",
     "gene_synonyms": [
       "TX50_RS07065",
-      "PMM1317",
-      "hli13"
+      "PMM1317"
     ],
     "go_term_descriptions": [
       "response to high light intensity",
@@ -315653,8 +315643,7 @@
       "Q7TTL7",
       "TX50_RS07445",
       "WP_011132751.1",
-      "hli12",
-      "hli4"
+      "hli12"
     ],
     "alternate_functional_descriptions": [
       "[cyanorak] high light inducible protein",
@@ -315702,14 +315691,12 @@
     "gene_name": "hli",
     "gene_name_source": "cyanorak",
     "gene_name_synonyms": [
-      "hli4",
       "hli12"
     ],
     "gene_summary": "hli :: high light inducible protein",
     "gene_synonyms": [
       "TX50_RS07445",
       "PMM1384",
-      "hli4",
       "hli12",
       "PMM1118"
     ],
@@ -316631,7 +316618,8 @@
     "all_identifiers": [
       "CK_Pro_MED4_01390",
       "TX50_RS07475",
-      "WP_042116249.1"
+      "WP_042116249.1",
+      "hli10"
     ],
     "alternate_functional_descriptions": [
       "[cyanorak] high light inducible protein",
@@ -316677,10 +316665,14 @@
     "gene_category": "Stress response and adaptation",
     "gene_name": "hli",
     "gene_name_source": "cyanorak",
+    "gene_name_synonyms": [
+      "hli10"
+    ],
     "gene_summary": "hli :: high light inducible protein",
     "gene_synonyms": [
       "TX50_RS07475",
-      "PMM1390"
+      "PMM1390",
+      "hli10"
     ],
     "go_term_descriptions": [
       "response to high light intensity",
@@ -317357,7 +317349,8 @@
   },
   "PMM1396": {
     "all_identifiers": [
-      "CK_Pro_MED4_01396"
+      "CK_Pro_MED4_01396",
+      "hli9"
     ],
     "alternate_functional_descriptions": [
       "[cyanorak] high light inducible protein",
@@ -317386,7 +317379,13 @@
     "gene_category": "Stress response and adaptation",
     "gene_name": "hli",
     "gene_name_source": "cyanorak",
+    "gene_name_synonyms": [
+      "hli9"
+    ],
     "gene_summary": "hli :: high light inducible protein",
+    "gene_synonyms": [
+      "hli9"
+    ],
     "go_term_descriptions": [
       "response to high light intensity",
       "response to high light intensity",
@@ -317444,7 +317443,6 @@
       "Q7TTI0",
       "TX50_RS07515",
       "WP_011132450.1",
-      "hli18",
       "hli8"
     ],
     "alternate_functional_descriptions": [
@@ -317493,14 +317491,12 @@
     "gene_name": "hli",
     "gene_name_source": "cyanorak",
     "gene_name_synonyms": [
-      "hli18",
       "hli8"
     ],
     "gene_summary": "hli :: high light inducible protein",
     "gene_synonyms": [
       "TX50_RS07515",
       "PMM1397",
-      "hli18",
       "hli8",
       "PMM0816"
     ],
@@ -317595,7 +317591,6 @@
       "Q7TTH5",
       "TX50_RS07520",
       "WP_011132451.1",
-      "hli17",
       "hli7"
     ],
     "alternate_functional_descriptions": [
@@ -317658,14 +317653,12 @@
     "gene_name": "hli",
     "gene_name_source": "cyanorak",
     "gene_name_synonyms": [
-      "hli17",
       "hli7"
     ],
     "gene_summary": "hli :: high light inducible protein",
     "gene_synonyms": [
       "TX50_RS07520",
       "PMM1398",
-      "hli17",
       "hli7",
       "PMM0817"
     ],
@@ -317774,7 +317767,6 @@
       "Q7TTL5",
       "TX50_RS07525",
       "WP_011132452.1",
-      "hli16",
       "hli6"
     ],
     "alternate_functional_descriptions": [
@@ -317823,14 +317815,12 @@
     "gene_name": "hli",
     "gene_name_source": "cyanorak",
     "gene_name_synonyms": [
-      "hli16",
       "hli6"
     ],
     "gene_summary": "hli :: high light inducible protein",
     "gene_synonyms": [
       "TX50_RS07525",
       "PMM1399",
-      "hli16",
       "hli6",
       "PMM0818"
     ],
