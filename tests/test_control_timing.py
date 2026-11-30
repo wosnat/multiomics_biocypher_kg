@@ -224,3 +224,30 @@ def test_adapter_design_notes_cleaned(adapter_nodes):
 
 def test_adapter_no_control_timing_without_de(adapter_nodes):
     assert "control_timing" not in _by_key(adapter_nodes, "no_de")
+
+
+# --- rule 6: control-arm growth phase named in design_notes -----------------
+
+def test_baseline_notes_without_growth_phase_warn():
+    _, warnings = validate_control_timing(
+        _pub("baseline", e1=_exp(design_notes="day 18 vs day 7 of the same series")),
+        _supp(("e1", "day 18")),
+    )
+    assert any("growth phase" in w for w in warnings)
+
+
+def test_baseline_notes_with_growth_phase_pass():
+    for phase in ("exponential", "nutrient_limited", "other:no_net_growth"):
+        errors, warnings = validate_control_timing(
+            _pub("baseline", e1=_exp(design_notes=f"day 18 vs day 7 ({phase})")),
+            _supp(("e1", "day 18")),
+        )
+        assert not errors and not any("growth phase" in w for w in warnings), phase
+
+
+def test_matched_notes_need_no_growth_phase():
+    _, warnings = validate_control_timing(
+        _pub("matched", e1=_exp(design_notes="parallel cultures")),
+        _supp(("e1", "1h")),
+    )
+    assert not any("growth phase" in w for w in warnings)

@@ -307,6 +307,10 @@ def validate_control_timing(pub: dict, supp: dict, config_path: str = "") -> tup
     3. mixed => the experiment's analyses span >= 2 distinct timepoint labels.
     4. design_notes contains no | or '.
     5. Warning: control_timing on a non-DE experiment.
+    6. Warning: baseline / mixed design_notes names no growth-phase term
+       (VALID_GROWTH_PHASES or other:<slug>). design_notes is the only record of
+       the control arm's growth state (growth_phase describes the treatment arm),
+       so it should say it in the shared vocabulary, e.g. "(exponential)".
     """
     errors: list[str] = []
     warnings: list[str] = []
@@ -352,6 +356,11 @@ def validate_control_timing(pub: dict, supp: dict, config_path: str = "") -> tup
             )
         elif timing in ("baseline", "mixed") and not notes:
             errors.append(f"{ctx} | control_timing '{timing}' requires design_notes")
+        elif timing in ("baseline", "mixed") and not _GROWTH_PHASE_TERM.search(str(notes)):
+            warnings.append(
+                f"{ctx} | design_notes should name the control arm's growth phase "
+                f"(one of {sorted(VALID_GROWTH_PHASES)} or other:<slug>)"
+            )
         if timing == "mixed" and len(timepoints[key]) < 2:
             errors.append(
                 f"{ctx} | control_timing 'mixed' requires >= 2 distinct timepoints, "
@@ -429,6 +438,11 @@ VALID_GROWTH_PHASES = {
     "exponential", "stationary", "nutrient_limited", "acclimated_steady_state",
     "infected", "recovery", "diel", "darkness", "death", "acute_stress", "unknown",
 }
+
+
+_GROWTH_PHASE_TERM = re.compile(
+    r"\b(" + "|".join(sorted(VALID_GROWTH_PHASES)) + r")\b|\bother:[a-z0-9_]+"
+)
 
 
 def is_valid_growth_phase(value: str) -> bool:
