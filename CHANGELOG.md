@@ -298,6 +298,10 @@ tag with nothing logged.
 
 ### Changed
 
+- `scripts/validate_paperconfig.py` warns when a `baseline` / `mixed` experiment's `design_notes`
+  names no `growth_phase` term. Those notes are the only record of the control arm's growth state
+  (`growth_phase` describes the treatment arm); all 28 current notes already name one, so a
+  separate `control_growth_phase` field is not planned.
 - `/extract-discussed-topics` defaults to gpt-6.2-sol (`reasoning.effort` medium; GPT-6 takes no
   `temperature` and no flex tier). The prompt attributes a gene a phage carries to the phage,
   even when the host has a homolog.

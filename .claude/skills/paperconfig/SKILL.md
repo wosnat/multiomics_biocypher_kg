@@ -1329,6 +1329,7 @@ This script checks:
 - `control_timing` resolves (override or paper default) to `matched | baseline | mixed` on every experiment with `statistical_analyses` (error)
 - `baseline` / `mixed` ⇒ `design_notes` present; `mixed` ⇒ ≥ 2 distinct `timepoint` labels (error)
 - `design_notes` has no `|` or `'` (error); `control_timing` on an experiment with no `statistical_analyses` (warning)
+- `baseline` / `mixed` `design_notes` names no `growth_phase` term (`exponential`, `nutrient_limited`, … or `other:<slug>`) (warning) — it is the only record of the control arm's growth state
 
 The script exits with code 0 on success, 1 on validation failure.
 
