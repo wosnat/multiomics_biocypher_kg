@@ -62,355 +62,204 @@ tag with nothing logged.
   chromosome, scaffold or contig), RefSeq status and CheckM completeness and contamination. A gene
   missing from a closed genome is far more likely to be truly absent than one missing from a
   draft, and you can now tell which case you are in, or limit a comparison to complete genomes.
+- Every differential-expression experiment now says what to watch for in its table: known
+  problems in the published data (fold changes inflated at low counts, no replicates, a table
+  that may be a different comparison), what the KG itself did to the numbers (computed or
+  sign-reversed fold changes, a significance rule that differs from the paper), and per time
+  point summaries such as the share of negative fold changes.
+- Domain and family annotations are current: every genome was rescanned with InterProScan 6
+  against InterPro 111.0 and Pfam 39.0, and every Pfam family now has a name.
+- Each data source in the KG says how to cite it, with DOIs.
 
 ### Breaking
 
-- Cyanophages are named. The generic `Phage` organism (`ncbitaxon:10239`) is retired; each phage
-  experiment now points at its own phage (P-SSP7, P-HM2, P-SSM2, S-RSM4, S-SBP1, syn9), so
-  `Experiment.coculture_partner`, `Publication.organisms` and `Tests_coculture_with` targets
-  read e.g. `Prochlorococcus phage P-SSP7` instead of `Phage`. Filter phages by
-  `o.lineage STARTS WITH 'Viruses'`.
+- The generic `Phage` organism is retired; phage experiments point at the named cyanophage
+  (P-SSP7, P-HM2, P-SSM2, S-RSM4, S-SBP1, syn9). Filter phages by `o.lineage STARTS WITH 'Viruses'`.
+- An EC number Expasy split across several numbers now maps to the successors' common parent
+  class (`1.11.1.15` → `1.11.1.-`), not to every successor.
+- `ClusteringAnalysis.total_gene_count` counts distinct genes loaded into the clusters, not CSV rows.
+- InterPro, NCBIfam and Pfam annotations come from a full rescan (InterPro 111.0, Pfam 39.0);
+  gene sets and enrichment results over these ontologies shift.
+- KEGG KOs and reactions KEGG has deleted, and EC numbers Expasy has transferred, are no longer nodes.
 
-- A gene annotated with an EC number Expasy later split across several numbers now carries
-  the successors' common parent class instead of every successor: `1.11.1.15` peroxiredoxin
-  (501 genes) -> `1.11.1.-`, not all six peroxiredoxin types `1.11.1.24`-`29`; the
-  `2.3.1.266`/`2.3.1.267` fan-out (407 genes) -> `2.3.1.-`. The old number does not say which
-  successor a gene is. 803 genes change EC sets; a split with no class in common is dropped
-  (13 of the 101 split entries).
+### Breaking (details)
 
-- `ClusteringAnalysis.total_gene_count` now counts the distinct genes loaded into the analysis's
-  clusters (post-import, from `Gene_in_gene_cluster` edges), not the clustered rows of the source
-  CSV. Rows that resolve to no Gene node no longer count, so it is lower on 12 of 26 analyses —
-  Zinser 2009 diel clusters 1,756 → 1,697 (59 RNA probes and an intergenic region), Steglich
-  2010 decay clusters 1,102 → 1,010, Alonso 2023 1,831 → 1,757 — and now agrees with the
-  clusters' `member_count`.
+- **Named cyanophages.** `ncbitaxon:10239` is gone. `Experiment.coculture_partner`,
+  `Publication.organisms` and `Tests_coculture_with` targets read e.g.
+  `Prochlorococcus phage P-SSP7` instead of `Phage`. `OrganismTaxon` 123 → 128.
+- **Split EC numbers.** `1.11.1.15` peroxiredoxin (501 genes) → `1.11.1.-`, not all six
+  peroxiredoxin types `1.11.1.24`–`29`; the `2.3.1.266` / `2.3.1.267` fan-out (407 genes) →
+  `2.3.1.-`. The old number does not say which successor a gene is. 803 genes change EC sets; a
+  split whose successors share no class is dropped (13 of 101 split entries).
+- **`ClusteringAnalysis.total_gene_count`** is computed post-import from `Gene_in_gene_cluster`
+  and now agrees with the clusters' `member_count`. Rows that resolve to no gene no longer count,
+  so it is lower on 12 of 26 analyses: Zinser 2009 1,756 → 1,697 (59 RNA probes and an intergenic
+  region), Steglich 2010 1,102 → 1,010, Alonso 2023 1,831 → 1,757.
+- **Domain annotations.** See `### Data` → Reference databases for counts. `InterproEntry`
+  13,314 → 14,663, `NcbifamFamily` 5,042 → 5,109 (the `family_type = 'retired'` value no longer
+  occurs), `Pfam` 6,874 → 8,449, `PfamClan` 540 → 674. Pfam families killed upstream are forwarded
+  to the family each was merged into, or dropped when killed with no successor: 87 genes lost
+  their only Pfam.
+- **Deleted upstream ids.** 34 KOs (817 gene edges) and 35 reactions KEGG deleted without a
+  successor (eggNOG still assigns them) are dropped; they had shipped named by their own id or
+  with a blank name. Listed in `kegg_data.json` `deleted_kos` / `deleted_reactions`. 10 EC nodes
+  Expasy transferred (e.g. `1.7.99.4`, `1.11.1.15`) are gone.
 
 ### Data
 
-- MED4 hli genes carry the paper numbering hli1–hli22, each number on one gene. The numbers come
-  from the original MED4 annotation (Tolonen 2006 master gene table and BioCyc, which agree on
-  every gene both list) through the new curated `config/gene_name_overrides.yaml`. Before this,
-  twin copies that encode one identical protein each carried both numbers (PMM0816 and PMM1397
-  both read hli8 and hli18), and Cyanorak named PMM1317 `hli6` when it is hli13. As a result,
-  narrative "hli6" in Steglich 2006 and Thompson 2016 linked to PMM1317, and hli4, hli7, hli12,
-  hli17 and hli18 did not resolve. PMM1317 `gene_name` is now `hli13`; 12 genes changed.
-  Steglich 2006 gene mentions now resolve 51 of 51 (was 47), Thompson 2016 22 of 45 (was 20).
-- Zinser 2009 diel clusters: the peak times from Table 1 are clock hours (h = 0 is midnight,
-  4 h after the onset of dark; dawn 06:00, dusk 20:00). The cluster text called them "hours after
-  onset of dark", 4 h off, and several day-part labels were wrong (cluster 13, 03:24, read
-  "early morning"; cluster 9, 22:24, "late night"). All 16 periodic clusters now carry their
-  Table 1 peak time; six of them had none. Cluster 1 named psbA, psbD and psaA as members, but
-  per Table S1 psbA and psbD are in cluster 3 and psaA in cluster 4. Cluster 1 holds psbO,
-  psbH, psaC, psaD and psaE. The Zinser experiment gets a `data_notes` line saying it has no DE
-  table and is reached through its clusters.
-- Weissberg 2025 MED4 coculture vs axenic RNA-seq: `control_timing` `matched` -> `mixed`. Day 11
-  compares two exponential arms, but day 18 compares a nutrient-limited coculture with the axenic
-  day-14 control, which was dying.
-- Three pairs of experiments that shared one `name` now have distinct names: Hennon 2017 EZ55
-  (coculture / axenic), Aharonovich 2016 MIT9313 (5x10^6 / 0.5x10^6 inoculum), Biller 2018
-  NATL2A (axenic / coculture). Ids are unchanged.
-- DE tables reviewed for a one-sided sign split (spock): Doron 2016 syn9 WH7803 / WH8102 /
-  WH8109, Hennon 2017 axenic EZ55, Barreto 2022 axenic EZ55 pCO2. No caveat applies; each gets a
-  `data_notes` line saying why. Doron's 97–99% negative host genes from 30 min are the host
-  transcript decline the paper reports and confirms by qRT-PCR. The two EZ55 tables list only
-  significant genes, and both papers report the response as mostly down.
+**Reference databases**
 
-- Publication "discusses" edges re-extracted for 59 of 60 papers with gpt-6.2-sol (was gpt-4.1 /
-  gpt-5.4), and extracted for the first time for Alonso-Saez 2023 and Dominguez-Martin 2017.
-  `Publication_discusses_gene` 2,145 -> 2,342 edges, `Publication_discusses_kegg_pathway`
-  232 -> 514. The new extraction keeps to genes the prose names: genes printed only in a
-  main-text table or figure are no longer linked (e.g. Tai 2009 Table 4, Koch 2019 Fig. 3), and
-  group mentions ("Calvin cycle enzymes") no longer expand to every member. Ford 2021 keeps its
-  previous extraction: the new one names most binding proteins by Cyanorak cluster id, which
-  does not resolve to genes.
+- InterProScan rescan of all 118 strains with InterProScan 6 against InterPro 111.0 (was
+  InterProScan 5 / InterPro 109.0), plus the Pfam reference rebuilt from Pfam 39.0 (it had stayed
+  at a March 2026 release, so 272 Pfam nodes in alpha.9 were named only by their accession).
+  Genes with an InterPro edge 253,687 → 260,829, with a Pfam edge 257,070 → 264,417;
+  `Gene_has_interpro_entry` 944,076 → 962,881, `Gene_has_pfam` 431,174 → 445,095. Pfam tokens
+  are cleaned on the way in: short names that begin with "PF" (`PFK`, `PFOR_II`) are no longer read
+  as accessions, and Cyanorak's 4-digit typos (`PF7969` = PF07969, 91 strains) are zero-padded.
+  `annotation_state` moves up only: no_evidence −1,436, catch_all_only −4,148,
+  informative_single +4,130, informative_multi +1,454. TCDB / MEROPS Pfam bridges 5,879 → 5,838 /
+  166 → 162 (edges to killed families).
+- ChEBI 256 → 257 (no metabolite changes), TCDB tables of 2026-11-01, KEGG REST refreshed. MNXref
+  4.5 and GO 2026-07-26 unchanged. Expression edges unaffected.
 
-- Barreto 2022 (10.1038/s43705-022-00197-2, EZ55 RNA-seq): the three 800 ppm partner experiments
-  (Tables S12–S14) were described as each partner's deviation from the mean coculture response at
-  800 ppm. They are the partner x pCO2 interaction: how much more (or less) an EZ55 gene responds
-  to elevated pCO2 with that partner than with the average partner. Recomputed from the authors'
-  count object, S12–S14 match the script's contrasts 7–9 (r = 0.991–0.998), not the 800 ppm
-  deviation (r = 0.50–0.77). Names, conditions and `treatment_type` (`[carbon, coculture]`)
-  changed; the `table_may_be_a_different_comparison` caveat is cleared. Values unchanged.
-- Aharonovich 2016 (10.1038/ismej.2016.70): temperature and light on all five experiments were
-  24 C / 10 µE with no source; now the Methods culture conditions, 20 C / 27 µE. The Supplementary
-  information (now in the paper directory) does not state experiment-specific values.
-- Anjur-Dietrich 2026 (10.1038/s41467-026-77598-7): the planktonic vs biofilm MIT9301 experiment
-  now has `treatment_type: [lifestyle]` (new value) instead of `growth_phase`; both arms were
-  sampled in mid-exponential growth.
-- Lin 2015 (P-limited, phage-infected NATL2A) and Thompson 2016 (dark vs light in P-HM2-infected
-  MED4) now name their phage as a background partner (P-SSM2, P-HM2); `validate_paperconfig.py`
-  now requires a named partner for a `viral` background, as it already did for `coculture`.
+**Literature index**
 
-- Pandhal 2007 (10.1021/pr060460c, MED4 iTRAQ proteomics, HL vs LL and ML vs LL): both
-  experiments' `table_scope_detail` now says that the KG `significant` call does not reproduce
-  the paper's. The paper calls ~15 proteins differentially expressed using ratio, p-value, error
-  factor, peptide count and a final ProQuant re-analysis; the KG applies only absolute
-  log2FC >= 0.322 and p < 0.05 to the collapsed values, and marks 6 (HL vs LL) and 10 (ML vs LL).
-  No edge or call changes.
-- Paperconfig text corrections (no edge or call changes):
-  - Ma 2022 (UTEX 2973 coculture with *E. coli*): the proteomics experiment's `table_scope` is now
-    `filtered_subset` (was `significant_only`). Table S4 holds 39 of the paper's 251 DE proteins,
-    the ones the authors link to cross-feeding, so it is not every significant protein. The RNA-seq
-    `table_scope_detail` now records both of the paper's cutoffs: Results and Fig. 2 give
-    log2FC > 1 with p < 0.05, while Methods give FC > 1.5 with padj <= 0.05. The KG applies the
-    Results cutoff.
-  - He 2022 (MED4 / NATL1A low salinity): `statistical_test` is now `edgeR` (was `DESeq`). The KG
-    loads the GEO GSE195946 tables, which are edgeR output, although the paper's Methods say DESeq.
-  - Lindell 2007 (MED4 P-SSP7 infection): the transcription-group `ClusteringAnalysis` no longer
-    lists `axenic` in `background_factors`. It now reads `[light]`, the same as its experiment and
-    every other phage-infection entry.
-- Low-signal level columns declared in ten papers, so `low_signal_reason` /
-  `low_signal_basis` / `time_point_low_signal_count` are filled there:
-  - Per-arm rule (`condition_at_column_minimum`, the arm has zero reads):
-    - Aharonovich 2016, Rockhopper expression, 5 tables. 562, 104 and 212
-      zero-arm genes in the three *Prochlorococcus* tables, 721 and 224 in the two HOT1A3 tables.
-    - Beliaev 2014, RPKM, 6 tables. 4–244 per table: genes with no reads in one arm (the 0.12 /
-      0 RPKM floor).
-    - Al-Hosani 2015, DESeq `baseMeanA` / `baseMeanB`. 0 rows: its zero-arm rows have no finite
-      fold change and are not loaded.
-    - Christie-Oleza 2017 (`Oleza 2017`) Table S2A, spectral counts per replicate (not NSAF,
-      which rounds detected proteins to 0.00): 25 proteins absent from every replicate of one arm.
-      The early-coculture experiment now carries `fold_change_inflated_at_low_counts` (was `[]`).
-  - Mean rule (`mean_in_bottom_decile`, |log2FC| > 5 with the mean in the bottom 10%):
-    - Hackl 2023, `baseMean`: 3 / 0 / 1 genes.
-    - Anjur 2026, `logCPM`: the two zero-count genes at +26.1 and +24.5.
-    - Weissberg 2025, `AveExpr` (34 tables): 0–2 per table.
-    - He 2022 and Hennon 2017 (`logCPM`), Doron 2016 (`AveExpr`): 0 rows. No fold change in these
-      tables exceeds 5 in log2. These experiments still read as assessed (`low_signal_basis` set).
-  - No edge or call changes.
-  - Not declared, because the rule would flag detected genes:
-    - Thompson 2016 and Domínguez 2017: significant-only tables, so the minimum is the weakest
-      significant gene.
-    - Fuszard 2012: iTRAQ ratios with no floor.
-    - Moreno 2023: normalised abundances with no zero floor in 115 of 120 columns.
-    - Koch 2019: the NSAF columns are proteomics, while the DE analyses are RNA-seq.
-    - Capovilla 2023: its counts are in separate files, not in the DE table.
-    - Christie-Oleza 2017 Tables S5A and S7: peak areas with no floor, and NAF values whose 0.00 is
-      display rounding of detected proteins.
-    - The other DE tables carry no level columns.
+- Publication "discusses" edges re-extracted for 59 of 60 papers with a newer model (gpt-6.2-sol),
+  and extracted for the first time for Alonso-Saez 2023 and Dominguez-Martin 2017.
+  `Publication_discusses_gene` 2,145 → 2,350, `Publication_discusses_kegg_pathway` 232 → 514.
+  The extraction keeps to genes the prose names: genes printed only in a main-text table or
+  figure are no longer linked (e.g. Tai 2009 Table 4, Koch 2019 Fig. 3), and group mentions
+  ("Calvin cycle enzymes") no longer expand to every member. A mention whose strain is
+  unspecified, or not one of the paper's strains, now resolves only through strain-specific
+  identifiers, never by gene symbol — phage psbA, hli and phoH had been linked to the host gene of
+  the same name. Ford 2021 keeps its previous extraction (the new one names binding proteins by
+  Cyanorak cluster id, which does not resolve to genes).
 
-- Reference refresh (2026-11-11, `prepare_data.sh --rebuild --refetch-raw` + MNX resolver rebuilt;
-  MNXref 4.5 and GO 2026-07-26 unchanged): InterPro 110.0 → 111.0 (54,922 → 72,944 entries;
-  15 more scanned accessions are retired in 111, so `InterproEntry` 13,314 → 13,299 and
-  `Gene_has_interpro_entry` −571, 7 genes lose their only InterPro edge — the InterProScan
-  re-scan in the backlog recovers them), ChEBI 256 → 257 (no metabolite node changes), TCDB
-  tables of 2026-11-01 (bridges −2 Pfam / −2 GO), KEGG REST (+2 reaction→pathway and +4
-  compound→pathway links into `ko00996`). Gene effect: `Gene_catalyzes_ec_number` +470
-  (`family_inferred`, single-EC InterPro families; genes with an EC +90), one gene loses one
-  InterPro-derived GO term per BP/MF; `annotation_state` unchanged for every gene; expression
-  edges identical (358,913).
-- InterProScan re-scan of all 118 strains with InterProScan 6.0.3.0 against InterPro 111.0
-  (2026-11-18; was 5.78-109.0, whose member databases predate 111). No scanned accession is
-  retired any more, so the build drops no InterPro or NCBIfam calls (the 10 `family_type =
-  'retired'` NcbifamFamily nodes are gone). `InterproEntry` 13,299 → 14,663 (14,621 with a
-  description), `NcbifamFamily` → 5,109, `Pfam` 6,874 → 8,479 (1,592 of the new families are
-  Pfam 38/39 additions, mostly DUFs). Genes with an InterPro edge 253,687 → 260,829, with a Pfam
-  edge 257,070 → 264,504, with an NCBIfam edge 114,407 → 115,265. `annotation_state` moves up
-  only: no_evidence −1,436, catch_all_only −4,151, informative_single +4,074, informative_multi
-  +1,513. Expression edges identical (358,913).
-- MIT9313 ID bridge: 8 rows of `MIT9313_resources/MIT9313_genbank.tsv` named a paralog in their
-  RS `locus_tag` cell (e.g. psbA1 P9313_04931 / PMT_0419 carried psbA2's AKG35_RS08155); the
-  genome-ordered `P9313name` numbering and UniProt side with the row's `PMTid`, so those cells
-  are blanked in `MIT9313_genbank_modified.tsv` (`scripts/build_modified_csv/build_mit9313_genbank_modified.py`).
-  MIT9313 Tier-1 conflicts 33 → 17. One paper row moves: Biller 2022 Table S3 psbA1 (Q7TTH6)
-  was on PMT1532 (psbA2) and is now on PMT0419 (psbA1).
+**DE table quality** (`docs/kg-changes/de-table-quality.md`)
 
-- DE table caveats (`docs/kg-changes/de-table-quality.md`): `data_caveats`,
-  `fold_change_provenance`, `data_notes` and `data_caveats_reviewed_on` curated on every DE
-  experiment: 193 experiments in 44 papers. `data_caveats` tags only problems visible in the
-  published data, on 17 experiments: inflated fold changes at low counts (12), a table that may be a
-  different comparison (4), conditions not normalized to each other (2), unclear direction (1), no
-  biological replicates (1). `fold_change_provenance` records what the KG did to the table, on 29
-  experiments: fold changes it computed itself (11) or sign-reversed (8), and a significance rule
-  that differs from the paper (12). A concern that rests only on the Methods of a paper goes in
-  `data_notes` with no tag (16 experiments). The rest are reviewed and clean (`[]` with a date). No
-  edge or call changes.
-- Two table rows that resolved to one gene (85 expression edges over 10 papers, where the graph
-  kept whichever row came last) are corrected where the duplicate was a resolution error, 85 → 14.
-  Domínguez 2017 (SS120 proteomics): rows now resolve by their UniProt accession instead of the
-  shared `GN=` symbol, so five protein pairs (sufB, hisB, metB, ompR, wecE) are no longer one gene
-  each, 9 proteins move to the gene their accession names and ~30 unresolved proteins gain an edge.
-  Ferrer 2020 (DSS-3 RNA-seq): the four ORFs RefSeq dropped (SPOA0351, SPOA0394, SPOA0411,
-  SPOA0442) no longer land on the next gene through the xlsx's shifted new-tag column; they are
-  unresolved. Al-Hosani 2015 (AS9601): `ispA` moves to crtE A9601_11751 (Cyanorak names the
-  signal-peptidase gene `ispA`); `atpC`, a second row for A9601_16521, is unresolved. Coe 2024
-  (NATL2A): the 6 RAST-model rows that repeat an NCBI-model gene and one repeated nirA row are
-  dropped, so those genes carry the NCBI-model value. He 2022 (MED4 `gene-PMM1806`, an old tag of
-  crtR), Fang 2019 (MIT9313 `PMT2276`, Cyanorak's tag for petL) and Kratzl 2024 (PCC7942 `proA`,
-  falling back to the gene `proA.1` already claims) leave the weaker row unresolved. Still
-  doubled: Biller 2018 nirA (two indistinguishable rows), Thompson 2016 (3 rows with the wrong
-  locus tag in the source), Ma 2022 (exact repeats, nothing lost).
+- All 193 DE experiments in 44 papers reviewed. `data_caveats` (problems visible in the published
+  data) on 17: inflated fold changes at low counts (12), a table that may be a different
+  comparison (4), conditions not normalized to each other (2), unclear direction (1), no
+  biological replicates (1). `fold_change_provenance` (what the KG did) on 29: fold changes the KG
+  computed (11) or sign-reversed (8), a significance rule that differs from the paper (12).
+  Concerns that rest only on a paper's Methods are in `data_notes` with no tag (16). The rest are
+  `[]` with a review date.
+- Low-signal level columns declared in 10 papers (Aharonovich 2016, Al-Hosani 2015, Anjur 2026,
+  Beliaev 2014, Christie-Oleza 2017 Table S2A, Doron 2016, Hackl 2023, He 2022, Hennon 2017,
+  Weissberg 2025), so `low_signal_reason` / `time_point_low_signal_count` are filled there. Most
+  flagged rows are genes with zero reads in one arm (Aharonovich 2016: 104–721 per table; Beliaev
+  2014: 4–244). Christie-Oleza 2017's early-coculture experiment gains
+  `fold_change_inflated_at_low_counts`. Other papers are not declared because their tables carry
+  no levels, or the rule would flag detected genes (significant-only tables, iTRAQ ratios,
+  normalised abundances with no zero floor).
+- One-sided sign splits reviewed (Doron 2016 syn9 on WH7803 / WH8102 / WH8109, Hennon 2017 and
+  Barreto 2022 axenic EZ55): no caveat applies; each gets a `data_notes` line saying why.
+
+**Corrections to existing papers**
+
+- Two table rows on one gene: in alpha.9, 85 genes over 10 papers got two rows of one table and
+  the graph silently kept whichever came last. Where the duplicate was a resolution error it is
+  fixed (85 → 14); a row naming a gene more directly (its own locus tag > a Tier-1 alias > an
+  accession > a unique symbol) wins and the weaker row moves to its one other candidate or is left
+  unresolved. Domínguez 2017 (SS120 proteomics): rows resolve by UniProt accession instead of the
+  shared `GN=` symbol, so sufB, hisB, metB, ompR and wecE pairs are no longer one gene each, 9
+  proteins move to the gene their accession names and ~30 unresolved proteins gain an edge.
+  Ferrer 2020 (DSS-3): four ORFs RefSeq dropped (SPOA0351, SPOA0394, SPOA0411, SPOA0442) no longer
+  land on the next gene; they are unresolved. Al-Hosani 2015 (AS9601): `ispA` moves to crtE
+  A9601_11751; `atpC`, a second row for A9601_16521, is unresolved. Coe 2024 (NATL2A): 6
+  RAST-model rows that repeat an NCBI-model gene, and one repeated nirA row, are dropped. He 2022
+  (`gene-PMM1806`), Fang 2019 (`PMT2276`) and Kratzl 2024 (`proA`) leave the weaker row
+  unresolved. Still doubled: Biller 2018 nirA, Thompson 2016 (3 rows with the wrong locus tag in
+  the source), Ma 2022 (exact repeats). Expression edges 358,913 → 358,949.
+- MED4 hli genes carry the paper numbering hli1–hli22, one number per gene (Tolonen 2006 master
+  gene table and BioCyc, via the new `config/gene_name_overrides.yaml`). Twin copies encoding one
+  protein each carried both numbers (PMM0816 and PMM1397 both read hli8 and hli18), and Cyanorak
+  named PMM1317 `hli6` when it is hli13. 12 genes changed; PMM1317 `gene_name` is now `hli13`.
+  Steglich 2006 gene mentions resolve 51 of 51 (was 47), Thompson 2016 22 of 45 (was 20).
+- MIT9313: 8 rows of the MIT9313 ID bridge named a paralog's RS locus tag; they are blanked.
+  Biller 2022 Table S3 psbA1 (Q7TTH6) moves from PMT1532 (psbA2) to PMT0419 (psbA1).
+- Barreto 2022 (EZ55 RNA-seq): the three 800 ppm partner experiments (Tables S12–S14) are the
+  partner × pCO2 interaction — how much more or less an EZ55 gene responds to elevated pCO2 with
+  that partner than with the average partner — not each partner's deviation from the mean
+  coculture response. Recomputed from the authors' counts, S12–S14 match the interaction
+  contrasts (r = 0.991–0.998), not the deviation (r = 0.50–0.77). Names, conditions and
+  `treatment_type` (`[carbon, coculture]`) changed; values unchanged.
+- Zinser 2009 diel clusters: Table 1 peak times are clock hours (h = 0 is midnight), not hours
+  after the onset of dark, so several day-part labels were 4 h off (cluster 13, 03:24, read "early
+  morning"). All 16 periodic clusters now carry their peak time (six had none). Cluster 1 holds
+  psbO, psbH, psaC, psaD and psaE; psbA and psbD are in cluster 3 and psaA in cluster 4 (Table S1).
+- Aharonovich 2016: temperature and light on all five experiments are the Methods values, 20 C /
+  27 µE (were an unsourced 24 C / 10 µE).
+- Anjur-Dietrich 2026: the planktonic vs biofilm MIT9301 experiment has `treatment_type:
+  [lifestyle]` (new value), not `growth_phase`; both arms were in mid-exponential growth.
+- Weissberg 2025 MED4 coculture vs axenic: `control_timing` `matched` → `mixed` (day 18 compares a
+  nutrient-limited coculture with the dying day-14 axenic control).
+- Lin 2015 and Thompson 2016 name their phage as a background partner (P-SSM2, P-HM2).
+- Ma 2022 proteomics `table_scope` is `filtered_subset` (Table S4 holds 39 of 251 DE proteins).
+  He 2022 `statistical_test` is `edgeR` (the GEO tables the KG loads are edgeR output). Lindell
+  2007's transcription-group clustering no longer lists `axenic`. Pandhal 2007 and Ma 2022 say in
+  `table_scope_detail` how the KG's significance call differs from the paper's.
+- Three experiment pairs that shared one `name` have distinct names (Hennon 2017 EZ55, Aharonovich
+  2016 MIT9313, Biller 2018 NATL2A). Ids unchanged.
 
 ### Added
 
-- DE table quality (`docs/kg-changes/de-table-quality.md`): `Experiment.data_caveats` and
-  `Experiment.fold_change_provenance` (closed vocabularies, dense on DE experiments), `data_notes`
-  (general free-text notes on an experiment, in `experimentFullText`), `data_caveats_reviewed_on`,
-  `fold_change_type` (`log2` | `linear` | `signed_linear`), `low_signal_basis`, edge
-  `low_signal_reason`, and six per-time-point arrays parallel to `time_point_orders`
-  (`time_point_negative_fractions`, `_median_log2fc`, `_max_abs_log2fc`,
-  `_large_fc_not_significant`, `_extreme_fc_count`, `_low_signal_count`). The paperconfig validator
-  gains a curator QA report and requires a caveat review per DE experiment. They describe the
-  published rows, so read them with `table_scope`. The low-signal fields, including
-  `time_point_low_signal_count`, are set only where a paperconfig declares level columns (see
-  `### Data`); elsewhere they are absent, never `[0, …]`, so 0 means "assessed, none found". The
-  six arrays are absent (not `[]`) on experiments with no DE edges.
-
 - KEGG modules (`docs/kg-changes/kegg-modules.md`): `KeggModule` nodes — 414 modules
-  (`kegg.module:M…`) plus the `ko00002` type / class / subclass tree above them (57 nodes) — with
-  `Kegg_module_is_a_kegg_module`, `Kegg_term_in_kegg_module` (KO → module, `steps`,
-  `component`) and `Kegg_module_in_kegg_pathway`. `Organism_has_kegg_module` (26,004 edges over
-  118 organisms) carries `status` (`complete` / `one_step_missing` / `two_steps_missing` /
-  `partial`), step counts, the missing steps and KOs, and the steps filled only through an EC
-  number with the gene that fills each (`ec_genes`). Post-import `gene_count`,
-  `organism_count`, `direct_gene_count`, `complete_organism_count`; `Schema_info.kegg_release`.
-  `Organism_has_kegg_module.status` is the second sanctioned R3 exception.
-- Assembly quality on `OrganismTaxon` (116 genome strains + 2 reference-proteome matches; absent
-  on treatment organisms): `assembly_level`, `assembly_status`, `assembly_suppression_reason`,
+  (`kegg.module:M…`) plus the `ko00002` type / class / subclass tree above them — with
+  `Kegg_module_is_a_kegg_module`, `Kegg_term_in_kegg_module` (KO → module, `steps`, `component`)
+  and `Kegg_module_in_kegg_pathway`. `Organism_has_kegg_module` (26,004 edges over 118 organisms)
+  carries `status` (`complete` / `one_step_missing` / `two_steps_missing` / `partial`), step
+  counts, the missing steps and KOs, and steps filled only through an EC number with the gene
+  that fills each (`ec_genes`). Post-import `gene_count`, `organism_count`, `direct_gene_count`,
+  `complete_organism_count`; `Schema_info.kegg_release`.
+- Assembly quality on `OrganismTaxon` (genome strains and reference-proteome matches; absent on
+  treatment organisms): `assembly_level`, `assembly_status`, `assembly_suppression_reason`,
   `assembly_current_accession`, `assembly_name`, `assembly_release_date`, `assembly_report_date`,
   `genome_length`, `contig_count`, `contig_n50`, `gc_percent`, `checkm_completeness`,
   `checkm_contamination`, `checkm_marker_set`, `checkm_marker_set_rank`, `checkm_version`, from
-  NCBI Datasets reports fetched 2026-11-18. Levels: complete genome 71, contig 31, scaffold 11,
-  chromosome 5. RefSeq has suppressed 10 of the assemblies (BS11, WH7803, HNLC1, HNLC2,
-  A18-46.1, WH8103, A18-40, RCC307, RS9915, BOUM118); their genes stay in the KG. CB0101 is on
-  a superseded version (`assembly_current_accession` = GCF_000179235.2). `checkm_contamination`
-  is 0.0 where NCBI omits the field (it omits zeros). Nine new `ControlledVocabulary` entries;
-  `controlled_vocabularies_hash` changes. Prepare-data step 0 now fetches the report for every
-  strain, including a newly added one, into `<strain dir>/assembly_report.json`.
-- Citations for every tool and database behind the KG. Each `DataSource` node now carries
-  `citations` (every reference the source asks you to cite), parallel `dois`, `url` (its
-  how-to-cite page) and, where stated, `license`; `Schema_info.build_citations` cites BioCypher.
-  Six reference databases join as `DataSource` nodes (`go`, `pfam`, `cazy`, `expasy_enzyme`,
-  `metanetx`, `ncbi_taxonomy`; 11 → 17), and `version` is filled where known (eggNOG 5.0.2,
-  InterPro 111.0, MEROPS 12.5, MetaNetX 4.5, Pfam 39.0, GO release, ChEBI release). Curated in
-  `config/data_source_citations.yaml`.
-
-- Build warns when step 6 is stale for GO transport: `kegg_data.json` now records the KG GO
-  terms with a go-plus transport axiom that step 6 considered (`go_transport_terms_considered`),
-  and the GO adapter warns when a KG GO term carries an axiom step 6 never saw — the case after
-  onboarding a strain without `prepare_data.sh --steps 6 --force`, where those terms silently
-  got no transport edges.
-- Duplicate expression rows are now reported: when several rows of one table resolve to the same
-  gene in one analysis, the omics adapter logs them (with each row's identifier, log2FC and
-  significance), and `validate_paperconfig.py` warns on duplicate `resolved_locus_tag`s. The graph
-  still keeps one edge per gene (85 such edges over 10 papers); which row to keep is decided per
-  paper later.
+  NCBI Datasets (2026-11-18). Complete genome 71, contig 31, scaffold 11, chromosome 5. RefSeq has
+  suppressed 10 assemblies (BS11, WH7803, HNLC1, HNLC2, A18-46.1, WH8103, A18-40, RCC307, RS9915,
+  BOUM118); their genes stay. CB0101 is on a superseded version. `checkm_contamination` is 0.0
+  where NCBI omits the field (it omits zeros).
+- DE table quality on `Experiment`: `data_caveats` and `fold_change_provenance` (closed
+  vocabularies, dense on DE experiments), `data_notes` (free text, in `experimentFullText`),
+  `data_caveats_reviewed_on`, `fold_change_type` (`log2` | `linear` | `signed_linear`),
+  `low_signal_basis`, edge `low_signal_reason`, and six per-time-point arrays parallel to
+  `time_point_orders` (`time_point_negative_fractions`, `_median_log2fc`, `_max_abs_log2fc`,
+  `_large_fc_not_significant`, `_extreme_fc_count`, `_low_signal_count`). They describe the
+  published rows, so read them with `table_scope`. The low-signal fields are absent (never 0)
+  where no level columns are declared; the six arrays are absent on experiments with no DE edges.
+- Citations: each `DataSource` node carries `citations`, parallel `dois`, `url` (its how-to-cite
+  page) and, where stated, `license`; `Schema_info.build_citations` cites BioCypher. Six reference
+  databases join as `DataSource` nodes (`go`, `pfam`, `cazy`, `expasy_enzyme`, `metanetx`,
+  `ncbi_taxonomy`; 11 → 17), and `version` is filled where known (eggNOG 5.0.2, InterPro 111.0,
+  MEROPS 12.5, MetaNetX 4.5, Pfam 39.0, GO and ChEBI releases).
+- New controlled vocabularies for all of the above; `controlled_vocabularies_hash` changes.
 
 ### Changed
 
-- `scripts/validate_paperconfig.py` warns when a `baseline` / `mixed` experiment's `design_notes`
-  names no `growth_phase` term. Those notes are the only record of the control arm's growth state
-  (`growth_phase` describes the treatment arm); all 28 current notes already name one, so a
-  separate `control_growth_phase` field is not planned.
-- `/extract-discussed-topics` defaults to gpt-6.2-sol (`reasoning.effort` medium; GPT-6 takes no
-  `temperature` and no flex tier). The prompt attributes a gene a phage carries to the phage,
-  even when the host has a homolog.
+For anyone building the KG from source:
 
 - `/interproscan-run` runs InterProScan 6 (the `ebi-pf-team/interproscan6` 6.0.3.0 Nextflow
-  pipeline, Docker profile, `--interpro 111.0`, data under `$INTERPROSCAN_DATA_DIR/v6/data`)
-  instead of the InterProScan 5 Docker image, which has no build past InterPro 109. The parser
-  maps InterProScan 6's library names (`Pfam`, `CATH-Gene3D`, `PROSITE patterns`, …) and
-  title-case entry types onto the InterProScan 5 vocabulary, so `calls.json` and the KG's
-  controlled vocabularies are unchanged; `--normalize` still reads InterProScan 5 raw output.
-- `omics_edge_snapshot.py` and `capture_annotation_state.py` can snapshot another graph:
-  `KG_SNAPSHOT_CONTAINER` / `NEO4J_USER` / `NEO4J_PASSWORD` env vars (e.g. the auth-enabled
-  `alpha-deploy` release container) and `--baseline PATH` for a non-committed baseline file.
+  pipeline, Docker profile, pinned to InterPro 111.0); InterProScan 5 has no build past InterPro
+  109. `calls.json` format and the KG vocabularies are unchanged.
+- The Pfam reference is built by prepare_data step 9 (`build_pfam_reference.py`) and kept in step
+  with the InterProScan data. Step 0 fetches each strain's NCBI assembly report.
+- Step 6 without `--refetch-raw` refuses to run when a raw input is missing or differs from the
+  sha256 in the committed `cache/data/step6_raw_inputs.json`, instead of silently pulling a newer
+  upstream release. MNX / TCDB downloads reject an HTML error page served as data.
+- Step 4 keeps one table row per gene (see `### Data`), skips footnote rows, and the omics adapter
+  logs remaining duplicate rows. Curated per-strain gene-number tables live in
+  `config/gene_name_overrides.yaml`.
+- `validate_paperconfig.py` requires a caveat review on every DE experiment and a named partner
+  for a `viral` background, and prints a curator QA report.
 
 ### Fixed
 
-- Publication "discusses" edges: a gene mention whose strain is `unspecified`, or names a strain
-  the paper does not list, no longer fans out to every paper strain by gene symbol. It resolves
-  only through strain-specific identifiers (locus tags, protein accessions). After the generic
-  `Phage` organism was retired, phage genes such as psbA, hli and phoH had been linked to the
-  host gene of the same name. `all` still fans out. Mentions of a retired strain label are
-  reported as `stale_strain` in `resolution_report.txt`.
-
-- `validate_paperconfig.py` no longer reads a strain or table name ("MIT1002", "Table S1"), a
-  decimal, or a threshold ("|log2FC| >= 1") in `table_scope_detail` as a stated significant-gene
-  count. Before this fix, 6 of the 8 counts it found across the corpus were wrong (MIT1002 read
-  as 1002). The check prints a curator prompt and never fails validation.
-- Step 4 enforces one row per gene in a DE table (`enforce_one_row_per_gene`). When two rows
-  resolve to one gene and one names it more directly (its own locus tag > a Tier-1 alias > an
-  accession > a unique symbol > an ambiguous symbol settled by `gene_name`), the weaker row moves
-  to its one remaining candidate (`reassigned:<method>`) or stays unresolved
-  (`duplicate_claim:<method>`); equally direct rows are left as they are. The adapter now logs
-  repeats with identical values at INFO, not WARNING.
-- KEGG KOs and reactions KEGG has deleted are dropped instead of shipped as nodes named by
-  their own id (34 KOs, 817 gene edges) or with a blank name (35 reactions). eggNOG still
-  assigns them; KEGG returns nothing for them and publishes no successor. Step 6 leaves them out
-  of `kegg_data.json` and lists them under `deleted_kos` / `deleted_reactions`; the adapters
-  drop and log the gene edges to them.
-- EC names: pypath keeps only the last `DE` line of an Expasy `enzyme.dat` entry, so 131 enzyme
-  names were cut to their last line (`1.5.1.1` read "[NAD(P)H]") and 10 transferred entries
-  read as a bare EC number, hiding that they had moved (`1.7.99.4` was named "1.9.6.1"). The EC
-  adapter now joins continuation lines after download, and the committed `ec_data.json` was
-  repaired for exactly those entries (no other Expasy changes pulled in).
-- Pfam names: 1,871 of 8,479 Pfam nodes were named only by their accession (276 in the
-  alpha.9 release), among them PF31213 HliA, because the Pfam reference was built once in March
-  2026 and never refreshed while the InterProScan 6 rescan called Pfam 39.0 families. The
-  reference is now built by prepare_data step 9 (`build_pfam_reference.py`) from Pfam 39.0, and
-  every Pfam node has a name. Step 2 also stops treating short names that begin with "PF"
-  (`PFK`, `PFOR_II`) as accessions, zero-pads Cyanorak's 4-digit typos (`PF7969` = PF07969, in
-  91 strains), and forwards families Pfam killed to the family each was merged into (dropping
-  the ones killed with no successor). 2,650 genes change Pfam sets; gene-Pfam pairs
-  447,845 -> 445,095; Pfam nodes 8,479 -> 8,449; PfamClan nodes 540 -> 674 (Pfam 39 clan
-  assignments the March reference lacked; `Pfam_in_pfam_clan` 4,183 -> 4,837). 87 genes lost
-  their only Pfam (a family killed with no successor), and the TCDB / MEROPS Pfam bridges
-  lost 39 / 2 edges to killed families.
-- Post-import waits for every index to come online (`db.awaitIndexes`) before the aggregation
-  group. The 2026-11-18 rebuild failed there with "Could not compile query due to insanely
-  frequent schema changes" because the indexes just created were still populating.
-- PDF text extraction decodes the symbol-font glyphs that pypdf emits as `/H<code>` tokens in
-  ASM and PNAS PDFs (`/H11021` = <, `/H9262` = μ, `/H11002` = −, …; 9 papers carry them).
-  Two Publication nodes had them in their text: Steglich 2006's title ended
-  "Prochlorococcus/H17188" and Domínguez 2017's abstract read "P value of /H110210.05". Both
-  cache entries were re-extracted.
-- CLAUDE.md gave the four clustering-analysis relationship types in underscore form
-  (`Experiment_has_clustering_analysis`, …), which return no rows; the live types are
-  `ExperimentHasClusteringAnalysis`, `ClusteringAnalysisHasGeneCluster`,
-  `PublicationHasClusteringAnalysis` and `ClusteringanalysisBelongsToOrganism`. The label lists
-  now match the live graph and explain how BioCypher derives the casing; `Gene_in_gene_cluster`
-  is documented as pointing GeneCluster → Gene.
-- Step 6 `--force` no longer moves the committed metabolism data to another upstream release
-  unasked. Without `--refetch-raw` it now checks its gitignored raw inputs (KEGG REST, KEGG
-  compound BRITE, TCDB tables and Pfam/GO maps, ChEBI obo) before writing anything, and fails
-  when one is missing (it used to download the current release in its place), differs from the
-  sha256 in the new committed `cache/data/step6_raw_inputs.json` (written by every successful
-  run), or, until that manifest exists, when the raw ChEBI release differs from the committed
-  one. A run on a checkout with stale raws had moved ChEBI 256 → 257 and rewritten
-  `tcdb_hierarchy.json`.
-- Step 4 (`resolve_paper_ids`) no longer resolves a supplementary table's footnote to a gene. A
-  row whose ID cell holds prose (3+ words) and whose other cells are all empty is now marked
-  `note_row` and left unresolved; before, a stray token in the text could match a real gene
-  (Beliaev 2014's "1 RPKM is defined as …" → `Sputw3181_2756` in 3 tables, Wang 2014's "a New CDS
-  genes …" → `PMM1275`). 10 rows over 7 tables change; none carried a value, so the graph does
-  not change.
-- MNX / TCDB reference downloads no longer save an HTML error page as data. MetaNetX answers a
-  busy server with HTTP 200 and a "Server mnxget too busy" page; `download_metabolism_reference`
-  wrote it over `chem_xref.tsv`, `build_mnx_resolver` built a resolver with zero compound aliases,
-  and step 6 then ran without MNX cross-references (every `Metabolite.mnxm_id` empty) — all with
-  exit code 0. Downloads now go to a `.part` file, an HTML body is rejected and retried (4 tries,
-  backoff), and the resolver build fails when it gets no compound aliases.
-- Step 6 stops with a clear error when the previous `kegg_data.json` is unreadable, instead of
-  failing on a bare JSON error; `finalize_stereo` raises a named error when a stereo pair points
-  at a compound missing from the table (was a bare `KeyError`, or a silent link to a node that
-  is not written; defensive — the pipeline passes every table id as a survivor).
-- The `DataSource` chebi node's `version` no longer depends on the working directory (the ChEBI
-  cache path was cwd-relative), and a missing ChEBI cache is now a warning in the adapter and in
-  `create_knowledge_graph.py` (no `chebi_release.txt`) instead of a silent skip.
-- Metabolite identity: the isotopologue name check now recognises position-labelled forms
-  (`[1-13C]acetate`, `L-[U-13C]glutamine`, ChEBI's `((13)C)urea` / `D-(1-(13)C)glucitol`,
-  `15N-urea`) and no longer reads indicated hydrogen (`anthracen-9(10H)-one`) as an isotope.
-  Measured over every ChEBI 256 name and synonym plus the KG's compound and paper names: +96 /
-  −61 matches, all ChEBI-only; every KG-referenced term that changed was already caught by the
-  structural ChEBI check, so no metabolite node or identifier changes.
-- Step 6 picks the lowest MNX compound id by number (`MNXM9` before `MNXM10`), not as a string,
-  when a substrate's ChEBI id and its primary hit different MNX entries. Never triggered on the
-  current MNX release (each ChEBI id maps to one MNX id); no data change.
-- Step 6 guards (neither case occurs in current data): a KEGG compound listed at the root of a
-  compound BRITE tree, outside any class, is now reported with a warning instead of skipped
-  silently, and a TCDB / GO substrate that is the ChEBI role root ("role") is dropped with a
-  warning instead of crashing the ChemicalRole hierarchy build.
+- EC names: 131 enzyme names were cut to the last line of their Expasy entry (`1.5.1.1` read
+  "[NAD(P)H]"), and 10 transferred entries read as a bare EC number, hiding that they had moved.
+- Publication text: symbol-font glyphs in ASM and PNAS PDFs are decoded (Steglich 2006's title
+  ended "Prochlorococcus/H17188"; Domínguez 2017's abstract read "P value of /H110210.05").
 
 ## [0.1.0-alpha.9] - 2026-11-01
 
