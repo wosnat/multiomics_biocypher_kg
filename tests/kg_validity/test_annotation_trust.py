@@ -233,8 +233,8 @@ MERGED_ANNOTATION_EDGES = [
 def test_eggnog_only_edges_are_family_inferred(run_query, edge):
     """DOC-001: eggNOG orthology transfer is `family_inferred` on every edge
     type, never `curated` — the ladder rung must not depend on which adapter
-    emitted the edge. Conversely a curated source (ncbi/cyanorak/uniprot)
-    always reads `curated`."""
+    emitted the edge. Conversely a curated source (ncbi/cyanorak) always reads
+    `curated`; unreviewed UniProt alone never does (2026-12-01)."""
     rows = run_query(
         f"MATCH ()-[r:{edge}]->() WHERE r.sources = ['eggnog'] "
         f"RETURN r.evidence AS e, count(*) AS n"
@@ -243,10 +243,16 @@ def test_eggnog_only_edges_are_family_inferred(run_query, edge):
     assert {r["e"] for r in rows} == {"family_inferred"}, rows
     bad = run_query(
         f"MATCH ()-[r:{edge}]->() WHERE any(s IN r.sources WHERE s IN "
-        f"['ncbi','cyanorak','uniprot']) AND r.evidence <> 'curated' "
+        f"['ncbi','cyanorak']) AND r.evidence <> 'curated' "
         f"RETURN count(*) AS n"
     )[0]["n"]
     assert bad == 0, f"{edge}: {bad} curated-backed edges not 'curated'"
+    uni = run_query(
+        f"MATCH ()-[r:{edge}]->() WHERE NOT any(s IN r.sources WHERE s IN "
+        f"['ncbi','cyanorak']) AND r.evidence = 'curated' "
+        f"RETURN count(*) AS n"
+    )[0]["n"]
+    assert uni == 0, f"{edge}: {uni} edges read 'curated' with no curated source"
 
 
 def test_pfam_and_cazy_agree_on_the_eggnog_interproscan_pair(run_query):

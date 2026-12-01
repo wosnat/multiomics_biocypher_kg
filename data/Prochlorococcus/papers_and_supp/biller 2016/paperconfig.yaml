@@ -26,6 +26,10 @@ publication:
         Each time point compares coculture and axenic bottles split from the same starter cultures
         and sampled at the same time. At -12h Alteromonas had not yet been added (added at 0 h), so
         that contrast is a pre-treatment baseline check between two axenic sets of bottles.
+      data_notes: >-
+        The source table marks significant genes with an asterisk and reports no p-values, so the KG
+        stores adjusted_p_value as a stand-in for that mark: 0.1 on marked genes, 1.0 on the rest. It is
+        not a measured p-value: filter on significant or expression_status instead.
       data_caveats: []
       data_caveats_reviewed_on: "2026-11-19"
     coculture_24_hours_after_coculturing_mit1002_rnaseq:

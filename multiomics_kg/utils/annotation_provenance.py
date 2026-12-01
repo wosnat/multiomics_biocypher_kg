@@ -13,7 +13,10 @@ gene→ontology edge now carries:
   — eggNOG — or a single-function InterPro FAMILY) > ``domain_inferred``.
   The rung is DERIVED here from ``sources`` + the sparse ``<field>_evidence``
   entry, never trusted verbatim: a token backed by a curated reference
-  (``ncbi`` / ``cyanorak`` / ``uniprot``) is ``curated``; a token whose only
+  (``ncbi`` / ``cyanorak``) is ``curated``; a token backed by UniProt but by
+  no curated reference is ``family_inferred`` (``signature`` on Pfam) — every
+  UniProt entry the KG loads is unreviewed TrEMBL, whose GO / EC come from
+  automatic rules (2026-12-01); a token whose only
   backing is eggNOG is ``family_inferred`` (DOC-001, 2026-08-29 — before this
   the eggNOG transfer read ``curated`` on GO / EC / Pfam / CAZy while the same
   transfer read ``family_inferred`` on KO / COG / TCDB); an InterPro-only
@@ -31,31 +34,40 @@ from __future__ import annotations
 
 # Reference annotations a human curated or a curated pipeline asserted. eggNOG
 # is deliberately NOT here: it transfers annotations from an ortholog group,
-# which is the definition of the family_inferred rung.
-_CURATED_SOURCES = {"ncbi", "cyanorak", "uniprot"}
+# which is the definition of the family_inferred rung. Neither is UniProt
+# (2026-12-01): the KG loads unreviewed TrEMBL entries only (the download asks
+# for reviewed:false — Swiss-Prot is a known gap), whose GO / EC are assigned
+# by automatic rules (InterPro2GO, UniRule, ARBA) and whose Pfam cross-reference
+# is InterPro's own HMM hit.
+_CURATED_SOURCES = {"ncbi", "cyanorak"}
 
 _LADDER = ("curated", "signature", "homology", "family_inferred", "domain_inferred")
 
 
-def derive_evidence(sources, recorded: str | None) -> str:
+def derive_evidence(sources, recorded: str | None, field: str | None = None) -> str:
     """Resolve the ladder rung for one token from its sources + recorded strength.
 
     *recorded* is the sparse ``<field>_evidence`` entry the step-2 merge wrote
     (``None`` for tokens InterPro never touched). Multi-source tokens take the
-    strongest rung any of their sources licenses.
+    strongest rung any of their sources licenses. *field* lets a UniProt-backed
+    Pfam token read ``signature`` (UniProt's Pfam xref is an HMM hit); every
+    other UniProt-backed token reads ``family_inferred``.
     """
     srcs = set(sources or ())
     if srcs & _CURATED_SOURCES:
         return "curated"
-    if recorded in ("signature", "homology"):
-        return recorded
-    if "eggnog" in srcs:
-        return "family_inferred"          # orthology transfer; beats domain_inferred
-    if recorded in ("family_inferred", "domain_inferred"):
-        return recorded                   # interproscan-only token
-    if not srcs:
+    if not srcs and recorded in (None, "curated"):
         return "curated"                  # legacy row without a provenance map
-    return "family_inferred"
+    rungs = []
+    if recorded in ("signature", "homology", "family_inferred", "domain_inferred"):
+        rungs.append(recorded)            # a recorded 'curated' is never trusted
+    if "uniprot" in srcs:
+        rungs.append("signature" if field == "pfam_ids" else "family_inferred")
+    if "eggnog" in srcs:
+        rungs.append("family_inferred")   # orthology transfer; beats domain_inferred
+    if not rungs:
+        return "family_inferred"
+    return min(rungs, key=_LADDER.index)
 
 _SIGNAL_COUNT = 3   # module constant, mirrored in controlled_vocabularies.yaml
 
@@ -69,7 +81,7 @@ def annotation_edge_props(gene: dict, field: str, token: str) -> dict:
     src_map = gene.get(f"{field}_source") or {}
     ev_map = gene.get(f"{field}_evidence") or {}
     sources = list(src_map.get(token) or [])
-    evidence = derive_evidence(sources, ev_map.get(token))
+    evidence = derive_evidence(sources, ev_map.get(token), field)
 
     # evidence_score (advisory): three independent +1 signals.
     score = 0

@@ -41,7 +41,7 @@ sources:
     url: https://pubmed.ncbi.nlm.nih.gov/33125079/
   uniprot:
     name: UniProt
-    description: UniProt proteins (reviewed + unreviewed) cross-referenced via RefSeq protein_id.
+    description: UniProt proteins (unreviewed TrEMBL entries only; Swiss-Prot is not yet loaded) cross-referenced via RefSeq protein_id.
     version: ''
     citations:
     - 'The UniProt Consortium. 2025. UniProt: the Universal Protein Knowledgebase in 2025. Nucleic Acids Research 53:D609-D617.'

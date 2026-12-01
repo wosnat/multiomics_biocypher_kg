@@ -2340,10 +2340,16 @@ class TestEnrichInterproFields:
 
     def test_corroboration_marks_curated(self):
         g = self._gene(go_terms=["GO:0000001"],
+                       go_terms_source={"GO:0000001": ["cyanorak"]})
+        type(self)._fn(g, self.IPR_ROW, self.REF)
+        assert g["go_terms_source"]["GO:0000001"] == ["cyanorak", "interproscan"]
+        assert g["go_terms_evidence"]["GO:0000001"] == "curated"      # curated source wins
+
+    def test_unreviewed_uniprot_does_not_mark_curated(self):
+        g = self._gene(go_terms=["GO:0000001"],
                        go_terms_source={"GO:0000001": ["uniprot"]})
         type(self)._fn(g, self.IPR_ROW, self.REF)
-        assert g["go_terms_source"]["GO:0000001"] == ["interproscan", "uniprot"]
-        assert g["go_terms_evidence"]["GO:0000001"] == "curated"      # curated source wins
+        assert g["go_terms_evidence"]["GO:0000001"] != "curated"
 
     def test_alt_descriptions_family_domain_only(self):
         g = self._gene()

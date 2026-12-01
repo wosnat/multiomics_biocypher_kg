@@ -4108,7 +4108,7 @@
       "id": "data_source:uniprot",
       "label": "DataSource",
       "properties": {
-        "description": "UniProt proteins (reviewed + unreviewed) cross-referenced via RefSeq protein_id.",
+        "description": "UniProt proteins (unreviewed TrEMBL entries only; Swiss-Prot is not yet loaded) cross-referenced via RefSeq protein_id.",
         "provenance": "download",
         "scope": "gene_level"
       }

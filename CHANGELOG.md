@@ -81,6 +81,8 @@ tag with nothing logged.
 - InterPro, NCBIfam and Pfam annotations come from a full rescan (InterPro 111.0, Pfam 39.0);
   gene sets and enrichment results over these ontologies shift.
 - KEGG KOs and reactions KEGG has deleted, and EC numbers Expasy has transferred, are no longer nodes.
+- UniProt is no longer a `curated` source: GO / EC / Pfam annotations backed only by UniProt read
+  `family_inferred` (Pfam: `signature`). 142,813 gene annotation edges move off `curated`.
 
 ### Breaking (details)
 
@@ -104,6 +106,16 @@ tag with nothing logged.
   successor (eggNOG still assigns them) are dropped; they had shipped named by their own id or
   with a blank name. Listed in `kegg_data.json` `deleted_kos` / `deleted_reactions`. 10 EC nodes
   Expasy transferred (e.g. `1.7.99.4`, `1.11.1.15`) are gone.
+- **UniProt evidence.** Every UniProt entry the KG loads is unreviewed (TrEMBL), whose GO and EC
+  come from automatic rules and whose Pfam cross-reference is InterPro's HMM hit, so `evidence`
+  no longer reads `curated` on its account (`curated` = NCBI or Cyanorak). Edges moved off
+  `curated`: `Gene_catalyzes_ec_number` 47,783, `Gene_has_pfam` 35,534 (to `signature`),
+  `Gene_enables_molecular_function` 26,915, `Gene_located_in_cellular_component` 16,487,
+  `Gene_involved_in_biological_process` 16,094. `evidence_score` drops by 1/3 on those edges
+  (except Pfam). No edge is added or removed, and `annotation_state` is unchanged. Example: MED4
+  urtC / urtE read `family_inferred`, not `curated`, for "branched-chain amino acid transmembrane
+  transporter activity". Known gap, to be fixed in a later release: no Swiss-Prot (reviewed) entry
+  is loaded, so every `Protein` node is unreviewed.
 
 ### Data
 
@@ -199,6 +211,12 @@ tag with nothing logged.
   He 2022 `statistical_test` is `edgeR` (the GEO tables the KG loads are edgeR output). Lindell
   2007's transcription-group clustering no longer lists `axenic`. Pandhal 2007 and Ma 2022 say in
   `table_scope_detail` how the KG's significance call differs from the paper's.
+- Papers whose table marks significance with asterisks and reports no p-values (Tolonen 2006,
+  Thompson 2011, Steglich 2006, Lindell 2007, Biller 2016, Biller 2018, Coe 2024, Fang 2019; 23
+  experiments) now say in `data_notes` that `adjusted_p_value` is a stand-in for the mark (the
+  threshold on marked genes, 1.0 on the rest), not a measured p-value. In Tolonen 2006 and
+  Thompson 2011 the single-asterisk genes (q < 0.05 and q < 0.01, not the paper's DE call) read
+  1.0. Filter on `significant` / `expression_status`.
 - Three experiment pairs that shared one `name` have distinct names (Hennon 2017 EZ55, Aharonovich
   2016 MIT9313, Biller 2018 NATL2A). Ids unchanged.
 
