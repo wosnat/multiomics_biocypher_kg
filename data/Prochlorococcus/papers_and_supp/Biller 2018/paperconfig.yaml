@@ -27,6 +27,9 @@ publication:
         (GEO counts). PMN2A_0131 and PMN2A_1993 have 732 to 2981 reads per light library and 0 or 1 in every
         40 h dark library (log2FC -10.5, -11.3). 3 values exceed abs log2FC 10 and 38 exceed 8 (40 h and 48 h);
         their size is set by the empty arm, not measured.
+        The source table marks significant genes with an asterisk and reports no p-values, so the KG
+        stores adjusted_p_value as a stand-in for that mark: 0.1 on marked genes, 1.0 on the rest. It is
+        not a measured p-value: filter on significant or expression_status instead.
       data_caveats_reviewed_on: "2026-11-19"
     darkness_extended_darkness_natl2a_rnaseq_coculture:
       name: NATL2A in coculture with MIT1002, Extended darkness vs 13:11 diel light:dark cycle control (RNASEQ)
@@ -51,6 +54,10 @@ publication:
       design_notes: >-
         Dark and diel arms were split from the same bottles at 24 h and sampled at the same times at
         every timepoint.
+      data_notes: >-
+        The source table marks significant genes with an asterisk and reports no p-values, so the KG
+        stores adjusted_p_value as a stand-in for that mark: 0.1 on marked genes, 1.0 on the rest. It is
+        not a measured p-value: filter on significant or expression_status instead.
       data_caveats: []
       data_caveats_reviewed_on: "2026-11-19"
     darkness_extended_darkness_mit1002_rnaseq:

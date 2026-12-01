@@ -18,6 +18,11 @@ publication:
       light_condition: continuous light
       light_intensity: 50 umol quanta m-2 s-1
       table_scope: all_detected_genes
+      data_notes: >-
+        The Goldenspike table marks q < 0.01 with ** and 0.01 < q < 0.05 with * and reports no q-values.
+        The KG follows the paper (** = significant) and stores adjusted_p_value as a stand-in: 0.01 on
+        ** genes and 1.0 on every other gene, including the * genes (q < 0.05). It is not a measured
+        p-value: filter on significant or expression_status instead.
       data_caveats: []
       data_caveats_reviewed_on: "2026-11-19"
     growth_medium_growth_on_cyanate_as_med4_microarray:
@@ -40,6 +45,11 @@ publication:
         steady state: log-phase cultures acclimated to the alternative N source vs log-phase cultures on
         ammonium (exponential). Methods do not state that both arms were harvested on the same day;
         matched by growth state, assumed from the acclimated parallel-culture design.
+      data_notes: >-
+        The Goldenspike table marks q < 0.01 with ** and 0.01 < q < 0.05 with * and reports no q-values.
+        The KG follows the paper (** = significant) and stores adjusted_p_value as a stand-in: 0.01 on
+        ** genes and 1.0 on every other gene, including the * genes (q < 0.05). It is not a measured
+        p-value: filter on significant or expression_status instead.
       data_caveats: []
       data_caveats_reviewed_on: "2026-11-19"
     growth_medium_growth_on_urea_as_med4_microarray:
@@ -62,6 +72,11 @@ publication:
         steady state: log-phase cultures acclimated to the alternative N source vs log-phase cultures on
         ammonium (exponential). Methods do not state that both arms were harvested on the same day;
         matched by growth state, assumed from the acclimated parallel-culture design.
+      data_notes: >-
+        The Goldenspike table marks q < 0.01 with ** and 0.01 < q < 0.05 with * and reports no q-values.
+        The KG follows the paper (** = significant) and stores adjusted_p_value as a stand-in: 0.01 on
+        ** genes and 1.0 on every other gene, including the * genes (q < 0.05). It is not a measured
+        p-value: filter on significant or expression_status instead.
       data_caveats: []
       data_caveats_reviewed_on: "2026-11-19"
     nitrogen_nitrogen_deprivation_mit9313_mit9313_microarray:
@@ -84,6 +99,11 @@ publication:
         -N vs +NH4 cultures sampled in parallel after resuspension at t=0, matched at 6h, 12h and 48h.
         24h: -N sampled at 24h vs +NH4 sampled at 12h (exponential), because the 24h +NH4 arrays
         hybridized poorly. 0h: one of the +NH4 0h arrays was replaced by a +NH4 3h array; 3h is matched.
+      data_notes: >-
+        The Goldenspike table marks q < 0.01 with ** and 0.01 < q < 0.05 with * and reports no q-values.
+        The KG follows the paper (** = significant) and stores adjusted_p_value as a stand-in: 0.01 on
+        ** genes and 1.0 on every other gene, including the * genes (q < 0.05). It is not a measured
+        p-value: filter on significant or expression_status instead.
       data_caveats: []
       data_caveats_reviewed_on: "2026-11-19"
     growth_medium_growth_on_nitrite_as_mit9313_microarray:
@@ -106,6 +126,11 @@ publication:
         steady state: log-phase cultures acclimated to the alternative N source vs log-phase cultures on
         ammonium (exponential). Methods do not state that both arms were harvested on the same day;
         matched by growth state, assumed from the acclimated parallel-culture design.
+      data_notes: >-
+        The Goldenspike table marks q < 0.01 with ** and 0.01 < q < 0.05 with * and reports no q-values.
+        The KG follows the paper (** = significant) and stores adjusted_p_value as a stand-in: 0.01 on
+        ** genes and 1.0 on every other gene, including the * genes (q < 0.05). It is not a measured
+        p-value: filter on significant or expression_status instead.
       data_caveats: []
       data_caveats_reviewed_on: "2026-11-19"
     growth_medium_growth_on_urea_as_mit9313_microarray:
@@ -128,6 +153,11 @@ publication:
         steady state: log-phase cultures acclimated to the alternative N source vs log-phase cultures on
         ammonium (exponential). Methods do not state that both arms were harvested on the same day;
         matched by growth state, assumed from the acclimated parallel-culture design.
+      data_notes: >-
+        The Goldenspike table marks q < 0.01 with ** and 0.01 < q < 0.05 with * and reports no q-values.
+        The KG follows the paper (** = significant) and stores adjusted_p_value as a stand-in: 0.01 on
+        ** genes and 1.0 on every other gene, including the * genes (q < 0.05). It is not a measured
+        p-value: filter on significant or expression_status instead.
       data_caveats: []
       data_caveats_reviewed_on: "2026-11-19"
   supplementary_materials:

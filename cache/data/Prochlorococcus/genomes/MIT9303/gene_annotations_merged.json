@@ -1042,7 +1042,7 @@
       "5.6.2.2"
     ],
     "ec_numbers_evidence": {
-      "5.6.2.2": "curated"
+      "5.6.2.2": "family_inferred"
     },
     "ec_numbers_source": {
       "5.6.2.2": [
@@ -1386,7 +1386,7 @@
       "PF13181"
     ],
     "pfam_ids_evidence": {
-      "PF13432": "curated"
+      "PF13432": "signature"
     },
     "pfam_ids_source": {
       "PF00515": [
@@ -2464,7 +2464,7 @@
       "3.6.5.4"
     ],
     "ec_numbers_evidence": {
-      "3.6.5.4": "curated"
+      "3.6.5.4": "family_inferred"
     },
     "ec_numbers_source": {
       "3.6.5.4": [
@@ -3389,7 +3389,7 @@
       "GO:0003676"
     ],
     "go_terms_evidence": {
-      "GO:0003723": "curated"
+      "GO:0003723": "domain_inferred"
     },
     "go_terms_source": {
       "GO:0003676": [
@@ -4145,7 +4145,7 @@
     ],
     "pfam_ids_evidence": {
       "PF03486": "curated",
-      "PF22780": "curated"
+      "PF22780": "signature"
     },
     "pfam_ids_source": {
       "PF03486": [
@@ -8144,7 +8144,7 @@
       "GO:0055114"
     ],
     "go_terms_evidence": {
-      "GO:0042823": "curated",
+      "GO:0042823": "family_inferred",
       "GO:0050570": "curated",
       "GO:0051287": "curated"
     },
@@ -8543,7 +8543,7 @@
       "PF01370"
     ],
     "pfam_ids_evidence": {
-      "PF01370": "curated"
+      "PF01370": "signature"
     },
     "pfam_ids_source": {
       "PF01370": [
@@ -9248,7 +9248,7 @@
       "PF20191"
     ],
     "pfam_ids_evidence": {
-      "PF20191": "curated"
+      "PF20191": "signature"
     },
     "pfam_ids_source": {
       "PF20191": [
@@ -10139,7 +10139,7 @@
       "2.1.1.195"
     ],
     "ec_numbers_evidence": {
-      "2.1.1.195": "curated"
+      "2.1.1.195": "family_inferred"
     },
     "ec_numbers_source": {
       "2.1.1.195": [
@@ -11307,7 +11307,7 @@
       "3.4.16.4"
     ],
     "ec_numbers_evidence": {
-      "3.4.16.4": "curated"
+      "3.4.16.4": "family_inferred"
     },
     "ec_numbers_source": {
       "3.4.16.4": [
@@ -11758,7 +11758,7 @@
     ],
     "pfam_ids_evidence": {
       "PF00534": "curated",
-      "PF13439": "curated"
+      "PF13439": "signature"
     },
     "pfam_ids_source": {
       "PF00534": [
@@ -13718,7 +13718,7 @@
       "GO:0051301"
     ],
     "go_terms_evidence": {
-      "GO:0030435": "curated"
+      "GO:0030435": "family_inferred"
     },
     "go_terms_source": {
       "GO:0030435": [
@@ -14427,7 +14427,7 @@
     "pfam_ids_evidence": {
       "PF12169": "curated",
       "PF13177": "curated",
-      "PF22608": "curated"
+      "PF22608": "signature"
     },
     "pfam_ids_source": {
       "PF12169": [
@@ -16960,8 +16960,8 @@
     "pfam_ids_evidence": {
       "PF00753": "curated",
       "PF07521": "curated",
-      "PF17770": "curated",
-      "PF22505": "curated"
+      "PF17770": "signature",
+      "PF22505": "signature"
     },
     "pfam_ids_source": {
       "PF00753": [
@@ -18449,7 +18449,7 @@
     "pfam_ids_evidence": {
       "PF00696": "curated",
       "PF01842": "curated",
-      "PF22468": "curated"
+      "PF22468": "signature"
     },
     "pfam_ids_source": {
       "PF00696": [
@@ -18732,7 +18732,7 @@
     ],
     "pfam_ids_evidence": {
       "PF06144": "curated",
-      "PF21694": "curated"
+      "PF21694": "signature"
     },
     "pfam_ids_source": {
       "PF06144": [
@@ -19127,7 +19127,7 @@
       "PF26002"
     ],
     "pfam_ids_evidence": {
-      "PF26002": "curated"
+      "PF26002": "signature"
     },
     "pfam_ids_source": {
       "PF26002": [
@@ -19566,7 +19566,7 @@
       "5.2.1.8"
     ],
     "ec_numbers_evidence": {
-      "5.2.1.8": "curated"
+      "5.2.1.8": "family_inferred"
     },
     "ec_numbers_source": {
       "5.2.1.8": [
@@ -20224,9 +20224,9 @@
     ],
     "go_terms_evidence": {
       "GO:0009523": "curated",
-      "GO:0009539": "curated",
+      "GO:0009539": "family_inferred",
       "GO:0015979": "curated",
-      "GO:0042549": "curated"
+      "GO:0042549": "family_inferred"
     },
     "go_terms_source": {
       "GO:0009523": [
@@ -21689,7 +21689,7 @@
       "GO:0034200"
     ],
     "go_terms_evidence": {
-      "GO:0005975": "curated",
+      "GO:0005975": "family_inferred",
       "GO:0016791": "curated"
     },
     "go_terms_source": {
@@ -21789,7 +21789,7 @@
       "PF08645"
     ],
     "pfam_ids_evidence": {
-      "PF08645": "curated"
+      "PF08645": "signature"
     },
     "pfam_ids_source": {
       "PF08645": [
@@ -21871,7 +21871,7 @@
       "2.7.7.24"
     ],
     "ec_numbers_evidence": {
-      "2.7.7.13": "curated"
+      "2.7.7.13": "family_inferred"
     },
     "ec_numbers_source": {
       "2.7.7.-": [
@@ -22354,7 +22354,7 @@
     "go_terms_evidence": {
       "GO:0003824": "curated",
       "GO:0005975": "domain_inferred",
-      "GO:0016773": "curated",
+      "GO:0016773": "domain_inferred",
       "GO:0016779": "domain_inferred"
     },
     "go_terms_source": {
@@ -22584,8 +22584,8 @@
       "GO:0050662"
     ],
     "go_terms_evidence": {
-      "GO:0042732": "curated",
-      "GO:0070403": "curated"
+      "GO:0042732": "family_inferred",
+      "GO:0070403": "family_inferred"
     },
     "go_terms_source": {
       "GO:0003824": [
@@ -23960,7 +23960,7 @@
       "5.1.3.14"
     ],
     "ec_numbers_evidence": {
-      "3.2.1.183": "curated"
+      "3.2.1.183": "family_inferred"
     },
     "ec_numbers_source": {
       "3.2.1.183": [
@@ -24510,8 +24510,8 @@
       "PF17836"
     ],
     "pfam_ids_evidence": {
-      "PF17836": "curated",
-      "PF25087": "curated"
+      "PF17836": "signature",
+      "PF25087": "signature"
     },
     "pfam_ids_source": {
       "PF00132": [
@@ -24836,7 +24836,7 @@
       "GO:0050662"
     ],
     "go_terms_evidence": {
-      "GO:0016831": "curated"
+      "GO:0016831": "domain_inferred"
     },
     "go_terms_source": {
       "GO:0003824": [
@@ -24935,7 +24935,7 @@
       "PF16363"
     ],
     "pfam_ids_evidence": {
-      "PF16363": "curated"
+      "PF16363": "signature"
     },
     "pfam_ids_source": {
       "PF01370": [
@@ -25142,7 +25142,7 @@
       "PF13561"
     ],
     "pfam_ids_evidence": {
-      "PF13561": "curated"
+      "PF13561": "signature"
     },
     "pfam_ids_source": {
       "PF00106": [
@@ -25530,7 +25530,7 @@
     ],
     "pfam_ids_evidence": {
       "PF01408": "curated",
-      "PF02894": "curated"
+      "PF02894": "signature"
     },
     "pfam_ids_source": {
       "PF01408": [
@@ -25964,7 +25964,7 @@
       "PF16363"
     ],
     "pfam_ids_evidence": {
-      "PF16363": "curated"
+      "PF16363": "signature"
     },
     "pfam_ids_source": {
       "PF01370": [
@@ -27369,7 +27369,7 @@
       "PF00005": "curated",
       "PF00027": "curated",
       "PF00664": "curated",
-      "PF03412": "curated"
+      "PF03412": "signature"
     },
     "pfam_ids_source": {
       "PF00005": [
@@ -27748,7 +27748,7 @@
       "PF26002"
     ],
     "pfam_ids_evidence": {
-      "PF26002": "curated"
+      "PF26002": "signature"
     },
     "pfam_ids_source": {
       "PF26002": [
@@ -29223,7 +29223,7 @@
       "PF16363"
     ],
     "pfam_ids_evidence": {
-      "PF16363": "curated"
+      "PF16363": "signature"
     },
     "pfam_ids_source": {
       "PF01370": [
@@ -29503,7 +29503,7 @@
       "1.1.1.-"
     ],
     "ec_numbers_evidence": {
-      "1.1.1.-": "curated"
+      "1.1.1.-": "family_inferred"
     },
     "ec_numbers_source": {
       "1.1.1.-": [
@@ -29760,7 +29760,7 @@
     ],
     "pfam_ids_evidence": {
       "PF01761": "curated",
-      "PF24621": "curated"
+      "PF24621": "signature"
     },
     "pfam_ids_source": {
       "PF01761": [
@@ -30244,7 +30244,7 @@
       "1.1.1.-"
     ],
     "ec_numbers_evidence": {
-      "1.1.1.-": "curated"
+      "1.1.1.-": "family_inferred"
     },
     "ec_numbers_source": {
       "1.1.1.-": [
@@ -33850,7 +33850,7 @@
       "GO:0006979"
     ],
     "go_terms_evidence": {
-      "GO:0004601": "curated",
+      "GO:0004601": "family_inferred",
       "GO:0006979": "family_inferred"
     },
     "go_terms_source": {
@@ -35728,7 +35728,7 @@
       "GO:0051536"
     ],
     "go_terms_evidence": {
-      "GO:0006099": "curated",
+      "GO:0006099": "family_inferred",
       "GO:0009055": "curated",
       "GO:0016491": "curated",
       "GO:0051536": "curated"
@@ -36182,7 +36182,7 @@
     ],
     "ec_numbers_evidence": {
       "3.2.2.31": "family_inferred",
-      "3.6.1.55": "curated"
+      "3.6.1.55": "family_inferred"
     },
     "ec_numbers_source": {
       "3.2.2.-": [
@@ -36447,7 +36447,7 @@
       "2.7.1.45"
     ],
     "ec_numbers_evidence": {
-      "2.7.1.-": "curated"
+      "2.7.1.-": "family_inferred"
     },
     "ec_numbers_source": {
       "2.7.1.-": [
@@ -38618,9 +38618,9 @@
     ],
     "go_terms_evidence": {
       "GO:0000160": "curated",
-      "GO:0000976": "curated",
+      "GO:0000976": "family_inferred",
       "GO:0003677": "curated",
-      "GO:0006355": "curated"
+      "GO:0006355": "family_inferred"
     },
     "go_terms_source": {
       "GO:0000156": [
@@ -39596,7 +39596,7 @@
       "GO:0052704"
     ],
     "go_terms_evidence": {
-      "GO:0008168": "curated"
+      "GO:0008168": "family_inferred"
     },
     "go_terms_source": {
       "GO:0008168": [
@@ -40945,7 +40945,7 @@
       "PF13174"
     ],
     "pfam_ids_evidence": {
-      "PF13432": "curated"
+      "PF13432": "signature"
     },
     "pfam_ids_source": {
       "PF00515": [
@@ -43768,7 +43768,7 @@
       "GO:0046872"
     ],
     "go_terms_evidence": {
-      "GO:0003824": "curated",
+      "GO:0003824": "domain_inferred",
       "GO:0031419": "curated",
       "GO:0046872": "curated",
       "GO:0051536": "curated"
@@ -44676,7 +44676,7 @@
       "GO:0042597"
     ],
     "go_terms_evidence": {
-      "GO:0016491": "curated"
+      "GO:0016491": "domain_inferred"
     },
     "go_terms_source": {
       "GO:0003756": [
@@ -45960,8 +45960,8 @@
     ],
     "pfam_ids_evidence": {
       "PF04459": "curated",
-      "PF17820": "curated",
-      "PF19238": "curated"
+      "PF17820": "signature",
+      "PF19238": "signature"
     },
     "pfam_ids_source": {
       "PF04459": [
@@ -47526,7 +47526,7 @@
       "GO:0006281"
     ],
     "go_terms_evidence": {
-      "GO:0003676": "curated",
+      "GO:0003676": "domain_inferred",
       "GO:0006308": "curated",
       "GO:0008855": "curated",
       "GO:0009318": "curated"
@@ -48220,7 +48220,7 @@
       "PF00271": "curated",
       "PF04408": "curated",
       "PF08482": "curated",
-      "PF24473": "curated",
+      "PF24473": "signature",
       "PF37846": "signature"
     },
     "pfam_ids_source": {
@@ -50040,7 +50040,7 @@
     ],
     "go_terms_evidence": {
       "GO:0006813": "curated",
-      "GO:0008324": "curated"
+      "GO:0008324": "domain_inferred"
     },
     "go_terms_source": {
       "GO:0006813": [
@@ -50848,7 +50848,7 @@
     "pfam_ids_evidence": {
       "PF01926": "curated",
       "PF13167": "curated",
-      "PF16360": "curated"
+      "PF16360": "signature"
     },
     "pfam_ids_source": {
       "PF01926": [
@@ -51745,7 +51745,7 @@
       "1.11.1.-"
     ],
     "ec_numbers_evidence": {
-      "1.11.1.24": "curated"
+      "1.11.1.24": "family_inferred"
     },
     "ec_numbers_source": {
       "1.11.1.-": [
@@ -52498,7 +52498,7 @@
     ],
     "go_terms_evidence": {
       "GO:0005524": "curated",
-      "GO:0016887": "curated"
+      "GO:0016887": "domain_inferred"
     },
     "go_terms_source": {
       "GO:0000166": [
@@ -52881,8 +52881,8 @@
       "PF25917"
     ],
     "pfam_ids_evidence": {
-      "PF25917": "curated",
-      "PF25944": "curated"
+      "PF25917": "signature",
+      "PF25944": "signature"
     },
     "pfam_ids_source": {
       "PF25917": [
@@ -53455,7 +53455,7 @@
       "GO:0000287"
     ],
     "go_terms_evidence": {
-      "GO:0004614": "curated",
+      "GO:0004614": "family_inferred",
       "GO:0005975": "curated",
       "GO:0016868": "curated"
     },
@@ -53586,7 +53586,7 @@
       "PF02878": "curated",
       "PF02879": "curated",
       "PF02880": "curated",
-      "PF24947": "curated"
+      "PF24947": "signature"
     },
     "pfam_ids_source": {
       "PF00408": [
@@ -54919,7 +54919,7 @@
       "PF08484"
     ],
     "pfam_ids_evidence": {
-      "PF08484": "curated",
+      "PF08484": "signature",
       "PF13489": "curated"
     },
     "pfam_ids_source": {
@@ -55016,7 +55016,7 @@
       "2.4.1.255"
     ],
     "ec_numbers_evidence": {
-      "2.4.1.255": "curated"
+      "2.4.1.255": "family_inferred"
     },
     "ec_numbers_source": {
       "2.4.1.255": [
@@ -55108,9 +55108,9 @@
       "PF13181"
     ],
     "pfam_ids_evidence": {
-      "PF13181": "curated",
+      "PF13181": "signature",
       "PF13414": "curated",
-      "PF13424": "curated",
+      "PF13424": "signature",
       "PF13844": "curated"
     },
     "pfam_ids_source": {
@@ -56129,7 +56129,7 @@
       "GO:0016757"
     ],
     "go_terms_evidence": {
-      "GO:0006493": "curated",
+      "GO:0006493": "family_inferred",
       "GO:0016757": "family_inferred"
     },
     "go_terms_source": {
@@ -56226,9 +56226,9 @@
       "PF45147"
     ],
     "pfam_ids_evidence": {
-      "PF13181": "curated",
+      "PF13181": "signature",
       "PF13414": "curated",
-      "PF13649": "curated",
+      "PF13649": "signature",
       "PF45147": "signature"
     },
     "pfam_ids_source": {
@@ -56649,9 +56649,9 @@
       "PF13424"
     ],
     "pfam_ids_evidence": {
-      "PF13181": "curated",
+      "PF13181": "signature",
       "PF13414": "curated",
-      "PF13424": "curated",
+      "PF13424": "signature",
       "PF13759": "curated"
     },
     "pfam_ids_source": {
@@ -57181,7 +57181,7 @@
     ],
     "pfam_ids_evidence": {
       "PF07498": "curated",
-      "PF16258": "curated"
+      "PF16258": "signature"
     },
     "pfam_ids_source": {
       "PF07498": [
@@ -57631,7 +57631,7 @@
     ],
     "pfam_ids_evidence": {
       "PF01458": "curated",
-      "PF19295": "curated"
+      "PF19295": "signature"
     },
     "pfam_ids_source": {
       "PF01458": [
@@ -59276,7 +59276,7 @@
       "GO:0003677"
     ],
     "go_terms_evidence": {
-      "GO:0003677": "curated",
+      "GO:0003677": "domain_inferred",
       "GO:0005524": "curated"
     },
     "go_terms_source": {
@@ -60870,9 +60870,9 @@
       "GO:0003989"
     ],
     "go_terms_evidence": {
-      "GO:0005524": "curated",
+      "GO:0005524": "domain_inferred",
       "GO:0016874": "curated",
-      "GO:0046872": "curated"
+      "GO:0046872": "domain_inferred"
     },
     "go_terms_source": {
       "GO:0003824": [
@@ -63089,8 +63089,8 @@
     ],
     "pfam_ids_evidence": {
       "PF01170": "curated",
-      "PF02926": "curated",
-      "PF22020": "curated"
+      "PF02926": "signature",
+      "PF22020": "signature"
     },
     "pfam_ids_source": {
       "PF01170": [
@@ -67633,7 +67633,7 @@
     "go_terms_evidence": {
       "GO:0015501": "curated",
       "GO:0015813": "curated",
-      "GO:0016020": "curated"
+      "GO:0016020": "family_inferred"
     },
     "go_terms_source": {
       "GO:0015501": [
@@ -71097,7 +71097,7 @@
     "pfam_ids_evidence": {
       "PF00005": "curated",
       "PF12848": "curated",
-      "PF16326": "curated"
+      "PF16326": "signature"
     },
     "pfam_ids_source": {
       "PF00005": [
@@ -73413,7 +73413,7 @@
       "GO:0003723": "curated",
       "GO:0006353": "curated",
       "GO:0031554": "curated",
-      "GO:0031564": "curated"
+      "GO:0031564": "family_inferred"
     },
     "go_terms_source": {
       "GO:0003676": [
@@ -73528,7 +73528,7 @@
     "pfam_ids_evidence": {
       "PF08529": "curated",
       "PF13184": "curated",
-      "PF26594": "curated"
+      "PF26594": "signature"
     },
     "pfam_ids_source": {
       "PF00013": [
@@ -74570,7 +74570,7 @@
     ],
     "go_terms_evidence": {
       "GO:0003824": "curated",
-      "GO:0016491": "curated",
+      "GO:0016491": "family_inferred",
       "GO:0051536": "curated"
     },
     "go_terms_source": {
@@ -74665,7 +74665,7 @@
       "PF13186"
     ],
     "pfam_ids_evidence": {
-      "PF04055": "curated"
+      "PF04055": "signature"
     },
     "pfam_ids_source": {
       "PF04055": [
@@ -75385,7 +75385,7 @@
       "3.1.6.1"
     ],
     "ec_numbers_evidence": {
-      "3.1.6.-": "curated"
+      "3.1.6.-": "family_inferred"
     },
     "ec_numbers_source": {
       "3.1.6.-": [
@@ -85764,7 +85764,7 @@
       "2.4.99.28"
     ],
     "ec_numbers_evidence": {
-      "2.4.99.28": "curated"
+      "2.4.99.28": "family_inferred"
     },
     "ec_numbers_source": {
       "2.4.99.28": [
@@ -90230,9 +90230,9 @@
     ],
     "go_terms_evidence": {
       "GO:0003952": "curated",
-      "GO:0004359": "curated",
+      "GO:0004359": "family_inferred",
       "GO:0005524": "curated",
-      "GO:0005737": "curated",
+      "GO:0005737": "family_inferred",
       "GO:0009435": "curated"
     },
     "go_terms_source": {
@@ -90732,7 +90732,7 @@
     ],
     "go_terms_evidence": {
       "GO:0003824": "family_inferred",
-      "GO:0009435": "curated",
+      "GO:0009435": "family_inferred",
       "GO:0016779": "family_inferred"
     },
     "go_terms_source": {
@@ -92448,7 +92448,7 @@
       "2.2.1.-"
     ],
     "ec_numbers_evidence": {
-      "2.2.1.2": "curated"
+      "2.2.1.2": "family_inferred"
     },
     "ec_numbers_source": {
       "2.2.1.-": [
@@ -92497,7 +92497,7 @@
     ],
     "go_terms_evidence": {
       "GO:0005975": "curated",
-      "GO:0016832": "curated"
+      "GO:0016832": "family_inferred"
     },
     "go_terms_source": {
       "GO:0005737": [
@@ -95124,7 +95124,7 @@
     ],
     "pfam_ids_evidence": {
       "PF00012": "curated",
-      "PF06723": "curated"
+      "PF06723": "signature"
     },
     "pfam_ids_source": {
       "PF00012": [
@@ -96917,7 +96917,7 @@
     ],
     "pfam_ids_evidence": {
       "PF08245": "curated",
-      "PF21799": "curated"
+      "PF21799": "signature"
     },
     "pfam_ids_source": {
       "PF02875": [
@@ -97444,7 +97444,7 @@
       "GO:0004617": "curated",
       "GO:0006564": "curated",
       "GO:0016616": "domain_inferred",
-      "GO:0051287": "curated"
+      "GO:0051287": "domain_inferred"
     },
     "go_terms_source": {
       "GO:0004617": [
@@ -97571,7 +97571,7 @@
       "PF00389": "curated",
       "PF01842": "curated",
       "PF02826": "curated",
-      "PF19304": "curated"
+      "PF19304": "signature"
     },
     "pfam_ids_source": {
       "PF00389": [
@@ -99328,8 +99328,8 @@
     ],
     "go_terms_evidence": {
       "GO:0004342": "curated",
-      "GO:0005975": "curated",
-      "GO:0006046": "curated"
+      "GO:0005975": "domain_inferred",
+      "GO:0006046": "family_inferred"
     },
     "go_terms_source": {
       "GO:0004342": [
@@ -101521,7 +101521,7 @@
       "2.7.3.-"
     ],
     "ec_numbers_evidence": {
-      "2.7.13.3": "curated"
+      "2.7.13.3": "family_inferred"
     },
     "ec_numbers_source": {
       "2.7.13.3": [
@@ -101582,10 +101582,10 @@
       "GO:0016772"
     ],
     "go_terms_evidence": {
-      "GO:0000155": "curated",
-      "GO:0006355": "curated",
+      "GO:0000155": "family_inferred",
+      "GO:0006355": "domain_inferred",
       "GO:0007165": "curated",
-      "GO:0016020": "curated",
+      "GO:0016020": "domain_inferred",
       "GO:0016310": "domain_inferred",
       "GO:0016772": "domain_inferred"
     },
@@ -101897,9 +101897,9 @@
     ],
     "go_terms_evidence": {
       "GO:0004637": "curated",
-      "GO:0005524": "curated",
+      "GO:0005524": "domain_inferred",
       "GO:0009113": "curated",
-      "GO:0046872": "curated"
+      "GO:0046872": "domain_inferred"
     },
     "go_terms_source": {
       "GO:0004637": [
@@ -106500,8 +106500,8 @@
       "GO:0005355"
     ],
     "go_terms_evidence": {
-      "GO:0008643": "curated",
-      "GO:0015293": "curated",
+      "GO:0008643": "family_inferred",
+      "GO:0015293": "family_inferred",
       "GO:0016020": "curated"
     },
     "go_terms_source": {
@@ -107163,7 +107163,7 @@
     ],
     "go_terms_evidence": {
       "GO:0003677": "curated",
-      "GO:0030527": "curated"
+      "GO:0030527": "family_inferred"
     },
     "go_terms_source": {
       "GO:0003677": [
@@ -107331,7 +107331,7 @@
       "6.1.1.17"
     ],
     "ec_numbers_evidence": {
-      "6.1.1.-": "curated"
+      "6.1.1.-": "family_inferred"
     },
     "ec_numbers_source": {
       "6.1.1.-": [
@@ -109935,7 +109935,7 @@
       "2.1.1.198"
     ],
     "ec_numbers_evidence": {
-      "2.1.1.198": "curated"
+      "2.1.1.198": "family_inferred"
     },
     "ec_numbers_source": {
       "2.1.1.198": [
@@ -111410,7 +111410,7 @@
     ],
     "pfam_ids_evidence": {
       "PF02163": "curated",
-      "PF17820": "curated"
+      "PF17820": "signature"
     },
     "pfam_ids_source": {
       "PF02163": [
@@ -112200,7 +112200,7 @@
     ],
     "go_terms_evidence": {
       "GO:0016020": "family_inferred",
-      "GO:0032977": "curated"
+      "GO:0032977": "family_inferred"
     },
     "go_terms_source": {
       "GO:0005886": [
@@ -115388,7 +115388,7 @@
     ],
     "go_terms_evidence": {
       "GO:0000160": "curated",
-      "GO:0000976": "curated",
+      "GO:0000976": "family_inferred",
       "GO:0003677": "curated",
       "GO:0006355": "curated"
     },
@@ -115602,8 +115602,8 @@
     ],
     "go_terms_evidence": {
       "GO:0000160": "curated",
-      "GO:0000976": "curated",
-      "GO:0006355": "curated"
+      "GO:0000976": "family_inferred",
+      "GO:0006355": "family_inferred"
     },
     "go_terms_source": {
       "GO:0000156": [
@@ -115765,7 +115765,7 @@
       "7.6.2.9"
     ],
     "ec_numbers_evidence": {
-      "7.6.2.-": "curated"
+      "7.6.2.-": "family_inferred"
     },
     "ec_numbers_source": {
       "7.3.2.1": [
@@ -117347,7 +117347,7 @@
       "GO:0004518"
     ],
     "go_terms_evidence": {
-      "GO:0004518": "curated"
+      "GO:0004518": "domain_inferred"
     },
     "go_terms_source": {
       "GO:0004518": [
@@ -118437,7 +118437,7 @@
       "GO:0009060": "family_inferred",
       "GO:0015990": "curated",
       "GO:0016020": "family_inferred",
-      "GO:0020037": "curated"
+      "GO:0020037": "family_inferred"
     },
     "go_terms_source": {
       "GO:0004129": [
@@ -119250,7 +119250,7 @@
       "1.17.99.9"
     ],
     "ec_numbers_evidence": {
-      "1.17.99.9": "curated"
+      "1.17.99.9": "family_inferred"
     },
     "ec_numbers_source": {
       "1.17.99.9": [
@@ -119520,7 +119520,7 @@
     ],
     "ec_numbers_evidence": {
       "2.5.1.-": "curated",
-      "2.5.1.141": "curated"
+      "2.5.1.141": "family_inferred"
     },
     "ec_numbers_source": {
       "2.5.1.-": [
@@ -120023,9 +120023,9 @@
     ],
     "go_terms_evidence": {
       "GO:0005524": "curated",
-      "GO:0016887": "curated",
+      "GO:0016887": "domain_inferred",
       "GO:0043215": "curated",
-      "GO:1900753": "curated"
+      "GO:1900753": "family_inferred"
     },
     "go_terms_source": {
       "GO:0005524": [
@@ -120128,7 +120128,7 @@
     ],
     "pfam_ids_evidence": {
       "PF00005": "curated",
-      "PF13732": "curated"
+      "PF13732": "signature"
     },
     "pfam_ids_source": {
       "PF00005": [
@@ -120539,7 +120539,7 @@
       "GO:0006051"
     ],
     "go_terms_evidence": {
-      "GO:0006053": "curated",
+      "GO:0006053": "family_inferred",
       "GO:0047465": "curated"
     },
     "go_terms_source": {
@@ -122427,7 +122427,7 @@
     ],
     "pfam_ids_evidence": {
       "PF02016": "curated",
-      "PF17676": "curated"
+      "PF17676": "signature"
     },
     "pfam_ids_source": {
       "PF02016": [
@@ -123434,7 +123434,7 @@
       "2.-.-.-"
     ],
     "ec_numbers_evidence": {
-      "2.5.1.145": "curated"
+      "2.5.1.145": "family_inferred"
     },
     "ec_numbers_source": {
       "2.-.-.-": [
@@ -128591,7 +128591,7 @@
       "PF00106"
     ],
     "pfam_ids_evidence": {
-      "PF01370": "curated"
+      "PF01370": "signature"
     },
     "pfam_ids_source": {
       "PF00106": [
@@ -130445,7 +130445,7 @@
     "go_terms_evidence": {
       "GO:0003824": "curated",
       "GO:0050660": "curated",
-      "GO:0071949": "curated"
+      "GO:0071949": "domain_inferred"
     },
     "go_terms_source": {
       "GO:0003824": [
@@ -134004,7 +134004,7 @@
     "go_terms_evidence": {
       "GO:0000287": "curated",
       "GO:0004427": "curated",
-      "GO:0005737": "curated",
+      "GO:0005737": "family_inferred",
       "GO:0006796": "curated"
     },
     "go_terms_source": {
@@ -139762,7 +139762,7 @@
       "3.5.2.3"
     ],
     "ec_numbers_evidence": {
-      "3.5.2.3": "curated"
+      "3.5.2.3": "family_inferred"
     },
     "ec_numbers_source": {
       "3.5.2.3": [
@@ -139850,7 +139850,7 @@
     "go_terms_evidence": {
       "GO:0004151": "curated",
       "GO:0006221": "curated",
-      "GO:0046872": "curated"
+      "GO:0046872": "family_inferred"
     },
     "go_terms_source": {
       "GO:0003674": [
@@ -140978,9 +140978,9 @@
     ],
     "go_terms_evidence": {
       "GO:0004801": "curated",
-      "GO:0005509": "curated",
-      "GO:0005737": "curated",
-      "GO:0005975": "curated",
+      "GO:0005509": "domain_inferred",
+      "GO:0005737": "family_inferred",
+      "GO:0005975": "family_inferred",
       "GO:0006098": "curated"
     },
     "go_terms_source": {
@@ -141501,7 +141501,7 @@
       "GO:0045550"
     ],
     "go_terms_evidence": {
-      "GO:0016628": "curated"
+      "GO:0016628": "family_inferred"
     },
     "go_terms_source": {
       "GO:0000166": [
@@ -141587,7 +141587,7 @@
       "PF05834"
     ],
     "pfam_ids_evidence": {
-      "PF05834": "curated"
+      "PF05834": "signature"
     },
     "pfam_ids_source": {
       "PF01266": [
@@ -142405,7 +142405,7 @@
       "GO:0008817"
     ],
     "go_terms_evidence": {
-      "GO:0005524": "curated",
+      "GO:0005524": "family_inferred",
       "GO:0008817": "curated",
       "GO:0009236": "curated"
     },
@@ -142747,7 +142747,7 @@
       "PF13649"
     ],
     "pfam_ids_evidence": {
-      "PF13649": "curated"
+      "PF13649": "signature"
     },
     "pfam_ids_source": {
       "PF08241": [
@@ -144149,7 +144149,7 @@
       "PF28550"
     ],
     "pfam_ids_evidence": {
-      "PF21688": "curated",
+      "PF21688": "signature",
       "PF28550": "signature"
     },
     "pfam_ids_source": {
@@ -144470,7 +144470,7 @@
       "GO:0003723"
     ],
     "go_terms_evidence": {
-      "GO:0003723": "curated"
+      "GO:0003723": "family_inferred"
     },
     "go_terms_source": {
       "GO:0003723": [
@@ -144527,7 +144527,7 @@
     ],
     "pfam_ids_evidence": {
       "PF06485": "curated",
-      "PF20429": "curated"
+      "PF20429": "signature"
     },
     "pfam_ids_source": {
       "PF06485": [
@@ -148685,7 +148685,7 @@
       "1.18.-.-"
     ],
     "ec_numbers_evidence": {
-      "1.3.7.7": "curated"
+      "1.3.7.7": "family_inferred"
     },
     "ec_numbers_source": {
       "1.18.-.-": [
@@ -149242,7 +149242,7 @@
     ],
     "go_terms_evidence": {
       "GO:0016020": "curated",
-      "GO:0055085": "curated"
+      "GO:0055085": "family_inferred"
     },
     "go_terms_source": {
       "GO:0008272": [
@@ -149696,7 +149696,7 @@
       "PF00543"
     ],
     "pfam_ids_evidence": {
-      "PF00543": "curated"
+      "PF00543": "signature"
     },
     "pfam_ids_source": {
       "PF00543": [
@@ -151711,8 +151711,8 @@
     ],
     "pfam_ids_evidence": {
       "PF08936": "curated",
-      "PF20686": "curated",
-      "PF20687": "curated"
+      "PF20686": "signature",
+      "PF20687": "signature"
     },
     "pfam_ids_source": {
       "PF08936": [
@@ -152231,7 +152231,7 @@
       "4.2.1.96"
     ],
     "ec_numbers_evidence": {
-      "4.2.1.96": "curated"
+      "4.2.1.96": "family_inferred"
     },
     "ec_numbers_source": {
       "4.2.1.96": [
@@ -152460,7 +152460,7 @@
     ],
     "go_terms_evidence": {
       "GO:0005524": "curated",
-      "GO:0016887": "curated"
+      "GO:0016887": "domain_inferred"
     },
     "go_terms_source": {
       "GO:0005524": [
@@ -152536,7 +152536,7 @@
     ],
     "pfam_ids_evidence": {
       "PF00004": "curated",
-      "PF17866": "curated"
+      "PF17866": "signature"
     },
     "pfam_ids_source": {
       "PF00004": [
@@ -155348,7 +155348,7 @@
     ],
     "go_terms_evidence": {
       "GO:0016491": "curated",
-      "GO:0034599": "curated",
+      "GO:0034599": "family_inferred",
       "GO:0140824": "family_inferred"
     },
     "go_terms_source": {
@@ -156363,7 +156363,7 @@
       "3.6.1.9"
     ],
     "ec_numbers_evidence": {
-      "3.6.1.9": "curated"
+      "3.6.1.9": "family_inferred"
     },
     "ec_numbers_source": {
       "3.6.1.9": [
@@ -156664,7 +156664,7 @@
     ],
     "pfam_ids_evidence": {
       "PF00924": "curated",
-      "PF21082": "curated"
+      "PF21082": "signature"
     },
     "pfam_ids_source": {
       "PF00924": [
@@ -157363,7 +157363,7 @@
       "1.10.3.9"
     ],
     "ec_numbers_evidence": {
-      "1.10.3.9": "curated"
+      "1.10.3.9": "family_inferred"
     },
     "ec_numbers_source": {
       "1.10.3.9": [
@@ -158355,7 +158355,7 @@
     ],
     "pfam_ids_evidence": {
       "PF10369": "curated",
-      "PF22629": "curated"
+      "PF22629": "signature"
     },
     "pfam_ids_source": {
       "PF01842": [
@@ -158569,7 +158569,7 @@
       "PF00561"
     ],
     "pfam_ids_evidence": {
-      "PF00561": "curated"
+      "PF00561": "signature"
     },
     "pfam_ids_source": {
       "PF00561": [
@@ -158716,7 +158716,7 @@
     "go_terms_evidence": {
       "GO:0003723": "curated",
       "GO:0008033": "curated",
-      "GO:0016423": "curated"
+      "GO:0016423": "family_inferred"
     },
     "go_terms_source": {
       "GO:0000049": [
@@ -159183,7 +159183,7 @@
       "PF05368"
     ],
     "pfam_ids_evidence": {
-      "PF05368": "curated"
+      "PF05368": "signature"
     },
     "pfam_ids_source": {
       "PF05368": [
@@ -159400,7 +159400,7 @@
       "2.1.1.137"
     ],
     "ec_numbers_evidence": {
-      "2.1.1.137": "curated"
+      "2.1.1.137": "family_inferred"
     },
     "ec_numbers_source": {
       "2.1.1.137": [
@@ -161708,7 +161708,7 @@
       "3.1.1.-"
     ],
     "ec_numbers_evidence": {
-      "3.1.1.-": "curated"
+      "3.1.1.-": "family_inferred"
     },
     "ec_numbers_source": {
       "3.1.1.-": [
@@ -163632,7 +163632,7 @@
       "GO:0006260": "curated",
       "GO:0006261": "curated",
       "GO:0008408": "curated",
-      "GO:0008409": "curated"
+      "GO:0008409": "family_inferred"
     },
     "go_terms_source": {
       "GO:0003674": [
@@ -164197,8 +164197,8 @@
       "PF25973"
     ],
     "pfam_ids_evidence": {
-      "PF25954": "curated",
-      "PF25973": "curated"
+      "PF25954": "signature",
+      "PF25973": "signature"
     },
     "pfam_ids_source": {
       "PF25954": [
@@ -165852,7 +165852,7 @@
       "PF00561"
     ],
     "pfam_ids_evidence": {
-      "PF00561": "curated",
+      "PF00561": "signature",
       "PF07176": "curated"
     },
     "pfam_ids_source": {
@@ -167549,7 +167549,7 @@
       "GO:0008152"
     ],
     "go_terms_evidence": {
-      "GO:0008757": "curated"
+      "GO:0008757": "domain_inferred"
     },
     "go_terms_source": {
       "GO:0008152": [
@@ -168403,7 +168403,7 @@
     ],
     "pfam_ids_evidence": {
       "PF01078": "curated",
-      "PF17863": "curated"
+      "PF17863": "signature"
     },
     "pfam_ids_source": {
       "PF01078": [
@@ -168690,7 +168690,7 @@
       "GO:0008800": "curated",
       "GO:0017001": "domain_inferred",
       "GO:0030655": "curated",
-      "GO:0046677": "curated"
+      "GO:0046677": "family_inferred"
     },
     "go_terms_source": {
       "GO:0008800": [
@@ -168892,7 +168892,7 @@
       "2.1.1.200"
     ],
     "ec_numbers_evidence": {
-      "2.1.1.200": "curated"
+      "2.1.1.200": "family_inferred"
     },
     "ec_numbers_source": {
       "2.1.1.-": [
@@ -171211,7 +171211,7 @@
       "GO:0003677": "curated",
       "GO:0003918": "curated",
       "GO:0005524": "curated",
-      "GO:0005694": "curated",
+      "GO:0005694": "family_inferred",
       "GO:0006265": "curated"
     },
     "go_terms_source": {
@@ -171501,7 +171501,7 @@
     ],
     "go_terms_evidence": {
       "GO:0016117": "curated",
-      "GO:0016705": "curated"
+      "GO:0016705": "family_inferred"
     },
     "go_terms_source": {
       "GO:0009975": [
@@ -171768,7 +171768,7 @@
       "GO:0003824": "domain_inferred",
       "GO:0003844": "curated",
       "GO:0005975": "curated",
-      "GO:0030979": "curated"
+      "GO:0030979": "family_inferred"
     },
     "go_terms_source": {
       "GO:0003824": [
@@ -173451,7 +173451,7 @@
       "5.4.99.29"
     ],
     "ec_numbers_evidence": {
-      "5.4.99.-": "curated"
+      "5.4.99.-": "family_inferred"
     },
     "ec_numbers_source": {
       "5.4.99.-": [
@@ -175086,7 +175086,7 @@
       "5.4.2.-"
     ],
     "ec_numbers_evidence": {
-      "5.4.2.-": "curated"
+      "5.4.2.-": "family_inferred"
     },
     "ec_numbers_source": {
       "3.1.3.73": [
@@ -175639,7 +175639,7 @@
     ],
     "pfam_ids_evidence": {
       "PF10128": "curated",
-      "PF20171": "curated"
+      "PF20171": "signature"
     },
     "pfam_ids_source": {
       "PF01471": [
@@ -177234,7 +177234,7 @@
     ],
     "go_terms_evidence": {
       "GO:0000160": "curated",
-      "GO:0000976": "curated",
+      "GO:0000976": "family_inferred",
       "GO:0003677": "curated",
       "GO:0006355": "curated"
     },
@@ -177480,7 +177480,7 @@
       "PF20547"
     ],
     "pfam_ids_evidence": {
-      "PF20547": "curated"
+      "PF20547": "signature"
     },
     "pfam_ids_source": {
       "PF20547": [
@@ -177710,7 +177710,7 @@
       "GO:0015035"
     ],
     "go_terms_evidence": {
-      "GO:0015036": "curated"
+      "GO:0015036": "family_inferred"
     },
     "go_terms_source": {
       "GO:0009055": [
@@ -179239,7 +179239,7 @@
     ],
     "pfam_ids_evidence": {
       "PF04257": "curated",
-      "PF17946": "curated",
+      "PF17946": "signature",
       "PF27451": "signature"
     },
     "pfam_ids_source": {
@@ -179677,7 +179677,7 @@
       "5.6.2.4"
     ],
     "ec_numbers_evidence": {
-      "5.6.2.4": "curated"
+      "5.6.2.4": "family_inferred"
     },
     "ec_numbers_source": {
       "3.1.11.5": [
@@ -179735,7 +179735,7 @@
       "GO:0016787"
     ],
     "go_terms_evidence": {
-      "GO:0003677": "curated",
+      "GO:0003677": "family_inferred",
       "GO:0003678": "family_inferred",
       "GO:0005524": "curated",
       "GO:0006281": "curated",
@@ -180044,7 +180044,7 @@
       "GO:0006302": "curated",
       "GO:0006310": "curated",
       "GO:0008854": "curated",
-      "GO:0009338": "curated"
+      "GO:0009338": "family_inferred"
     },
     "go_terms_source": {
       "GO:0000166": [
@@ -180191,7 +180191,7 @@
       "PF31797"
     ],
     "pfam_ids_evidence": {
-      "PF13245": "curated",
+      "PF13245": "signature",
       "PF13538": "curated",
       "PF31797": "signature"
     },
@@ -180978,7 +180978,7 @@
       "GO:0003676"
     ],
     "go_terms_evidence": {
-      "GO:0003723": "curated"
+      "GO:0003723": "domain_inferred"
     },
     "go_terms_source": {
       "GO:0003676": [
@@ -182004,7 +182004,7 @@
     ],
     "go_terms_evidence": {
       "GO:0003824": "family_inferred",
-      "GO:0009249": "curated",
+      "GO:0009249": "family_inferred",
       "GO:0016992": "curated",
       "GO:0051536": "domain_inferred",
       "GO:0051539": "curated"
@@ -183507,7 +183507,7 @@
       "5.4.99.22"
     ],
     "ec_numbers_evidence": {
-      "5.4.99.-": "curated"
+      "5.4.99.-": "family_inferred"
     },
     "ec_numbers_source": {
       "4.2.1.70": [
@@ -185524,7 +185524,7 @@
     "go_terms_evidence": {
       "GO:0005515": "curated",
       "GO:0005524": "curated",
-      "GO:0016887": "curated"
+      "GO:0016887": "domain_inferred"
     },
     "go_terms_source": {
       "GO:0004252": [
@@ -185631,7 +185631,7 @@
       "PF02861": "curated",
       "PF07724": "curated",
       "PF10431": "curated",
-      "PF17871": "curated"
+      "PF17871": "signature"
     },
     "pfam_ids_source": {
       "PF00004": [
@@ -187442,7 +187442,7 @@
       "3.2.1.-"
     ],
     "ec_numbers_evidence": {
-      "3.2.1.-": "curated"
+      "3.2.1.-": "family_inferred"
     },
     "ec_numbers_source": {
       "3.2.1.-": [
@@ -187796,8 +187796,8 @@
     "pfam_ids_evidence": {
       "PF01433": "curated",
       "PF11940": "curated",
-      "PF17432": "curated",
-      "PF17900": "curated"
+      "PF17432": "signature",
+      "PF17900": "signature"
     },
     "pfam_ids_source": {
       "PF01433": [
@@ -187957,7 +187957,7 @@
     "go_terms_evidence": {
       "GO:0016116": "family_inferred",
       "GO:0016117": "curated",
-      "GO:0016491": "curated",
+      "GO:0016491": "domain_inferred",
       "GO:0046608": "curated"
     },
     "go_terms_source": {
@@ -188065,7 +188065,7 @@
       "PF01593"
     ],
     "pfam_ids_evidence": {
-      "PF01593": "curated"
+      "PF01593": "signature"
     },
     "pfam_ids_source": {
       "PF01266": [
@@ -189458,8 +189458,8 @@
       "GO:0019684"
     ],
     "go_terms_evidence": {
-      "GO:0009521": "curated",
-      "GO:0009767": "curated",
+      "GO:0009521": "family_inferred",
+      "GO:0009767": "family_inferred",
       "GO:0016020": "family_inferred",
       "GO:0016168": "curated",
       "GO:0019684": "family_inferred"
@@ -191993,7 +191993,7 @@
       "3.1.1.45"
     ],
     "ec_numbers_evidence": {
-      "3.1.1.45": "curated"
+      "3.1.1.45": "family_inferred"
     },
     "ec_numbers_source": {
       "3.-.-.-": [
@@ -194106,10 +194106,10 @@
     ],
     "go_terms_evidence": {
       "GO:0005216": "curated",
-      "GO:0005249": "curated",
+      "GO:0005249": "family_inferred",
       "GO:0006811": "curated",
       "GO:0006813": "family_inferred",
-      "GO:0008076": "curated",
+      "GO:0008076": "family_inferred",
       "GO:0016020": "curated",
       "GO:0055085": "curated"
     },
@@ -196032,7 +196032,7 @@
       "2.3.2.15"
     ],
     "ec_numbers_evidence": {
-      "2.3.2.15": "curated"
+      "2.3.2.15": "family_inferred"
     },
     "ec_numbers_source": {
       "2.3.2.15": [
@@ -196250,7 +196250,7 @@
       "1.11.1.-"
     ],
     "ec_numbers_evidence": {
-      "1.11.1.24": "curated"
+      "1.11.1.24": "family_inferred"
     },
     "ec_numbers_source": {
       "1.11.1.-": [
@@ -196932,7 +196932,7 @@
       "PF13527"
     ],
     "pfam_ids_evidence": {
-      "PF00583": "curated"
+      "PF00583": "signature"
     },
     "pfam_ids_source": {
       "PF00583": [
@@ -197012,7 +197012,7 @@
       "2.7.8.7"
     ],
     "ec_numbers_evidence": {
-      "2.7.8.7": "curated"
+      "2.7.8.7": "family_inferred"
     },
     "ec_numbers_source": {
       "2.7.8.7": [
@@ -200193,7 +200193,7 @@
       "GO:0016021"
     ],
     "go_terms_evidence": {
-      "GO:0008643": "curated",
+      "GO:0008643": "family_inferred",
       "GO:0015288": "curated",
       "GO:0016020": "curated"
     },
@@ -200403,7 +200403,7 @@
       "2.7.13.3"
     ],
     "ec_numbers_evidence": {
-      "2.7.13.3": "curated"
+      "2.7.13.3": "family_inferred"
     },
     "ec_numbers_source": {
       "2.7.13.3": [
@@ -200806,7 +200806,7 @@
     ],
     "go_terms_evidence": {
       "GO:0005886": "family_inferred",
-      "GO:0043190": "curated",
+      "GO:0043190": "family_inferred",
       "GO:0055085": "curated"
     },
     "go_terms_source": {
@@ -211794,8 +211794,8 @@
     ],
     "go_terms_evidence": {
       "GO:0016020": "family_inferred",
-      "GO:0022857": "curated",
-      "GO:0043190": "curated",
+      "GO:0022857": "domain_inferred",
+      "GO:0043190": "domain_inferred",
       "GO:0055085": "family_inferred",
       "GO:0071705": "domain_inferred"
     },
@@ -212051,7 +212051,7 @@
       "PF21742"
     ],
     "pfam_ids_evidence": {
-      "PF21742": "curated"
+      "PF21742": "signature"
     },
     "pfam_ids_source": {
       "PF21742": [
@@ -212352,7 +212352,7 @@
     "go_terms_evidence": {
       "GO:0016020": "curated",
       "GO:0022857": "curated",
-      "GO:0043190": "curated",
+      "GO:0043190": "domain_inferred",
       "GO:0055085": "family_inferred",
       "GO:0071705": "domain_inferred"
     },
@@ -213939,7 +213939,7 @@
     ],
     "go_terms_evidence": {
       "GO:0016614": "curated",
-      "GO:0050660": "curated"
+      "GO:0050660": "domain_inferred"
     },
     "go_terms_source": {
       "GO:0016614": [
@@ -214006,7 +214006,7 @@
       "PF00732"
     ],
     "pfam_ids_evidence": {
-      "PF00732": "curated",
+      "PF00732": "signature",
       "PF05199": "curated"
     },
     "pfam_ids_source": {
@@ -217331,7 +217331,7 @@
       "2.7.1.24"
     ],
     "ec_numbers_evidence": {
-      "2.7.1.24": "curated"
+      "2.7.1.24": "family_inferred"
     },
     "ec_numbers_source": {
       "2.7.1.24": [
@@ -220987,7 +220987,7 @@
       "PF13181"
     ],
     "pfam_ids_evidence": {
-      "PF13181": "curated",
+      "PF13181": "signature",
       "PF13414": "curated"
     },
     "pfam_ids_source": {
@@ -221303,7 +221303,7 @@
       "PF13365"
     ],
     "pfam_ids_evidence": {
-      "PF00515": "curated",
+      "PF00515": "signature",
       "PF13414": "curated"
     },
     "pfam_ids_source": {
@@ -223594,7 +223594,7 @@
       "2.7.8.-"
     ],
     "ec_numbers_evidence": {
-      "2.7.8.-": "curated"
+      "2.7.8.-": "family_inferred"
     },
     "ec_numbers_source": {
       "2.7.8.-": [
@@ -226907,7 +226907,7 @@
     ],
     "pfam_ids_evidence": {
       "PF00924": "curated",
-      "PF21082": "curated"
+      "PF21082": "signature"
     },
     "pfam_ids_source": {
       "PF00924": [
@@ -227808,7 +227808,7 @@
       "GO:0071944"
     ],
     "go_terms_evidence": {
-      "GO:0008137": "curated",
+      "GO:0008137": "family_inferred",
       "GO:0042773": "curated"
     },
     "go_terms_source": {
@@ -231363,7 +231363,7 @@
       "PF02142": "curated",
       "PF02786": "curated",
       "PF02787": "curated",
-      "PF25596": "curated"
+      "PF25596": "signature"
     },
     "pfam_ids_source": {
       "PF00289": [
@@ -235193,7 +235193,7 @@
     ],
     "go_terms_evidence": {
       "GO:0000160": "curated",
-      "GO:0000976": "curated",
+      "GO:0000976": "family_inferred",
       "GO:0003677": "curated",
       "GO:0006355": "curated"
     },
@@ -235400,7 +235400,7 @@
       "2.7.13.3"
     ],
     "ec_numbers_evidence": {
-      "2.7.13.3": "curated"
+      "2.7.13.3": "family_inferred"
     },
     "ec_numbers_source": {
       "2.7.13.3": [
@@ -235445,7 +235445,7 @@
       "GO:0016772"
     ],
     "go_terms_evidence": {
-      "GO:0000155": "curated",
+      "GO:0000155": "domain_inferred",
       "GO:0007165": "curated",
       "GO:0016020": "domain_inferred",
       "GO:0016310": "domain_inferred",
@@ -235665,7 +235665,7 @@
       "2.7.4.-"
     ],
     "ec_numbers_evidence": {
-      "2.7.4.-": "curated"
+      "2.7.4.-": "family_inferred"
     },
     "ec_numbers_source": {
       "2.7.4.-": [
@@ -235941,7 +235941,7 @@
       "GO:0016021"
     ],
     "go_terms_evidence": {
-      "GO:0008643": "curated",
+      "GO:0008643": "family_inferred",
       "GO:0015288": "curated",
       "GO:0016020": "curated"
     },
@@ -237368,7 +237368,7 @@
     ],
     "ec_numbers_evidence": {
       "1.17.4.-": "family_inferred",
-      "1.17.4.2": "curated"
+      "1.17.4.2": "family_inferred"
     },
     "ec_numbers_source": {
       "1.17.4.-": [
@@ -237736,7 +237736,7 @@
       "PF13847"
     ],
     "pfam_ids_evidence": {
-      "PF13649": "curated"
+      "PF13649": "signature"
     },
     "pfam_ids_source": {
       "PF13489": [
@@ -238644,7 +238644,7 @@
       "2.1.1.-"
     ],
     "ec_numbers_evidence": {
-      "2.1.1.193": "curated"
+      "2.1.1.193": "family_inferred"
     },
     "ec_numbers_source": {
       "2.1.1.-": [
@@ -238972,7 +238972,7 @@
     ],
     "pfam_ids_evidence": {
       "PF04452": "curated",
-      "PF20260": "curated"
+      "PF20260": "signature"
     },
     "pfam_ids_source": {
       "PF04452": [
@@ -239681,7 +239681,7 @@
     ],
     "go_terms_evidence": {
       "GO:0016020": "domain_inferred",
-      "GO:0055085": "curated"
+      "GO:0055085": "domain_inferred"
     },
     "go_terms_source": {
       "GO:0005886": [
@@ -239970,7 +239970,7 @@
     ],
     "go_terms_evidence": {
       "GO:0005524": "curated",
-      "GO:0016887": "curated"
+      "GO:0016887": "domain_inferred"
     },
     "go_terms_source": {
       "GO:0005524": [
@@ -240487,7 +240487,7 @@
       "GO:0080130"
     ],
     "go_terms_evidence": {
-      "GO:0006520": "curated",
+      "GO:0006520": "family_inferred",
       "GO:0008483": "curated",
       "GO:0009058": "curated",
       "GO:0030170": "curated"
@@ -241091,7 +241091,7 @@
       "GO:1901576"
     ],
     "go_terms_evidence": {
-      "GO:0005506": "curated",
+      "GO:0005506": "family_inferred",
       "GO:0008299": "family_inferred",
       "GO:0016114": "curated",
       "GO:0046429": "curated"
@@ -241352,7 +241352,7 @@
     ],
     "pfam_ids_evidence": {
       "PF04551": "curated",
-      "PF26540": "curated"
+      "PF26540": "signature"
     },
     "pfam_ids_source": {
       "PF04551": [
@@ -241612,7 +241612,7 @@
     ],
     "pfam_ids_evidence": {
       "PF03572": "curated",
-      "PF17820": "curated"
+      "PF17820": "signature"
     },
     "pfam_ids_source": {
       "PF00595": [
@@ -241823,7 +241823,7 @@
       "3.6.4.-"
     ],
     "ec_numbers_evidence": {
-      "3.6.4.-": "curated"
+      "3.6.4.-": "family_inferred"
     },
     "ec_numbers_source": {
       "3.6.1.-": [
@@ -242051,7 +242051,7 @@
       "PF00271": "curated",
       "PF02559": "curated",
       "PF03461": "curated",
-      "PF17757": "curated",
+      "PF17757": "signature",
       "PF30518": "signature"
     },
     "pfam_ids_source": {
@@ -242308,7 +242308,7 @@
     ],
     "pfam_ids_evidence": {
       "PF00355": "curated",
-      "PF19112": "curated"
+      "PF19112": "signature"
     },
     "pfam_ids_source": {
       "PF00355": [
@@ -243110,8 +243110,8 @@
     ],
     "pfam_ids_evidence": {
       "PF01523": "curated",
-      "PF19289": "curated",
-      "PF19290": "curated"
+      "PF19289": "signature",
+      "PF19290": "signature"
     },
     "pfam_ids_source": {
       "PF01523": [
@@ -243359,8 +243359,8 @@
     ],
     "pfam_ids_evidence": {
       "PF01523": "curated",
-      "PF19289": "curated",
-      "PF19290": "curated"
+      "PF19289": "signature",
+      "PF19290": "signature"
     },
     "pfam_ids_source": {
       "PF01523": [
@@ -245250,7 +245250,7 @@
     "pfam_ids_evidence": {
       "PF01368": "curated",
       "PF02272": "curated",
-      "PF17768": "curated"
+      "PF17768": "signature"
     },
     "pfam_ids_source": {
       "PF01368": [
@@ -245503,7 +245503,7 @@
       "PF00702"
     ],
     "pfam_ids_evidence": {
-      "PF00702": "curated"
+      "PF00702": "signature"
     },
     "pfam_ids_source": {
       "PF00702": [
@@ -245645,7 +245645,7 @@
       "PF04483"
     ],
     "pfam_ids_evidence": {
-      "PF04483": "curated"
+      "PF04483": "signature"
     },
     "pfam_ids_source": {
       "PF04483": [
@@ -246307,7 +246307,7 @@
       "GO:1905156"
     ],
     "go_terms_evidence": {
-      "GO:0004176": "curated",
+      "GO:0004176": "family_inferred",
       "GO:0004222": "curated",
       "GO:0005524": "curated",
       "GO:0006508": "curated",
@@ -246626,7 +246626,7 @@
     "pfam_ids_evidence": {
       "PF00004": "curated",
       "PF01434": "curated",
-      "PF17862": "curated"
+      "PF17862": "signature"
     },
     "pfam_ids_source": {
       "PF00004": [
@@ -251483,7 +251483,7 @@
       "PF03147": "curated",
       "PF03483": "curated",
       "PF03484": "curated",
-      "PF17759": "curated"
+      "PF17759": "signature"
     },
     "pfam_ids_source": {
       "PF01588": [
@@ -251753,7 +251753,7 @@
     ],
     "pfam_ids_evidence": {
       "PF05958": "curated",
-      "PF13649": "curated"
+      "PF13649": "signature"
     },
     "pfam_ids_source": {
       "PF01938": [
@@ -252298,7 +252298,7 @@
     ],
     "pfam_ids_evidence": {
       "PF04542": "curated",
-      "PF08281": "curated"
+      "PF08281": "signature"
     },
     "pfam_ids_source": {
       "PF04539": [
@@ -252440,8 +252440,8 @@
     ],
     "go_terms_evidence": {
       "GO:0003877": "curated",
-      "GO:0005524": "curated",
-      "GO:0009117": "curated"
+      "GO:0005524": "family_inferred",
+      "GO:0009117": "family_inferred"
     },
     "go_terms_source": {
       "GO:0003877": [
@@ -252529,7 +252529,7 @@
     ],
     "pfam_ids_evidence": {
       "PF09830": "curated",
-      "PF19327": "curated"
+      "PF19327": "signature"
     },
     "pfam_ids_source": {
       "PF09830": [
@@ -254200,7 +254200,7 @@
       "1.3.99.-"
     ],
     "ec_numbers_evidence": {
-      "1.3.99.-": "curated"
+      "1.3.99.-": "family_inferred"
     },
     "ec_numbers_source": {
       "1.3.3.4": [
@@ -254671,8 +254671,8 @@
     "pfam_ids_evidence": {
       "PF02151": "curated",
       "PF08459": "curated",
-      "PF14520": "curated",
-      "PF22920": "curated",
+      "PF14520": "signature",
+      "PF22920": "signature",
       "PF27096": "signature",
       "PF30054": "signature"
     },
@@ -256534,7 +256534,7 @@
       "PF21979"
     ],
     "pfam_ids_evidence": {
-      "PF21979": "curated"
+      "PF21979": "signature"
     },
     "pfam_ids_source": {
       "PF21979": [
@@ -257568,7 +257568,7 @@
       "3.5.1.28"
     ],
     "ec_numbers_evidence": {
-      "3.5.1.28": "curated"
+      "3.5.1.28": "family_inferred"
     },
     "ec_numbers_source": {
       "3.5.1.28": [
@@ -257892,8 +257892,8 @@
     ],
     "pfam_ids_evidence": {
       "PF05299": "curated",
-      "PF17820": "curated",
-      "PF17899": "curated"
+      "PF17820": "signature",
+      "PF17899": "signature"
     },
     "pfam_ids_source": {
       "PF05299": [
@@ -260331,10 +260331,10 @@
       "GO:0055085"
     ],
     "go_terms_evidence": {
-      "GO:0005315": "curated",
+      "GO:0005315": "family_inferred",
       "GO:0005886": "curated",
       "GO:0016020": "domain_inferred",
-      "GO:0035435": "curated",
+      "GO:0035435": "family_inferred",
       "GO:0055085": "domain_inferred"
     },
     "go_terms_source": {
@@ -260620,11 +260620,11 @@
       "GO:0006817"
     ],
     "go_terms_evidence": {
-      "GO:0005315": "curated",
+      "GO:0005315": "family_inferred",
       "GO:0005524": "curated",
-      "GO:0016020": "curated",
-      "GO:0016887": "curated",
-      "GO:0035435": "curated"
+      "GO:0016020": "family_inferred",
+      "GO:0016887": "domain_inferred",
+      "GO:0035435": "family_inferred"
     },
     "go_terms_source": {
       "GO:0005315": [
@@ -261730,7 +261730,7 @@
       "GO:0005524": "curated",
       "GO:0006457": "curated",
       "GO:0016887": "curated",
-      "GO:0140662": "curated"
+      "GO:0140662": "family_inferred"
     },
     "go_terms_source": {
       "GO:0005524": [
@@ -266634,7 +266634,7 @@
       "GO:1905156"
     ],
     "go_terms_evidence": {
-      "GO:0004176": "curated",
+      "GO:0004176": "family_inferred",
       "GO:0004222": "curated",
       "GO:0005524": "curated",
       "GO:0006508": "curated",
@@ -266984,7 +266984,7 @@
       "PF00004": "curated",
       "PF01434": "curated",
       "PF06480": "curated",
-      "PF17862": "curated"
+      "PF17862": "signature"
     },
     "pfam_ids_source": {
       "PF00004": [
@@ -267987,7 +267987,7 @@
       "GO:0006508"
     ],
     "go_terms_evidence": {
-      "GO:0006508": "curated",
+      "GO:0006508": "family_inferred",
       "GO:0030163": "curated"
     },
     "go_terms_source": {
@@ -270591,7 +270591,7 @@
       "PF02089"
     ],
     "pfam_ids_evidence": {
-      "PF02089": "curated"
+      "PF02089": "signature"
     },
     "pfam_ids_source": {
       "PF02089": [
@@ -273548,7 +273548,7 @@
       "3.1.26.-"
     ],
     "ec_numbers_evidence": {
-      "3.1.26.-": "curated"
+      "3.1.26.-": "family_inferred"
     },
     "ec_numbers_source": {
       "3.1.26.-": [
@@ -274863,7 +274863,7 @@
       "PF02811": "curated",
       "PF07733": "curated",
       "PF14579": "curated",
-      "PF17657": "curated",
+      "PF17657": "signature",
       "PF54570": "signature"
     },
     "pfam_ids_source": {
@@ -276311,7 +276311,7 @@
       "2.7.7.101"
     ],
     "ec_numbers_evidence": {
-      "2.7.7.101": "curated"
+      "2.7.7.101": "family_inferred"
     },
     "ec_numbers_source": {
       "2.7.7.-": [
@@ -276366,11 +276366,11 @@
       "GO:0016779"
     ],
     "go_terms_evidence": {
-      "GO:0003677": "curated",
+      "GO:0003677": "domain_inferred",
       "GO:0003899": "curated",
       "GO:0006260": "curated",
       "GO:0006269": "curated",
-      "GO:0008270": "curated",
+      "GO:0008270": "family_inferred",
       "GO:0016779": "domain_inferred"
     },
     "go_terms_source": {
@@ -276496,7 +276496,7 @@
       "PF01807": "curated",
       "PF08275": "curated",
       "PF10410": "curated",
-      "PF13155": "curated",
+      "PF13155": "signature",
       "PF30523": "signature",
       "PF54564": "signature"
     },
@@ -276700,7 +276700,7 @@
     ],
     "pfam_ids_evidence": {
       "PF02543": "curated",
-      "PF16861": "curated"
+      "PF16861": "signature"
     },
     "pfam_ids_source": {
       "PF02543": [
@@ -281648,8 +281648,8 @@
     "pfam_ids_evidence": {
       "PF02355": "curated",
       "PF07549": "curated",
-      "PF21760": "curated",
-      "PF22599": "curated"
+      "PF21760": "signature",
+      "PF22599": "signature"
     },
     "pfam_ids_source": {
       "PF02355": [
@@ -283777,8 +283777,8 @@
       "GO:0016786"
     ],
     "go_terms_evidence": {
-      "GO:0002098": "curated",
-      "GO:0043828": "curated"
+      "GO:0002098": "family_inferred",
+      "GO:0043828": "family_inferred"
     },
     "go_terms_source": {
       "GO:0001887": [
@@ -283869,7 +283869,7 @@
     ],
     "pfam_ids_evidence": {
       "PF00581": "curated",
-      "PF26341": "curated"
+      "PF26341": "signature"
     },
     "pfam_ids_source": {
       "PF00581": [
@@ -289837,8 +289837,8 @@
     "pfam_ids_evidence": {
       "PF00270": "curated",
       "PF00271": "curated",
-      "PF17191": "curated",
-      "PF19833": "curated",
+      "PF17191": "signature",
+      "PF19833": "signature",
       "PF32965": "signature"
     },
     "pfam_ids_source": {
@@ -290362,10 +290362,10 @@
     ],
     "go_terms_evidence": {
       "GO:0016491": "family_inferred",
-      "GO:0020037": "curated",
-      "GO:0050311": "curated",
+      "GO:0020037": "family_inferred",
+      "GO:0050311": "family_inferred",
       "GO:0051536": "curated",
-      "GO:0051539": "curated"
+      "GO:0051539": "family_inferred"
     },
     "go_terms_source": {
       "GO:0000103": [
@@ -290959,8 +290959,8 @@
       "GO:0015979": "curated",
       "GO:0015995": "curated",
       "GO:0016628": "curated",
-      "GO:0071949": "curated",
-      "GO:0102067": "curated"
+      "GO:0071949": "domain_inferred",
+      "GO:0102067": "family_inferred"
     },
     "go_terms_source": {
       "GO:0004497": [
@@ -291471,7 +291471,7 @@
       "3.6.5.-"
     ],
     "ec_numbers_evidence": {
-      "3.6.5.-": "curated"
+      "3.6.5.-": "family_inferred"
     },
     "ec_numbers_source": {
       "3.6.5.-": [
@@ -291661,7 +291661,7 @@
       "PF00009": "curated",
       "PF00679": "curated",
       "PF03144": "curated",
-      "PF21018": "curated"
+      "PF21018": "signature"
     },
     "pfam_ids_source": {
       "PF00009": [
@@ -292056,7 +292056,7 @@
       "PF06835"
     ],
     "pfam_ids_evidence": {
-      "PF06835": "curated"
+      "PF06835": "signature"
     },
     "pfam_ids_source": {
       "PF03968": [
@@ -292218,7 +292218,7 @@
       "GO:0005524": "curated",
       "GO:0016887": "curated",
       "GO:0043190": "curated",
-      "GO:0055085": "curated"
+      "GO:0055085": "family_inferred"
     },
     "go_terms_source": {
       "GO:0005524": [
@@ -294326,7 +294326,7 @@
     ],
     "pfam_ids_evidence": {
       "PF00483": "curated",
-      "PF25247": "curated"
+      "PF25247": "signature"
     },
     "pfam_ids_source": {
       "PF00483": [
@@ -297051,9 +297051,9 @@
     ],
     "go_terms_evidence": {
       "GO:0005524": "curated",
-      "GO:0016020": "curated",
+      "GO:0016020": "family_inferred",
       "GO:0016887": "curated",
-      "GO:0031460": "curated"
+      "GO:0031460": "family_inferred"
     },
     "go_terms_source": {
       "GO:0005524": [
@@ -297322,7 +297322,7 @@
       "2.1.1.156"
     ],
     "ec_numbers_evidence": {
-      "2.1.1.-": "curated"
+      "2.1.1.-": "family_inferred"
     },
     "ec_numbers_source": {
       "2.1.1.-": [
@@ -297421,7 +297421,7 @@
       "GO:1901605"
     ],
     "go_terms_evidence": {
-      "GO:0017174": "curated"
+      "GO:0017174": "family_inferred"
     },
     "go_terms_source": {
       "GO:0001505": [
@@ -297669,7 +297669,7 @@
       "PF13649"
     ],
     "pfam_ids_evidence": {
-      "PF13649": "curated"
+      "PF13649": "signature"
     },
     "pfam_ids_source": {
       "PF12847": [
@@ -299665,7 +299665,7 @@
       "PF00535"
     ],
     "pfam_ids_evidence": {
-      "PF00535": "curated"
+      "PF00535": "signature"
     },
     "pfam_ids_source": {
       "PF00535": [
@@ -300236,7 +300236,7 @@
       "PF01558": "curated",
       "PF01855": "curated",
       "PF12800": "signature",
-      "PF17147": "curated"
+      "PF17147": "signature"
     },
     "pfam_ids_source": {
       "PF01558": [
@@ -303310,7 +303310,7 @@
       "GO:0005524": "curated",
       "GO:0005737": "curated",
       "GO:0016301": "family_inferred",
-      "GO:0055129": "curated"
+      "GO:0055129": "family_inferred"
     },
     "go_terms_source": {
       "GO:0000287": [
@@ -305930,7 +305930,7 @@
       "2.7.8.5"
     ],
     "ec_numbers_evidence": {
-      "2.7.8.-": "curated",
+      "2.7.8.-": "family_inferred",
       "2.7.8.5": "curated"
     },
     "ec_numbers_source": {
@@ -307212,7 +307212,7 @@
       "PF20522"
     ],
     "pfam_ids_evidence": {
-      "PF20522": "curated"
+      "PF20522": "signature"
     },
     "pfam_ids_source": {
       "PF20522": [
@@ -307398,7 +307398,7 @@
     ],
     "pfam_ids_evidence": {
       "PF00583": "curated",
-      "PF18014": "curated"
+      "PF18014": "signature"
     },
     "pfam_ids_source": {
       "PF00583": [
@@ -309287,7 +309287,7 @@
     "go_terms_evidence": {
       "GO:0005524": "curated",
       "GO:0006826": "domain_inferred",
-      "GO:0015408": "curated",
+      "GO:0015408": "domain_inferred",
       "GO:0016020": "domain_inferred",
       "GO:0016887": "curated"
     },
@@ -309544,7 +309544,7 @@
     ],
     "ec_numbers_evidence": {
       "1.16.3.-": "family_inferred",
-      "1.16.3.2": "curated"
+      "1.16.3.2": "family_inferred"
     },
     "ec_numbers_source": {
       "1.16.3.-": [
@@ -310110,8 +310110,8 @@
       "GO:0019684"
     ],
     "go_terms_evidence": {
-      "GO:0009521": "curated",
-      "GO:0009767": "curated",
+      "GO:0009521": "family_inferred",
+      "GO:0009767": "family_inferred",
       "GO:0016020": "family_inferred",
       "GO:0016168": "curated",
       "GO:0019684": "family_inferred"
@@ -310356,7 +310356,7 @@
     ],
     "ec_numbers_evidence": {
       "1.16.3.-": "family_inferred",
-      "1.16.3.2": "curated"
+      "1.16.3.2": "family_inferred"
     },
     "ec_numbers_source": {
       "1.16.3.-": [
@@ -313498,7 +313498,7 @@
       "GO:0016746"
     ],
     "go_terms_evidence": {
-      "GO:0016747": "curated"
+      "GO:0016747": "domain_inferred"
     },
     "go_terms_source": {
       "GO:0008080": [
@@ -314310,7 +314310,7 @@
       "PF42960"
     ],
     "pfam_ids_evidence": {
-      "PF13409": "curated",
+      "PF13409": "signature",
       "PF42960": "signature"
     },
     "pfam_ids_source": {
@@ -316578,7 +316578,7 @@
       "GO:0015979"
     ],
     "go_terms_evidence": {
-      "GO:0005506": "curated",
+      "GO:0005506": "family_inferred",
       "GO:0009055": "curated",
       "GO:0020037": "curated"
     },
@@ -318160,7 +318160,7 @@
       "4.2.3.12"
     ],
     "ec_numbers_evidence": {
-      "4.1.2.50": "curated"
+      "4.1.2.50": "family_inferred"
     },
     "ec_numbers_source": {
       "4.1.2.50": [
@@ -318466,7 +318466,7 @@
       "GO:0005524": "curated",
       "GO:0005737": "curated",
       "GO:0009408": "curated",
-      "GO:0016887": "curated",
+      "GO:0016887": "domain_inferred",
       "GO:0042026": "curated"
     },
     "go_terms_source": {
@@ -318597,7 +318597,7 @@
       "PF02861": "curated",
       "PF07724": "curated",
       "PF10431": "curated",
-      "PF17871": "curated"
+      "PF17871": "signature"
     },
     "pfam_ids_source": {
       "PF00004": [
@@ -319081,7 +319081,7 @@
       "1.1.1.-"
     ],
     "ec_numbers_evidence": {
-      "1.1.1.-": "curated"
+      "1.1.1.-": "family_inferred"
     },
     "ec_numbers_source": {
       "1.1.1.-": [
@@ -321795,7 +321795,7 @@
       "PF02089"
     ],
     "pfam_ids_evidence": {
-      "PF02089": "curated"
+      "PF02089": "signature"
     },
     "pfam_ids_source": {
       "PF00561": [
@@ -322914,7 +322914,7 @@
     ],
     "pfam_ids_evidence": {
       "PF01432": "curated",
-      "PF19310": "curated"
+      "PF19310": "signature"
     },
     "pfam_ids_source": {
       "PF01432": [
@@ -323089,7 +323089,7 @@
       "GO:0042651"
     ],
     "go_terms_evidence": {
-      "GO:0008137": "curated",
+      "GO:0008137": "family_inferred",
       "GO:0042773": "curated"
     },
     "go_terms_source": {
@@ -323967,8 +323967,8 @@
     ],
     "go_terms_evidence": {
       "GO:0004340": "curated",
-      "GO:0005524": "curated",
-      "GO:0005536": "curated",
+      "GO:0005524": "family_inferred",
+      "GO:0005536": "family_inferred",
       "GO:0006096": "curated",
       "GO:0051156": "curated"
     },
@@ -326106,7 +326106,7 @@
       "GO:0140359"
     ],
     "go_terms_evidence": {
-      "GO:0007155": "curated",
+      "GO:0007155": "family_inferred",
       "GO:0030001": "curated",
       "GO:0046872": "curated"
     },
@@ -326576,7 +326576,7 @@
     ],
     "go_terms_evidence": {
       "GO:0005886": "family_inferred",
-      "GO:0043190": "curated",
+      "GO:0043190": "family_inferred",
       "GO:0055085": "curated"
     },
     "go_terms_source": {
@@ -327114,7 +327114,7 @@
       "PF07992"
     ],
     "pfam_ids_evidence": {
-      "PF01494": "curated"
+      "PF01494": "signature"
     },
     "pfam_ids_source": {
       "PF01266": [
@@ -328097,7 +328097,7 @@
       "PF10502"
     ],
     "pfam_ids_evidence": {
-      "PF10502": "curated"
+      "PF10502": "signature"
     },
     "pfam_ids_source": {
       "PF00717": [
@@ -330631,8 +330631,8 @@
     ],
     "pfam_ids_evidence": {
       "PF01977": "curated",
-      "PF20695": "curated",
-      "PF20696": "curated"
+      "PF20695": "signature",
+      "PF20696": "signature"
     },
     "pfam_ids_source": {
       "PF01977": [
@@ -331010,7 +331010,7 @@
       "GO:0016810"
     ],
     "go_terms_evidence": {
-      "GO:0016811": "curated"
+      "GO:0016811": "domain_inferred"
     },
     "go_terms_source": {
       "GO:0000257": [
@@ -332242,7 +332242,7 @@
       "PF00702"
     ],
     "pfam_ids_evidence": {
-      "PF00702": "curated"
+      "PF00702": "signature"
     },
     "pfam_ids_source": {
       "PF00702": [
@@ -332636,7 +332636,7 @@
     "pfam_ids_evidence": {
       "PF00501": "curated",
       "PF13193": "curated",
-      "PF16177": "curated"
+      "PF16177": "signature"
     },
     "pfam_ids_source": {
       "PF00501": [
@@ -332906,7 +332906,7 @@
       "1.11.1.-"
     ],
     "ec_numbers_evidence": {
-      "1.11.1.24": "curated"
+      "1.11.1.24": "family_inferred"
     },
     "ec_numbers_source": {
       "1.11.1.-": [
@@ -333469,7 +333469,7 @@
       "PF20408"
     ],
     "pfam_ids_evidence": {
-      "PF20408": "curated"
+      "PF20408": "signature"
     },
     "pfam_ids_source": {
       "PF01738": [
@@ -334155,7 +334155,7 @@
       "PF13181"
     ],
     "pfam_ids_evidence": {
-      "PF13469": "curated"
+      "PF13469": "signature"
     },
     "pfam_ids_source": {
       "PF13181": [
@@ -334682,12 +334682,12 @@
       "PF13432"
     ],
     "pfam_ids_evidence": {
-      "PF12895": "curated",
+      "PF12895": "signature",
       "PF13181": "curated",
       "PF13414": "curated",
       "PF13432": "signature",
       "PF13759": "curated",
-      "PF14559": "curated"
+      "PF14559": "signature"
     },
     "pfam_ids_source": {
       "PF00515": [
@@ -335810,7 +335810,7 @@
       "3.4.24.-"
     ],
     "ec_numbers_evidence": {
-      "3.4.24.-": "curated"
+      "3.4.24.-": "family_inferred"
     },
     "ec_numbers_source": {
       "3.4.24.-": [
@@ -335939,7 +335939,7 @@
       "GO:1905156"
     ],
     "go_terms_evidence": {
-      "GO:0004176": "curated",
+      "GO:0004176": "family_inferred",
       "GO:0004222": "curated",
       "GO:0005524": "curated",
       "GO:0006508": "curated",
@@ -336264,7 +336264,7 @@
       "PF00004": "curated",
       "PF01434": "curated",
       "PF06480": "curated",
-      "PF17862": "curated"
+      "PF17862": "signature"
     },
     "pfam_ids_source": {
       "PF00004": [
@@ -336550,7 +336550,7 @@
     "go_terms_evidence": {
       "GO:0003697": "curated",
       "GO:0006974": "family_inferred",
-      "GO:0106300": "curated"
+      "GO:0106300": "family_inferred"
     },
     "go_terms_source": {
       "GO:0003697": [
@@ -337604,8 +337604,8 @@
     "go_terms_evidence": {
       "GO:0004348": "curated",
       "GO:0004553": "curated",
-      "GO:0006680": "curated",
-      "GO:0016020": "curated"
+      "GO:0006680": "family_inferred",
+      "GO:0016020": "family_inferred"
     },
     "go_terms_source": {
       "GO:0004348": [
@@ -338413,7 +338413,7 @@
     ],
     "go_terms_evidence": {
       "GO:0008168": "domain_inferred",
-      "GO:0008276": "curated",
+      "GO:0008276": "family_inferred",
       "GO:0009236": "curated"
     },
     "go_terms_source": {
@@ -338926,7 +338926,7 @@
     ],
     "pfam_ids_evidence": {
       "PF01513": "curated",
-      "PF20143": "curated"
+      "PF20143": "signature"
     },
     "pfam_ids_source": {
       "PF01513": [
@@ -341221,7 +341221,7 @@
       "GO:0043153"
     ],
     "go_terms_evidence": {
-      "GO:0006189": "curated",
+      "GO:0006189": "domain_inferred",
       "GO:0016787": "curated"
     },
     "go_terms_source": {
@@ -344430,8 +344430,8 @@
     ],
     "pfam_ids_evidence": {
       "PF13355": "curated",
-      "PF23468": "curated",
-      "PF25515": "curated"
+      "PF23468": "signature",
+      "PF25515": "signature"
     },
     "pfam_ids_source": {
       "PF00226": [
@@ -345414,7 +345414,7 @@
       "2.1.1.61"
     ],
     "ec_numbers_evidence": {
-      "2.8.1.13": "curated"
+      "2.8.1.13": "family_inferred"
     },
     "ec_numbers_source": {
       "2.1.1.61": [
@@ -345690,7 +345690,7 @@
       "2.3.1.269"
     ],
     "ec_numbers_evidence": {
-      "2.3.1.269": "curated"
+      "2.3.1.269": "family_inferred"
     },
     "ec_numbers_source": {
       "2.3.1.269": [
@@ -348045,7 +348045,7 @@
       "2.1.1.-"
     ],
     "ec_numbers_evidence": {
-      "2.1.1.-": "curated"
+      "2.1.1.-": "family_inferred"
     },
     "ec_numbers_source": {
       "2.1.1.-": [
@@ -348198,7 +348198,7 @@
     ],
     "pfam_ids_evidence": {
       "PF00588": "curated",
-      "PF22435": "curated"
+      "PF22435": "signature"
     },
     "pfam_ids_source": {
       "PF00588": [
@@ -351920,7 +351920,7 @@
       "PF27675"
     ],
     "pfam_ids_evidence": {
-      "PF01938": "curated",
+      "PF01938": "signature",
       "PF27675": "signature"
     },
     "pfam_ids_source": {
@@ -352088,7 +352088,7 @@
       "GO:0051082"
     ],
     "go_terms_evidence": {
-      "GO:0004176": "curated",
+      "GO:0004176": "family_inferred",
       "GO:0004252": "curated",
       "GO:0006508": "curated"
     },
@@ -356691,7 +356691,7 @@
       "PF13365"
     ],
     "pfam_ids_evidence": {
-      "PF00515": "curated",
+      "PF00515": "signature",
       "PF13414": "curated"
     },
     "pfam_ids_source": {
@@ -356855,8 +356855,8 @@
       "PF13365"
     ],
     "pfam_ids_evidence": {
-      "PF00515": "curated",
-      "PF13181": "curated"
+      "PF00515": "signature",
+      "PF13181": "signature"
     },
     "pfam_ids_source": {
       "PF00515": [
@@ -358861,7 +358861,7 @@
       "GO:0016757"
     ],
     "go_terms_evidence": {
-      "GO:0006493": "curated",
+      "GO:0006493": "family_inferred",
       "GO:0016757": "family_inferred"
     },
     "go_terms_source": {
@@ -358936,7 +358936,7 @@
       "PF45147"
     ],
     "pfam_ids_evidence": {
-      "PF13181": "curated",
+      "PF13181": "signature",
       "PF13847": "curated",
       "PF29407": "signature",
       "PF45147": "signature"
@@ -359358,7 +359358,7 @@
       "2.1.1.329"
     ],
     "ec_numbers_evidence": {
-      "2.1.1.329": "curated"
+      "2.1.1.329": "family_inferred"
     },
     "ec_numbers_source": {
       "2.1.1.163": [
@@ -360576,7 +360576,7 @@
       "GO:0016740"
     ],
     "go_terms_evidence": {
-      "GO:0008658": "curated"
+      "GO:0008658": "domain_inferred"
     },
     "go_terms_source": {
       "GO:0006508": [
@@ -361214,7 +361214,7 @@
     "pfam_ids_evidence": {
       "PF01029": "curated",
       "PF01189": "curated",
-      "PF22458": "curated"
+      "PF22458": "signature"
     },
     "pfam_ids_source": {
       "PF01029": [
@@ -363425,7 +363425,7 @@
       "2.7.3.-"
     ],
     "ec_numbers_evidence": {
-      "2.7.13.3": "curated"
+      "2.7.13.3": "family_inferred"
     },
     "ec_numbers_source": {
       "2.7.13.3": [
@@ -365431,7 +365431,7 @@
       "PF00353"
     ],
     "pfam_ids_evidence": {
-      "PF00353": "curated"
+      "PF00353": "signature"
     },
     "pfam_ids_source": {
       "PF00353": [
@@ -365978,13 +365978,13 @@
       "GO:0008237"
     ],
     "go_terms_evidence": {
-      "GO:0004222": "curated",
+      "GO:0004222": "domain_inferred",
       "GO:0005509": "curated",
       "GO:0005576": "domain_inferred",
-      "GO:0006508": "curated",
+      "GO:0006508": "domain_inferred",
       "GO:0008237": "domain_inferred",
-      "GO:0008270": "curated",
-      "GO:0031012": "curated"
+      "GO:0008270": "domain_inferred",
+      "GO:0031012": "domain_inferred"
     },
     "go_terms_source": {
       "GO:0004222": [
@@ -366069,7 +366069,7 @@
       "PF00413"
     ],
     "pfam_ids_evidence": {
-      "PF00413": "curated",
+      "PF00413": "signature",
       "PF08548": "curated"
     },
     "pfam_ids_source": {
@@ -366777,7 +366777,7 @@
       "GO:0018193"
     ],
     "go_terms_evidence": {
-      "GO:0031179": "curated"
+      "GO:0031179": "family_inferred"
     },
     "go_terms_source": {
       "GO:0009403": [
@@ -367712,7 +367712,7 @@
       "PF00561"
     ],
     "pfam_ids_evidence": {
-      "PF00561": "curated"
+      "PF00561": "signature"
     },
     "pfam_ids_source": {
       "PF00561": [
@@ -369855,7 +369855,7 @@
       "5.-.-.-"
     ],
     "ec_numbers_evidence": {
-      "2.4.99.17": "curated"
+      "2.4.99.17": "family_inferred"
     },
     "ec_numbers_source": {
       "2.4.99.17": [
@@ -371320,9 +371320,9 @@
       "GO:0016746"
     ],
     "go_terms_evidence": {
-      "GO:0006086": "curated",
+      "GO:0006086": "family_inferred",
       "GO:0016746": "curated",
-      "GO:0045254": "curated"
+      "GO:0045254": "family_inferred"
     },
     "go_terms_source": {
       "GO:0004742": [
@@ -374219,8 +374219,8 @@
       "PF13439"
     ],
     "pfam_ids_evidence": {
-      "PF13439": "curated",
-      "PF13692": "curated"
+      "PF13439": "signature",
+      "PF13692": "signature"
     },
     "pfam_ids_source": {
       "PF00534": [
@@ -376200,7 +376200,7 @@
       "1.3.1.-"
     ],
     "ec_numbers_evidence": {
-      "1.3.1.-": "curated"
+      "1.3.1.-": "family_inferred"
     },
     "ec_numbers_source": {
       "1.3.1.-": [
@@ -377122,8 +377122,8 @@
       "GO:0055114"
     ],
     "go_terms_evidence": {
-      "GO:0006400": "curated",
-      "GO:0045301": "curated"
+      "GO:0006400": "family_inferred",
+      "GO:0045301": "family_inferred"
     },
     "go_terms_source": {
       "GO:0006400": [
@@ -379877,11 +379877,11 @@
       "GO:0019104"
     ],
     "go_terms_evidence": {
-      "GO:0003684": "curated",
+      "GO:0003684": "domain_inferred",
       "GO:0003906": "curated",
       "GO:0006281": "curated",
-      "GO:0006284": "curated",
-      "GO:0008270": "curated",
+      "GO:0006284": "domain_inferred",
+      "GO:0008270": "family_inferred",
       "GO:0008534": "curated",
       "GO:0016799": "domain_inferred",
       "GO:0019104": "domain_inferred"
@@ -380757,7 +380757,7 @@
       "GO:0010131"
     ],
     "go_terms_evidence": {
-      "GO:0033926": "curated"
+      "GO:0033926": "family_inferred"
     },
     "go_terms_source": {
       "GO:0004564": [
@@ -381909,7 +381909,7 @@
     ],
     "pfam_ids_evidence": {
       "PF01966": "curated",
-      "PF19276": "curated"
+      "PF19276": "signature"
     },
     "pfam_ids_source": {
       "PF01966": [
@@ -382397,7 +382397,7 @@
       "PF10609"
     ],
     "pfam_ids_evidence": {
-      "PF10609": "curated"
+      "PF10609": "signature"
     },
     "pfam_ids_source": {
       "PF01656": [
@@ -382879,7 +382879,7 @@
       "PF13432"
     ],
     "pfam_ids_evidence": {
-      "PF00515": "curated",
+      "PF00515": "signature",
       "PF13432": "signature"
     },
     "pfam_ids_source": {
@@ -383898,7 +383898,7 @@
       "2.7.7.87"
     ],
     "ec_numbers_evidence": {
-      "2.7.7.87": "curated"
+      "2.7.7.87": "family_inferred"
     },
     "ec_numbers_source": {
       "2.7.7.87": [
@@ -384247,7 +384247,7 @@
     ],
     "go_terms_evidence": {
       "GO:0008168": "family_inferred",
-      "GO:0008276": "curated"
+      "GO:0008276": "family_inferred"
     },
     "go_terms_source": {
       "GO:0003674": [
@@ -384405,7 +384405,7 @@
       "PF13847"
     ],
     "pfam_ids_evidence": {
-      "PF05175": "curated"
+      "PF05175": "signature"
     },
     "pfam_ids_source": {
       "PF05175": [
@@ -384693,7 +384693,7 @@
       "3.1.2.-"
     ],
     "ec_numbers_evidence": {
-      "3.1.2.-": "curated"
+      "3.1.2.-": "family_inferred"
     },
     "ec_numbers_source": {
       "3.1.2.-": [
@@ -384791,7 +384791,7 @@
       "PF13279"
     ],
     "pfam_ids_evidence": {
-      "PF13279": "curated"
+      "PF13279": "signature"
     },
     "pfam_ids_source": {
       "PF03061": [
@@ -386500,7 +386500,7 @@
       "PF00702"
     ],
     "pfam_ids_evidence": {
-      "PF00702": "curated"
+      "PF00702": "signature"
     },
     "pfam_ids_source": {
       "PF00702": [
@@ -389317,7 +389317,7 @@
       "GO:0031992"
     ],
     "go_terms_evidence": {
-      "GO:0015979": "curated",
+      "GO:0015979": "family_inferred",
       "GO:0030089": "curated"
     },
     "go_terms_source": {
@@ -389542,7 +389542,7 @@
       "GO:0031992"
     ],
     "go_terms_evidence": {
-      "GO:0015979": "curated",
+      "GO:0015979": "family_inferred",
       "GO:0030089": "curated"
     },
     "go_terms_source": {
@@ -390073,7 +390073,7 @@
     ],
     "go_terms_evidence": {
       "GO:0004392": "curated",
-      "GO:0006788": "curated"
+      "GO:0006788": "family_inferred"
     },
     "go_terms_source": {
       "GO:0003674": [
@@ -391826,7 +391826,7 @@
       "4.2.2.-"
     ],
     "ec_numbers_evidence": {
-      "4.2.2.-": "curated"
+      "4.2.2.-": "family_inferred"
     },
     "ec_numbers_source": {
       "4.2.2.-": [
@@ -392769,7 +392769,7 @@
       "PF00515"
     ],
     "pfam_ids_evidence": {
-      "PF00515": "curated"
+      "PF00515": "signature"
     },
     "pfam_ids_source": {
       "PF00515": [
@@ -394679,9 +394679,9 @@
     ],
     "go_terms_evidence": {
       "GO:0005524": "curated",
-      "GO:0016226": "curated",
+      "GO:0016226": "family_inferred",
       "GO:0051536": "family_inferred",
-      "GO:0140663": "curated"
+      "GO:0140663": "family_inferred"
     },
     "go_terms_source": {
       "GO:0005524": [
@@ -394773,7 +394773,7 @@
       "PF01883"
     ],
     "pfam_ids_evidence": {
-      "PF01883": "curated",
+      "PF01883": "signature",
       "PF10609": "curated"
     },
     "pfam_ids_source": {
@@ -394873,7 +394873,7 @@
       "2.4.99.28"
     ],
     "ec_numbers_evidence": {
-      "2.4.99.28": "curated"
+      "2.4.99.28": "family_inferred"
     },
     "ec_numbers_source": {
       "2.4.99.28": [
@@ -394928,7 +394928,7 @@
     "go_terms_evidence": {
       "GO:0008360": "curated",
       "GO:0016020": "curated",
-      "GO:0051301": "curated"
+      "GO:0051301": "family_inferred"
     },
     "go_terms_source": {
       "GO:0005886": [
@@ -395811,7 +395811,7 @@
       "GO:1902494"
     ],
     "go_terms_evidence": {
-      "GO:0000162": "curated"
+      "GO:0000162": "family_inferred"
     },
     "go_terms_source": {
       "GO:0000162": [
@@ -396217,7 +396217,7 @@
     ],
     "go_terms_evidence": {
       "GO:0004357": "curated",
-      "GO:0042398": "curated"
+      "GO:0042398": "family_inferred"
     },
     "go_terms_source": {
       "GO:0004357": [
@@ -398178,7 +398178,7 @@
       "GO:0008817"
     ],
     "go_terms_evidence": {
-      "GO:0005524": "curated",
+      "GO:0005524": "family_inferred",
       "GO:0008817": "curated",
       "GO:0009236": "curated"
     },
@@ -398939,7 +398939,7 @@
       "2.7.1.-"
     ],
     "ec_numbers_evidence": {
-      "2.7.1.-": "curated"
+      "2.7.1.-": "family_inferred"
     },
     "ec_numbers_source": {
       "2.7.1.-": [
@@ -399209,7 +399209,7 @@
       "GO:0016117"
     ],
     "go_terms_evidence": {
-      "GO:0016116": "curated",
+      "GO:0016116": "family_inferred",
       "GO:0016491": "curated"
     },
     "go_terms_source": {
@@ -399425,7 +399425,7 @@
       "GO:0004665": "curated",
       "GO:0006571": "curated",
       "GO:0008977": "curated",
-      "GO:0070403": "curated"
+      "GO:0070403": "domain_inferred"
     },
     "go_terms_source": {
       "GO:0004665": [
@@ -399535,7 +399535,7 @@
     ],
     "pfam_ids_evidence": {
       "PF02153": "curated",
-      "PF20463": "curated"
+      "PF20463": "signature"
     },
     "pfam_ids_source": {
       "PF02153": [
@@ -400625,8 +400625,8 @@
       "PF19568"
     ],
     "pfam_ids_evidence": {
-      "PF19568": "curated",
-      "PF25516": "curated"
+      "PF19568": "signature",
+      "PF25516": "signature"
     },
     "pfam_ids_source": {
       "PF00004": [
@@ -400834,7 +400834,7 @@
     ],
     "pfam_ids_evidence": {
       "PF12617": "curated",
-      "PF25160": "curated"
+      "PF25160": "signature"
     },
     "pfam_ids_source": {
       "PF00037": [
@@ -412351,7 +412351,7 @@
     ],
     "go_terms_evidence": {
       "GO:0008784": "curated",
-      "GO:0030632": "curated"
+      "GO:0030632": "family_inferred"
     },
     "go_terms_source": {
       "GO:0005829": [
@@ -413252,7 +413252,7 @@
       "GO:0008800": "curated",
       "GO:0017001": "domain_inferred",
       "GO:0030655": "curated",
-      "GO:0046677": "curated"
+      "GO:0046677": "family_inferred"
     },
     "go_terms_source": {
       "GO:0008800": [
@@ -413486,7 +413486,7 @@
     ],
     "pfam_ids_evidence": {
       "PF00877": "curated",
-      "PF18348": "curated"
+      "PF18348": "signature"
     },
     "pfam_ids_source": {
       "PF00877": [
@@ -414405,7 +414405,7 @@
       "1.97.1.12"
     ],
     "ec_numbers_evidence": {
-      "1.97.1.12": "curated"
+      "1.97.1.12": "family_inferred"
     },
     "ec_numbers_source": {
       "1.97.1.12": [
@@ -414796,7 +414796,7 @@
       "1.97.1.12"
     ],
     "ec_numbers_evidence": {
-      "1.97.1.12": "curated"
+      "1.97.1.12": "family_inferred"
     },
     "ec_numbers_source": {
       "1.97.1.12": [
@@ -415540,7 +415540,7 @@
     ],
     "go_terms_evidence": {
       "GO:0016117": "curated",
-      "GO:0016705": "curated"
+      "GO:0016705": "family_inferred"
     },
     "go_terms_source": {
       "GO:0009975": [
@@ -415998,7 +415998,7 @@
     ],
     "go_terms_evidence": {
       "GO:0003824": "family_inferred",
-      "GO:0009249": "curated",
+      "GO:0009249": "family_inferred",
       "GO:0016992": "curated",
       "GO:0051536": "domain_inferred",
       "GO:0051539": "curated"
@@ -422680,13 +422680,13 @@
       "GO:0016020"
     ],
     "go_terms_evidence": {
-      "GO:0004176": "curated",
+      "GO:0004176": "family_inferred",
       "GO:0004222": "curated",
       "GO:0005524": "curated",
       "GO:0006508": "curated",
       "GO:0008270": "curated",
       "GO:0016020": "family_inferred",
-      "GO:0016887": "curated"
+      "GO:0016887": "family_inferred"
     },
     "go_terms_source": {
       "GO:0003674": [
@@ -423002,7 +423002,7 @@
       "PF00004": "curated",
       "PF01434": "curated",
       "PF06480": "curated",
-      "PF17862": "curated"
+      "PF17862": "signature"
     },
     "pfam_ids_source": {
       "PF00004": [
@@ -423427,7 +423427,7 @@
     ],
     "go_terms_evidence": {
       "GO:0009654": "curated",
-      "GO:0010207": "curated",
+      "GO:0010207": "family_inferred",
       "GO:0010242": "curated",
       "GO:0042549": "curated"
     },
@@ -424523,7 +424523,7 @@
       "1.6.5.9"
     ],
     "ec_numbers_evidence": {
-      "1.6.5.9": "curated"
+      "1.6.5.9": "family_inferred"
     },
     "ec_numbers_source": {
       "1.6.-.-": [
@@ -425240,7 +425240,7 @@
       "3.2.2.21"
     ],
     "ec_numbers_evidence": {
-      "3.2.2.-": "curated"
+      "3.2.2.-": "family_inferred"
     },
     "ec_numbers_source": {
       "3.2.2.-": [
@@ -426609,8 +426609,8 @@
     ],
     "pfam_ids_evidence": {
       "PF13414": "curated",
-      "PF13424": "curated",
-      "PF13432": "curated"
+      "PF13424": "signature",
+      "PF13432": "signature"
     },
     "pfam_ids_source": {
       "PF00515": [
@@ -426832,7 +426832,7 @@
     ],
     "pfam_ids_evidence": {
       "PF07721": "signature",
-      "PF13181": "curated",
+      "PF13181": "signature",
       "PF13414": "curated",
       "PF14559": "signature"
     },
@@ -427714,9 +427714,9 @@
     ],
     "pfam_ids_evidence": {
       "PF00515": "curated",
-      "PF13181": "curated",
+      "PF13181": "signature",
       "PF13414": "curated",
-      "PF13424": "curated"
+      "PF13424": "signature"
     },
     "pfam_ids_source": {
       "PF00515": [
@@ -427829,7 +427829,7 @@
       "3.2.2.21"
     ],
     "ec_numbers_evidence": {
-      "3.2.2.-": "curated"
+      "3.2.2.-": "family_inferred"
     },
     "ec_numbers_source": {
       "3.2.2.-": [
@@ -431693,7 +431693,7 @@
     ],
     "pfam_ids_evidence": {
       "PF01464": "curated",
-      "PF13174": "curated"
+      "PF13174": "signature"
     },
     "pfam_ids_source": {
       "PF01464": [
@@ -432690,7 +432690,7 @@
       "PF22769"
     ],
     "pfam_ids_evidence": {
-      "PF22769": "curated"
+      "PF22769": "signature"
     },
     "pfam_ids_source": {
       "PF00692": [
@@ -442604,7 +442604,7 @@
     ],
     "go_terms_evidence": {
       "GO:0009143": "family_inferred",
-      "GO:0017111": "curated",
+      "GO:0017111": "family_inferred",
       "GO:0047429": "family_inferred"
     },
     "go_terms_source": {
@@ -443777,7 +443777,7 @@
     ],
     "go_terms_evidence": {
       "GO:0005509": "curated",
-      "GO:0005576": "curated"
+      "GO:0005576": "family_inferred"
     },
     "go_terms_source": {
       "GO:0005509": [
@@ -444183,7 +444183,7 @@
     ],
     "go_terms_evidence": {
       "GO:0005509": "curated",
-      "GO:0005576": "curated"
+      "GO:0005576": "family_inferred"
     },
     "go_terms_source": {
       "GO:0005509": [
@@ -444326,7 +444326,7 @@
       "1.13.11.75"
     ],
     "ec_numbers_evidence": {
-      "1.13.11.-": "curated"
+      "1.13.11.-": "family_inferred"
     },
     "ec_numbers_source": {
       "1.13.11.-": [
@@ -446665,7 +446665,7 @@
     "pfam_ids_evidence": {
       "PF01078": "curated",
       "PF13519": "curated",
-      "PF17863": "curated",
+      "PF17863": "signature",
       "PF26791": "signature"
     },
     "pfam_ids_source": {
@@ -451795,7 +451795,7 @@
       "PF16363"
     ],
     "pfam_ids_evidence": {
-      "PF16363": "curated"
+      "PF16363": "signature"
     },
     "pfam_ids_source": {
       "PF01370": [
@@ -452886,7 +452886,7 @@
       "GO:0005975": "curated",
       "GO:0016853": "curated",
       "GO:0097367": "curated",
-      "GO:1901135": "curated"
+      "GO:1901135": "domain_inferred"
     },
     "go_terms_source": {
       "GO:0005975": [
@@ -453814,7 +453814,7 @@
       "PF01501"
     ],
     "pfam_ids_evidence": {
-      "PF01501": "curated"
+      "PF01501": "signature"
     },
     "pfam_ids_source": {
       "PF01501": [
@@ -454452,7 +454452,7 @@
       "5.6.2.4"
     ],
     "ec_numbers_evidence": {
-      "5.6.2.4": "curated"
+      "5.6.2.4": "family_inferred"
     },
     "ec_numbers_source": {
       "3.6.4.12": [
@@ -454620,7 +454620,7 @@
     "pfam_ids_evidence": {
       "PF00580": "curated",
       "PF13361": "curated",
-      "PF21196": "curated"
+      "PF21196": "signature"
     },
     "pfam_ids_source": {
       "PF00580": [
@@ -455190,7 +455190,7 @@
       "GO:0016740"
     ],
     "go_terms_evidence": {
-      "GO:0016757": "curated"
+      "GO:0016757": "domain_inferred"
     },
     "go_terms_source": {
       "GO:0016740": [
@@ -455436,7 +455436,7 @@
     ],
     "pfam_ids_evidence": {
       "PF00534": "curated",
-      "PF13439": "curated"
+      "PF13439": "signature"
     },
     "pfam_ids_source": {
       "PF00534": [
@@ -456397,7 +456397,7 @@
     ],
     "go_terms_evidence": {
       "GO:0000271": "curated",
-      "GO:0016020": "curated"
+      "GO:0016020": "domain_inferred"
     },
     "go_terms_source": {
       "GO:0000271": [
@@ -457975,7 +457975,7 @@
       "PF00353"
     ],
     "pfam_ids_evidence": {
-      "PF00353": "curated"
+      "PF00353": "signature"
     },
     "pfam_ids_source": {
       "PF00353": [
@@ -458258,7 +458258,7 @@
       "PF00353"
     ],
     "pfam_ids_evidence": {
-      "PF00353": "curated"
+      "PF00353": "signature"
     },
     "pfam_ids_source": {
       "PF00353": [
@@ -461021,7 +461021,7 @@
     ],
     "go_terms_evidence": {
       "GO:0000271": "curated",
-      "GO:0004475": "curated",
+      "GO:0004475": "domain_inferred",
       "GO:0005976": "curated",
       "GO:0016779": "curated"
     },
@@ -461159,7 +461159,7 @@
     "pfam_ids_evidence": {
       "PF00483": "curated",
       "PF01050": "curated",
-      "PF22640": "curated"
+      "PF22640": "signature"
     },
     "pfam_ids_source": {
       "PF00483": [
@@ -461376,7 +461376,7 @@
     ],
     "go_terms_evidence": {
       "GO:0004360": "curated",
-      "GO:0097367": "curated",
+      "GO:0097367": "domain_inferred",
       "GO:1901135": "family_inferred",
       "GO:1901137": "curated"
     },
@@ -461770,7 +461770,7 @@
       "1.97.1.12"
     ],
     "ec_numbers_evidence": {
-      "1.97.1.12": "curated"
+      "1.97.1.12": "family_inferred"
     },
     "ec_numbers_source": {
       "1.97.1.12": [
@@ -463070,7 +463070,7 @@
     "pfam_ids_evidence": {
       "PF00456": "curated",
       "PF02779": "curated",
-      "PF22613": "curated"
+      "PF22613": "signature"
     },
     "pfam_ids_source": {
       "PF00456": [
@@ -463478,7 +463478,7 @@
       "2.4.1.83"
     ],
     "ec_numbers_evidence": {
-      "2.4.1.83": "curated"
+      "2.4.1.83": "family_inferred"
     },
     "ec_numbers_source": {
       "2.4.-.-": [
@@ -463531,8 +463531,8 @@
       "GO:0006486"
     ],
     "go_terms_evidence": {
-      "GO:0000271": "curated",
-      "GO:0004582": "curated",
+      "GO:0000271": "domain_inferred",
+      "GO:0004582": "family_inferred",
       "GO:0016020": "curated"
     },
     "go_terms_source": {
@@ -464060,7 +464060,7 @@
       "PF13410"
     ],
     "pfam_ids_evidence": {
-      "PF00043": "curated",
+      "PF00043": "signature",
       "PF13417": "curated"
     },
     "pfam_ids_source": {
@@ -464570,7 +464570,7 @@
       "3.2.1.52"
     ],
     "ec_numbers_evidence": {
-      "3.2.1.52": "curated"
+      "3.2.1.52": "family_inferred"
     },
     "ec_numbers_source": {
       "3.2.1.21": [
@@ -464736,7 +464736,7 @@
     ],
     "pfam_ids_evidence": {
       "PF00933": "curated",
-      "PF18034": "curated"
+      "PF18034": "signature"
     },
     "pfam_ids_source": {
       "PF00933": [
@@ -466496,7 +466496,7 @@
       "PF01370"
     ],
     "pfam_ids_evidence": {
-      "PF01370": "curated",
+      "PF01370": "signature",
       "PF08338": "curated"
     },
     "pfam_ids_source": {
@@ -467768,7 +467768,7 @@
       "GO:0016021"
     ],
     "go_terms_evidence": {
-      "GO:0008643": "curated",
+      "GO:0008643": "family_inferred",
       "GO:0015288": "curated",
       "GO:0016020": "curated"
     },
@@ -469435,7 +469435,7 @@
     ],
     "go_terms_evidence": {
       "GO:0005524": "curated",
-      "GO:0016020": "curated",
+      "GO:0016020": "domain_inferred",
       "GO:0016887": "curated",
       "GO:0055085": "domain_inferred"
     },
@@ -469692,7 +469692,7 @@
     ],
     "go_terms_evidence": {
       "GO:0000160": "curated",
-      "GO:0000976": "curated",
+      "GO:0000976": "family_inferred",
       "GO:0003677": "curated",
       "GO:0006355": "curated"
     },
@@ -471385,7 +471385,7 @@
       "GO:0003684": "curated",
       "GO:0005524": "curated",
       "GO:0006281": "curated",
-      "GO:0140664": "curated"
+      "GO:0140664": "domain_inferred"
     },
     "go_terms_source": {
       "GO:0000166": [
@@ -471515,7 +471515,7 @@
     ],
     "pfam_ids_evidence": {
       "PF13481": "curated",
-      "PF18073": "curated"
+      "PF18073": "signature"
     },
     "pfam_ids_source": {
       "PF06745": [
@@ -471658,7 +471658,7 @@
     ],
     "go_terms_evidence": {
       "GO:0000160": "curated",
-      "GO:0000976": "curated",
+      "GO:0000976": "family_inferred",
       "GO:0003677": "curated",
       "GO:0006355": "curated"
     },
@@ -471872,7 +471872,7 @@
       "2.3.1.15"
     ],
     "ec_numbers_evidence": {
-      "2.3.1.274": "curated"
+      "2.3.1.274": "family_inferred"
     },
     "ec_numbers_source": {
       "2.3.1.15": [
@@ -473929,8 +473929,8 @@
       "GO:1901576"
     ],
     "go_terms_evidence": {
-      "GO:0004311": "curated",
-      "GO:0051996": "curated"
+      "GO:0004311": "family_inferred",
+      "GO:0051996": "domain_inferred"
     },
     "go_terms_source": {
       "GO:0003674": [
@@ -475332,7 +475332,7 @@
       "GO:0071944"
     ],
     "go_terms_evidence": {
-      "GO:0008137": "curated",
+      "GO:0008137": "family_inferred",
       "GO:0042773": "curated"
     },
     "go_terms_source": {
@@ -476190,8 +476190,8 @@
       "GO:1901363"
     ],
     "go_terms_evidence": {
-      "GO:0003983": "curated",
-      "GO:0006011": "curated"
+      "GO:0003983": "family_inferred",
+      "GO:0006011": "family_inferred"
     },
     "go_terms_source": {
       "GO:0000166": [
@@ -478023,7 +478023,7 @@
       "GO:0009435"
     ],
     "go_terms_evidence": {
-      "GO:0006741": "curated"
+      "GO:0006741": "family_inferred"
     },
     "go_terms_source": {
       "GO:0003951": [
@@ -478130,7 +478130,7 @@
     ],
     "pfam_ids_evidence": {
       "PF01513": "curated",
-      "PF20143": "curated"
+      "PF20143": "signature"
     },
     "pfam_ids_source": {
       "PF01513": [
@@ -478663,7 +478663,7 @@
       "7.1.1.2"
     ],
     "ec_numbers_evidence": {
-      "7.1.1.-": "curated"
+      "7.1.1.-": "family_inferred"
     },
     "ec_numbers_source": {
       "1.6.5.9": [
@@ -478736,7 +478736,7 @@
       "GO:0042651"
     ],
     "go_terms_evidence": {
-      "GO:0008137": "curated"
+      "GO:0008137": "family_inferred"
     },
     "go_terms_source": {
       "GO:0005886": [
@@ -480910,7 +480910,7 @@
       "GO:0016787"
     ],
     "go_terms_evidence": {
-      "GO:0008146": "curated"
+      "GO:0008146": "domain_inferred"
     },
     "go_terms_source": {
       "GO:0008146": [
@@ -486447,7 +486447,7 @@
       "3.1.2.28"
     ],
     "ec_numbers_evidence": {
-      "3.1.2.-": "curated",
+      "3.1.2.-": "family_inferred",
       "3.1.2.28": "curated"
     },
     "ec_numbers_source": {
@@ -487290,7 +487290,7 @@
       "PF13378"
     ],
     "pfam_ids_evidence": {
-      "PF13378": "curated"
+      "PF13378": "signature"
     },
     "pfam_ids_source": {
       "PF13378": [
@@ -493090,7 +493090,7 @@
     ],
     "pfam_ids_evidence": {
       "PF00924": "curated",
-      "PF21082": "curated"
+      "PF21082": "signature"
     },
     "pfam_ids_source": {
       "PF00924": [
@@ -494664,7 +494664,7 @@
       "PF02861": "curated",
       "PF07724": "curated",
       "PF10431": "curated",
-      "PF17871": "curated"
+      "PF17871": "signature"
     },
     "pfam_ids_source": {
       "PF00004": [
@@ -494814,9 +494814,9 @@
       "GO:0016020"
     ],
     "go_terms_evidence": {
-      "GO:0006605": "curated",
+      "GO:0006605": "family_inferred",
       "GO:0006886": "family_inferred",
-      "GO:0008320": "curated",
+      "GO:0008320": "family_inferred",
       "GO:0009306": "curated",
       "GO:0016020": "family_inferred"
     },
@@ -497620,7 +497620,7 @@
     ],
     "go_terms_evidence": {
       "GO:0004152": "curated",
-      "GO:0005737": "curated",
+      "GO:0005737": "domain_inferred",
       "GO:0006207": "curated",
       "GO:0016020": "curated",
       "GO:0016627": "domain_inferred"
@@ -506336,7 +506336,7 @@
     ],
     "pfam_ids_evidence": {
       "PF00027": "curated",
-      "PF13545": "curated"
+      "PF13545": "signature"
     },
     "pfam_ids_source": {
       "PF00027": [
@@ -506584,7 +506584,7 @@
     ],
     "pfam_ids_evidence": {
       "PF00211": "curated",
-      "PF05226": "curated"
+      "PF05226": "signature"
     },
     "pfam_ids_source": {
       "PF00211": [
@@ -506968,7 +506968,7 @@
       "3.1.3.2"
     ],
     "ec_numbers_evidence": {
-      "3.1.3.2": "curated"
+      "3.1.3.2": "family_inferred"
     },
     "ec_numbers_source": {
       "3.1.3.2": [
@@ -507005,8 +507005,8 @@
       "GO:0016020"
     ],
     "go_terms_evidence": {
-      "GO:0003993": "curated",
-      "GO:0030288": "curated"
+      "GO:0003993": "family_inferred",
+      "GO:0030288": "family_inferred"
     },
     "go_terms_source": {
       "GO:0003824": [
@@ -508437,10 +508437,10 @@
       "GO:1990351"
     ],
     "go_terms_evidence": {
-      "GO:0015849": "curated",
+      "GO:0015849": "family_inferred",
       "GO:0031317": "curated",
-      "GO:0043177": "curated",
-      "GO:0055085": "curated"
+      "GO:0043177": "family_inferred",
+      "GO:0055085": "family_inferred"
     },
     "go_terms_source": {
       "GO:0003674": [
@@ -509223,7 +509223,7 @@
     ],
     "pfam_ids_evidence": {
       "PF01613": "curated",
-      "PF19583": "curated"
+      "PF19583": "signature"
     },
     "pfam_ids_source": {
       "PF00753": [
@@ -509508,9 +509508,9 @@
       "PF13424"
     ],
     "pfam_ids_evidence": {
-      "PF00515": "curated",
+      "PF00515": "signature",
       "PF13414": "curated",
-      "PF13424": "curated"
+      "PF13424": "signature"
     },
     "pfam_ids_source": {
       "PF00515": [
@@ -510639,9 +510639,9 @@
     "go_terms_evidence": {
       "GO:0005515": "curated",
       "GO:0005524": "curated",
-      "GO:0016020": "curated",
+      "GO:0016020": "domain_inferred",
       "GO:0016887": "curated",
-      "GO:0140359": "curated"
+      "GO:0140359": "domain_inferred"
     },
     "go_terms_source": {
       "GO:0005515": [
@@ -511379,7 +511379,7 @@
     ],
     "pfam_ids_evidence": {
       "PF00515": "curated",
-      "PF13181": "curated",
+      "PF13181": "signature",
       "PF13365": "curated",
       "PF13414": "curated"
     },
@@ -512214,7 +512214,7 @@
       "PF13365"
     ],
     "pfam_ids_evidence": {
-      "PF00515": "curated",
+      "PF00515": "signature",
       "PF13414": "curated"
     },
     "pfam_ids_source": {
@@ -512423,7 +512423,7 @@
     ],
     "pfam_ids_evidence": {
       "PF00515": "curated",
-      "PF07719": "curated",
+      "PF07719": "signature",
       "PF13365": "curated"
     },
     "pfam_ids_source": {
@@ -512620,7 +512620,7 @@
       "PF13365"
     ],
     "pfam_ids_evidence": {
-      "PF00515": "curated",
+      "PF00515": "signature",
       "PF13181": "curated",
       "PF13414": "curated"
     },
@@ -513890,7 +513890,7 @@
     "pfam_ids_evidence": {
       "PF00258": "curated",
       "PF01613": "curated",
-      "PF19583": "curated"
+      "PF19583": "signature"
     },
     "pfam_ids_source": {
       "PF00258": [
@@ -516485,7 +516485,7 @@
       "3.6.4.12"
     ],
     "ec_numbers_evidence": {
-      "5.6.2.3": "curated"
+      "5.6.2.3": "family_inferred"
     },
     "ec_numbers_source": {
       "3.6.1.-": [
@@ -518041,9 +518041,9 @@
       "GO:0003697"
     ],
     "go_terms_evidence": {
-      "GO:0003697": "curated",
-      "GO:0004222": "curated",
-      "GO:0006974": "curated"
+      "GO:0003697": "family_inferred",
+      "GO:0004222": "family_inferred",
+      "GO:0006974": "family_inferred"
     },
     "go_terms_source": {
       "GO:0003697": [
@@ -518114,7 +518114,7 @@
     ],
     "pfam_ids_evidence": {
       "PF10263": "curated",
-      "PF17283": "curated"
+      "PF17283": "signature"
     },
     "pfam_ids_source": {
       "PF10263": [
@@ -521817,7 +521817,7 @@
       "PF00805"
     ],
     "pfam_ids_evidence": {
-      "PF00805": "curated"
+      "PF00805": "signature"
     },
     "pfam_ids_source": {
       "PF00805": [
@@ -522339,7 +522339,7 @@
     ],
     "pfam_ids_evidence": {
       "PF12801": "curated",
-      "PF25601": "curated",
+      "PF25601": "signature",
       "PF36225": "signature"
     },
     "pfam_ids_source": {
@@ -522494,7 +522494,7 @@
     ],
     "go_terms_evidence": {
       "GO:0005886": "family_inferred",
-      "GO:0043190": "curated",
+      "GO:0043190": "family_inferred",
       "GO:0055085": "curated"
     },
     "go_terms_source": {
@@ -522931,7 +522931,7 @@
       "GO:0046872"
     ],
     "go_terms_evidence": {
-      "GO:0007155": "curated",
+      "GO:0007155": "family_inferred",
       "GO:0030001": "curated",
       "GO:0046872": "curated"
     },
@@ -523424,7 +523424,7 @@
       "PF21537"
     ],
     "pfam_ids_evidence": {
-      "PF21537": "curated"
+      "PF21537": "signature"
     },
     "pfam_ids_source": {
       "PF21537": [
@@ -525176,7 +525176,7 @@
       "2.1.1.-"
     ],
     "ec_numbers_evidence": {
-      "2.1.1.-": "curated"
+      "2.1.1.-": "family_inferred"
     },
     "ec_numbers_source": {
       "2.1.1.-": [
@@ -525210,7 +525210,7 @@
       "GO:1904047"
     ],
     "go_terms_evidence": {
-      "GO:0008757": "curated"
+      "GO:0008757": "domain_inferred"
     },
     "go_terms_source": {
       "GO:0008168": [
@@ -525262,7 +525262,7 @@
       "PF08241"
     ],
     "pfam_ids_evidence": {
-      "PF08241": "curated"
+      "PF08241": "signature"
     },
     "pfam_ids_source": {
       "PF01209": [
@@ -529516,7 +529516,7 @@
       "GO:0055085"
     ],
     "go_terms_evidence": {
-      "GO:0015658": "curated",
+      "GO:0015658": "family_inferred",
       "GO:0016020": "curated",
       "GO:0022857": "family_inferred",
       "GO:0055085": "family_inferred"
@@ -532633,7 +532633,7 @@
     ],
     "go_terms_evidence": {
       "GO:0016491": "domain_inferred",
-      "GO:0020037": "curated",
+      "GO:0020037": "domain_inferred",
       "GO:0051536": "domain_inferred"
     },
     "go_terms_source": {
@@ -533386,8 +533386,8 @@
       "GO:0016757"
     ],
     "go_terms_evidence": {
-      "GO:0000162": "curated",
-      "GO:0004048": "curated",
+      "GO:0000162": "family_inferred",
+      "GO:0004048": "family_inferred",
       "GO:0016757": "curated"
     },
     "go_terms_source": {
@@ -533618,7 +533618,7 @@
       "GO:0008080"
     ],
     "go_terms_evidence": {
-      "GO:0016747": "curated"
+      "GO:0016747": "domain_inferred"
     },
     "go_terms_source": {
       "GO:0008080": [
@@ -534206,7 +534206,7 @@
       "PF02503": "curated",
       "PF13089": "curated",
       "PF13090": "curated",
-      "PF17941": "curated"
+      "PF17941": "signature"
     },
     "pfam_ids_source": {
       "PF02503": [
@@ -534616,7 +534616,7 @@
       "GO:0016020"
     ],
     "go_terms_evidence": {
-      "GO:0004143": "curated"
+      "GO:0004143": "family_inferred"
     },
     "go_terms_source": {
       "GO:0004143": [
@@ -535914,7 +535914,7 @@
     ],
     "pfam_ids_evidence": {
       "PF04055": "curated",
-      "PF19864": "curated"
+      "PF19864": "signature"
     },
     "pfam_ids_source": {
       "PF04055": [
@@ -536119,7 +536119,7 @@
       "PF04932"
     ],
     "pfam_ids_evidence": {
-      "PF04932": "curated"
+      "PF04932": "signature"
     },
     "pfam_ids_source": {
       "PF04932": [
@@ -537491,7 +537491,7 @@
       "PF16166"
     ],
     "pfam_ids_evidence": {
-      "PF16166": "curated"
+      "PF16166": "signature"
     },
     "pfam_ids_source": {
       "PF16166": [
@@ -540034,7 +540034,7 @@
       "PF12697"
     ],
     "pfam_ids_evidence": {
-      "PF12697": "curated"
+      "PF12697": "signature"
     },
     "pfam_ids_source": {
       "PF00561": [
@@ -540314,8 +540314,8 @@
       "PF17760"
     ],
     "pfam_ids_evidence": {
-      "PF17755": "curated",
-      "PF17760": "curated"
+      "PF17755": "signature",
+      "PF17760": "signature"
     },
     "pfam_ids_source": {
       "PF00005": [

@@ -28,6 +28,10 @@ publication:
         as a treatment organism. treatment_type is carbon because the added variable is dissolved
         organic matter (the paper also reports high combined amino acids, i.e. organic nitrogen, in the
         vDOM).
+      data_notes: >-
+        The source table marks significant genes with an asterisk and reports no p-values, so the KG
+        stores adjusted_p_value as a stand-in for that mark: 0.1 on marked genes, 1.0 on the rest. It is
+        not a measured p-value: filter on significant or expression_status instead.
       data_caveats: []
       data_caveats_reviewed_on: "2026-11-19"
   supplementary_materials:

@@ -19,6 +19,14 @@ up — this file is the index, not the plan.
 
 ## KG semantics
 
+- [ ] **Load Swiss-Prot: the UniProt download is TrEMBL-only (QA, 2026-12-01).** `download_uniprot.py`
+      calls pypath with `rev=False` → query `reviewed:false`, so all 68,647 cached entries and all
+      Protein nodes are unreviewed; MED4 alone has 382 Swiss-Prot entries (e.g. psbA Q7V365) missing.
+      Fix: `rev=None` (both), re-download every taxid (step 0 sub-step 3), steps 1–4 + 8, rebuild;
+      measure gene-ID mapping (`uniprot_accession` Tier 2), GO/EC/Pfam edge and Protein-node deltas.
+      Then let reviewed entries read `curated` again (per-entry, via `is_reviewed`), unreviewed stay
+      `family_inferred` / Pfam `signature` (2026-12-01 interim rule in `annotation_provenance`).
+
 - [ ] **Eukaryotic KEGG pathways kept by the category rule (2026-11-01).** The KEGG refresh
       brought in ko04145 Phagocytosis, ko04149 Peroxisome - yeast and ko04156 Integrated stress
       response signaling; KEGG files them under Cellular Processes / Environmental Information

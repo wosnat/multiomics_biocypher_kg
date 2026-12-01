@@ -9,7 +9,7 @@ def _gene():
     return {
         "go_terms": ["GO:1", "GO:2", "GO:3"],
         "go_terms_source": {
-            "GO:1": ["eggnog", "uniprot", "interproscan"],  # multi-source, curated
+            "GO:1": ["eggnog", "ncbi", "interproscan"],     # multi-source, curated
             "GO:2": ["interproscan"],                      # interproscan-only
             "GO:3": ["cyanorak"],                        # curated, single
         },
@@ -22,7 +22,7 @@ def _gene():
 
 def test_curated_multisource_high_score():
     p = annotation_edge_props(_gene(), "go_terms", "GO:1")
-    assert p["sources"] == ["eggnog", "uniprot", "interproscan"]
+    assert p["sources"] == ["eggnog", "ncbi", "interproscan"]
     assert p["evidence"] == "curated"
     assert p["evidence_score"] == 1.0          # >=2 indep + curated + not domain; 3/3
 
@@ -57,7 +57,12 @@ def test_pfam_eggnog_interpro_not_independent():
     (["eggnog", "interproscan"], "curated",         "family_inferred"),  # CAZy/EC/GO pair (old artefact)
     (["eggnog", "interproscan"], "signature",       "signature"),        # Pfam pair keeps the direct hit
     (["eggnog", "interproscan"], "domain_inferred", "family_inferred"),  # eggNOG floor beats domain
-    (["eggnog", "uniprot"],      None,              "curated"),          # a curated source wins
+    (["eggnog", "ncbi"],         None,              "curated"),          # a curated source wins
+    (["uniprot"],                None,              "family_inferred"),  # unreviewed TrEMBL is not curated
+    (["uniprot"],                "curated",         "family_inferred"),  # stale merge value is overridden
+    (["uniprot", "interproscan"], "curated",        "family_inferred"),
+    (["uniprot", "interproscan"], "domain_inferred", "family_inferred"),
+    (["cyanorak", "uniprot"],    None,              "curated"),
     (["ncbi"],                   None,              "curated"),
     (["cyanorak"],               None,              "curated"),
     (["interproscan"],           "domain_inferred", "domain_inferred"),
@@ -76,7 +81,25 @@ def test_evidence_is_derived_from_sources(sources, recorded, expected):
 def test_eggnog_is_not_a_curated_source():
     from multiomics_kg.utils import annotation_provenance as ap
     assert "eggnog" not in ap._CURATED_SOURCES
-    assert ap._CURATED_SOURCES == {"ncbi", "cyanorak", "uniprot"}
+    assert ap._CURATED_SOURCES == {"ncbi", "cyanorak"}
+
+
+def test_uniprot_is_not_a_curated_source():
+    """Every UniProt entry the KG loads is unreviewed TrEMBL (automatic annotation)."""
+    from multiomics_kg.utils import annotation_provenance as ap
+    from multiomics_kg.download import build_gene_annotations as bga
+    assert "uniprot" not in ap._CURATED_SOURCES
+    assert bga._CURATED_SOURCES == ap._CURATED_SOURCES
+
+
+@pytest.mark.parametrize("field,expected", [
+    ("pfam_ids", "signature"),        # UniProt's Pfam xref is InterPro's HMM hit
+    ("go_terms", "family_inferred"),
+    ("ec_numbers", "family_inferred"),
+])
+def test_uniprot_only_rung_depends_on_field(field, expected):
+    gene = {f"{field}_source": {"T": ["uniprot"]}}
+    assert annotation_edge_props(gene, field, "T")["evidence"] == expected
 
 
 def test_missing_token_is_curated_no_sources():
@@ -109,7 +132,8 @@ def test_interpro_source_label_is_interproscan():
 
 
 @pytest.mark.parametrize("sources,evidence,expected", [
-    (["uniprot", "eggnog"], "curated",         1.0),    # 3/3
+    (["ncbi", "eggnog"],    "curated",         1.0),    # 3/3
+    (["uniprot", "eggnog"], "curated",         0.667),  # unreviewed UniProt: family_inferred, 2/3
     (["eggnog"],            "curated",         0.333),  # re-derived to family_inferred: 1/3
     (["eggnog"],            "family_inferred", 0.333),  # 1/3
     (["interproscan"],      "domain_inferred", 0.0),    # 0/3

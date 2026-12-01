@@ -27,8 +27,8 @@ Gene_has_pfam.evidence:
     ortholog-group transfer by eggNOG, with no direct hit. domain_inferred is
     NOT possible on this edge type.
   value_descriptions:
-    curated: assigned by a human curator or a curated reference annotation (Cyanorak, UniProt, NCBI); strongest rung
-    signature: direct HMM / profile hit against a member database that pre-applies its own curated threshold (InterProScan, Pfam)
+    curated: assigned by a human curator or a curated reference annotation (Cyanorak, NCBI); strongest rung
+    signature: direct HMM / profile hit against a member database that pre-applies its own curated threshold (InterProScan, Pfam, UniProt's Pfam cross-reference)
     family_inferred: transferred from an ortholog family (eggNOG orthology transfer) with no direct HMM hit
 
 Gene_catalyzes_ec_number.evidence:
@@ -42,8 +42,8 @@ Gene_catalyzes_ec_number.evidence:
     Inference strength. InterPro contributes EC only from FAMILY entries with
     a single EC, so domain_inferred is not possible on this edge type.
   value_descriptions:
-    curated: assigned by a human curator or a curated reference annotation (Cyanorak, UniProt, NCBI); strongest rung
-    family_inferred: transferred from an ortholog family or a single-function protein family (eggNOG orthology transfer, InterPro FAMILY entries)
+    curated: assigned by a human curator or a curated reference annotation (Cyanorak, NCBI); strongest rung
+    family_inferred: transferred from an ortholog family or a single-function protein family (eggNOG orthology transfer, InterPro FAMILY entries, unreviewed UniProt automatic annotation)
 
 Gene_involved_in_biological_process.evidence: &go_evidence
   applies_to: Gene_involved_in_biological_process
@@ -57,8 +57,8 @@ Gene_involved_in_biological_process.evidence: &go_evidence
     family_inferred > domain_inferred (homology cannot occur on this edge).
     InterPro contributes GO from FAMILY and DOMAIN entries.
   value_descriptions:
-    curated: assigned by a human curator or a curated reference annotation (Cyanorak, UniProt, NCBI); strongest rung
-    family_inferred: transferred from an ortholog family or a single-function protein family (eggNOG orthology transfer, InterPro FAMILY entries)
+    curated: assigned by a human curator or a curated reference annotation (Cyanorak, NCBI); strongest rung
+    family_inferred: transferred from an ortholog family or a single-function protein family (eggNOG orthology transfer, InterPro FAMILY entries, unreviewed UniProt automatic annotation)
     domain_inferred: transferred from a shared domain (InterPro DOMAIN entry); weakest rung, since a domain can occur outside the annotated function
 
 Gene_enables_molecular_function.evidence:
@@ -78,8 +78,8 @@ Gene_has_cazy_family.evidence:
   values: [curated, family_inferred, domain_inferred]
   description: Inference strength for this CAZy assignment.
   value_descriptions:
-    curated: assigned by a human curator or a curated reference annotation (Cyanorak, UniProt, NCBI); strongest rung
-    family_inferred: transferred from an ortholog family or a single-function protein family (eggNOG orthology transfer, InterPro FAMILY entries)
+    curated: assigned by a human curator or a curated reference annotation (Cyanorak, NCBI); strongest rung
+    family_inferred: transferred from an ortholog family or a single-function protein family (eggNOG orthology transfer, InterPro FAMILY entries, unreviewed UniProt automatic annotation)
     domain_inferred: transferred from a shared domain (InterPro DOMAIN entry); weakest rung, since a domain can occur outside the annotated function
 
 # ── sources: also per edge type (KG-IPT-011); each value joins DataSource.id = `data_source:`+value ──────
@@ -97,7 +97,7 @@ Gene_has_pfam.sources:
     cyanorak: Cyanorak curated cyanobacterial annotation (Prochlorococcus / Synechococcus strains only)
     eggnog: eggNOG-mapper orthology transfer from the seed ortholog group
     interproscan: InterProScan 5 domain / family scan across its member databases
-    uniprot: UniProt entry for the protein (curated and automatic annotation)
+    uniprot: UniProt entry for the protein (unreviewed TrEMBL; automatic annotation)
 
 Gene_catalyzes_ec_number.sources:
   applies_to: Gene_catalyzes_ec_number
@@ -111,7 +111,7 @@ Gene_catalyzes_ec_number.sources:
     cyanorak: Cyanorak curated cyanobacterial annotation (Prochlorococcus / Synechococcus strains only)
     eggnog: eggNOG-mapper orthology transfer from the seed ortholog group
     interproscan: InterProScan 5 domain / family scan across its member databases
-    uniprot: UniProt entry for the protein (curated and automatic annotation)
+    uniprot: UniProt entry for the protein (unreviewed TrEMBL; automatic annotation)
 
 Gene_involved_in_biological_process.sources: &go_sources
   applies_to: Gene_involved_in_biological_process
@@ -128,7 +128,7 @@ Gene_involved_in_biological_process.sources: &go_sources
     eggnog: eggNOG-mapper orthology transfer from the seed ortholog group
     interproscan: InterProScan 5 domain / family scan across its member databases
     ncbi: NCBI RefSeq / PGAP genome annotation (GFF); contributes GO terms only
-    uniprot: UniProt entry for the protein (curated and automatic annotation)
+    uniprot: UniProt entry for the protein (unreviewed TrEMBL; automatic annotation)
 
 Gene_enables_molecular_function.sources:
   <<: *go_sources
@@ -2181,7 +2181,7 @@ Gene_has_kegg_ko.evidence:
     family_inferred > domain_inferred. KO assignments are family_inferred:
     orthology transfer from the group of the eggNOG seed ortholog.
   value_descriptions:
-    family_inferred: transferred from an ortholog family or a single-function protein family (eggNOG orthology transfer, InterPro FAMILY entries)
+    family_inferred: transferred from an ortholog family or a single-function protein family (eggNOG orthology transfer, InterPro FAMILY entries, unreviewed UniProt automatic annotation)
 
 Gene_in_cog_category.evidence:
   # provenance (moved out of the researcher-facing description, 2026-08-29):
@@ -2199,7 +2199,7 @@ Gene_in_cog_category.evidence:
     family_inferred > domain_inferred. COG categories are family_inferred
     (eggNOG orthology transfer).
   value_descriptions:
-    family_inferred: transferred from an ortholog family or a single-function protein family (eggNOG orthology transfer, InterPro FAMILY entries)
+    family_inferred: transferred from an ortholog family or a single-function protein family (eggNOG orthology transfer, InterPro FAMILY entries, unreviewed UniProt automatic annotation)
 
 Gene_has_cyanorak_role.evidence:
   # provenance (moved out of the researcher-facing description, 2026-08-29):
@@ -2217,7 +2217,7 @@ Gene_has_cyanorak_role.evidence:
     family_inferred > domain_inferred. Cyanorak roles are curated
     (curator-assigned).
   value_descriptions:
-    curated: assigned by a human curator or a curated reference annotation (Cyanorak, UniProt, NCBI); strongest rung
+    curated: assigned by a human curator or a curated reference annotation (Cyanorak, NCBI); strongest rung
 
 Gene_has_tigr_role.evidence:
   # provenance (moved out of the researcher-facing description, 2026-08-29):
@@ -2238,7 +2238,7 @@ Gene_has_tigr_role.evidence:
     when both sources name the role); `family_inferred` = equivalog-family
     role transfer only.
   value_descriptions:
-    curated: assigned by a human curator or a curated reference annotation (Cyanorak, UniProt, NCBI); strongest rung
+    curated: assigned by a human curator or a curated reference annotation (Cyanorak, NCBI); strongest rung
     family_inferred: transferred from an equivalog NCBIfam TIGR family whose members share one function; no curator saw this gene
 
 Gene_has_interpro_entry.evidence:
@@ -2317,7 +2317,7 @@ Gene_has_tcdb_family.evidence:
     diamond call kinds (diamond_tier, diamond_best_hit; strength within it
     from `tier`), family_inferred on eggnog edges (orthology transfer).
   value_descriptions:
-    family_inferred: transferred from an ortholog family or a single-function protein family (eggNOG orthology transfer, InterPro FAMILY entries)
+    family_inferred: transferred from an ortholog family or a single-function protein family (eggNOG orthology transfer, InterPro FAMILY entries, unreviewed UniProt automatic annotation)
     homology: direct sequence hit (diamond blastp) against a curated reference database (TCDB, MEROPS); strength within the rung is read from tier
 
 Gene_has_merops_family.evidence_score:

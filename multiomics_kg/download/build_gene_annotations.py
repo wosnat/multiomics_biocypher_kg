@@ -531,8 +531,10 @@ def apply_tcdb_best_hit_line(gene: dict, top: tuple[str, float] | None,
 
 # Curated / direct sources; when any of these also asserts a token, the token is
 # curated regardless of the InterPro inference that corroborates it.
-# eggNOG is orthology transfer (family_inferred), not a curated reference (DOC-001).
-_CURATED_SOURCES = {"ncbi", "cyanorak", "uniprot"}
+# eggNOG is orthology transfer (family_inferred), not a curated reference (DOC-001);
+# UniProt entries are unreviewed TrEMBL (automatic annotation), not curated (2026-12-01).
+# Must match annotation_provenance._CURATED_SOURCES.
+_CURATED_SOURCES = {"ncbi", "cyanorak"}
 # GO / CAZy propagate from FAMILY + DOMAIN entries; fold-level (HOMOLOGOUS_SUPERFAMILY)
 # is shape-only and excluded. EC propagates from FAMILY only, single-EC (see below).
 _INTERPRO_PROPAGATE_TYPES = {"FAMILY", "DOMAIN"}
@@ -562,8 +564,8 @@ def _fold_interpro_field(gene: dict, field: str, new_tokens: dict[str, str]) -> 
     strength ∈ {family, domain, signature}. For each token: append to the field
     list if new; add ``interproscan`` to the per-token ``<field>_source`` map; and set
     ``<field>_evidence[token]`` to the strongest applicable evidence — ``curated``
-    when a curated reference (ncbi / cyanorak / uniprot — NOT eggNOG, which is
-    orthology transfer) also asserts it, else ``signature`` (direct Pfam HMM),
+    when a curated reference (ncbi / cyanorak — NOT eggNOG, which is orthology
+    transfer, nor unreviewed UniProt) also asserts it, else ``signature`` (direct Pfam HMM),
     ``family_inferred`` (InterPro FAMILY, or eggNOG also carries the token) or
     ``domain_inferred``. The evidence map is sparse: only InterPro-touched tokens
     get an entry; ``annotation_provenance.derive_evidence`` re-derives the rung

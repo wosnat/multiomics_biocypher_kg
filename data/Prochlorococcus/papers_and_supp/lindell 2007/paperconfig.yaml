@@ -26,6 +26,10 @@ publication:
         alongside the infected cultures; 1h, 2h, 3h, 4h and 8h compare infected vs control at the same
         hour. 5h, 6h and 7h: no control arrays at those hours - infected cells were compared with the
         control arrays from 4 h and 8 h (exponential), which gave the same profiles - not matched.
+      data_notes: >-
+        The source table marks significant genes with an asterisk and reports no p-values, so the KG
+        stores adjusted_p_value as a stand-in for that mark: 0.05 on marked genes, 1.0 on the rest. It
+        is not a measured p-value: filter on significant or expression_status instead.
       data_caveats: []
       data_caveats_reviewed_on: "2026-11-19"
   supplementary_materials:

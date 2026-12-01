@@ -103,13 +103,15 @@ def test_kt2440_mfs_domain_inferred_go(run_query):
     them (curated > signature > family_inferred > domain_inferred, see
     CLAUDE.md), the edge legitimately reads 'curated'. The router fact this
     check exists to verify — interpro contributing to the edge — still holds
-    via `sources`."""
+    via `sources`. Since 2026-12-01 unreviewed UniProt is not a curated source
+    (it reads `family_inferred`), so the edge reads `family_inferred`: the
+    strongest rung of the UniProt automatic annotation and the DOMAIN entry."""
     rows = run_query("""
         MATCH (g:Gene {protein_id: 'WP_010953880.1'})-[r:Gene_enables_molecular_function]->(t:MolecularFunction {id: 'go:0022857'})
         RETURN r.evidence AS evidence, r.sources AS sources
     """)
     assert rows, "expected a Gene_enables_molecular_function edge to GO:0022857 for WP_010953880.1"
-    assert rows[0]["evidence"] in ("domain_inferred", "curated")
+    assert rows[0]["evidence"] in ("domain_inferred", "family_inferred")
     assert "interproscan" in (rows[0]["sources"] or [])
 
 

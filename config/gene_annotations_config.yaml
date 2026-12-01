@@ -154,7 +154,7 @@ sources:
     pivot_on: refseq_ids
     # Join key: gene_mapping.protein_id == uniprot.refseq_ids (WP_ accessions)
     join_to: protein_id
-    description: "UniProt proteins (reviewed + unreviewed)"
+    description: "UniProt proteins (unreviewed TrEMBL only; Swiss-Prot not yet loaded)"
     logical_sources:
       - id: uniprot
         scope: gene_level
