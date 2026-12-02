@@ -154,6 +154,14 @@ def test_git_dirty_is_boolean_string(schema_info):
     )
 
 
+def test_git_sha_short_names_a_dirty_build(schema_info):
+    """A build from an uncommitted tree stamps git_sha_short with -dirty (and only then)."""
+    short, dirty = schema_info["git_sha_short"], schema_info["git_dirty"]
+    if short == "unknown":
+        return
+    assert short.endswith("-dirty") == (dirty == "true"), (short, dirty)
+
+
 # ---------------------------------------------------------------------------
 # Count properties
 # ---------------------------------------------------------------------------

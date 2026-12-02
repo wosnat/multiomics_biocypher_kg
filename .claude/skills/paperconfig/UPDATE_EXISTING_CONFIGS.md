@@ -12,6 +12,7 @@ paper's significant count looks wrong. The 2026-10-31 audit of all DE papers
 | `prefiltered` | boolean | The table lists only the genes the authors called DE; every row is significant |
 | `pvalue_asterisk_in_logfc` | boolean | Significance is marked by `*` in the fold-change cell |
 | `asterisk_min_level` | positive int (default 1) | Minimum stars that count as significant; requires `pvalue_asterisk_in_logfc` |
+| `asterisk_levels` | mapping `{mark count: q bound}` | The legend: which q bound each mark (1-3 asterisks) certifies; required with `pvalue_asterisk_in_logfc`, bounds may not grow with the mark count. A mark with no q bound in the legend is left out |
 | `pvalue_threshold` | float in (0, 1] (default 0.05) | The paper's p / q cutoff |
 | `logfc_threshold` | float >= 0, **no default** | The paper's \|log2FC\| cutoff; `0` = no fold cutoff. Required unless `prefiltered` or `pvalue_asterisk_in_logfc` is set |
 
@@ -45,8 +46,10 @@ shared by the adapter and the validator.
    - "fold change > 2" → `1.0`
    - "|log2FC| > 0.8" → `0.8`
    - a p column rounded to 2 decimals with "p < 0.05" → `pvalue_threshold: 0.049`
-4. **Asterisks.** If the legend grades the stars and the paper's DE call is the stricter band, set
-   `asterisk_min_level: 2`.
+4. **Asterisks.** Copy the legend into `asterisk_levels` (`{1: 0.05, 2: 0.01}`). If the legend
+   grades the stars and the paper's DE call is the stricter band, set `asterisk_min_level: 2`. Tag
+   the experiment `fold_change_provenance: [adjusted_p_value_is_significance_mark]` and say in
+   `data_notes` what each mark means (the KG stores no `adjusted_p_value` for these tables).
 5. **Zero-count rows.** If a table publishes fold changes against zero counts that cannot be
    recomputed (VST-transformed values, no raw counts), leave a comment in the paperconfig saying so,
    as Capovilla 2023, Anjur-Dietrich 2026 and Huang 2021 do.
@@ -63,6 +66,10 @@ The validator errors on:
 - an unknown `fold_change_type`
 - a `signed_linear` column holding a value in (-1, 1)
 - an `asterisk_min_level` that is not a positive int, or is set without `pvalue_asterisk_in_logfc`
+- a missing or malformed `asterisk_levels` on an asterisk analysis, or one without `pvalue_asterisk_in_logfc`
+- an asterisk experiment without `fold_change_provenance: [adjusted_p_value_is_significance_mark]`
+  (or that tag on an experiment with no asterisk analysis), or whose `data_notes` does not name
+  every mark in `asterisk_levels`
 - a `pvalue_threshold` outside (0, 1], or a negative `logfc_threshold`
 
 It warns when `prefiltered` is combined with thresholds or asterisks.

@@ -29,10 +29,12 @@ publication:
         organic matter (the paper also reports high combined amino acids, i.e. organic nitrogen, in the
         vDOM).
       data_notes: >-
-        The source table marks significant genes with an asterisk and reports no p-values, so the KG
-        stores adjusted_p_value as a stand-in for that mark: 0.1 on marked genes, 1.0 on the rest. It is
-        not a measured p-value: filter on significant or expression_status instead.
+        The source table marks significant genes with * (adjusted p < 0.1 and an absolute log2 fold
+        change above 1) and reports no p-values. Marked genes are significant and carry
+        significance_mark 1 and adjusted_p_value_below 0.1; unmarked genes carry significance_mark
+        0. adjusted_p_value is absent; filter on significant or expression_status.
       data_caveats: []
+      fold_change_provenance: [adjusted_p_value_is_significance_mark]
       data_caveats_reviewed_on: "2026-11-19"
   supplementary_materials:
     supp_table_2:
@@ -57,6 +59,7 @@ publication:
         pvalue_threshold: 0.1
         logfc_threshold: 1.0
         pvalue_asterisk_in_logfc: true
+        asterisk_levels: {1: 0.1}   # mark count -> q bound, from the legend of the paper
       - id: DE_vdom_vs_control_MIT9313_1h
         experiment: viral_viral_dom_vdom_addition_mit9313_rnaseq
         timepoint: 1h
@@ -67,6 +70,7 @@ publication:
         pvalue_threshold: 0.1
         logfc_threshold: 1.0
         pvalue_asterisk_in_logfc: true
+        asterisk_levels: {1: 0.1}   # mark count -> q bound, from the legend of the paper
       - id: DE_vdom_vs_control_MIT9313_2h
         experiment: viral_viral_dom_vdom_addition_mit9313_rnaseq
         timepoint: 2h
@@ -77,6 +81,7 @@ publication:
         pvalue_threshold: 0.1
         logfc_threshold: 1.0
         pvalue_asterisk_in_logfc: true
+        asterisk_levels: {1: 0.1}   # mark count -> q bound, from the legend of the paper
       - id: DE_vdom_vs_control_MIT9313_4h
         experiment: viral_viral_dom_vdom_addition_mit9313_rnaseq
         timepoint: 4h
@@ -87,6 +92,7 @@ publication:
         pvalue_threshold: 0.1
         logfc_threshold: 1.0
         pvalue_asterisk_in_logfc: true
+        asterisk_levels: {1: 0.1}   # mark count -> q bound, from the legend of the paper
       - id: DE_vdom_vs_control_MIT9313_8h
         experiment: viral_viral_dom_vdom_addition_mit9313_rnaseq
         timepoint: 8h
@@ -97,6 +103,7 @@ publication:
         pvalue_threshold: 0.1
         logfc_threshold: 1.0
         pvalue_asterisk_in_logfc: true
+        asterisk_levels: {1: 0.1}   # mark count -> q bound, from the legend of the paper
       - id: DE_vdom_vs_control_MIT9313_12h
         experiment: viral_viral_dom_vdom_addition_mit9313_rnaseq
         timepoint: 12h
@@ -107,6 +114,7 @@ publication:
         pvalue_threshold: 0.1
         logfc_threshold: 1.0
         pvalue_asterisk_in_logfc: true
+        asterisk_levels: {1: 0.1}   # mark count -> q bound, from the legend of the paper
       - id: DE_vdom_vs_control_MIT9313_24h
         experiment: viral_viral_dom_vdom_addition_mit9313_rnaseq
         timepoint: 24h
@@ -117,6 +125,7 @@ publication:
         pvalue_threshold: 0.1
         logfc_threshold: 1.0
         pvalue_asterisk_in_logfc: true
+        asterisk_levels: {1: 0.1}   # mark count -> q bound, from the legend of the paper
       - id: DE_vdom_vs_control_MIT9313_48h
         experiment: viral_viral_dom_vdom_addition_mit9313_rnaseq
         timepoint: 48h
@@ -127,6 +136,7 @@ publication:
         pvalue_threshold: 0.1
         logfc_threshold: 1.0
         pvalue_asterisk_in_logfc: true
+        asterisk_levels: {1: 0.1}   # mark count -> q bound, from the legend of the paper
       - id: DE_vdom_vs_control_MIT9313_72h
         experiment: viral_viral_dom_vdom_addition_mit9313_rnaseq
         timepoint: 72h
@@ -137,3 +147,4 @@ publication:
         pvalue_threshold: 0.1
         logfc_threshold: 1.0
         pvalue_asterisk_in_logfc: true
+        asterisk_levels: {1: 0.1}   # mark count -> q bound, from the legend of the paper

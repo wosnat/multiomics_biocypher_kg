@@ -7,14 +7,38 @@ from multiomics_kg.utils.de_calls import (
 )
 
 AST = {"logfc_col": "fc", "pvalue_asterisk_in_logfc": True,
-       "asterisk_min_level": 2, "pvalue_threshold": 0.05}
+       "asterisk_min_level": 2, "asterisk_levels": {1: 0.05, 2: 0.01}}
 
 
 def test_call_row_asterisk_levels():
+    # No stand-in p-value: the mark and the q bound it certifies instead.
     r = call_row({"fc": "**1.5"}, AST, {"fc"})
-    assert r.significant == "significant" and r.adjusted_p_value == 0.05
+    assert r.significant == "significant" and r.adjusted_p_value is None
+    assert r.significance_mark == 2 and r.adjusted_p_value_below == 0.01
+    # A mark below asterisk_min_level: not significant, but still bounded.
     r = call_row({"fc": "1.5 *"}, AST, {"fc"})
-    assert r.significant == "not significant" and r.adjusted_p_value == 1.0
+    assert r.significant == "not significant" and r.adjusted_p_value is None
+    assert r.significance_mark == 1 and r.adjusted_p_value_below == 0.05
+
+
+def test_call_row_asterisk_unmarked_is_mark_zero_without_bound():
+    r = call_row({"fc": "1.5"}, AST, {"fc"})
+    assert r.significant == "not significant" and r.adjusted_p_value is None
+    assert r.significance_mark == 0 and r.adjusted_p_value_below is None
+
+
+def test_call_row_asterisk_level_without_bound():
+    # A mark the legend gives no q bound keeps its mark count only.
+    r = call_row({"fc": "***1.5"}, AST, {"fc"})
+    assert r.significance_mark == 3 and r.adjusted_p_value_below is None
+
+
+def test_call_row_non_asterisk_has_no_mark():
+    a = {"logfc_col": "fc", "adjusted_p_value_col": "padj", "logfc_threshold": 1,
+         "pvalue_threshold": 0.05}
+    r = call_row({"fc": 3.0, "padj": 0.001}, a, {"fc", "padj"})
+    assert r.adjusted_p_value == 0.001
+    assert r.significance_mark is None and r.adjusted_p_value_below is None
 
 
 def test_call_row_empty_pvalue_is_not_significant():

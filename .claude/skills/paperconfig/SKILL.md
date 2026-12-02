@@ -860,6 +860,7 @@ Every analysis must have `timepoint`, `timepoint_hours`, and `growth_phase`. Loo
 | `logfc_threshold` | Absolute log2 fold-change threshold the publication used (e.g., `0.8`, `1.0`); `0` = the paper used no fold cutoff | **Required** unless `prefiltered` or `pvalue_asterisk_in_logfc` decides significance — there is no default (validator error, adapter refuses the analysis) |
 | `fold_change_type` | `log2` (default) · `linear` (unsigned ratio, 0.5 = 2-fold down) · `signed_linear` (+3 = 3-fold up, -3 = 3-fold down; a value in (-1, 1) is an error) | Read the table legend: "positive and negative values indicate increase and decline" on values that are never between -1 and 1 = `signed_linear`. Any other convention (minus-sign-marked ratios, pseudocount ratios) → a `_modified.csv` builder. The validator warns when a `log2` column has no value in (-1, 1) and max \|x\| > 20; small-effect signed tables slip under that, so read the legend |
 | `asterisk_min_level` | Minimum number of `*` that counts as significant (default 1) | When the legend grades stars (`*` q < 0.05, `**` q < 0.01) and the paper's DE criterion is the stricter band |
+| `asterisk_levels` | Mapping of mark count → the q (adjusted p) bound the legend gives that mark, e.g. `{1: 0.05, 2: 0.01}`; leave out a mark whose legend gives no q bound | **Required** with `pvalue_asterisk_in_logfc`. Copy it from the table legend (a mark of `***` as the only symbol is `{3: …}`). Each edge then carries `significance_mark` (asterisks printed, 0 = none) and `adjusted_p_value_below` (the bound); no `adjusted_p_value` is stored. The experiment also needs `fold_change_provenance: [adjusted_p_value_is_significance_mark]` and `data_notes` saying what each mark means |
 | `treatment_level_cols` + `control_level_cols` | Lists of table columns holding the expression level (counts, RPKM, intensity) of each arm; give both together | When the table has per-arm levels **with a no-signal floor** (0, a pseudocount, an RPKM floor shared by the zero-read rows): the KG flags rows whose arm sits at the column minimum as low-signal (`low_signal_reason`). Do not declare them on significant-only / prefiltered tables, ratios (iTRAQ) or normalised abundances with no zeros: there the minimum is just the least-expressed gene (Thompson 2016, Fuszard 2012, Moreno 2023). The validator QA prints `level columns with no floor` when this happens. Proteomics level columns on an RNA-seq contrast never apply (Koch 2019) |
 | `mean_level_cols` | List of columns whose row mean is the expression level; not with the two above | When the table has only a mean level (e.g. `baseMean`): rows in the bottom decile with a large fold change are flagged |
 
@@ -1055,6 +1056,7 @@ publication:
           logfc_col: "2 hours"
           skip_rows: 3
           pvalue_asterisk_in_logfc: true
+          asterisk_levels: {1: 0.1}   # legend: * = adjusted p < 0.1
         - id: DE_coculture_vs_axenic_NATL2A_12h
           experiment: coculture_mit1002_natl2a
           timepoint_hours: 12
@@ -1062,6 +1064,7 @@ publication:
           logfc_col: "12 hours"
           skip_rows: 3
           pvalue_asterisk_in_logfc: true
+          asterisk_levels: {1: 0.1}   # legend: * = adjusted p < 0.1
         - id: DE_coculture_vs_axenic_NATL2A_24h
           experiment: coculture_mit1002_natl2a
           timepoint_hours: 24
@@ -1069,6 +1072,7 @@ publication:
           logfc_col: "24 hours"
           skip_rows: 3
           pvalue_asterisk_in_logfc: true
+          asterisk_levels: {1: 0.1}   # legend: * = adjusted p < 0.1
 ```
 
 ### Example 4: Multiple Experiments from Same Paper
@@ -1120,12 +1124,14 @@ publication:
           name_col: "NCBI ID"
           logfc_col: "Axenic, 36 hours"
           pvalue_asterisk_in_logfc: true
+          asterisk_levels: {3: 0.1}   # legend: *** (the only mark) = corrected p < 0.1
         - id: DE_extended_darkness_vs_diel_coculture_NATL2A_1h
           experiment: extended_darkness_coculture
           timepoint_hours: 1
           name_col: "NCBI ID"
           logfc_col: "Co-culture, 36 hours"
           pvalue_asterisk_in_logfc: true
+          asterisk_levels: {3: 0.1}   # legend: *** (the only mark) = corrected p < 0.1
         # ... repeat for additional timepoints
 ```
 
@@ -1240,7 +1246,7 @@ When the user invokes this skill with a paper directory name (e.g., `/paperconfi
 5. For each data file (CSV, TSV, XLSX):
    - Read the headers and a few sample rows
    - Check: are there extra header rows before the data? Set `skip_rows` if so
-   - Check: are fold-change values appended with `*`? Set `pvalue_asterisk_in_logfc: true`
+   - Check: are fold-change values appended with `*`? Set `pvalue_asterisk_in_logfc: true` and copy the legend into `asterisk_levels` (mark count → q bound)
    - Determine the delimiter (`sep`: `","` or `"\t"`)
    - **Classify every column:**
      - Which columns contain **gene identifiers**? → declare in `id_columns` with `id_type`:

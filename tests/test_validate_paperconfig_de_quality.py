@@ -251,3 +251,28 @@ def test_level_columns_without_floor():
     a = {"treatment_level_cols": ["zero_floor", "no_floor"],
          "control_level_cols": ["pseudocount", "single_zero"]}
     assert _level_columns_without_floor(df, a) == ["no_floor"]
+
+
+MARK = "adjusted_p_value_is_significance_mark"
+AST_ANALYSES = [{"id": "a1", "experiment": "e1", "logfc_col": "lfc",
+                 "pvalue_asterisk_in_logfc": True, "asterisk_levels": {1: 0.05, 2: 0.01}}]
+
+
+def test_asterisk_experiment_needs_mark_provenance():
+    _only(_run({"data_notes": "** q < 0.01, * q < 0.05"}, analyses=AST_ANALYSES)[0],
+          f"add fold_change_provenance: [{MARK}]")
+
+
+def test_mark_provenance_needs_asterisk_analysis():
+    _only(_run({"fold_change_provenance": [MARK], "data_notes": "n"})[0],
+          "no analysis of this experiment has pvalue_asterisk_in_logfc")
+
+
+def test_mark_notes_must_name_every_mark():
+    _only(_run({"fold_change_provenance": [MARK], "data_notes": "* means q < 0.05"},
+               analyses=AST_ANALYSES)[0], "no ** in it")
+
+
+def test_mark_experiment_clean():
+    assert _run({"fold_change_provenance": [MARK], "data_notes": "** q < 0.01, * q < 0.05"},
+                analyses=AST_ANALYSES) == ([], [])

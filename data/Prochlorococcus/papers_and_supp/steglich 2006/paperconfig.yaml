@@ -21,10 +21,12 @@ publication:
       table_scope: filtered_subset
       table_scope_detail: Genes significant in any of 6 light conditions, all conditions in single table
       data_notes: >-
-        The source table marks significant genes with an asterisk and reports no p-values, so the KG
-        stores adjusted_p_value as a stand-in for that mark: 0.05 on marked genes, 1.0 on the rest. It
-        is not a measured p-value: filter on significant or expression_status instead.
+        The source table marks significant expression ratios with * (FDR <= 0.05 and at least
+        2-fold) and reports no p-values. Marked genes are significant and carry significance_mark 1
+        and adjusted_p_value_below 0.05; unmarked genes carry significance_mark 0. adjusted_p_value
+        is absent; filter on significant or expression_status.
       data_caveats: []
+      fold_change_provenance: [adjusted_p_value_is_significance_mark]
       data_caveats_reviewed_on: "2026-11-19"
     light_stress_white_light_13_umol_med4_microarray:
       name: MED4 White light (13 umol photons m-2 s-1) vs Darkness control (MICROARRAY)
@@ -44,10 +46,12 @@ publication:
       table_scope: filtered_subset
       table_scope_detail: Genes significant in any of 6 light conditions, all conditions in single table
       data_notes: >-
-        The source table marks significant genes with an asterisk and reports no p-values, so the KG
-        stores adjusted_p_value as a stand-in for that mark: 0.05 on marked genes, 1.0 on the rest. It
-        is not a measured p-value: filter on significant or expression_status instead.
+        The source table marks significant expression ratios with * (FDR <= 0.05 and at least
+        2-fold) and reports no p-values. Marked genes are significant and carry significance_mark 1
+        and adjusted_p_value_below 0.05; unmarked genes carry significance_mark 0. adjusted_p_value
+        is absent; filter on significant or expression_status.
       data_caveats: []
+      fold_change_provenance: [adjusted_p_value_is_significance_mark]
       data_caveats_reviewed_on: "2026-11-19"
     light_stress_blue_light_13_umol_med4_microarray:
       name: MED4 Blue light (13 umol photons m-2 s-1) vs Darkness control (MICROARRAY)
@@ -67,10 +71,12 @@ publication:
       table_scope: filtered_subset
       table_scope_detail: Genes significant in any of 6 light conditions, all conditions in single table
       data_notes: >-
-        The source table marks significant genes with an asterisk and reports no p-values, so the KG
-        stores adjusted_p_value as a stand-in for that mark: 0.05 on marked genes, 1.0 on the rest. It
-        is not a measured p-value: filter on significant or expression_status instead.
+        The source table marks significant expression ratios with * (FDR <= 0.05 and at least
+        2-fold) and reports no p-values. Marked genes are significant and carry significance_mark 1
+        and adjusted_p_value_below 0.05; unmarked genes carry significance_mark 0. adjusted_p_value
+        is absent; filter on significant or expression_status.
       data_caveats: []
+      fold_change_provenance: [adjusted_p_value_is_significance_mark]
       data_caveats_reviewed_on: "2026-11-19"
     light_stress_red_light_13_umol_med4_microarray:
       name: MED4 Red light (13 umol photons m-2 s-1) vs Darkness control (MICROARRAY)
@@ -90,10 +96,12 @@ publication:
       table_scope: filtered_subset
       table_scope_detail: Genes significant in any of 6 light conditions, all conditions in single table
       data_notes: >-
-        The source table marks significant genes with an asterisk and reports no p-values, so the KG
-        stores adjusted_p_value as a stand-in for that mark: 0.05 on marked genes, 1.0 on the rest. It
-        is not a measured p-value: filter on significant or expression_status instead.
+        The source table marks significant expression ratios with * (FDR <= 0.05 and at least
+        2-fold) and reports no p-values. Marked genes are significant and carry significance_mark 1
+        and adjusted_p_value_below 0.05; unmarked genes carry significance_mark 0. adjusted_p_value
+        is absent; filter on significant or expression_status.
       data_caveats: []
+      fold_change_provenance: [adjusted_p_value_is_significance_mark]
       data_caveats_reviewed_on: "2026-11-19"
     light_stress_green_light_13_umol_med4_microarray:
       name: MED4 Green light (13 umol photons m-2 s-1) vs Darkness control (MICROARRAY)
@@ -113,10 +121,12 @@ publication:
       table_scope: filtered_subset
       table_scope_detail: Genes significant in any of 6 light conditions, all conditions in single table
       data_notes: >-
-        The source table marks significant genes with an asterisk and reports no p-values, so the KG
-        stores adjusted_p_value as a stand-in for that mark: 0.05 on marked genes, 1.0 on the rest. It
-        is not a measured p-value: filter on significant or expression_status instead.
+        The source table marks significant expression ratios with * (FDR <= 0.05 and at least
+        2-fold) and reports no p-values. Marked genes are significant and carry significance_mark 1
+        and adjusted_p_value_below 0.05; unmarked genes carry significance_mark 0. adjusted_p_value
+        is absent; filter on significant or expression_status.
       data_caveats: []
+      fold_change_provenance: [adjusted_p_value_is_significance_mark]
       data_caveats_reviewed_on: "2026-11-19"
     light_stress_dcmu_white_light_13_med4_microarray:
       name: MED4 DCMU + white light (13 umol photons m-2 s-1) vs White light (13 umol photons m-2 s-1) (MICROARRAY)
@@ -136,10 +146,12 @@ publication:
       table_scope: filtered_subset
       table_scope_detail: Genes significant in any of 6 light conditions, all conditions in single table
       data_notes: >-
-        The source table marks significant genes with an asterisk and reports no p-values, so the KG
-        stores adjusted_p_value as a stand-in for that mark: 0.05 on marked genes, 1.0 on the rest. It
-        is not a measured p-value: filter on significant or expression_status instead.
+        The source table marks significant expression ratios with * (FDR <= 0.05 and at least
+        2-fold) and reports no p-values. Marked genes are significant and carry significance_mark 1
+        and adjusted_p_value_below 0.05; unmarked genes carry significance_mark 0. adjusted_p_value
+        is absent; filter on significant or expression_status.
       data_caveats: []
+      fold_change_provenance: [adjusted_p_value_is_significance_mark]
       data_caveats_reviewed_on: "2026-11-19"
   supplementary_materials:
     supp_table_s1:
@@ -162,6 +174,7 @@ publication:
         pvalue_threshold: 0.05
         logfc_threshold: 1.0
         pvalue_asterisk_in_logfc: true
+        asterisk_levels: {1: 0.05}   # mark count -> q bound, from the legend of the paper
       - id: DE_white_light_vs_dark_MED4
         experiment: light_stress_white_light_13_umol_med4_microarray
         timepoint: 45 min
@@ -173,6 +186,7 @@ publication:
         pvalue_threshold: 0.05
         logfc_threshold: 1.0
         pvalue_asterisk_in_logfc: true
+        asterisk_levels: {1: 0.05}   # mark count -> q bound, from the legend of the paper
       - id: DE_blue_light_vs_dark_MED4
         experiment: light_stress_blue_light_13_umol_med4_microarray
         timepoint: 45 min
@@ -184,6 +198,7 @@ publication:
         pvalue_threshold: 0.05
         logfc_threshold: 1.0
         pvalue_asterisk_in_logfc: true
+        asterisk_levels: {1: 0.05}   # mark count -> q bound, from the legend of the paper
       - id: DE_red_light_vs_dark_MED4
         experiment: light_stress_red_light_13_umol_med4_microarray
         timepoint: 45 min
@@ -195,6 +210,7 @@ publication:
         pvalue_threshold: 0.05
         logfc_threshold: 1.0
         pvalue_asterisk_in_logfc: true
+        asterisk_levels: {1: 0.05}   # mark count -> q bound, from the legend of the paper
       - id: DE_green_light_vs_dark_MED4
         experiment: light_stress_green_light_13_umol_med4_microarray
         timepoint: 45 min
@@ -206,6 +222,7 @@ publication:
         pvalue_threshold: 0.05
         logfc_threshold: 1.0
         pvalue_asterisk_in_logfc: true
+        asterisk_levels: {1: 0.05}   # mark count -> q bound, from the legend of the paper
       - id: DE_DCMU_vs_white_light_MED4
         experiment: light_stress_dcmu_white_light_13_med4_microarray
         timepoint: 45 min
@@ -217,3 +234,4 @@ publication:
         pvalue_threshold: 0.05
         logfc_threshold: 1.0
         pvalue_asterisk_in_logfc: true
+        asterisk_levels: {1: 0.05}   # mark count -> q bound, from the legend of the paper

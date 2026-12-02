@@ -161,7 +161,8 @@ Create a TodoWrite item per step. Each step links the matching `references/` fil
   confirm **additions-only**.
 
 - **Step 5 — Live KG validation gate** (definition of "done"): `/omics-edge-snapshot` (before) →
-  `docker compose up -d --build` (background, ~1h) → post-import → `/omics-edge-snapshot` (after:
+  `docker compose up -d --build` (background, ~1h; run no full unit suite or other heavy job alongside
+  it — the build alone uses ~22 GB, see CLAUDE.md → Docker Pipeline Stages → Memory) → post-import → `/omics-edge-snapshot` (after:
   expression edges unchanged, new edges appear) → add kg-validity assertions (node count > 0, edge
   presence, rollup sanity, no-orphan, numeric edge-property range checks à la `test_expression.py`) →
   `pytest -m kg` → regenerate `snapshot_data.json`.

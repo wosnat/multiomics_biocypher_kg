@@ -27,10 +27,12 @@ publication:
         and sampled at the same time. At -12h Alteromonas had not yet been added (added at 0 h), so
         that contrast is a pre-treatment baseline check between two axenic sets of bottles.
       data_notes: >-
-        The source table marks significant genes with an asterisk and reports no p-values, so the KG
-        stores adjusted_p_value as a stand-in for that mark: 0.1 on marked genes, 1.0 on the rest. It is
-        not a measured p-value: filter on significant or expression_status instead.
+        The source table marks significant genes with * (DESeq2, Benjamini-Hochberg adjusted p <
+        0.1) and reports no p-values. Marked genes are significant and carry significance_mark 1 and
+        adjusted_p_value_below 0.1; unmarked genes carry significance_mark 0. adjusted_p_value is
+        absent; filter on significant or expression_status.
       data_caveats: []
+      fold_change_provenance: [adjusted_p_value_is_significance_mark]
       data_caveats_reviewed_on: "2026-11-19"
     coculture_24_hours_after_coculturing_mit1002_rnaseq:
       name: MIT1002 24 hours vs 12 hours after co-culturing with Prochlorococcus NATL2A (RNASEQ)
@@ -116,6 +118,7 @@ publication:
         logfc_col: -12 hours
         pvalue_threshold: 0.1
         pvalue_asterisk_in_logfc: true
+        asterisk_levels: {1: 0.1}   # mark count -> q bound, from the legend of the paper
       - id: DE_coculture_vs_axenic_NATL2A_2h
         experiment: coculture_alteromonas_macleodii_mit1002_natl2a_rnaseq
         timepoint: 2h
@@ -125,6 +128,7 @@ publication:
         logfc_col: 2 hours
         pvalue_threshold: 0.1
         pvalue_asterisk_in_logfc: true
+        asterisk_levels: {1: 0.1}   # mark count -> q bound, from the legend of the paper
       - id: DE_coculture_vs_axenic_NATL2A_4h
         experiment: coculture_alteromonas_macleodii_mit1002_natl2a_rnaseq
         timepoint: 4h
@@ -134,6 +138,7 @@ publication:
         logfc_col: 4 hours
         pvalue_threshold: 0.1
         pvalue_asterisk_in_logfc: true
+        asterisk_levels: {1: 0.1}   # mark count -> q bound, from the legend of the paper
       - id: DE_coculture_vs_axenic_NATL2A_6h
         experiment: coculture_alteromonas_macleodii_mit1002_natl2a_rnaseq
         timepoint: 6h
@@ -143,6 +148,7 @@ publication:
         logfc_col: 6 hours
         pvalue_threshold: 0.1
         pvalue_asterisk_in_logfc: true
+        asterisk_levels: {1: 0.1}   # mark count -> q bound, from the legend of the paper
       - id: DE_coculture_vs_axenic_NATL2A_12h
         experiment: coculture_alteromonas_macleodii_mit1002_natl2a_rnaseq
         timepoint: 12h
@@ -152,6 +158,7 @@ publication:
         logfc_col: 12 hours
         pvalue_threshold: 0.1
         pvalue_asterisk_in_logfc: true
+        asterisk_levels: {1: 0.1}   # mark count -> q bound, from the legend of the paper
       - id: DE_coculture_vs_axenic_NATL2A_24h
         experiment: coculture_alteromonas_macleodii_mit1002_natl2a_rnaseq
         timepoint: 24h
@@ -161,6 +168,7 @@ publication:
         logfc_col: 24 hours
         pvalue_threshold: 0.1
         pvalue_asterisk_in_logfc: true
+        asterisk_levels: {1: 0.1}   # mark count -> q bound, from the legend of the paper
       - id: DE_coculture_vs_axenic_NATL2A_48h
         experiment: coculture_alteromonas_macleodii_mit1002_natl2a_rnaseq
         timepoint: 48h
@@ -170,6 +178,7 @@ publication:
         logfc_col: 48 hours
         pvalue_threshold: 0.1
         pvalue_asterisk_in_logfc: true
+        asterisk_levels: {1: 0.1}   # mark count -> q bound, from the legend of the paper
     supp_table_3:
       type: csv
       filename: data/Prochlorococcus/papers_and_supp/biller 2016/ALT DE genes 41396_2016_bfismej201682_moesm99_esm.csv

@@ -11,6 +11,7 @@ FOLD_CHANGE_PROVENANCE = {
     "computed_by_kg",
     "sign_reversed_by_kg",
     "significance_rule_differs_from_paper",
+    "adjusted_p_value_is_significance_mark",
 }
 
 

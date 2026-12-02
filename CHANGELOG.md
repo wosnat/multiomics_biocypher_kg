@@ -83,6 +83,9 @@ tag with nothing logged.
 - KEGG KOs and reactions KEGG has deleted, and EC numbers Expasy has transferred, are no longer nodes.
 - UniProt is no longer a `curated` source: GO / EC / Pfam annotations backed only by UniProt read
   `family_inferred` (Pfam: `signature`). 142,813 gene annotation edges move off `curated`.
+- Expression edges of the 23 experiments whose paper marks significance with asterisks carry no
+  `adjusted_p_value` (was a stand-in: the threshold on marked genes, 1.0 on the rest). Read
+  `significant` / `expression_status`, or the new `significance_mark` / `adjusted_p_value_below`.
 
 ### Breaking (details)
 
@@ -116,6 +119,14 @@ tag with nothing logged.
   urtC / urtE read `family_inferred`, not `curated`, for "branched-chain amino acid transmembrane
   transporter activity". Known gap, to be fixed in a later release: no Swiss-Prot (reviewed) entry
   is loaded, so every `Protein` node is unreviewed.
+- **Asterisk-marked tables.** Biller 2016, Biller 2018, Coe 2024, Fang 2019, Lindell 2007,
+  Steglich 2006, Thompson 2011 and Tolonen 2006 print a mark, not a p-value. On their 23
+  experiments (tagged `fold_change_provenance` `adjusted_p_value_is_significance_mark`)
+  `adjusted_p_value` is now absent on all 93,015 edges; it held the analysis threshold on marked
+  genes and 1.0 on every other gene, so a plain `padj < 0.05` filter dropped genes the paper
+  marked at 0.05 and read unmarked genes as tested. `significant` / `expression_status` are
+  unchanged on every edge. Ranks break ties in absolute log2FC on the mark's q bound instead:
+  `rank_by_effect` changed on 16 edges, `rank_up` / `rank_down` on 2 (Thompson 2011, Lindell 2007).
 
 ### Data
 
@@ -213,10 +224,12 @@ tag with nothing logged.
   `table_scope_detail` how the KG's significance call differs from the paper's.
 - Papers whose table marks significance with asterisks and reports no p-values (Tolonen 2006,
   Thompson 2011, Steglich 2006, Lindell 2007, Biller 2016, Biller 2018, Coe 2024, Fang 2019; 23
-  experiments) now say in `data_notes` that `adjusted_p_value` is a stand-in for the mark (the
-  threshold on marked genes, 1.0 on the rest), not a measured p-value. In Tolonen 2006 and
-  Thompson 2011 the single-asterisk genes (q < 0.05 and q < 0.01, not the paper's DE call) read
-  1.0. Filter on `significant` / `expression_status`.
+  experiments) declare their legend (`asterisk_levels`) and say in `data_notes` what each mark
+  means. Lindell 2007 grades three marks (q < 0.05 / 0.01 / 0.001; its note had said one).
+  Tolonen 2006 `*` (0.01 < q < 0.05) and Thompson 2011 `*` (q < 0.01, fold change under 2) are
+  not the paper's DE call and stay not significant, now with their bound. Of 93,015 edges,
+  18,573 are marked: 17,776 significant, 797 marked below the paper's DE call. Legends, experiment
+  ids and per-experiment counts: `docs/kg-changes/asterisk-significance-marks.md`.
 - Three experiment pairs that shared one `name` have distinct names (Hennon 2017 EZ55, Aharonovich
   2016 MIT9313, Biller 2018 NATL2A). Ids unchanged.
 
@@ -252,6 +265,15 @@ tag with nothing logged.
   databases join as `DataSource` nodes (`go`, `pfam`, `cazy`, `expasy_enzyme`, `metanetx`,
   `ncbi_taxonomy`; 11 → 17), and `version` is filled where known (eggNOG 5.0.2, InterPro 111.0,
   MEROPS 12.5, MetaNetX 4.5, Pfam 39.0, GO and ChEBI releases).
+- `Changes_expression_of.significance_mark` (int; the asterisks the source table printed, 0 =
+  unmarked; present on every edge of the 23 asterisk-marked experiments, absent elsewhere) and
+  `adjusted_p_value_below` (float, sparse: the q bound the mark certifies, from the paper's
+  legend; an inequality, not a p-value). `fold_change_provenance` value
+  `adjusted_p_value_is_significance_mark` names those experiments. `rank_by_effect`, `rank_up`
+  and `rank_down` break ties in absolute log2FC on the bound where there is no p-value, so a stricter mark
+  ranks first.
+- `Schema_info.git_sha_short` ends in `-dirty` when the build ran from uncommitted changes
+  (`git_dirty = 'true'`).
 - New controlled vocabularies for all of the above; `controlled_vocabularies_hash` changes.
 
 ### Changed

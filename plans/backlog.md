@@ -26,6 +26,11 @@ up — this file is the index, not the plan.
       measure gene-ID mapping (`uniprot_accession` Tier 2), GO/EC/Pfam edge and Protein-node deltas.
       Then let reviewed entries read `curated` again (per-entry, via `is_reviewed`), unreviewed stay
       `family_inferred` / Pfam `signature` (2026-12-01 interim rule in `annotation_provenance`).
+      Agreed with the explorer (open-items spec X5, 2026-12-02): reviewed entries get their own
+      `sources` value `uniprot_reviewed` (+ a `DataSource` node and citation entry) reading `curated`;
+      `uniprot` keeps meaning TrEMBL and never reads `curated` (the explorer lints for that). The change
+      note must give the edge counts that move to `curated` — both downstream changelogs list it under
+      "may change your script's output".
 
 - [ ] **Eukaryotic KEGG pathways kept by the category rule (2026-11-01).** The KEGG refresh
       brought in ko04145 Phagocytosis, ko04149 Peroxisome - yeast and ko04156 Integrated stress
@@ -572,6 +577,17 @@ papers. Zero-count fold-change magnitudes stay under KG semantics.
       load the published values instead. → spec §1
 
 ## Explorer / MCP coordination
+
+- [ ] **KEGG KO catalogue as a `KeggKoCatalog` node (open-items spec X4 / K4, after alpha.10).**
+      QA found KEGG-valid KOs (ArgZ K27545/K27542, tnaA K01667, tpl K01668, PAL K10775) that are
+      absent from the KG, and "not in the KG" cannot be told apart from "not a KO". Agreed shape
+      (2026-12-02, explorer + template): one node per build with `kegg_release` and parallel
+      `ko_ids` / `ko_names` arrays from KEGG `/list/ko` (step 6 already fetches it for the
+      deleted-KO check), so a tool call can say "valid KEGG KO, no gene in the KG carries it". Not
+      KeggTerm nodes (they would inflate KO listings and enrichment backgrounds) and not on
+      `Schema_info` (~27K ids on every `kg_release_info` read). Explorer side: backlog 2e.4
+      (`search_ontology` / `ontology_term_details` not-found handling). Spec:
+      `spock_osnat/docs/superpowers/specs/2026-12-01-open-items-synced-release.md` X4.
 
 - [ ] **Explorer: treat `structure_kind = 'generic'` substrate targets as a class of compounds.** TCDB lists ChEBI structural classes as substrates (alpha-amino acid → C00045 on 76 systems, peptide, lipid, fatty acid, nucleoside …); they stay generic `Metabolite` nodes by design (classes, not placeholders), so a transport answer that lands on one should say "a class of compounds", not a single molecule. From the TCDB integration review (2026-10-25). Raised with the explorer as E1 of `multiomics_explorer/docs/kg-specs/2026-10-29-transport-small-followups-explorer-asks.md`.
 

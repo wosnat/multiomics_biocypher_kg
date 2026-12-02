@@ -21,6 +21,7 @@ Publications are linked to experiments via `Has_experiment` edges (`Publication 
 uv run python .claude/skills/omics-edge-snapshot/omics_edge_snapshot.py --save baseline
 
 # ... rebuild: docker compose up -d --build, or create_knowledge_graph.py + reimport ...
+#     (the build uses ~22 GB: run no full unit suite or other heavy job until it is deployed)
 
 # Step 2 -- after the rebuild: compare
 uv run python .claude/skills/omics-edge-snapshot/omics_edge_snapshot.py --compare baseline

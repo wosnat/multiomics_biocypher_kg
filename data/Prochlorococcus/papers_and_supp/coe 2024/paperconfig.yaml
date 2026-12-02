@@ -25,10 +25,12 @@ publication:
       light_intensity: 37 umol photons m-2 s-1
       table_scope: significant_any_timepoint
       data_notes: >-
-        The source table marks significant genes with an asterisk and reports no p-values, so the KG
-        stores adjusted_p_value as a stand-in for that mark: 0.01 on marked genes, 1.0 on the rest. It
-        is not a measured p-value: filter on significant or expression_status instead.
+        The source table marks significant genes with ***, its only mark (DESeq2,
+        Benjamini-Hochberg adjusted p < 0.01), and reports no p-values. Marked genes are significant
+        and carry significance_mark 3 and adjusted_p_value_below 0.01; unmarked genes carry
+        significance_mark 0. adjusted_p_value is absent; filter on significant or expression_status.
       data_caveats: []
+      fold_change_provenance: [adjusted_p_value_is_significance_mark]
       data_caveats_reviewed_on: "2026-11-19"
     darkness_darktolerant_coculture_under_1311_mit1002_rnaseq:
       name: MIT1002 Dark-tolerant co-culture under 13:11 diel light:dark cycle vs Parental co-culture under 13:11 diel light:dark
@@ -53,10 +55,12 @@ publication:
       table_scope: all_detected_genes
       table_scope_detail: "Table S4 lists all 4,128 MIT1002 genes; 364 are starred (BH padj < 0.01) at >= 1 time point"
       data_notes: >-
-        The source table marks significant genes with an asterisk and reports no p-values, so the KG
-        stores adjusted_p_value as a stand-in for that mark: 0.01 on marked genes, 1.0 on the rest. It
-        is not a measured p-value: filter on significant or expression_status instead.
+        The source table marks significant genes with ***, its only mark (DESeq2,
+        Benjamini-Hochberg adjusted p < 0.01), and reports no p-values. Marked genes are significant
+        and carry significance_mark 3 and adjusted_p_value_below 0.01; unmarked genes carry
+        significance_mark 0. adjusted_p_value is absent; filter on significant or expression_status.
       data_caveats: []
+      fold_change_provenance: [adjusted_p_value_is_significance_mark]
       data_caveats_reviewed_on: "2026-11-19"
   supplementary_materials:
     # RAST id -> locus tag for every RAST row of Table 2 (same builder). The
@@ -99,6 +103,7 @@ publication:
         logfc_col: 0 hours
         pvalue_threshold: 0.01
         pvalue_asterisk_in_logfc: true
+        asterisk_levels: {3: 0.01}   # mark count -> q bound, from the legend of the paper
       - id: DE_dark_tolerant_vs_parental_NATL2A_4h
         experiment: darkness_darktolerant_coculture_under_1311_natl2a_rnaseq
         timepoint: 4h
@@ -108,6 +113,7 @@ publication:
         logfc_col: 4 hours
         pvalue_threshold: 0.01
         pvalue_asterisk_in_logfc: true
+        asterisk_levels: {3: 0.01}   # mark count -> q bound, from the legend of the paper
       - id: DE_dark_tolerant_vs_parental_NATL2A_8h
         experiment: darkness_darktolerant_coculture_under_1311_natl2a_rnaseq
         timepoint: 8h
@@ -117,6 +123,7 @@ publication:
         logfc_col: 8 hours
         pvalue_threshold: 0.01
         pvalue_asterisk_in_logfc: true
+        asterisk_levels: {3: 0.01}   # mark count -> q bound, from the legend of the paper
       - id: DE_dark_tolerant_vs_parental_NATL2A_13h
         experiment: darkness_darktolerant_coculture_under_1311_natl2a_rnaseq
         timepoint: 13h
@@ -126,6 +133,7 @@ publication:
         logfc_col: 13 hours
         pvalue_threshold: 0.01
         pvalue_asterisk_in_logfc: true
+        asterisk_levels: {3: 0.01}   # mark count -> q bound, from the legend of the paper
       - id: DE_dark_tolerant_vs_parental_NATL2A_16h
         experiment: darkness_darktolerant_coculture_under_1311_natl2a_rnaseq
         timepoint: 16h
@@ -135,6 +143,7 @@ publication:
         logfc_col: 16 hours
         pvalue_threshold: 0.01
         pvalue_asterisk_in_logfc: true
+        asterisk_levels: {3: 0.01}   # mark count -> q bound, from the legend of the paper
       - id: DE_dark_tolerant_vs_parental_NATL2A_20h
         experiment: darkness_darktolerant_coculture_under_1311_natl2a_rnaseq
         timepoint: 20h
@@ -144,6 +153,7 @@ publication:
         logfc_col: 20 hours
         pvalue_threshold: 0.01
         pvalue_asterisk_in_logfc: true
+        asterisk_levels: {3: 0.01}   # mark count -> q bound, from the legend of the paper
       - id: DE_dark_tolerant_vs_parental_NATL2A_24h
         experiment: darkness_darktolerant_coculture_under_1311_natl2a_rnaseq
         timepoint: 24h
@@ -153,6 +163,7 @@ publication:
         logfc_col: 24 hours
         pvalue_threshold: 0.01
         pvalue_asterisk_in_logfc: true
+        asterisk_levels: {3: 0.01}   # mark count -> q bound, from the legend of the paper
     supp_table_4:
       type: csv
       filename: data/Prochlorococcus/papers_and_supp/coe 2024/Supplemental Table 4.csv
@@ -175,6 +186,7 @@ publication:
         logfc_col: 0 hours
         pvalue_threshold: 0.01
         pvalue_asterisk_in_logfc: true
+        asterisk_levels: {3: 0.01}   # mark count -> q bound, from the legend of the paper
       - id: DE_dark_tolerant_vs_parental_ALT_MIT1002_4h
         experiment: darkness_darktolerant_coculture_under_1311_mit1002_rnaseq
         timepoint: 4h
@@ -184,6 +196,7 @@ publication:
         logfc_col: 4 hours
         pvalue_threshold: 0.01
         pvalue_asterisk_in_logfc: true
+        asterisk_levels: {3: 0.01}   # mark count -> q bound, from the legend of the paper
       - id: DE_dark_tolerant_vs_parental_ALT_MIT1002_8h
         experiment: darkness_darktolerant_coculture_under_1311_mit1002_rnaseq
         timepoint: 8h
@@ -193,6 +206,7 @@ publication:
         logfc_col: 8 hours
         pvalue_threshold: 0.01
         pvalue_asterisk_in_logfc: true
+        asterisk_levels: {3: 0.01}   # mark count -> q bound, from the legend of the paper
       - id: DE_dark_tolerant_vs_parental_ALT_MIT1002_13h
         experiment: darkness_darktolerant_coculture_under_1311_mit1002_rnaseq
         timepoint: 13h
@@ -202,6 +216,7 @@ publication:
         logfc_col: 13 hours
         pvalue_threshold: 0.01
         pvalue_asterisk_in_logfc: true
+        asterisk_levels: {3: 0.01}   # mark count -> q bound, from the legend of the paper
       - id: DE_dark_tolerant_vs_parental_ALT_MIT1002_16h
         experiment: darkness_darktolerant_coculture_under_1311_mit1002_rnaseq
         timepoint: 16h
@@ -211,6 +226,7 @@ publication:
         logfc_col: 16 hours
         pvalue_threshold: 0.01
         pvalue_asterisk_in_logfc: true
+        asterisk_levels: {3: 0.01}   # mark count -> q bound, from the legend of the paper
       - id: DE_dark_tolerant_vs_parental_ALT_MIT1002_20h
         experiment: darkness_darktolerant_coculture_under_1311_mit1002_rnaseq
         timepoint: 20h
@@ -220,6 +236,7 @@ publication:
         logfc_col: 20 hours
         pvalue_threshold: 0.01
         pvalue_asterisk_in_logfc: true
+        asterisk_levels: {3: 0.01}   # mark count -> q bound, from the legend of the paper
       - id: DE_dark_tolerant_vs_parental_ALT_MIT1002_24h
         experiment: darkness_darktolerant_coculture_under_1311_mit1002_rnaseq
         timepoint: 24h
@@ -229,6 +246,7 @@ publication:
         logfc_col: 24 hours
         pvalue_threshold: 0.01
         pvalue_asterisk_in_logfc: true
+        asterisk_levels: {3: 0.01}   # mark count -> q bound, from the legend of the paper
     supp_table_3_darktolerant_clusters:
       type: gene_clusters
       name: "NATL2A dark-tolerant strain diel expression clusters"

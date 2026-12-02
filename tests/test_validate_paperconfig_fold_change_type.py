@@ -90,3 +90,18 @@ def test_ordinary_log2_table_does_not_warn(tmp_path):
     for ratios in ([-3.0, 0.2, 25.0], [-3.0, 2.0, 14.0]):  # a near-zero value / small effects
         _, warnings = validate_paperconfig_content(*_config(tmp_path, ratios, "log2"))
         assert _suspect_warnings(warnings) == []
+
+
+def test_asterisk_levels_required_and_checked(tmp_path):
+    ast = {"pvalue_asterisk_in_logfc": True}
+    assert any("'asterisk_levels' is required" in e for e in _analysis_errors(tmp_path, ast))
+    assert not any("'asterisk_levels'" in e
+                   for e in _analysis_errors(tmp_path, {**ast, "asterisk_levels": {1: 0.05, 2: 0.01}}))
+    errs = _analysis_errors(tmp_path, {**ast, "asterisk_levels": {4: 0.05}})
+    assert any("must be an integer mark count 1-3" in e for e in errs)
+    errs = _analysis_errors(tmp_path, {**ast, "asterisk_levels": {1: 1.5}})
+    assert any("must be a number in (0, 1]" in e for e in errs)
+    errs = _analysis_errors(tmp_path, {**ast, "asterisk_levels": {1: 0.01, 2: 0.05}})
+    assert any("must not grow with the mark count" in e for e in errs)
+    errs = _analysis_errors(tmp_path, {"logfc_threshold": 1.0, "asterisk_levels": {1: 0.05}})
+    assert any("'asterisk_levels' needs 'pvalue_asterisk_in_logfc: true'" in e for e in errs)

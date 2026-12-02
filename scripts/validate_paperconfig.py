@@ -295,6 +295,8 @@ CANONICAL_CONDITION_TYPES = CANONICAL_TREATMENT_TYPES | CANONICAL_BACKGROUND_FAC
 VALID_CONTROL_TIMINGS = _load_condition_vocab("Experiment.control_timing")
 VALID_DATA_CAVEATS = _load_condition_vocab("Experiment.data_caveats")
 VALID_FOLD_CHANGE_PROVENANCE = _load_condition_vocab("Experiment.fold_change_provenance")
+# The provenance value every experiment with an asterisk-marked analysis carries.
+MARK_PROVENANCE = "adjusted_p_value_is_significance_mark"
 CAVEAT_ALLOWLIST_PATH = _PROJECT_ROOT / "config" / "data_caveats_unreviewed.yaml"
 
 
@@ -574,6 +576,8 @@ def validate_de_quality(pub: dict, supp: dict, config_path: str = "",
 
     scales: dict[str, set] = {}
     bases: dict[str, set] = {}
+    marks: dict[str, set] = {}  # experiment -> mark counts declared in asterisk_levels
+    asterisk_exps: set[str] = set()
     for table_key, table in (supp or {}).items():
         if not isinstance(table, dict):
             continue
@@ -585,6 +589,12 @@ def validate_de_quality(pub: dict, supp: dict, config_path: str = "",
             exp_key = a["experiment"]
             ctx = f"{config_path} | {table_key} | analysis {a.get('id', '?')}"
             scales.setdefault(exp_key, set()).add(a.get("fold_change_type") or "log2")
+            if a.get("pvalue_asterisk_in_logfc"):
+                asterisk_exps.add(exp_key)
+                levels = a.get("asterisk_levels")
+                if isinstance(levels, dict):
+                    marks.setdefault(exp_key, set()).update(
+                        k for k in levels if isinstance(k, int) and not isinstance(k, bool))
             try:
                 basis = level_basis(a)
             except ValueError as exc:
@@ -633,6 +643,20 @@ def validate_de_quality(pub: dict, supp: dict, config_path: str = "",
                 errors.append(_canonical_field_error(
                     config_path, f"experiments.{key}", "fold_change_provenance", value,
                     VALID_FOLD_CHANGE_PROVENANCE))
+        # adjusted_p_value_is_significance_mark <=> an analysis of the experiment reads
+        # significance from asterisks; its data_notes then names every mark it declares.
+        tagged = MARK_PROVENANCE in (provenance or [])
+        if key in asterisk_exps and not tagged:
+            errors.append(f"{ctx} | an analysis reads significance from asterisks "
+                          f"(pvalue_asterisk_in_logfc); add fold_change_provenance: [{MARK_PROVENANCE}]")
+        if tagged and key not in asterisk_exps:
+            errors.append(f"{ctx} | fold_change_provenance {MARK_PROVENANCE} set, but no "
+                          f"analysis of this experiment has pvalue_asterisk_in_logfc")
+        if key in asterisk_exps and note:
+            missing = [m for m in sorted(marks.get(key, ())) if "*" * m not in str(note)]
+            if missing:
+                errors.append(f"{ctx} | data_notes must say what each asterisk_levels mark means; "
+                              f"no {', '.join('*' * m for m in missing)} in it")
         if caveats and not note:
             errors.append(f"{ctx} | data_caveats set without data_notes")
         if provenance and not note:
@@ -720,6 +744,38 @@ def _canonical_organism_error(config_path: str, context: str, value: str, allowe
         f"{config_path} | {context} | organism '{value}' is not in the canonical list | "
         f"allowed: {sorted_allowed}"
     )
+
+
+def _asterisk_levels_errors(aid: str, analysis: dict) -> list[str]:
+    """``asterisk_levels`` = ``{mark count: q bound}``, required with pvalue_asterisk_in_logfc.
+
+    Each key is a number of asterisks (1-3) the table prints, each value the q (adjusted
+    p) bound the paper's legend gives that mark, in (0, 1]. A mark whose legend gives no
+    q bound is left out (its edges then carry no adjusted_p_value_below).
+    """
+    errors: list[str] = []
+    levels = analysis.get("asterisk_levels")
+    if not analysis.get("pvalue_asterisk_in_logfc"):
+        if levels is not None:
+            errors.append(f"{aid}: 'asterisk_levels' needs 'pvalue_asterisk_in_logfc: true'")
+        return errors
+    if levels is None:
+        errors.append(f"{aid}: 'asterisk_levels' is required with 'pvalue_asterisk_in_logfc' "
+                      f"(mark count -> the q bound the paper's legend gives it, e.g. {{1: 0.05, 2: 0.01}})")
+        return errors
+    if not isinstance(levels, dict) or not levels:
+        errors.append(f"{aid}: 'asterisk_levels' must be a non-empty mapping of mark count to q bound")
+        return errors
+    for k, v in levels.items():
+        if not isinstance(k, int) or isinstance(k, bool) or not 1 <= k <= 3:
+            errors.append(f"{aid}: 'asterisk_levels' key {k!r} must be an integer mark count 1-3")
+        if not isinstance(v, (int, float)) or isinstance(v, bool) or not 0 < v <= 1:
+            errors.append(f"{aid}: 'asterisk_levels' bound {v!r} for mark {k!r} must be a number in (0, 1]")
+    bounds = [levels[k] for k in sorted(levels) if isinstance(k, int)
+              and isinstance(levels[k], (int, float)) and not isinstance(levels[k], bool)]
+    if any(b2 > b1 for b1, b2 in zip(bounds, bounds[1:])):
+        errors.append(f"{aid}: 'asterisk_levels' bounds must not grow with the mark count, got {levels}")
+    return errors
 
 
 def _canonical_field_error(config_path: str, context: str, field: str, value: str, allowed: set) -> str:
@@ -2304,6 +2360,7 @@ def validate_paperconfig_content(
                     errors.append(f"{aid}: 'asterisk_min_level' must be a positive integer, got {asterisk_min_level}")
                 if not pvalue_asterisk:
                     errors.append(f"{aid}: 'asterisk_min_level' needs 'pvalue_asterisk_in_logfc: true'")
+            errors.extend(_asterisk_levels_errors(aid, analysis))
 
             # Validate fold_change_type
             fold_change_type = analysis.get("fold_change_type")

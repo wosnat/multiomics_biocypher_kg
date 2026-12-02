@@ -390,7 +390,9 @@ docker compose down deploy app  # release the Neo4j lock
 docker compose up -d --build
 ```
 
-Rebuild takes ~30 min. Proceed to step 8 in parallel.
+Rebuild takes ~30 min. Proceed to step 8 in parallel, but **not the full unit suite** — the build uses
+~22 GB and the two together OOM the box (CLAUDE.md → Docker Pipeline Stages → Memory). Run targeted test
+files only until deploy is up.
 
 ## Step 8 — Verify gene-ID resolution + update KG-validity / snapshot tests
 

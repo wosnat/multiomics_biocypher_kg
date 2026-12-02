@@ -24,12 +24,13 @@ publication:
         -Fe sampled at 48h vs +Fe sampled at 24h (exponential), because the 48h +Fe array hybridized
         poorly (p. 1582) - not matched.
       data_notes: >-
-        The table marks q < 0.01 with an absolute log2 fold change above 1 with ** and q < 0.01 with a
-        smaller fold change with *, and reports no q-values. The KG follows the paper (** = significant)
-        and stores adjusted_p_value as a stand-in: 0.01 on ** genes and 1.0 on every other gene,
-        including the * genes (q < 0.01). It is not a measured p-value: filter on significant or
-        expression_status instead.
+        The table marks q < 0.01 with an absolute log2 fold change above 1 with ** and q < 0.01 with
+        a smaller fold change with *, and reports no q-values. The KG follows the paper (** =
+        significant). Both marks carry adjusted_p_value_below 0.01: * genes pass the q cutoff and
+        are not significant only because their fold change is small. Unmarked genes carry
+        significance_mark 0. adjusted_p_value is absent; filter on significant or expression_status.
       data_caveats: []
+      fold_change_provenance: [adjusted_p_value_is_significance_mark]
       data_caveats_reviewed_on: "2026-11-19"
     iron_rescue_med4_microarray:
       name: MED4 Iron rescue - after vs before iron re-addition (MED4) (MICROARRAY)
@@ -53,12 +54,13 @@ publication:
         -Fe cultures before rescue, sampled at 48h (nutrient_limited, iron-starved). Within-culture
         before/after comparison, no parallel untreated control at 70h.
       data_notes: >-
-        The table marks q < 0.01 with an absolute log2 fold change above 1 with ** and q < 0.01 with a
-        smaller fold change with *, and reports no q-values. The KG follows the paper (** = significant)
-        and stores adjusted_p_value as a stand-in: 0.01 on ** genes and 1.0 on every other gene,
-        including the * genes (q < 0.01). It is not a measured p-value: filter on significant or
-        expression_status instead.
+        The table marks q < 0.01 with an absolute log2 fold change above 1 with ** and q < 0.01 with
+        a smaller fold change with *, and reports no q-values. The KG follows the paper (** =
+        significant). Both marks carry adjusted_p_value_below 0.01: * genes pass the q cutoff and
+        are not significant only because their fold change is small. Unmarked genes carry
+        significance_mark 0. adjusted_p_value is absent; filter on significant or expression_status.
       data_caveats: []
+      fold_change_provenance: [adjusted_p_value_is_significance_mark]
       data_caveats_reviewed_on: "2026-11-19"
     iron_iron_starvation_mit9313_mit9313_microarray:
       name: MIT9313 Iron starvation (MIT9313) vs Iron-replete control (MIT9313) (MICROARRAY)
@@ -76,12 +78,13 @@ publication:
       light_intensity: 20 umol photons m-2 s-1
       table_scope: significant_any_timepoint
       data_notes: >-
-        The table marks q < 0.01 with an absolute log2 fold change above 1 with ** and q < 0.01 with a
-        smaller fold change with *, and reports no q-values. The KG follows the paper (** = significant)
-        and stores adjusted_p_value as a stand-in: 0.01 on ** genes and 1.0 on every other gene,
-        including the * genes (q < 0.01). It is not a measured p-value: filter on significant or
-        expression_status instead.
+        The table marks q < 0.01 with an absolute log2 fold change above 1 with ** and q < 0.01 with
+        a smaller fold change with *, and reports no q-values. The KG follows the paper (** =
+        significant). Both marks carry adjusted_p_value_below 0.01: * genes pass the q cutoff and
+        are not significant only because their fold change is small. Unmarked genes carry
+        significance_mark 0. adjusted_p_value is absent; filter on significant or expression_status.
       data_caveats: []
+      fold_change_provenance: [adjusted_p_value_is_significance_mark]
       data_caveats_reviewed_on: "2026-11-19"
     iron_rescue_mit9313_microarray:
       name: MIT9313 Iron rescue - after vs before iron re-addition (MIT9313) (MICROARRAY)
@@ -105,12 +108,13 @@ publication:
         -Fe cultures before rescue, sampled at 53h (nutrient_limited, iron-starved). Within-culture
         before/after comparison, no parallel untreated control at 72h.
       data_notes: >-
-        The table marks q < 0.01 with an absolute log2 fold change above 1 with ** and q < 0.01 with a
-        smaller fold change with *, and reports no q-values. The KG follows the paper (** = significant)
-        and stores adjusted_p_value as a stand-in: 0.01 on ** genes and 1.0 on every other gene,
-        including the * genes (q < 0.01). It is not a measured p-value: filter on significant or
-        expression_status instead.
+        The table marks q < 0.01 with an absolute log2 fold change above 1 with ** and q < 0.01 with
+        a smaller fold change with *, and reports no q-values. The KG follows the paper (** =
+        significant). Both marks carry adjusted_p_value_below 0.01: * genes pass the q cutoff and
+        are not significant only because their fold change is small. Unmarked genes carry
+        significance_mark 0. adjusted_p_value is absent; filter on significant or expression_status.
       data_caveats: []
+      fold_change_provenance: [adjusted_p_value_is_significance_mark]
       data_caveats_reviewed_on: "2026-11-19"
   supplementary_materials:
     med4_iron_response_clusters:
@@ -176,6 +180,7 @@ publication:
         pvalue_threshold: 0.01
         logfc_threshold: 1.0
         pvalue_asterisk_in_logfc: true
+        asterisk_levels: {1: 0.01, 2: 0.01}   # mark count -> q bound, from the legend of the paper
         asterisk_min_level: 2   # single * = q < 0.01 with fold < 2; the paper requires q < 0.01 and |log2FC| > 1 (**)
       - id: DE_iron_starvation_vs_replete_MED4_24h
         experiment: iron_iron_starvation_med4_med4_microarray_light
@@ -187,6 +192,7 @@ publication:
         pvalue_threshold: 0.01
         logfc_threshold: 1.0
         pvalue_asterisk_in_logfc: true
+        asterisk_levels: {1: 0.01, 2: 0.01}   # mark count -> q bound, from the legend of the paper
         asterisk_min_level: 2   # single * = q < 0.01 with fold < 2; the paper requires q < 0.01 and |log2FC| > 1 (**)
       - id: DE_iron_starvation_vs_replete_MED4_48h
         experiment: iron_iron_starvation_med4_med4_microarray_light
@@ -198,6 +204,7 @@ publication:
         pvalue_threshold: 0.01
         logfc_threshold: 1.0
         pvalue_asterisk_in_logfc: true
+        asterisk_levels: {1: 0.01, 2: 0.01}   # mark count -> q bound, from the legend of the paper
         asterisk_min_level: 2   # single * = q < 0.01 with fold < 2; the paper requires q < 0.01 and |log2FC| > 1 (**)
       - id: DE_iron_rescue_MED4
         experiment: iron_rescue_med4_microarray
@@ -209,6 +216,7 @@ publication:
         pvalue_threshold: 0.01
         logfc_threshold: 1.0
         pvalue_asterisk_in_logfc: true
+        asterisk_levels: {1: 0.01, 2: 0.01}   # mark count -> q bound, from the legend of the paper
         asterisk_min_level: 2   # single * = q < 0.01 with fold < 2; the paper requires q < 0.01 and |log2FC| > 1 (**)
     supp_table_2:
       type: csv
@@ -229,6 +237,7 @@ publication:
         pvalue_threshold: 0.01
         logfc_threshold: 1.0
         pvalue_asterisk_in_logfc: true
+        asterisk_levels: {1: 0.01, 2: 0.01}   # mark count -> q bound, from the legend of the paper
         asterisk_min_level: 2   # single * = q < 0.01 with fold < 2; the paper requires q < 0.01 and |log2FC| > 1 (**)
       - id: DE_iron_starvation_vs_replete_MIT9313_28h
         experiment: iron_iron_starvation_mit9313_mit9313_microarray
@@ -240,6 +249,7 @@ publication:
         pvalue_threshold: 0.01
         logfc_threshold: 1.0
         pvalue_asterisk_in_logfc: true
+        asterisk_levels: {1: 0.01, 2: 0.01}   # mark count -> q bound, from the legend of the paper
         asterisk_min_level: 2   # single * = q < 0.01 with fold < 2; the paper requires q < 0.01 and |log2FC| > 1 (**)
       - id: DE_iron_starvation_vs_replete_MIT9313_53h
         experiment: iron_iron_starvation_mit9313_mit9313_microarray
@@ -251,6 +261,7 @@ publication:
         pvalue_threshold: 0.01
         logfc_threshold: 1.0
         pvalue_asterisk_in_logfc: true
+        asterisk_levels: {1: 0.01, 2: 0.01}   # mark count -> q bound, from the legend of the paper
         asterisk_min_level: 2   # single * = q < 0.01 with fold < 2; the paper requires q < 0.01 and |log2FC| > 1 (**)
       - id: DE_iron_rescue_MIT9313
         experiment: iron_rescue_mit9313_microarray
@@ -262,4 +273,5 @@ publication:
         pvalue_threshold: 0.01
         logfc_threshold: 1.0
         pvalue_asterisk_in_logfc: true
+        asterisk_levels: {1: 0.01, 2: 0.01}   # mark count -> q bound, from the legend of the paper
         asterisk_min_level: 2   # single * = q < 0.01 with fold < 2; the paper requires q < 0.01 and |log2FC| > 1 (**)
