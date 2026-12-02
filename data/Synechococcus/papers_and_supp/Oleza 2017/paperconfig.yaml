@@ -72,7 +72,9 @@ publication:
         Table S5A fold changes are 87 percent negative, median -1.20 (log2 -0.26), while the paper reports no
         major protein category differences and only a small number of changed proteins. Every published fold
         change sits a constant 0.115 log2 below the ratio of the tabulated mean peak areas (SD 0.01, 1050
-        proteins), so an unshown global scaling was applied. P below 0.05 marks 197 proteins, 178 of them down.
+        proteins), so an unshown global scaling was applied. P below 0.05 marks 216 proteins, 196 of them down.
+        The KG reads fold change and p at full precision from the xlsx (build_oleza2017_modified_csv.py); the
+        published CSV export rounds them to 2 decimals.
       data_caveats_reviewed_on: "2026-11-19"
 
     # Table S7: R. pomeroyi DSS-3 cellular proteome — coculture in natural seawater (10 days)
@@ -100,11 +102,11 @@ publication:
       table_scope: all_detected_genes
       table_scope_detail: "All 1724 R. pomeroyi proteins detected in seawater mono-culture and/or co-culture with Synechococcus"
       data_caveats: []
-      fold_change_provenance: [significance_rule_differs_from_paper]
+      fold_change_provenance: []
       data_notes: >-
-        Table S7 own Significant (+) column, the Perseus FDR plus fold (s0) call, marks 263 proteins. The KG
-        call is q 0.05 or below from the Student t-test q-value column, 295 proteins: 32 more, all with abs
-        fold change 3.8 or less.
+        The KG call (q-value 0.05 or below) marks the same 263 proteins as the Significant (+) column of
+        Table S7, which is q below 0.05. Fold change and q are read at full precision from the xlsx
+        (build_oleza2017_modified_csv.py); the published CSV export rounds them to 2 decimals.
       data_caveats_reviewed_on: "2026-11-19"
 
   supplementary_materials:
@@ -147,7 +149,7 @@ publication:
     # 1050 proteins, 4 header rows (skip_rows: 3)
     supp_table_s5a:
       type: csv
-      filename: "data/Synechococcus/papers_and_supp/Oleza 2017/table s5a 41564_2017_BFnmicrobiol2017100_MOESM6_ESM.csv"
+      filename: "data/Synechococcus/papers_and_supp/Oleza 2017/table s5a 41564_2017_BFnmicrobiol2017100_MOESM6_ESM_modified.csv"   # full-precision fold change and p / q: build_oleza2017_modified_csv.py
       skip_rows: 3
       organism: "Synechococcus WH7803"
       id_columns:
@@ -178,7 +180,7 @@ publication:
     # 1724 proteins, 4 header rows (skip_rows: 3), gene IDs in "Annotation reference" col (SPO####)
     supp_table_s7:
       type: csv
-      filename: "data/Synechococcus/papers_and_supp/Oleza 2017/table s7 41564_2017_BFnmicrobiol2017100_MOESM8_ESM.csv"
+      filename: "data/Synechococcus/papers_and_supp/Oleza 2017/table s7 41564_2017_BFnmicrobiol2017100_MOESM8_ESM_modified.csv"   # full-precision fold change and p / q: build_oleza2017_modified_csv.py
       skip_rows: 3
       organism: "Ruegeria pomeroyi DSS-3"
       id_columns:

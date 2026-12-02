@@ -1,0 +1,17 @@
+Resolution report: Martiny 2006 / supp_table_2
+Source: 01301table_2_modified.csv
+name_col: ORF
+id_columns: ['ORF']
+
+Total rows with IDs: 177
+Resolved: 176 (99.4%)
+Unresolved: 1
+
+Resolution method breakdown:
+  empty: 1
+  locus_tag:ORF: 156
+  tier1:ORF: 20
+  unresolved: 1
+
+Unresolved rows (1):
+  row 44: raw_id='PMT1210'  reason=unresolved  [ORF='PMT1210']

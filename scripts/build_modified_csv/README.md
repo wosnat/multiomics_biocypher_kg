@@ -47,3 +47,9 @@ uv run python scripts/build_modified_csv/build_moreno2023_modified_csv.py
 ```
 
 Pointers: [memory feedback note on the convention](../../../.claude/projects/-home-osnat-github-multiomics-biocypher-kg/memory/feedback_csv_modified_suffix.md).
+| Steglich 2006 | `build_steglich2006_modified_csv.py` | Table S1 rebuilt from `suppltable1.pdf` (pdfplumber): signed linear ratios, `*` = the paper's blue bold (>=2-fold and FDR <= 0.05); the old hand-made CSV marked \|ratio\| >= 2 only and differed on ~40 genes |
+| Oleza 2017 | `build_oleza2017_modified_csv.py` | Tables S5A + S7: fold change and p / q restored to full precision from the xlsx (the CSV export kept the 2-decimal display, so rounded 0.05 passed `<= 0.05`) |
+| Martiny 2006 | `build_martiny2006_modified_csv.py` | Table 2 (MIT9313): drops PMT0508 (footnote 1: cross-hybridization, no qPCR response) and the footer rows |
+| Thompson 2011 | `build_thompson2011_modified_csv.py` | Supp. Table 2: restores one `**` the PDF extractor missed (P9313_13381, 16 h) |
+| Al-Hosani 2015 | `build_alhosani2015_modified_csv.py` | DESeq table: log2 fold change +-Inf (shown as Inf / `#NAME?`) -> +-10, the paper's Table 4 convention |
+| Kujawinski 2023 | `build_kujawinski2023_modified_csv.py` | extracellular values with extraction efficiency < 1% -> `not_quantifiable` (a `missing_values` token: no edge); Table S2 copy without the intracellular "not available" row |

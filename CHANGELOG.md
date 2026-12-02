@@ -231,6 +231,29 @@ tag with nothing logged.
   significant, now with their bound. Of 93,015 edges, 18,573 are marked: 17,776 significant,
   797 marked but not the paper's call (Tolonen 657, Thompson 140). Legends, experiment
   ids and per-experiment counts: `docs/kg-changes/asterisk-significance-marks.md`.
+- Corrections from a review of every paper's tables against its original files (2026-12-02):
+  - Steglich 2006 (10.1128/JB.01097-06): the KG read a hand-made table whose `*` marked every ratio
+    of 2-fold or more; the paper marks significance (2-fold and FDR <= 0.05) in bold. Table S1 is now
+    read from the PDF: significant values per condition HL 174 -> 159, WL 72 -> 73, BL 104 -> 102,
+    RL 25 -> 9, GL 2 -> 1, DCMU 9 -> 4; about 40 genes the old table had and the paper does not are
+    gone, and 40 it lacked are in (e.g. PMM1462, down in green light).
+  - Oleza 2017 (10.1038/nmicrobiol.2017.100): Tables S5A and S7 had been exported at 2-decimal
+    display precision, so q or p printed as 0.05 passed `<= 0.05`. Read at full precision: *R. pomeroyi*
+    S7 295 -> 263 significant (the paper's own call; the `significance_rule_differs_from_paper` tag is
+    removed), *Synechococcus* WH7803 S5A 231 -> 216.
+  - Aharonovich 2016: the two HOT1A3 tables used q < 0.01; the paper uses q < 0.05 (and 2-fold), as
+    its *Prochlorococcus* tables already did. Significant edges 367 -> 403 and 112 -> 138.
+  - Martiny 2006: PMT0508 (pstS1) is no longer significantly up in MIT9313; the table's footnote
+    attributes its signal to cross-hybridization, and the authors' qPCR showed no response.
+  - Thompson 2011: one `**` lost in the PDF extraction restored (P9313_13381 at 16 h, significant).
+  - Al-Hosani 2015: 17 genes with an infinite fold change (no reads in one arm) now have edges, at
+    +-10 log2 as the paper's Table 4 writes them; two are among its 627 DE genes.
+  - Kujawinski 2023: extracellular concentrations of metabolites with extraction efficiency below 1%
+    are withheld (the paper does not report them; 16 nonzero values); detection flags stay. Oxidized
+    glutathione no longer reads intracellular not detected (the paper: not available).
+  - Notes only: Lindell 2007 `table_scope` is `significant_any_timepoint` and says only increases
+    were marked; Doron 2016 points to the per-time-point calls in its Tables S9-S12; Domínguez 2017
+    says its p column is unadjusted; Moreno 2023's t-test is paired where the workbook shows it.
 - Three experiment pairs that shared one `name` have distinct names (Hennon 2017 EZ55, Aharonovich
   2016 MIT9313, Biller 2018 NATL2A). Ids unchanged.
 

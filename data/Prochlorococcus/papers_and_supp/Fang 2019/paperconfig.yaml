@@ -30,7 +30,8 @@ publication:
         vDOM).
       data_notes: >-
         The source table marks significant genes with * (adjusted p < 0.1 and an absolute log2 fold
-        change above 1) and reports no p-values. Marked genes are significant and carry
+        change of at least 1: the main text says 2-fold or more, the legend says above 1; 10 marked
+        values read exactly 1.00) and reports no p-values. Marked genes are significant and carry
         significance_mark 1 and adjusted_p_value_below 0.1; unmarked genes carry significance_mark
         0. adjusted_p_value is absent; filter on significant or expression_status.
       data_caveats: []

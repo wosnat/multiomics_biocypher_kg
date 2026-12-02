@@ -50,8 +50,8 @@ publication:
       table_scope: all_detected_genes
       design_notes: >-
         adjusted_p_value on these edges is the unadjusted p-value reported by the paper (no
-        multiple-testing correction). The p-values are one-tailed (half the two-tailed value)
-        from an unpaired Student t-test.
+        multiple-testing correction). The p-values are one-tailed Student t-test values; where the
+        workbook keeps its formulas (the WH8102 sheet of Table S2, T.TEST type 1) the test is paired.
       data_caveats: []
       data_caveats_reviewed_on: "2026-11-19"
     light_high_glucose_med4_proteomics:
@@ -76,8 +76,8 @@ publication:
       table_scope: all_detected_genes
       design_notes: >-
         adjusted_p_value on these edges is the unadjusted p-value reported by the paper (no
-        multiple-testing correction). The p-values are one-tailed (half the two-tailed value)
-        from an unpaired Student t-test.
+        multiple-testing correction). The p-values are one-tailed Student t-test values; where the
+        workbook keeps its formulas (the WH8102 sheet of Table S2, T.TEST type 1) the test is paired.
       data_caveats: []
       data_caveats_reviewed_on: "2026-11-19"
     dark_low_glucose_med4_proteomics:
@@ -102,8 +102,8 @@ publication:
       table_scope: all_detected_genes
       design_notes: >-
         adjusted_p_value on these edges is the unadjusted p-value reported by the paper (no
-        multiple-testing correction). The p-values are one-tailed (half the two-tailed value)
-        from an unpaired Student t-test.
+        multiple-testing correction). The p-values are one-tailed Student t-test values; where the
+        workbook keeps its formulas (the WH8102 sheet of Table S2, T.TEST type 1) the test is paired.
       data_caveats: []
       data_caveats_reviewed_on: "2026-11-19"
     dark_high_glucose_med4_proteomics:
@@ -128,8 +128,8 @@ publication:
       table_scope: all_detected_genes
       design_notes: >-
         adjusted_p_value on these edges is the unadjusted p-value reported by the paper (no
-        multiple-testing correction). The p-values are one-tailed (half the two-tailed value)
-        from an unpaired Student t-test.
+        multiple-testing correction). The p-values are one-tailed Student t-test values; where the
+        workbook keeps its formulas (the WH8102 sheet of Table S2, T.TEST type 1) the test is paired.
       data_caveats: []
       data_caveats_reviewed_on: "2026-11-19"
 
@@ -156,8 +156,8 @@ publication:
       table_scope: all_detected_genes
       design_notes: >-
         adjusted_p_value on these edges is the unadjusted p-value reported by the paper (no
-        multiple-testing correction). The p-values are one-tailed (half the two-tailed value)
-        from an unpaired Student t-test.
+        multiple-testing correction). The p-values are one-tailed Student t-test values; where the
+        workbook keeps its formulas (the WH8102 sheet of Table S2, T.TEST type 1) the test is paired.
       data_caveats: []
       data_caveats_reviewed_on: "2026-11-19"
     light_high_glucose_ss120_proteomics:
@@ -182,8 +182,8 @@ publication:
       table_scope: all_detected_genes
       design_notes: >-
         adjusted_p_value on these edges is the unadjusted p-value reported by the paper (no
-        multiple-testing correction). The p-values are one-tailed (half the two-tailed value)
-        from an unpaired Student t-test.
+        multiple-testing correction). The p-values are one-tailed Student t-test values; where the
+        workbook keeps its formulas (the WH8102 sheet of Table S2, T.TEST type 1) the test is paired.
       data_caveats: [fold_change_inflated_at_low_counts]
       data_notes: >-
         8 proteins have abs log2FC above 5 (5 not significant, max 6.24); in 4 of them the lower arm
@@ -212,8 +212,8 @@ publication:
       table_scope: all_detected_genes
       design_notes: >-
         adjusted_p_value on these edges is the unadjusted p-value reported by the paper (no
-        multiple-testing correction). The p-values are one-tailed (half the two-tailed value)
-        from an unpaired Student t-test.
+        multiple-testing correction). The p-values are one-tailed Student t-test values; where the
+        workbook keeps its formulas (the WH8102 sheet of Table S2, T.TEST type 1) the test is paired.
       data_caveats: []
       data_caveats_reviewed_on: "2026-11-19"
     dark_high_glucose_ss120_proteomics:
@@ -238,8 +238,8 @@ publication:
       table_scope: all_detected_genes
       design_notes: >-
         adjusted_p_value on these edges is the unadjusted p-value reported by the paper (no
-        multiple-testing correction). The p-values are one-tailed (half the two-tailed value)
-        from an unpaired Student t-test.
+        multiple-testing correction). The p-values are one-tailed Student t-test values; where the
+        workbook keeps its formulas (the WH8102 sheet of Table S2, T.TEST type 1) the test is paired.
       data_caveats: [fold_change_inflated_at_low_counts]
       data_notes: >-
         14 proteins have abs log2FC above 5 (10 not significant, max 9.98); in 9 of them the lower arm
@@ -482,8 +482,8 @@ publication:
       table_scope: all_detected_genes
       design_notes: >-
         adjusted_p_value on these edges is the unadjusted p-value reported by the paper (no
-        multiple-testing correction). The p-values are one-tailed (half the two-tailed value)
-        from an unpaired Student t-test.
+        multiple-testing correction). The p-values are one-tailed Student t-test values; where the
+        workbook keeps its formulas (the WH8102 sheet of Table S2, T.TEST type 1) the test is paired.
       data_caveats: []
       data_caveats_reviewed_on: "2026-11-19"
     light_high_glucose_bl107_proteomics:
@@ -508,8 +508,8 @@ publication:
       table_scope: all_detected_genes
       design_notes: >-
         adjusted_p_value on these edges is the unadjusted p-value reported by the paper (no
-        multiple-testing correction). The p-values are one-tailed (half the two-tailed value)
-        from an unpaired Student t-test.
+        multiple-testing correction). The p-values are one-tailed Student t-test values; where the
+        workbook keeps its formulas (the WH8102 sheet of Table S2, T.TEST type 1) the test is paired.
       data_caveats: []
       data_caveats_reviewed_on: "2026-11-19"
     dark_low_glucose_bl107_proteomics:
@@ -534,8 +534,8 @@ publication:
       table_scope: all_detected_genes
       design_notes: >-
         adjusted_p_value on these edges is the unadjusted p-value reported by the paper (no
-        multiple-testing correction). The p-values are one-tailed (half the two-tailed value)
-        from an unpaired Student t-test.
+        multiple-testing correction). The p-values are one-tailed Student t-test values; where the
+        workbook keeps its formulas (the WH8102 sheet of Table S2, T.TEST type 1) the test is paired.
       data_caveats: []
       data_caveats_reviewed_on: "2026-11-19"
     dark_high_glucose_bl107_proteomics:
@@ -560,8 +560,8 @@ publication:
       table_scope: all_detected_genes
       design_notes: >-
         adjusted_p_value on these edges is the unadjusted p-value reported by the paper (no
-        multiple-testing correction). The p-values are one-tailed (half the two-tailed value)
-        from an unpaired Student t-test.
+        multiple-testing correction). The p-values are one-tailed Student t-test values; where the
+        workbook keeps its formulas (the WH8102 sheet of Table S2, T.TEST type 1) the test is paired.
       data_caveats: []
       data_caveats_reviewed_on: "2026-11-19"
 
@@ -714,8 +714,8 @@ publication:
       table_scope: all_detected_genes
       design_notes: >-
         adjusted_p_value on these edges is the unadjusted p-value reported by the paper (no
-        multiple-testing correction). The p-values are one-tailed (half the two-tailed value)
-        from an unpaired Student t-test.
+        multiple-testing correction). The p-values are one-tailed Student t-test values; where the
+        workbook keeps its formulas (the WH8102 sheet of Table S2, T.TEST type 1) the test is paired.
       data_caveats: []
       data_caveats_reviewed_on: "2026-11-19"
     light_high_glucose_marino_in_ss120_proteomics:
@@ -742,8 +742,8 @@ publication:
       table_scope: all_detected_genes
       design_notes: >-
         adjusted_p_value on these edges is the unadjusted p-value reported by the paper (no
-        multiple-testing correction). The p-values are one-tailed (half the two-tailed value)
-        from an unpaired Student t-test.
+        multiple-testing correction). The p-values are one-tailed Student t-test values; where the
+        workbook keeps its formulas (the WH8102 sheet of Table S2, T.TEST type 1) the test is paired.
       data_caveats: []
       data_caveats_reviewed_on: "2026-11-19"
     dark_low_glucose_marino_in_ss120_proteomics:
@@ -770,8 +770,8 @@ publication:
       table_scope: all_detected_genes
       design_notes: >-
         adjusted_p_value on these edges is the unadjusted p-value reported by the paper (no
-        multiple-testing correction). The p-values are one-tailed (half the two-tailed value)
-        from an unpaired Student t-test.
+        multiple-testing correction). The p-values are one-tailed Student t-test values; where the
+        workbook keeps its formulas (the WH8102 sheet of Table S2, T.TEST type 1) the test is paired.
       data_caveats: []
       data_caveats_reviewed_on: "2026-11-19"
     dark_high_glucose_marino_in_ss120_proteomics:
@@ -798,8 +798,8 @@ publication:
       table_scope: all_detected_genes
       design_notes: >-
         adjusted_p_value on these edges is the unadjusted p-value reported by the paper (no
-        multiple-testing correction). The p-values are one-tailed (half the two-tailed value)
-        from an unpaired Student t-test.
+        multiple-testing correction). The p-values are one-tailed Student t-test values; where the
+        workbook keeps its formulas (the WH8102 sheet of Table S2, T.TEST type 1) the test is paired.
       data_caveats: [fold_change_inflated_at_low_counts]
       data_notes: >-
         19 proteins have abs log2FC above 5 (11 not significant, max 9.45); in 7 of them the lower arm
