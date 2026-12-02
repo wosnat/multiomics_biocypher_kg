@@ -576,6 +576,22 @@ papers. Zero-count fold-change magnitudes stay under KG semantics.
       Fuszard 2012 NATL2A). Kept "for now" with `fold_change_provenance: computed_by_kg`; strict B would
       load the published values instead. → spec §1
 
+- [ ] **Resolve DE rows through the other `id_columns` when `name_col` is empty (paper review, 2026-12-02).**
+      Step 4 resolves only `name_col`; a row whose `name_col` cell is empty is dropped even when another
+      declared id column names the gene. Biller 2018 Table S2: 23 rows (45 marked cells) have no `NCBI ID_3`
+      but a Cyanorak `NCBI ID` (NATL2_01001 -> PMN2A_1418) or `NCBI ID_2`; Coe 2024 Table 2: 21 rows (46 marked
+      cells). Fix in `resolve_paper_ids` (fall back to the other `id_columns`), then steps 4 + rebuild and count
+      the recovered edges.
+
+- [ ] **Fang 2019: 238 of 665 rows unresolved (paper review, 2026-12-02).** 197 are `PMT2xxx` ids (e.g. PMT2286,
+      PMT1222) absent from MIT9313 `gene_id_mapping.json`, 35 are RNAs; 664 of 1,497 marked cells never reach
+      the KG. Run `/check-gene-ids "Fang 2019"` and `/fix-gene-ids`.
+
+- [ ] **Ford 2021: record the Fig. 1 structural-relative star (optional).** The Fig. 1 caption marks SBP clusters
+      with a structural relative (`*`); `build_ford2021_sbp_classes.py` drops it, so every `sbp_predicted_substrate`
+      reads as equally unvalidated. Possible `substrate_basis` (`structural_relative` | `annotation_only`) per
+      cluster from Fig. 1 cross-checked with Table 1; the starred clusters are only in the figure image.
+
 ## Explorer / MCP coordination
 
 - [ ] **KEGG KO catalogue as a `KeggKoCatalog` node (open-items spec X4 / K4, after alpha.10).**

@@ -21,7 +21,7 @@ publication:
       table_scope: filtered_subset
       table_scope_detail: Genes significant in any of 6 light conditions, all conditions in single table
       data_notes: >-
-        The source table marks significant expression ratios with * (FDR <= 0.05 and at least
+        The source table prints significant expression ratios in blue bold, read as * (FDR <= 0.05 and at least
         2-fold) and reports no p-values. Marked genes are significant and carry significance_mark 1
         and adjusted_p_value_below 0.05; unmarked genes carry significance_mark 0. adjusted_p_value
         is absent; filter on significant or expression_status.
@@ -46,7 +46,7 @@ publication:
       table_scope: filtered_subset
       table_scope_detail: Genes significant in any of 6 light conditions, all conditions in single table
       data_notes: >-
-        The source table marks significant expression ratios with * (FDR <= 0.05 and at least
+        The source table prints significant expression ratios in blue bold, read as * (FDR <= 0.05 and at least
         2-fold) and reports no p-values. Marked genes are significant and carry significance_mark 1
         and adjusted_p_value_below 0.05; unmarked genes carry significance_mark 0. adjusted_p_value
         is absent; filter on significant or expression_status.
@@ -71,7 +71,7 @@ publication:
       table_scope: filtered_subset
       table_scope_detail: Genes significant in any of 6 light conditions, all conditions in single table
       data_notes: >-
-        The source table marks significant expression ratios with * (FDR <= 0.05 and at least
+        The source table prints significant expression ratios in blue bold, read as * (FDR <= 0.05 and at least
         2-fold) and reports no p-values. Marked genes are significant and carry significance_mark 1
         and adjusted_p_value_below 0.05; unmarked genes carry significance_mark 0. adjusted_p_value
         is absent; filter on significant or expression_status.
@@ -96,7 +96,7 @@ publication:
       table_scope: filtered_subset
       table_scope_detail: Genes significant in any of 6 light conditions, all conditions in single table
       data_notes: >-
-        The source table marks significant expression ratios with * (FDR <= 0.05 and at least
+        The source table prints significant expression ratios in blue bold, read as * (FDR <= 0.05 and at least
         2-fold) and reports no p-values. Marked genes are significant and carry significance_mark 1
         and adjusted_p_value_below 0.05; unmarked genes carry significance_mark 0. adjusted_p_value
         is absent; filter on significant or expression_status.
@@ -121,7 +121,7 @@ publication:
       table_scope: filtered_subset
       table_scope_detail: Genes significant in any of 6 light conditions, all conditions in single table
       data_notes: >-
-        The source table marks significant expression ratios with * (FDR <= 0.05 and at least
+        The source table prints significant expression ratios in blue bold, read as * (FDR <= 0.05 and at least
         2-fold) and reports no p-values. Marked genes are significant and carry significance_mark 1
         and adjusted_p_value_below 0.05; unmarked genes carry significance_mark 0. adjusted_p_value
         is absent; filter on significant or expression_status.
@@ -146,7 +146,7 @@ publication:
       table_scope: filtered_subset
       table_scope_detail: Genes significant in any of 6 light conditions, all conditions in single table
       data_notes: >-
-        The source table marks significant expression ratios with * (FDR <= 0.05 and at least
+        The source table prints significant expression ratios in blue bold, read as * (FDR <= 0.05 and at least
         2-fold) and reports no p-values. Marked genes are significant and carry significance_mark 1
         and adjusted_p_value_below 0.05; unmarked genes carry significance_mark 0. adjusted_p_value
         is absent; filter on significant or expression_status.
@@ -156,7 +156,8 @@ publication:
   supplementary_materials:
     supp_table_s1:
       type: csv
-      filename: data/Prochlorococcus/papers_and_supp/steglich 2006/supp table s1.csv
+      # built from suppltable1.pdf by scripts/build_modified_csv/build_steglich2006_modified_csv.py (bold -> *)
+      filename: data/Prochlorococcus/papers_and_supp/steglich 2006/supp table s1_modified.csv
       id_columns:
       - column: gene ID
         id_type: old_locus_tag

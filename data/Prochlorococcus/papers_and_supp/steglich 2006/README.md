@@ -10,9 +10,10 @@
 | File | Type | Content | KG status | Recommended action |
 |------|------|---------|-----------|--------------------|
 | `steglich-et-al-2006-genome-wide-analysis-of-light-sensing-in-prochlorococcus.pdf` | PDF | Main paper | reference | — |
-| `suppltable1.pdf` | PDF | PDF version of Table S1 (same content as csv) | skip | Skip (duplicate of csv already in). |
+| `suppltable1.pdf` | PDF | The published Table S1: 198 genes, significant ratios in blue bold | source | Read by `build_steglich2006_modified_csv.py` (bold -> `*`). |
 | `supp table legend.txt` | text | Legend for Table S1 | reference | — |
-| `supp table s1.csv` | CSV | Genes significant in ≥1 of 6 conditions; log2FC columns HL/dark, WL/dark, BL/dark, RL/dark, GL/dark, DCMU/WL with asterisk-encoded p-values | already in | — |
+| `supp table s1.csv` | CSV | Hand-made before 2026-12-02; **not the published table**: its `*` marks every \|ratio\| >= 2 (FDR never applied), ~40 genes differ from the PDF, 6 values differ | superseded | Not read; kept for history. |
+| `supp table s1_modified.csv` | CSV | Table S1 rebuilt from `suppltable1.pdf`: signed linear ratios HL/dark … DCMU/WL, `*` = the paper's bold (>=2-fold and FDR <= 0.05) | in | Read by the paperconfig. |
 | `supp table s1_resolved.csv` | CSV | Auto-generated resolution output | — | — (auto-generated; skip) |
 | `supp table s1_resolved_report.txt` | text | Resolution report | — | — (auto-generated; skip) |
 | `paperconfig.yaml` | YAML | Current integration config | reference | — |

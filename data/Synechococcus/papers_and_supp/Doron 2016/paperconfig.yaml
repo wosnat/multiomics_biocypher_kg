@@ -32,7 +32,9 @@ publication:
       fold_change_provenance: [significance_rule_differs_from_paper]
       data_notes: >-
         The paper calls a host gene changed at a time point when abs log2FC is above 0.5 and the per-time-point
-        BH q is below 0.05 (supplementary methods); those q-values are not in the GEO table. The KG calls 2-5 min
+        BH q is below 0.05 (supplementary methods); those q-values are not in the GEO table. For the genes it groups
+        in Supplementary Tables S9-S12 the paper prints its per-time-point call as colour (q below 0.05, red up, blue
+        down); genes outside those tables have no published per-time-point call. The KG calls 2-5 min
         to 3 h on 2-fold change alone and 4 h on 2-fold change plus the limma omnibus series FDR. At 2-5 min the
         KG marks 13 up and 0 down, where abs log2FC above 0.5 alone gives 75 up and 21 down.
         From 30 min on, 97-99% of host genes have a negative log2FC. This is the result the paper reports, not a
@@ -69,7 +71,9 @@ publication:
       fold_change_provenance: [significance_rule_differs_from_paper]
       data_notes: >-
         The paper calls a host gene changed at a time point when abs log2FC is above 0.5 and the per-time-point
-        BH q is below 0.05 (supplementary methods); those q-values are not in the GEO table. The KG calls 2-5 min
+        BH q is below 0.05 (supplementary methods); those q-values are not in the GEO table. For the genes it groups
+        in Supplementary Tables S9-S12 the paper prints its per-time-point call as colour (q below 0.05, red up, blue
+        down); genes outside those tables have no published per-time-point call. The KG calls 2-5 min
         to 3 h on 2-fold change alone and 4 h on 2-fold change plus the limma omnibus series FDR. At 2-5 min the
         KG marks 12 up and 37 down, where abs log2FC above 0.5 alone gives 57 up and 89 down.
         From 30 min on, 97-99% of host genes have a negative log2FC. This is the result the paper reports, not a
@@ -106,7 +110,9 @@ publication:
       fold_change_provenance: [significance_rule_differs_from_paper]
       data_notes: >-
         The paper calls a host gene changed at a time point when abs log2FC is above 0.5 and the per-time-point
-        BH q is below 0.05 (supplementary methods); those q-values are not in the GEO table. The KG calls 2-5 min
+        BH q is below 0.05 (supplementary methods); those q-values are not in the GEO table. For the genes it groups
+        in Supplementary Tables S9-S12 the paper prints its per-time-point call as colour (q below 0.05, red up, blue
+        down); genes outside those tables have no published per-time-point call. The KG calls 2-5 min
         to 3 h on 2-fold change alone and 4 h on 2-fold change plus the limma omnibus series FDR. At 2-5 min the
         KG marks 22 up and 18 down, where abs log2FC above 0.5 alone gives 59 up and 114 down.
         From 30 min on, 97-99% of host genes have a negative log2FC. This is the result the paper reports, not a

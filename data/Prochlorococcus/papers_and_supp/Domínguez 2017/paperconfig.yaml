@@ -28,6 +28,12 @@ publication:
       design_notes: >-
         Axenic status of the SS120 cultures is not stated in the paper.
       data_caveats: []
+      data_notes: >-
+        The p column (Anova (p), stored as adjusted_p_value) is the unadjusted Progenesis ANOVA p; the
+        per-protein q (k value) of the legend criterion P below 0.05 and k below 0.05 is not published.
+        12 of the 408 listed proteins have p from 0.050 to 0.054 (RISB, Q7VA01, Q7VAA2 up; Q7VBH0, ATPB,
+        Q7V9T0, Q7VBF9, Q7VCX7, Q7VC08, Q7VC92, DAPA, Q7VCK0 down) but are in the DE set the paper counts
+        (377 down), so every listed protein is kept as significant.
       data_caveats_reviewed_on: "2026-11-19"
 
   supplementary_materials:

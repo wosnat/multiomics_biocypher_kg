@@ -220,7 +220,8 @@ publication:
         asterisk_min_level: 2   # single * = q < 0.01 with fold < 2; the paper requires q < 0.01 and |log2FC| > 1 (**)
     supp_table_2:
       type: csv
-      filename: data/Prochlorococcus/papers_and_supp/thompson 2011/supp table 2.csv
+      # one lost ** restored (P9313_13381, 16 h): scripts/build_modified_csv/build_thompson2011_modified_csv.py
+      filename: data/Prochlorococcus/papers_and_supp/thompson 2011/supp table 2_modified.csv
       id_columns:
       - column: Gene
         id_type: old_locus_tag

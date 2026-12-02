@@ -25,11 +25,18 @@ publication:
         grows about half as fast (Fig. 1) - control on days 2 and 4, salt treatment on days 4 and 6. Matched by
         growth state, not by calendar time.
       data_caveats: []
+      fold_change_provenance: [computed_by_kg]
+      data_notes: >-
+        DESeq reported an infinite log2 fold change for 17 genes with no reads in one arm, which the
+        published xlsx shows as Inf (7) or as the Excel error #NAME? (10, from -Inf). The KG stores them as
+        +10 / -10, the convention of Table 4 of the paper (build_alhosani2015_modified_csv.py). Two of them are
+        among the 627 DE genes of the paper: A9601_03971 and A9601_15911, both down.
       data_caveats_reviewed_on: "2026-11-19"
   supplementary_materials:
     supp_table_3:
       type: csv
-      filename: data/Prochlorococcus/papers_and_supp/Al-Hosani 2015/de_genes_salt_acclimated_vs_sea_water.csv
+      # +-Inf / #NAME? log2 fold change -> +-10 (paper Table 4): scripts/build_modified_csv/build_alhosani2015_modified_csv.py
+      filename: data/Prochlorococcus/papers_and_supp/Al-Hosani 2015/de_genes_salt_acclimated_vs_sea_water_modified.csv
       organism: Prochlorococcus AS9601
       id_columns:
         - column: "Gene id"

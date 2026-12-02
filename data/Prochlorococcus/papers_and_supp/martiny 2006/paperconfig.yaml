@@ -38,6 +38,11 @@ publication:
       table_scope: filtered_subset
       table_scope_detail: Genes with q < 0.05 at t=24h, all timepoints reported
       data_caveats: []
+      data_notes: >-
+        PMT0508 (pstS1) is left out: footnote 1 of Table 2 attributes its array signal (FC 2.3 at 12 h,
+        5.4 at 24 h) to cross-hybridization with PMT0993 (pstS2) probes, and the authors saw no
+        upregulation by qPCR; the main text calls pstS1 unresponsive to P starvation
+        (build_martiny2006_modified_csv.py). Footnote 2 marks PMT0995 as part of the phoR pseudogene.
       data_caveats_reviewed_on: "2026-11-19"
   supplementary_materials:
     supp_table_1:
@@ -107,7 +112,8 @@ publication:
         pvalue_threshold: 0.05
     supp_table_2:
       type: csv
-      filename: data/Prochlorococcus/papers_and_supp/martiny 2006/01301table_2.csv
+      # PMT0508 + footer rows dropped: scripts/build_modified_csv/build_martiny2006_modified_csv.py
+      filename: data/Prochlorococcus/papers_and_supp/martiny 2006/01301table_2_modified.csv
       skip_rows: 1
       id_columns:
       - column: ORF
