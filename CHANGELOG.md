@@ -320,6 +320,11 @@ For anyone building the KG from source:
 
 ### Fixed
 
+- Supplementary-table rows with an empty gene-ID cell are now matched through the table's other
+  ID columns (an older locus tag, a GFF CDS accession) instead of being dropped: 95 more rows
+  reach the KG as expression edges in Biller 2016 (+5), Biller 2018 Table S3 (+18), Coe 2024
+  Tables 2 / 4 (+17 / +45), Tetu 2019 MIT9312 / NATL2A (+5 / +4) and Capovilla 2023 MIT9313 (+1).
+  No previously loaded row changed gene.
 - EC names: 131 enzyme names were cut to the last line of their Expasy entry (`1.5.1.1` read
   "[NAD(P)H]"), and 10 transferred entries read as a bare EC number, hiding that they had moved.
 - Publication text: symbol-font glyphs in ASM and PNAS PDFs are decoded (Steglich 2006's title

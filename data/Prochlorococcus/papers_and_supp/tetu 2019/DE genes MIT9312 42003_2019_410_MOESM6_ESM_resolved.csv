@@ -257,7 +257,7 @@ Gene Start,Gene End,Gene Length,MIT9312 original locus tag,MIT9312 (2017 NCBI),p
 617230,617814.0,585.0,PMT9312_0655,PMT9312_RS03355,hypothetical protein,WP_011376211.1,Not in COGs,,,1.16,,WP_041710989.1,PMT9312_0655,locus_tag:MIT9312 original locus tag
 617868,618068.0,201.0,PMT9312_1838,PMT9312_RS09430,hypothetical protein,WP_071813300.1,Not in COGs,,,1.14,,WP_011295118.1,PMT9312_1838,locus_tag:MIT9312 original locus tag
 619565,620311.0,747.0,PMT9312_0659,PMT9312_RS03375,hypothetical protein,WP_011376215.1,Not in COGs,,-0.54,-0.7,,,PMT9312_0659,locus_tag:MIT9312 original locus tag
-621431,621532.0,102.0,,PMT9312_RS09435,hypothetical protein,WP_071813302.1,,,0.99,,,WP_071813615.1,,empty
+621431,621532.0,102.0,,PMT9312_RS09435,hypothetical protein,WP_071813302.1,,,0.99,,,WP_071813615.1,PMT9312_RS09435,locus_tag:MIT9312 (2017 NCBI)
 621845,622045.0,201.0,PMT9312_1840,PMT9312_RS03385,hypothetical protein,WP_036924597.1,Not in COGs,,,-0.97,,,PMT9312_1840,locus_tag:MIT9312 original locus tag
 622042,622308.0,267.0,PMT9312_0660,PMT9312_RS03390,RNA recognition motif-containing protein,WP_011376216.1,Not in COGs,,-0.33,-1.07,,WP_011293626.1,PMT9312_0660,locus_tag:MIT9312 original locus tag
 622397,624730.0,2334.0,PMT9312_0661,PMT9312_RS03395,"ribonucleoside-triphosphate reductase, adenosylcobalamin-dependent",WP_011376217.1,Not in COGs,oxidation reduction (GO:0055114),,-1.01,,WP_011293627.1,PMT9312_0661,locus_tag:MIT9312 original locus tag
@@ -422,7 +422,7 @@ Gene Start,Gene End,Gene Length,MIT9312 original locus tag,MIT9312 (2017 NCBI),p
 1037160,1037675.0,516.0,PMT9312_1120,PMT9312_RS05765,hypothetical protein,WP_011376670.1,Not in COGs,,0.87,,,,PMT9312_1120,locus_tag:MIT9312 original locus tag
 1037688,1037918.0,231.0,PMT9312_1121,PMT9312_RS05770,BolA family transcriptional regulator,WP_011376671.1,Signal transduction mechanisms,,0.59,,,WP_011294729.1,PMT9312_1121,locus_tag:MIT9312 original locus tag
 1039384,1039890.0,507.0,PMT9312_1125,PMT9312_RS05790,hypothetical protein,WP_011376675.1,Not in COGs,,-0.52,,,,PMT9312_1125,locus_tag:MIT9312 original locus tag
-1043779,1043886.0,108.0,,PMT9312_RS05815,high light inducible protein,WP_011132751.1,,,2.0,2.55,,WP_011125327.1,,empty
+1043779,1043886.0,108.0,,PMT9312_RS05815,high light inducible protein,WP_011132751.1,,,2.0,2.55,,WP_011125327.1,PMT9312_1129,tier1:MIT9312 (2017 NCBI)
 1044540,1045694.0,1155.0,PMT9312_1130,PMT9312_RS05825,porin,WP_011376680.1,Not in COGs,,0.39,-0.54,,,PMT9312_1130,locus_tag:MIT9312 original locus tag
 1045860,1046975.0,1116.0,PMT9312_1131,PMT9312_RS05830,porin,WP_011376681.1,Not in COGs,transport (GO:0006810),0.37,-0.56,,,PMT9312_1131,locus_tag:MIT9312 original locus tag
 1051556,1052521.0,966.0,PMT9312_1135,PMT9312_RS05850,hypothetical protein,WP_011376685.1,Not in COGs,,,-0.57,,,PMT9312_1135,locus_tag:MIT9312 original locus tag
@@ -573,10 +573,10 @@ Gene Start,Gene End,Gene Length,MIT9312 original locus tag,MIT9312 (2017 NCBI),p
 1409157,1409471.0,315.0,PMT9312_1502,PMT9312_RS09545,hypothetical protein,WP_011377045.1,Not in COGs,,,-1.25,,,PMT9312_1502,locus_tag:MIT9312 original locus tag
 1410284,1410841.0,558.0,PMT9312_1504,PMT9312_RS07770,hypothetical protein,WP_011377047.1,Not in COGs,,,0.72,,WP_011294613.1,PMT9312_1504,locus_tag:MIT9312 original locus tag
 1411730,1411909.0,180.0,PMT9312_1507,PMT9312_RS07785,hypothetical protein,WP_011377050.1,Not in COGs,,1.91,4.69,,,PMT9312_1507,locus_tag:MIT9312 original locus tag
-1412006,1412242.0,237.0,,PMT9312_RS09510,hypothetical protein,WP_071813320.1,,,2.36,4.85,,,,empty
-1412167,1412457.0,291.0,,PMT9312_RS07795,high light inducible protein,WP_036924051.1,,,2.39,5.13,,,,empty
+1412006,1412242.0,237.0,,PMT9312_RS09510,hypothetical protein,WP_071813320.1,,,2.36,4.85,,,,unresolved
+1412167,1412457.0,291.0,,PMT9312_RS07795,high light inducible protein,WP_036924051.1,,,2.39,5.13,,,,unresolved
 1412429,1412638.0,210.0,PMT9312_1510,PMT9312_RS07800,high light inducible protein,WP_011377053.1,Not in COGs,,3.12,4.2,,WP_011295293.1,PMT9312_1510,locus_tag:MIT9312 original locus tag
-1412638,1412745.0,108.0,,PMT9312_RS07805,high light inducible protein,WP_011132751.1,,,2.27,2.87,,WP_011125327.1,,empty
+1412638,1412745.0,108.0,,PMT9312_RS07805,high light inducible protein,WP_011132751.1,,,2.27,2.87,,WP_011125327.1,PMT9312_RS07805,locus_tag:MIT9312 (2017 NCBI)
 1413180,1414475.0,1296.0,PMT9312_1512,PMT9312_RS07810,hypothetical protein,WP_011377055.1,Not in COGs,,0.6,0.4,,WP_011294390.1,PMT9312_1512,locus_tag:MIT9312 original locus tag
 1415688,1416305.0,618.0,PMT9312_1514,PMT9312_RS07820,hypothetical protein,WP_011377057.1,Not in COGs,,,0.76,,WP_011295376.1,PMT9312_1514,locus_tag:MIT9312 original locus tag
 1417670,1417927.0,258.0,PMT9312_1516,PMT9312_RS07830,hypothetical protein,WP_011377059.1,Not in COGs,,1.22,1.27,,WP_011295374.1,PMT9312_1516,locus_tag:MIT9312 original locus tag
@@ -611,7 +611,7 @@ Gene Start,Gene End,Gene Length,MIT9312 original locus tag,MIT9312 (2017 NCBI),p
 1506000,1506293.0,294.0,PMT9312_1605,PMT9312_RS08270,hypothetical protein,WP_011377147.1,Not in COGs,,,0.8,,WP_011295423.1,PMT9312_1605,locus_tag:MIT9312 original locus tag
 1509285,1510043.0,759.0,PMT9312_1610,PMT9312_RS08295,hydrolase,WP_011377152.1,Cell wall/membrane biogenesis,,,0.64,,WP_011295432.1,PMT9312_1610,locus_tag:MIT9312 original locus tag
 1510092,1510682.0,591.0,PMT9312_1611,PMT9312_RS08300,photosystem I reaction center protein subunit XI (PsaL),WP_011377153.1,Not in COGs,photosynthesis (GO:0015979),-0.55,-1.15,,WP_011295428.1,PMT9312_1611,locus_tag:MIT9312 original locus tag
-1510713,1510826.0,114.0,,PMT9312_RS09520,photosystem I reaction center subunit VIII,WP_011377154.1,,,-0.45,-1.43,,WP_011295429.1,,empty
+1510713,1510826.0,114.0,,PMT9312_RS09520,photosystem I reaction center subunit VIII,WP_011377154.1,,,-0.45,-1.43,,WP_011295429.1,PMT9312_RS09520,locus_tag:MIT9312 (2017 NCBI)
 1511295,1512269.0,975.0,PMT9312_1614,PMT9312_RS08310,glycosyltransferase,WP_011377156.1,Cell wall/membrane biogenesis,,0.33,0.56,,WP_011295431.1,PMT9312_1614,locus_tag:MIT9312 original locus tag
 1512374,1514602.0,2229.0,PMT9312_1615,PMT9312_RS08315,photosystem I P700 chlorophyll a apoprotein A2 (PsaB),WP_011377157.1,Not in COGs,photosynthesis (GO:0015979),,-1.21,,WP_011295427.1,PMT9312_1615,locus_tag:MIT9312 original locus tag
 1514630,1516933.0,2304.0,PMT9312_1616,PMT9312_RS08320,photosystem I P700 chlorophyll a apoprotein A1 (PsaA),WP_011377158.1,Not in COGs,photosynthesis (GO:0015979),,-1.14,,WP_011295426.1,PMT9312_1616,locus_tag:MIT9312 original locus tag
@@ -634,7 +634,7 @@ Gene Start,Gene End,Gene Length,MIT9312 original locus tag,MIT9312 (2017 NCBI),p
 1558045,1559565.0,1521.0,PMT9312_1669,PMT9312_RS08605,anthranilate synthase component I,WP_011377211.1,Amino acid transport and metabolism,biosynthetic process (GO:0009058),-0.42,-1.36,,WP_011295493.1,PMT9312_1669,locus_tag:MIT9312 original locus tag
 1559625,1560047.0,423.0,PMT9312_1670,PMT9312_RS08610,photosystem I protein PsaD,WP_011377212.1,Not in COGs,photosynthesis (GO:0015979),,-1.72,,WP_011295494.1,PMT9312_1670,locus_tag:MIT9312 original locus tag
 1564023,1565051.0,1029.0,PMT9312_1674,PMT9312_RS08630,coproporphyrinogen III oxidase,WP_011377216.1,Not in COGs,oxidation reduction (GO:0055114),,-0.8,,WP_011295498.1,PMT9312_1674,locus_tag:MIT9312 original locus tag
-1568606,1568788.0,183.0,,PMT9312_RS08660,hypothetical protein,WP_036923847.1,,,1.68,,,,,empty
+1568606,1568788.0,183.0,,PMT9312_RS08660,hypothetical protein,WP_036923847.1,,,1.68,,,,PMT9312_pseudoVIMSS1362716,tier1:MIT9312 (2017 NCBI)
 1569981,1571024.0,1044.0,PMT9312_1681,PMT9312_RS08670,phosphoribosylformylglycinamidine cyclo-ligase,WP_011377223.1,Nucleotide transport and metabolism,de novo' IMP biosynthetic process (GO:0006189),,-0.62,,WP_011295508.1,PMT9312_1681,locus_tag:MIT9312 original locus tag
 1573926,1574636.0,711.0,PMT9312_1685,PMT9312_RS08690,"15,16-dihydrobiliverdin:ferredoxin oxidoreductase",WP_011377227.1,Not in COGs,oxidation reduction (GO:0055114),,0.82,,WP_011295512.1,PMT9312_1685,locus_tag:MIT9312 original locus tag
 1578844,1579698.0,855.0,PMT9312_1690,PMT9312_RS08715,galactose mutarotase,WP_011377232.1,Carbohydrate transport and metabolism,carbohydrate metabolic process (GO:0005975),,0.81,,WP_011295517.1,PMT9312_1690,locus_tag:MIT9312 original locus tag
@@ -682,7 +682,7 @@ Gene Start,Gene End,Gene Length,MIT9312 original locus tag,MIT9312 (2017 NCBI),p
 1689375,1690733.0,1359.0,PMT9312_1794,PMT9312_RS09245,ClC family H(+)/Cl(-) exchange transporter,WP_011377336.1,Inorganic ion transport and metabolism,chloride transport (GO:0006821),-0.66,,,,PMT9312_1794,locus_tag:MIT9312 original locus tag
 1692726,1694633.0,1908.0,PMT9312_1797,PMT9312_RS09260,molecular chaperone DnaK,WP_036924388.1,"Posttranslational modification, protein turnover, chaperones",protein folding (GO:0006457),1.0,0.87,,WP_011295656.1,PMT9312_1797,locus_tag:MIT9312 original locus tag
 1694751,1695611.0,861.0,PMT9312_1798,PMT9312_RS09265,shikimate dehydrogenase,WP_011377340.1,Amino acid transport and metabolism,metabolic process (GO:0008152),-0.45,-0.8,,WP_011295657.1,PMT9312_1798,locus_tag:MIT9312 original locus tag
-1697432,1697626.0,195.0,,PMT9312_RS09280,hypothetical protein,WP_036924374.1,,,,1.1,,WP_011295661.1,,empty
+1697432,1697626.0,195.0,,PMT9312_RS09280,hypothetical protein,WP_036924374.1,,,,1.1,,WP_011295661.1,,unresolved
 1699029,1699274.0,246.0,PMT9312_1816,PMT9312_RS09295,hypothetical protein,WP_011377345.1,Not in COGs,,1.08,0.66,,WP_011295664.1,PMT9312_1816,locus_tag:MIT9312 original locus tag
 1699208,1700617.0,1410.0,PMT9312_1803,PMT9312_RS09300,glycosyl transferase,WP_011377346.1,Cell wall/membrane biogenesis,biosynthetic process (GO:0009058),,-1.26,,WP_011295665.1,PMT9312_1803,locus_tag:MIT9312 original locus tag
 1700820,1703723.0,2904.0,PMT9312_1804,PMT9312_RS09305,excinuclease ABC subunit A,WP_011377347.1,"Replication, recombination and repair",nucleotide-excision repair (GO:0006289),0.39,0.86,,WP_011295666.1,PMT9312_1804,locus_tag:MIT9312 original locus tag

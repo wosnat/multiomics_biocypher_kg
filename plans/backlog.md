@@ -576,16 +576,18 @@ papers. Zero-count fold-change magnitudes stay under KG semantics.
       Fuszard 2012 NATL2A). Kept "for now" with `fold_change_provenance: computed_by_kg`; strict B would
       load the published values instead. → spec §1
 
-- [ ] **Resolve DE rows through the other `id_columns` when `name_col` is empty (paper review, 2026-12-02).**
-      Step 4 resolves only `name_col`; a row whose `name_col` cell is empty is dropped even when another
-      declared id column names the gene. Biller 2018 Table S2: 23 rows (45 marked cells) have no `NCBI ID_3`
-      but a Cyanorak `NCBI ID` (NATL2_01001 -> PMN2A_1418) or `NCBI ID_2`; Coe 2024 Table 2: 21 rows (46 marked
-      cells). Fix in `resolve_paper_ids` (fall back to the other `id_columns`), then steps 4 + rebuild and count
-      the recovered edges.
+- [x] **Resolve DE rows through the other `id_columns` when `name_col` is empty (paper review, 2026-12-02).**
+      DONE 2026-12-02: `resolve_table` skips a row as `empty` only when `name_col` and every declared id column
+      are empty (`row_has_no_id`). Step 4: +95 rows over 7 tables (Biller 2016 +5, Biller 2018 S3 +18, Coe 2024
+      S2 +17 / S4 +45, Tetu 2019 +9, Capovilla 2023 MIT9313 +1), 0 lost, 0 moved; Moreno 2023's empty-name rows
+      now read `unresolved` (their other ids match nothing). Same skip remains in the gene_clusters and
+      derived-metrics resolvers (no case found there).
 
-- [ ] **Fang 2019: 238 of 665 rows unresolved (paper review, 2026-12-02).** 197 are `PMT2xxx` ids (e.g. PMT2286,
-      PMT1222) absent from MIT9313 `gene_id_mapping.json`, 35 are RNAs; 664 of 1,497 marked cells never reach
-      the KG. Run `/check-gene-ids "Fang 2019"` and `/fix-gene-ids`.
+- [ ] **Fang 2019: 238 of 665 rows unresolved (paper review, 2026-12-02).** Investigated 2026-12-02: Fang
+      writes `PMTnnnn`; the MIT9313 genes it names are keyed `PMT_nnnn`, and RefSeq lists the no-underscore
+      form as an old locus tag only for PMT0001-2275 (199 rows). A blanket "insert/remove underscore" match
+      was rejected (would recover 162 rows) — needs a sourced mapping instead. The other 76 rows have no Gene
+      node: 35 tRNAs, 3 ncRNAs (incl. 6S RNA `PMT_ncRNA_Yfr7`), 25 `_pseudo`, 13 short 2003-annotation ORFs.
 
 - [ ] **Ford 2021: record the Fig. 1 structural-relative star (optional).** The Fig. 1 caption marks SBP clusters
       with a structural relative (`*`); `build_ford2021_sbp_classes.py` drops it, so every `sbp_predicted_substrate`

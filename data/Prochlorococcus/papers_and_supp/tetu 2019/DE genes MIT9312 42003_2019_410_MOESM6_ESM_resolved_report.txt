@@ -3,11 +3,19 @@ Source: DE genes MIT9312 42003_2019_410_MOESM6_ESM.csv
 name_col: MIT9312 original locus tag
 id_columns: ['MIT9312 original locus tag', 'MIT9312 (2017 NCBI)', 'protein_id']
 
-Total rows with IDs: 681
-Resolved: 681 (100.0%)
-Unresolved: 0
+Total rows with IDs: 689
+Resolved: 686 (99.6%)
+Unresolved: 3
 
 Resolution method breakdown:
-  empty: 9
+  empty: 1
+  locus_tag:MIT9312 (2017 NCBI): 3
   locus_tag:MIT9312 original locus tag: 680
+  tier1:MIT9312 (2017 NCBI): 2
   tier1:MIT9312 original locus tag: 1
+  unresolved: 3
+
+Unresolved rows (3):
+  row 574: raw_id=''  reason=unresolved  [MIT9312 (2017 NCBI)='PMT9312_RS09510', protein_id='WP_071813320.1']
+  row 575: raw_id=''  reason=unresolved  [MIT9312 (2017 NCBI)='PMT9312_RS07795', protein_id='WP_036924051.1']
+  row 683: raw_id=''  reason=unresolved  [MIT9312 (2017 NCBI)='PMT9312_RS09280', protein_id='WP_036924374.1']

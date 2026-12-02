@@ -3,15 +3,37 @@ Source: Supplemental Table 2_modified.csv
 name_col: NCBI ID_3
 id_columns: ['NCBI ID_3', 'NCBI ID_2', 'NCBI ID', 'Gene ID', 'Gene Name']
 
-Total rows with IDs: 2023
-Resolved: 2022 (100.0%)
-Unresolved: 1
+Total rows with IDs: 2082
+Resolved: 2039 (97.9%)
+Unresolved: 43
 
 Resolution method breakdown:
-  empty: 59
+  locus_tag:NCBI ID_2: 2
   locus_tag:NCBI ID_3: 2017
+  tier1:NCBI ID: 7
+  tier1:NCBI ID_2: 8
   tier1:NCBI ID_3: 5
-  unresolved: 1
+  unresolved: 43
 
-Unresolved rows (1):
+Unresolved rows (43):
   row 1854: raw_id='PMN2A_1906'  reason=unresolved  [NCBI ID_3='PMN2A_1906', NCBI ID_2='PMN2A_RS00460', NCBI ID='NATL2_00961', Gene ID='fig|1218.94.peg.105']
+  row 2023: raw_id=''  reason=unresolved  [NCBI ID_2='PMN2A_RS05260', Gene ID='cds-PMN2A_RS05260']
+  row 2027: raw_id=''  reason=unresolved  [NCBI ID_2='PMN2A_RS10125', Gene ID='cds-WP_011295110.1']
+  row 2033: raw_id=''  reason=unresolved  [NCBI ID_2='PMN2A_RS03565', Gene ID='cds-WP_041710958.1']
+  row 2036: raw_id=''  reason=unresolved  [Gene ID='fig|1218.94.peg.1045']
+  row 2037: raw_id=''  reason=unresolved  [Gene ID='fig|1218.94.peg.1078']
+  row 2039: raw_id=''  reason=unresolved  [Gene ID='fig|1218.94.peg.1139']
+  row 2041: raw_id=''  reason=unresolved  [Gene ID='fig|1218.94.peg.1232']
+  row 2042: raw_id=''  reason=unresolved  [Gene ID='fig|1218.94.peg.1283']
+  row 2045: raw_id=''  reason=unresolved  [Gene ID='fig|1218.94.peg.1336']
+  row 2046: raw_id=''  reason=unresolved  [Gene ID='fig|1218.94.peg.1363']
+  row 2047: raw_id=''  reason=unresolved  [NCBI ID='NATL2_13471', Gene ID='fig|1218.94.peg.1370']
+  row 2050: raw_id=''  reason=unresolved  [Gene ID='fig|1218.94.peg.1469']
+  row 2051: raw_id=''  reason=unresolved  [Gene ID='fig|1218.94.peg.1605']
+  row 2052: raw_id=''  reason=unresolved  [Gene ID='fig|1218.94.peg.1646']
+  row 2053: raw_id=''  reason=unresolved  [Gene ID='fig|1218.94.peg.1718']
+  row 2054: raw_id=''  reason=unresolved  [Gene ID='fig|1218.94.peg.1719']
+  row 2055: raw_id=''  reason=unresolved  [Gene ID='fig|1218.94.peg.1784']
+  row 2056: raw_id=''  reason=unresolved  [Gene ID='fig|1218.94.peg.1794']
+  row 2057: raw_id=''  reason=unresolved  [Gene ID='fig|1218.94.peg.1888']
+  ... (23 more)

@@ -80,6 +80,20 @@ def is_note_row(row: pd.Series, name_col: str) -> bool:
     return True
 
 
+def _blank(val) -> bool:
+    return pd.isna(val) or str(val).strip() == ""
+
+
+def row_has_no_id(row: pd.Series, name_col: str, id_columns: list[dict]) -> bool:
+    """True when the row names no gene: its name_col cell and every declared id column
+    are empty. A row with an empty name_col but another id (Coe 2024's rows with only a
+    `cds-TK37_RS...` accession, Tetu 2019's genes new in the 2017 annotation) is still
+    resolved through that id."""
+    if not _blank(row.get(name_col)):
+        return False
+    return all(_blank(row.get(c.get("column", ""))) for c in id_columns)
+
+
 # ─── Table resolution ─────────────────────────────────────────────────────────
 
 
@@ -549,8 +563,7 @@ def resolve_table(
     pending: list[tuple[int, dict]] = []
     pending_results: list[tuple[str | None, str]] = []
     for row_idx, row in df.iterrows():
-        name_val = row.get(name_col)
-        if pd.isna(name_val) or str(name_val).strip() == "" or is_note_row(row, name_col):
+        if row_has_no_id(row, name_col, id_columns) or is_note_row(row, name_col):
             continue
         row_dict = row.to_dict()
         pending.append((row_idx, row_dict))
@@ -563,7 +576,7 @@ def resolve_table(
 
     for row_idx, row in df.iterrows():
         name_val = row.get(name_col)
-        if pd.isna(name_val) or str(name_val).strip() == "":
+        if row_has_no_id(row, name_col, id_columns):
             locus_tag_col.append(None)
             method_col.append("empty")
             method_counts["empty"] += 1
@@ -586,7 +599,7 @@ def resolve_table(
         else:
             unresolved_rows.append({
                 "row": row_idx,
-                "raw_id": str(name_val).strip(),
+                "raw_id": "" if _blank(name_val) else str(name_val).strip(),
                 "method": method,
                 "id_col_vals": {
                     c.get("column", ""): str(row.get(c.get("column", ""), ""))

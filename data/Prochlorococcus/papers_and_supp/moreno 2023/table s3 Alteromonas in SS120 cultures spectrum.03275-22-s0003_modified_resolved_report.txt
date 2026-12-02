@@ -3,10 +3,33 @@ Source: table s3 Alteromonas in SS120 cultures spectrum.03275-22-s0003_modified.
 name_col: locus_tag_deh24
 id_columns: ['Accession', 'locus_tag_deh24']
 
-Total rows with IDs: 54
-Resolved: 54 (100.0%)
-Unresolved: 0
+Total rows with IDs: 134
+Resolved: 54 (40.3%)
+Unresolved: 80
 
 Resolution method breakdown:
-  empty: 80
   locus_tag:locus_tag_deh24: 54
+  unresolved: 80
+
+Unresolved rows (80):
+  row 0: raw_id=''  reason=unresolved  [Accession='A0A359KB39']
+  row 1: raw_id=''  reason=unresolved  [Accession='A0A359K307']
+  row 2: raw_id=''  reason=unresolved  [Accession='A0A359KBM7']
+  row 3: raw_id=''  reason=unresolved  [Accession='A0A359JZQ9']
+  row 4: raw_id=''  reason=unresolved  [Accession='A0A359K585']
+  row 5: raw_id=''  reason=unresolved  [Accession='A0A359K9E8']
+  row 6: raw_id=''  reason=unresolved  [Accession='A0A359K1K0']
+  row 7: raw_id=''  reason=unresolved  [Accession='A0A359K8U1']
+  row 8: raw_id=''  reason=unresolved  [Accession='A0A359K5U3']
+  row 9: raw_id=''  reason=unresolved  [Accession='A0A359K3G1']
+  row 10: raw_id=''  reason=unresolved  [Accession='A0A359KAH9']
+  row 11: raw_id=''  reason=unresolved  [Accession='A0A359K9D0']
+  row 12: raw_id=''  reason=unresolved  [Accession='A0A359KCF1']
+  row 13: raw_id=''  reason=unresolved  [Accession='A0A2D5LJN7']
+  row 14: raw_id=''  reason=unresolved  [Accession='A0A359KA81']
+  row 15: raw_id=''  reason=unresolved  [Accession='A0A359K7S7']
+  row 16: raw_id=''  reason=unresolved  [Accession='A0A359K3M8']
+  row 17: raw_id=''  reason=unresolved  [Accession='A0A359K8B9']
+  row 20: raw_id=''  reason=unresolved  [Accession='A0A359K1M2']
+  row 21: raw_id=''  reason=unresolved  [Accession='A0A359K084']
+  ... (60 more)

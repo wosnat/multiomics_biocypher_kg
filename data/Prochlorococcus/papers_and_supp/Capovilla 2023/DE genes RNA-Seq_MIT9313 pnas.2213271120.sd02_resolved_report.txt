@@ -3,11 +3,22 @@ Source: DE genes RNA-Seq_MIT9313 pnas.2213271120.sd02.csv
 name_col: ncbi_gene_locus_tag
 id_columns: ['ncbi_gene_locus_tag', 'ncbi_cds_locus_tag', 'ncbi_gene_old_locus_tag', 'gene']
 
-Total rows with IDs: 72
-Resolved: 72 (100.0%)
-Unresolved: 0
+Total rows with IDs: 81
+Resolved: 73 (90.1%)
+Unresolved: 8
 
 Resolution method breakdown:
-  empty: 9
   locus_tag:ncbi_gene_locus_tag: 1
+  tier1:ncbi_cds_locus_tag: 1
   tier1:ncbi_gene_locus_tag: 71
+  unresolved: 8
+
+Unresolved rows (8):
+  row 5: raw_id=''  reason=unresolved  [gene='MIT9313_00292']
+  row 6: raw_id=''  reason=unresolved  [gene='MIT9313_00334']
+  row 20: raw_id=''  reason=unresolved  [gene='MIT9313_01092']
+  row 23: raw_id=''  reason=unresolved  [gene='MIT9313_01187']
+  row 31: raw_id=''  reason=unresolved  [gene='MIT9313_01569']
+  row 51: raw_id=''  reason=unresolved  [gene='MIT9313_00167']
+  row 52: raw_id=''  reason=unresolved  [gene='MIT9313_00275']
+  row 57: raw_id=''  reason=unresolved  [gene='MIT9313_00950']
