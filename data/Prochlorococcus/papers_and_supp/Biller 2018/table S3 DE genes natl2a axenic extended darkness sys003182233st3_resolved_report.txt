@@ -3,16 +3,25 @@ Source: table S3 DE genes natl2a axenic extended darkness sys003182233st3.csv
 name_col: NCBI ID_3
 id_columns: ['NCBI ID_3', 'NCBI ID_2', 'NCBI ID', 'Gene Name']
 
-Total rows with IDs: 1957
-Resolved: 1955 (99.9%)
-Unresolved: 2
+Total rows with IDs: 1980
+Resolved: 1973 (99.6%)
+Unresolved: 7
 
 Resolution method breakdown:
-  empty: 24
+  duplicate_claim:tier1:NCBI ID: 2
+  empty: 1
+  locus_tag:NCBI ID_2: 4
   locus_tag:NCBI ID_3: 1949
+  tier1:NCBI ID: 13
+  tier1:NCBI ID_2: 1
   tier1:NCBI ID_3: 6
-  unresolved: 2
+  unresolved: 5
 
-Unresolved rows (2):
+Unresolved rows (7):
   row 91: raw_id='PMN2A_1906'  reason=unresolved  [NCBI ID_3='PMN2A_1906', NCBI ID_2='PMN2A_RS00460', NCBI ID='NATL2_00961']
+  row 1135: raw_id=''  reason=duplicate_claim:tier1:NCBI ID  [NCBI ID='NATL2_12231']
+  row 1241: raw_id=''  reason=unresolved  [NCBI ID='NATL2_13471']
+  row 1598: raw_id=''  reason=duplicate_claim:tier1:NCBI ID  [NCBI ID='NATL2_17401']
+  row 1616: raw_id=''  reason=unresolved  [NCBI ID_2='PMN2A_RS07995']
   row 1978: raw_id='(unannotated)'  reason=unresolved  [NCBI ID_3='(unannotated)', Gene Name='rnpB']
+  row 1980: raw_id=''  reason=unresolved  [NCBI ID='a Synechococcus data from Hood RD, Higgins SA, Flamholz A, Nichols RJ, Savage DF. 2016. The stringent response regulates adaptation to darkness in the cyanobacterium Synechococcus elongatus. Proceedings of the National Academy of Sciences 113:E4867–76.']

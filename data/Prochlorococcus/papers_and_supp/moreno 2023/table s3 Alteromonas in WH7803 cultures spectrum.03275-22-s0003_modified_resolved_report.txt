@@ -3,10 +3,23 @@ Source: table s3 Alteromonas in WH7803 cultures spectrum.03275-22-s0003_modified
 name_col: locus_tag_deh24
 id_columns: ['Accession', 'locus_tag_deh24']
 
-Total rows with IDs: 4
-Resolved: 4 (100.0%)
-Unresolved: 0
+Total rows with IDs: 15
+Resolved: 4 (26.7%)
+Unresolved: 11
 
 Resolution method breakdown:
-  empty: 11
   locus_tag:locus_tag_deh24: 4
+  unresolved: 11
+
+Unresolved rows (11):
+  row 0: raw_id=''  reason=unresolved  [Accession='A0A359K053']
+  row 1: raw_id=''  reason=unresolved  [Accession='A0A2D5LGS0']
+  row 2: raw_id=''  reason=unresolved  [Accession='A0A359K7S7']
+  row 3: raw_id=''  reason=unresolved  [Accession='A0A359KA81']
+  row 4: raw_id=''  reason=unresolved  [Accession='A0A359JZP2']
+  row 5: raw_id=''  reason=unresolved  [Accession='A0A2D5LH71']
+  row 7: raw_id=''  reason=unresolved  [Accession='A0A359KBF7']
+  row 8: raw_id=''  reason=unresolved  [Accession='A0A359K482']
+  row 9: raw_id=''  reason=unresolved  [Accession='A0A359JZI0']
+  row 10: raw_id=''  reason=unresolved  [Accession='A0A359KBP7']
+  row 12: raw_id=''  reason=unresolved  [Accession='A0A359K1M2']
