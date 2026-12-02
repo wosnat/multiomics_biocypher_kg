@@ -48,8 +48,13 @@ experiment: Biller 2018 and Coe 2024 print `***` as their only mark.
 ## Counts (dev build 2026-12-02, `4d813be3-dirty`)
 
 - 93,015 edges over 23 experiments: 74,442 unmarked, 18,573 marked. Of the
-  marked, 17,776 are significant and 797 carry a mark weaker than the paper's
-  DE call (Tolonen `*`, Thompson `*`) and stay not significant.
+  marked, 17,776 are significant and 797 carry a mark that is not the
+  paper's DE call, so they stay not significant. The two cases differ:
+  - Tolonen 2006 `*` (657 edges): 0.01 < q < 0.05, weaker evidence than `**`
+    (q < 0.01).
+  - Thompson 2011 `*` (140 edges): q < 0.01, the same statistics as `**`; they
+    miss only the paper's fold-change cutoff (|log2FC| > 1). A q-based
+    comparison counts them, an effect-size one does not.
 - Total `Changes_expression_of` edges unchanged (358,949); no edge added or
   removed; `significant`, `expression_status`, `log2_fold_change` unchanged on
   every edge of the 23 experiments.

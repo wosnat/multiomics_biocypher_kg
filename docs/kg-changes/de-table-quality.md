@@ -11,7 +11,7 @@ Differential-expression experiments now say how far their table can be trusted: 
 | Where | Property | Meaning |
 |---|---|---|
 | Experiment | `data_caveats` (str[]) | Problems visible in the published data. Curated closed vocabulary (5 values, `config/controlled_vocabularies.yaml`). Dense on DE experiments; `[]` is valid. |
-| Experiment | `fold_change_provenance` (str[]) | What the KG did to the published table: `computed_by_kg`, `sign_reversed_by_kg`, `significance_rule_differs_from_paper`. Not a problem with the data. Dense on DE experiments; `[]` = values, signs and significance as the paper reports them. |
+| Experiment | `fold_change_provenance` (str[]) | What the KG did to the published table: `computed_by_kg`, `sign_reversed_by_kg`, `significance_rule_differs_from_paper`, `adjusted_p_value_is_significance_mark` (2026-12-02: the table marks significance with asterisks and prints no p-values; see `asterisk-significance-marks.md`). Not a problem with the data. Dense on DE experiments; `[]` = values, signs and significance as the paper reports them. |
 | Experiment | `data_notes` | General free-text notes (any experiment, in `experimentFullText`): evidence for a caveat or a provenance value, and which time points or tables it covers; or a concern that rests only on the Methods of the paper, which is written here and not tagged. |
 | Experiment | `data_caveats_reviewed_on` | Review date. `[]` with a date = reviewed, none apply; `[]` without = not reviewed. |
 | Experiment | `fold_change_type` | `log2` / `linear` / `signed_linear`: scale of the table the KG read. Sparse (absent without a DE table). |

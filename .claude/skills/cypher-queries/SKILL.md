@@ -95,7 +95,7 @@ Gene nodes carry many denormalized annotation fields beyond the key properties a
 
 | Relationship | Source → Target | Key Properties |
 |---|---|---|
-| `Changes_expression_of` | Experiment → Gene | `time_point`, `time_point_order`, `time_point_hours`, `log2_fold_change`, `adjusted_p_value`, `expression_direction` (up/down), `significant` (significant/not significant/unknown), `expression_status`, `low_signal_reason` (sparse; same values as `Experiment.low_signal_basis`) |
+| `Changes_expression_of` | Experiment → Gene | `time_point`, `time_point_order`, `time_point_hours`, `log2_fold_change`, `adjusted_p_value` (null when the paper printed none), `significance_mark` / `adjusted_p_value_below` (asterisk-marked experiments only: mark count, and the q bound it certifies), `expression_direction` (up/down), `significant` (significant/not significant/unknown), `expression_status`, `low_signal_reason` (sparse; same values as `Experiment.low_signal_basis`) |
 | `Has_experiment` | Publication → Experiment | — |
 | `Tests_coculture_with` | Experiment → OrganismTaxon | — |
 | `Gene_in_ortholog_group` | Gene → OrthologGroup | — |
@@ -666,12 +666,14 @@ LIMIT 10
 ### Significance Filtering
 
 ```cypher
-// Significantly DE genes (p < 0.05, |logFC| > 1)
+// Significantly DE genes by the paper's own call, |logFC| > 1. Do not filter on
+// adjusted_p_value: it is null where the paper printed none (incl. the 23
+// asterisk-marked experiments, which carry significance_mark / adjusted_p_value_below).
 MATCH (exp:Experiment)-[r:Changes_expression_of]->(g:Gene)
-WHERE r.adjusted_p_value < 0.05 AND abs(r.log2_fold_change) > 1
+WHERE r.expression_status <> 'not_significant' AND abs(r.log2_fold_change) > 1
 RETURN exp.name, exp.treatment_type, g.locus_tag, g.product,
        r.expression_direction, r.log2_fold_change, r.adjusted_p_value
-ORDER BY r.adjusted_p_value ASC
+ORDER BY abs(r.log2_fold_change) DESC
 LIMIT 20
 
 // Top genes by fold change from stress experiments

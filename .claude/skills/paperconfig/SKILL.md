@@ -77,7 +77,8 @@ The `experiments` block defines experiment-level metadata that is shared across 
       # design_notes: >-                # required when control_timing is baseline or mixed
       #   day 18: coculture sampled on day 18 vs axenic sampled on day 14 ...
       data_caveats: []                # REQUIRED on every DE experiment ([] = reviewed, none apply); values: see the QA step
-      # fold_change_provenance: [computed_by_kg]   # only when the KG computed/negated the FC or uses its own significance rule
+      # fold_change_provenance: [computed_by_kg]   # only when the KG computed/negated the FC or uses its own significance rule;
+      #                                            # adjusted_p_value_is_significance_mark on every asterisk-marked table (validator-enforced)
       # data_notes: "evidence, or a Methods concern"   # required when either list is non-empty; no | or apostrophes
       data_caveats_reviewed_on: "2026-11-19"          # REQUIRED on every DE experiment, YYYY-MM-DD
       # Optional fields:
@@ -1345,7 +1346,7 @@ The validator prints a `QA <analysis id>` block per DE analysis (row count, nega
 
 1. Propose level columns from the report's `candidate level columns` and confirm them against the paper's Methods (declare `treatment_level_cols` + `control_level_cols`, or `mean_level_cols`).
 2. Run the validator and read the QA report.
-3. Go through the `data_caveats` vocabulary (`config/controlled_vocabularies.yaml`, `Experiment.data_caveats`) with the paper open, starting from the report's prompts. Tag only a problem you can see in the data (zero-count fold changes, a constant offset between conditions); the KG presents the data and statistics as the paper reports them, so a Methods choice that may not be sound goes in `data_notes` with no tag. Set `fold_change_provenance` when the KG computed or negated the fold change (the `_modified.csv` builder says) or applied a significance rule that differs from the paper. Set `data_caveats` (`[]` allowed), `data_notes` when either list is non-empty, and `data_caveats_reviewed_on`.
+3. Go through the `data_caveats` vocabulary (`config/controlled_vocabularies.yaml`, `Experiment.data_caveats`) with the paper open, starting from the report's prompts. Tag only a problem you can see in the data (zero-count fold changes, a constant offset between conditions); the KG presents the data and statistics as the paper reports them, so a Methods choice that may not be sound goes in `data_notes` with no tag. Set `fold_change_provenance` when the KG computed or negated the fold change (the `_modified.csv` builder says) or applied a significance rule that differs from the paper, and `adjusted_p_value_is_significance_mark` whenever an analysis uses `pvalue_asterisk_in_logfc` (then `data_notes` names every mark in `asterisk_levels` and what it means; the validator enforces both). Set `data_caveats` (`[]` allowed), `data_notes` when either list is non-empty, and `data_caveats_reviewed_on`.
 4. The validator fails a DE experiment without `data_caveats` and `data_caveats_reviewed_on`. There is no unreviewed list any more (emptied and deleted 2026-11-19), so a new paper is curated before it validates.
 
 ### Gene ID Mapping

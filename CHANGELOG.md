@@ -226,9 +226,10 @@ tag with nothing logged.
   Thompson 2011, Steglich 2006, Lindell 2007, Biller 2016, Biller 2018, Coe 2024, Fang 2019; 23
   experiments) declare their legend (`asterisk_levels`) and say in `data_notes` what each mark
   means. Lindell 2007 grades three marks (q < 0.05 / 0.01 / 0.001; its note had said one).
-  Tolonen 2006 `*` (0.01 < q < 0.05) and Thompson 2011 `*` (q < 0.01, fold change under 2) are
-  not the paper's DE call and stay not significant, now with their bound. Of 93,015 edges,
-  18,573 are marked: 17,776 significant, 797 marked below the paper's DE call. Legends, experiment
+  Tolonen 2006 `*` (0.01 < q < 0.05, weaker evidence than `**`) and Thompson 2011 `*` (q < 0.01
+  like `**`, but under the paper's 2-fold cutoff) are not the paper's DE call and stay not
+  significant, now with their bound. Of 93,015 edges, 18,573 are marked: 17,776 significant,
+  797 marked but not the paper's call (Tolonen 657, Thompson 140). Legends, experiment
   ids and per-experiment counts: `docs/kg-changes/asterisk-significance-marks.md`.
 - Three experiment pairs that shared one `name` have distinct names (Hennon 2017 EZ55, Aharonovich
   2016 MIT9313, Biller 2018 NATL2A). Ids unchanged.
