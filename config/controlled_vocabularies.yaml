@@ -28,7 +28,7 @@ Gene_has_pfam.evidence:
     NOT possible on this edge type.
   value_descriptions:
     curated: assigned by a human curator or a curated reference annotation (Cyanorak, NCBI); strongest rung
-    signature: direct HMM / profile hit against a member database that pre-applies its own curated threshold (InterProScan, Pfam, UniProt's Pfam cross-reference)
+    signature: direct HMM / profile hit against a member database that pre-applies its own curated threshold (InterProScan, Pfam, the Pfam cross-reference of UniProt)
     family_inferred: transferred from an ortholog family (eggNOG orthology transfer) with no direct HMM hit
 
 Gene_catalyzes_ec_number.evidence:
@@ -855,7 +855,8 @@ Experiment.fold_change_provenance:
   property: fold_change_provenance
   value_type: string_array
   closed: true
-  values: [computed_by_kg, sign_reversed_by_kg, significance_rule_differs_from_paper]
+  values: [computed_by_kg, sign_reversed_by_kg, significance_rule_differs_from_paper,
+           adjusted_p_value_is_significance_mark]
   description: >
     What the KG did to the published differential-expression table of this
     experiment, so that its stored values or significance calls differ from the
@@ -868,6 +869,7 @@ Experiment.fold_change_provenance:
     computed_by_kg: "The KG computed the stored fold change itself instead of taking one published value as is, for example recomputed from the expression columns of the paper or averaged over several published ratios (see note). Values will not match any single column of the paper table; the published values are only in the paper. A plain unit conversion, such as linear to log2, does not count."
     sign_reversed_by_kg: "The paper table reports the comparison the other way round (control vs treatment). The KG negated it so that positive means up in the treatment; signs are opposite to the paper table."
     significance_rule_differs_from_paper: "The KG significant / not-significant call uses a different rule from the paper, so its counts differ from the paper (see note)."
+    adjusted_p_value_is_significance_mark: "The paper table marks significance with asterisks and prints no p-values, so these edges carry no adjusted_p_value. The paper call is in significant / expression_status; each edge carries the printed mark as significance_mark and, where the legend of the paper defines it, the q bound that mark certifies as adjusted_p_value_below. data_notes says what each mark means."
 
 Experiment.fold_change_type:
   # provenance: set by the omics adapter from the paperconfig fold_change_type of the experiment
@@ -1094,6 +1096,56 @@ Changes_expression_of.expression_status:
     Post-import significance call combining the significant flag of the edge and
     the sign of log2_fold_change: significant_up, significant_down, or
     not_significant.
+
+Changes_expression_of.significance_mark:
+  # provenance: set per edge by the omics adapter (utils/de_calls.call_row) on analyses with
+  #   pvalue_asterisk_in_logfc; the experiment carries fold_change_provenance
+  #   adjusted_p_value_is_significance_mark. Dense within those experiments (0 included).
+  applies_to: Changes_expression_of
+  applies_to_kind: edge
+  property: significance_mark
+  value_type: int
+  closed: false
+  values: []
+  min_value: 0
+  max_value: 3
+  sparse: true
+  description: >
+    Number of asterisks the source table printed next to this fold change, on
+    experiments whose paper marks significance with asterisks instead of
+    printing p-values (fold_change_provenance adjusted_p_value_is_significance_mark).
+    0 = unmarked. Present on every edge of those experiments and absent
+    everywhere else, so 0 and not-an-asterisk-table stay distinct. What a mark
+    means is set by each paper (Tolonen 2006: ** = q < 0.01, * = 0.01 < q <
+    0.05; Biller 2018 prints *** as its only mark), so compare marks only
+    within one experiment; data_notes says what each mark means, and
+    adjusted_p_value_below gives the q bound it certifies.
+
+Changes_expression_of.adjusted_p_value_below:
+  # provenance: set per edge by the omics adapter from the analysis asterisk_levels legend
+  #   (mark count -> q bound, curated from the legend of the paper). Sparse.
+  applies_to: Changes_expression_of
+  applies_to_kind: edge
+  property: adjusted_p_value_below
+  value_type: float
+  closed: false
+  values: []
+  min_value: 0.0
+  max_value: 1.0
+  sparse: true
+  description: >
+    Upper bound on the adjusted p-value (q) of a marked gene: the source paper
+    reports q below this value (at most this value where its legend says <=).
+    An inequality, not a measured p-value: filter with <=; do not sort, rank or
+    combine on it as a p-value. The KG uses it only to break ties in absolute
+    log2_fold_change when it ranks the edges of one experiment (rank_by_effect,
+    rank_up, rank_down). Present only on marked edges (significance_mark >= 1) of
+    asterisk-marked experiments, where the legend of the paper gives that mark
+    a q bound. Absent on unmarked genes, whose q the paper only places above
+    its loosest band. It can disagree with significant: a mark weaker than
+    the criterion of the paper (Tolonen 2006 *, 0.01 < q < 0.05) has a bound of 0.05
+    but is not significant, because the paper calls only ** genes
+    differentially expressed.
 
 Changes_expression_of.low_signal_reason:
   # provenance: set per edge by the omics adapter (utils/de_calls low-signal rule); same value

@@ -798,6 +798,7 @@ class OMICSAdapter:
             # Track skipped rows for logging
             skipped_count = 0
             raw_fc_values = []  # collect raw FC values for range validation
+            unbound_marks: set[int] = set()  # mark counts with no asterisk_levels bound
             pub_id_raw = self.get_publication_id()
             analysis_id = analysis.get('id', '')
             # Rows that resolve to one gene share an edge id; BioCypher keeps one of
@@ -862,6 +863,14 @@ class OMICSAdapter:
                 edge_properties = {'log2_fold_change': call.log2_fold_change}
                 if call.adjusted_p_value is not None:
                     edge_properties['adjusted_p_value'] = call.adjusted_p_value
+                # Asterisk tables: the printed mark (0 = unmarked, dense within the
+                # analysis) and the q bound it certifies (sparse); no adjusted_p_value.
+                if call.significance_mark is not None:
+                    edge_properties['significance_mark'] = call.significance_mark
+                    if call.adjusted_p_value_below is not None:
+                        edge_properties['adjusted_p_value_below'] = call.adjusted_p_value_below
+                    elif call.significance_mark > 0:
+                        unbound_marks.add(call.significance_mark)
                 significant = call.significant
                 edge_properties['significant'] = significant
                 if self.significance_mode == "significant_only" and significant == 'not significant':
@@ -911,6 +920,12 @@ class OMICSAdapter:
                 _resolved_path.name if _use_resolved else filename,
             )
 
+            if unbound_marks:
+                logger.warning(
+                    "%s: marks %s have no asterisk_levels entry; their edges carry "
+                    "significance_mark but no adjusted_p_value_below.",
+                    analysis.get('id', ''), sorted(unbound_marks),
+                )
             if skipped_count > 0:
                 src_label = _resolved_path.name if _use_resolved else filename
                 logger.info(f"Skipped {skipped_count} rows with empty or null identifiers in {src_label}")

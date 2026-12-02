@@ -284,7 +284,7 @@ and the graph:
 ```bash
 bash scripts/prepare_data.sh --steps 2 6 --force   # merge + re-seed TCDB pruning
 # if the kept set gained systems: re-run the name scraper, then --steps 6 --force again
-docker compose down && docker compose up -d --build
+docker compose down && docker compose up -d --build   # ~22 GB: no full unit suite / other heavy job meanwhile
 ```
 
 Two consumer-facing notes:

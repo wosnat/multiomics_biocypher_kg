@@ -27,10 +27,13 @@ publication:
         hour. 5h, 6h and 7h: no control arrays at those hours - infected cells were compared with the
         control arrays from 4 h and 8 h (exponential), which gave the same profiles - not matched.
       data_notes: >-
-        The source table marks significant genes with an asterisk and reports no p-values, so the KG
-        stores adjusted_p_value as a stand-in for that mark: 0.05 on marked genes, 1.0 on the rest. It
-        is not a measured p-value: filter on significant or expression_status instead.
+        The source table marks significant increases with * (q < 0.05), ** (q < 0.01) or *** (q <
+        0.001) and reports no q-values. Every marked gene is significant; significance_mark holds
+        the number of asterisks and adjusted_p_value_below the matching bound (0.05, 0.01, 0.001);
+        unmarked genes carry significance_mark 0. adjusted_p_value is absent; filter on significant
+        or expression_status.
       data_caveats: []
+      fold_change_provenance: [adjusted_p_value_is_significance_mark]
       data_caveats_reviewed_on: "2026-11-19"
   supplementary_materials:
     supp_table_3:
@@ -51,6 +54,7 @@ publication:
         logfc_col: 1 h
         fold_change_type: signed_linear   # Supp. Table 3: fold change (infected/control); positive/negative = increase/decline
         pvalue_asterisk_in_logfc: true
+        asterisk_levels: {1: 0.05, 2: 0.01, 3: 0.001}   # mark count -> q bound, from the legend of the paper
       - id: DE_phage_infection_MED4_2h
         experiment: viral_phage_infected_med4_microarray
         timepoint: 2h
@@ -60,6 +64,7 @@ publication:
         logfc_col: 2 h
         fold_change_type: signed_linear   # Supp. Table 3: fold change (infected/control); positive/negative = increase/decline
         pvalue_asterisk_in_logfc: true
+        asterisk_levels: {1: 0.05, 2: 0.01, 3: 0.001}   # mark count -> q bound, from the legend of the paper
       - id: DE_phage_infection_MED4_3h
         experiment: viral_phage_infected_med4_microarray
         timepoint: 3h
@@ -69,6 +74,7 @@ publication:
         logfc_col: 3 h
         fold_change_type: signed_linear   # Supp. Table 3: fold change (infected/control); positive/negative = increase/decline
         pvalue_asterisk_in_logfc: true
+        asterisk_levels: {1: 0.05, 2: 0.01, 3: 0.001}   # mark count -> q bound, from the legend of the paper
       - id: DE_phage_infection_MED4_4h
         experiment: viral_phage_infected_med4_microarray
         timepoint: 4h
@@ -78,6 +84,7 @@ publication:
         logfc_col: 4 h
         fold_change_type: signed_linear   # Supp. Table 3: fold change (infected/control); positive/negative = increase/decline
         pvalue_asterisk_in_logfc: true
+        asterisk_levels: {1: 0.05, 2: 0.01, 3: 0.001}   # mark count -> q bound, from the legend of the paper
       - id: DE_phage_infection_MED4_5h
         experiment: viral_phage_infected_med4_microarray
         timepoint: 5h
@@ -87,6 +94,7 @@ publication:
         logfc_col: 5 h
         fold_change_type: signed_linear   # Supp. Table 3: fold change (infected/control); positive/negative = increase/decline
         pvalue_asterisk_in_logfc: true
+        asterisk_levels: {1: 0.05, 2: 0.01, 3: 0.001}   # mark count -> q bound, from the legend of the paper
       - id: DE_phage_infection_MED4_6h
         experiment: viral_phage_infected_med4_microarray
         timepoint: 6h
@@ -96,6 +104,7 @@ publication:
         logfc_col: 6 h
         fold_change_type: signed_linear   # Supp. Table 3: fold change (infected/control); positive/negative = increase/decline
         pvalue_asterisk_in_logfc: true
+        asterisk_levels: {1: 0.05, 2: 0.01, 3: 0.001}   # mark count -> q bound, from the legend of the paper
       - id: DE_phage_infection_MED4_7h
         experiment: viral_phage_infected_med4_microarray
         timepoint: 7h
@@ -105,6 +114,7 @@ publication:
         logfc_col: 7 h
         fold_change_type: signed_linear   # Supp. Table 3: fold change (infected/control); positive/negative = increase/decline
         pvalue_asterisk_in_logfc: true
+        asterisk_levels: {1: 0.05, 2: 0.01, 3: 0.001}   # mark count -> q bound, from the legend of the paper
       - id: DE_phage_infection_MED4_8h
         experiment: viral_phage_infected_med4_microarray
         timepoint: 8h
@@ -114,6 +124,7 @@ publication:
         logfc_col: 8 h
         fold_change_type: signed_linear   # Supp. Table 3: fold change (infected/control); positive/negative = increase/decline
         pvalue_asterisk_in_logfc: true
+        asterisk_levels: {1: 0.05, 2: 0.01, 3: 0.001}   # mark count -> q bound, from the legend of the paper
 
     # ── Gene cluster data (transcription groups) ─────────────────────────
     med4_phage_transcription_groups:

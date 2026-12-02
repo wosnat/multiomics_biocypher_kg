@@ -815,6 +815,7 @@ class TestPvalueAsteriskInLogfc:
                                 'logfc_col': 'log2FC', 'logfc_threshold': 1.0,
                                 'adjusted_p_value_col': None,
                                 'pvalue_asterisk_in_logfc': True,
+                                'asterisk_levels': {1: 0.05},
                             }
                         ]
                     }
@@ -850,29 +851,31 @@ class TestPvalueAsteriskInLogfc:
         fc_values = sorted([e[4]['log2_fold_change'] for e in expression_edges])
         assert fc_values == pytest.approx(sorted([-0.212, 0.425, -0.37, 0.15]))
 
-    def test_significant_rows_get_low_pvalue(self, adapter_asterisk):
-        """Verify asterisk-marked rows get adjusted_p_value < 0.5."""
+    def test_marked_rows_carry_mark_and_bound(self, adapter_asterisk):
+        """Asterisk-marked rows: significant, no adjusted_p_value, mark 1 + its q bound."""
         edges = adapter_asterisk.get_edges()
         expression_edges = [e for e in edges if e[3] == 'changes_expression_of']
 
         for edge in expression_edges:
             _, _, target_id, _, properties = edge
             if 'GENE_A' in target_id or 'GENE_C' in target_id:
-                assert 'adjusted_p_value' in properties
-                assert properties['adjusted_p_value'] < 0.5, \
-                    f"Significant gene should have low p-value, got {properties['adjusted_p_value']}"
+                assert 'adjusted_p_value' not in properties
+                assert properties['significant'] == 'significant'
+                assert properties['significance_mark'] == 1
+                assert properties['adjusted_p_value_below'] == 0.05
 
-    def test_non_significant_rows_get_high_pvalue(self, adapter_asterisk):
-        """Verify non-asterisk rows get adjusted_p_value = 1.0."""
+    def test_unmarked_rows_carry_mark_zero_only(self, adapter_asterisk):
+        """Unmarked rows: not significant, mark 0, no bound and no adjusted_p_value."""
         edges = adapter_asterisk.get_edges()
         expression_edges = [e for e in edges if e[3] == 'changes_expression_of']
 
         for edge in expression_edges:
             _, _, target_id, _, properties = edge
             if 'GENE_B' in target_id or 'GENE_D' in target_id:
-                assert 'adjusted_p_value' in properties
-                assert properties['adjusted_p_value'] == 1.0, \
-                    f"Non-significant gene should have p-value 1.0, got {properties['adjusted_p_value']}"
+                assert 'adjusted_p_value' not in properties
+                assert properties['significant'] == 'not significant'
+                assert properties['significance_mark'] == 0
+                assert 'adjusted_p_value_below' not in properties
 
     def test_expression_direction_correct(self, adapter_asterisk):
         """Verify expression direction is correct after asterisk stripping."""
@@ -1023,11 +1026,12 @@ class TestPvalueAsteriskInLogfc:
         for edge in expression_edges:
             _, _, target_id, _, props = edge
             if 'GENE_A' in target_id or 'GENE_C' in target_id:
-                assert props.get('adjusted_p_value', 1.0) < 0.5, \
-                    f"Leading-asterisk gene should be significant, got {props.get('adjusted_p_value')}"
+                assert props['significant'] == 'significant'
+                assert props['significance_mark'] == 1
             if 'GENE_B' in target_id or 'GENE_D' in target_id:
-                assert props.get('adjusted_p_value') == 1.0, \
-                    f"Non-asterisk gene should have p-value 1.0, got {props.get('adjusted_p_value')}"
+                assert props['significant'] == 'not significant'
+                assert props['significance_mark'] == 0
+            assert 'adjusted_p_value' not in props
 
 
 class TestSkipRowsWithAsterisk:
@@ -1124,10 +1128,10 @@ class TestSkipRowsWithAsterisk:
         expression_edges = [e for e in edges if e[3] == 'changes_expression_of']
 
         significant_count = sum(
-            1 for e in expression_edges if e[4].get('adjusted_p_value', 1.0) < 0.5
+            1 for e in expression_edges if e[4]['significant'] == 'significant'
         )
         non_significant_count = sum(
-            1 for e in expression_edges if e[4].get('adjusted_p_value', 1.0) >= 0.5
+            1 for e in expression_edges if e[4]['significant'] == 'not significant'
         )
         assert significant_count == 3, f"Expected 3 significant edges, got {significant_count}"
         assert non_significant_count == 1, f"Expected 1 non-significant edge, got {non_significant_count}"

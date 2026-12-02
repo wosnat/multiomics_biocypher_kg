@@ -934,13 +934,15 @@ CALL {
 } IN TRANSACTIONS OF 1000 ROWS;
 
 // rank_by_effect
+// Ties on |log2FC| break on adjusted_p_value, else on the q bound of an asterisk mark
+// (adjusted_p_value_below, comparable within one experiment), else on locus tag.
 MATCH (e:Experiment)
 WITH e
 CALL {
   WITH e
   MATCH (e)-[r:Changes_expression_of]->(g:Gene)
   WITH r.time_point_order AS tp, r, abs(r.log2_fold_change) AS abs_fc,
-       coalesce(r.adjusted_p_value, 2.0) AS padj, g.locus_tag AS lt
+       coalesce(r.adjusted_p_value, r.adjusted_p_value_below, 2.0) AS padj, g.locus_tag AS lt
   ORDER BY tp, abs_fc DESC, padj ASC, lt ASC
   WITH tp, collect(r) AS edges
   UNWIND range(0, size(edges)-1) AS i
@@ -955,7 +957,7 @@ CALL {
   MATCH (e)-[r:Changes_expression_of]->(g:Gene)
   WHERE r.expression_status = 'significant_up'
   WITH r.time_point_order AS tp, r, abs(r.log2_fold_change) AS abs_fc,
-       coalesce(r.adjusted_p_value, 2.0) AS padj, g.locus_tag AS lt
+       coalesce(r.adjusted_p_value, r.adjusted_p_value_below, 2.0) AS padj, g.locus_tag AS lt
   ORDER BY tp, abs_fc DESC, padj ASC, lt ASC
   WITH tp, collect(r) AS edges
   UNWIND range(0, size(edges)-1) AS i
@@ -970,7 +972,7 @@ CALL {
   MATCH (e)-[r:Changes_expression_of]->(g:Gene)
   WHERE r.expression_status = 'significant_down'
   WITH r.time_point_order AS tp, r, abs(r.log2_fold_change) AS abs_fc,
-       coalesce(r.adjusted_p_value, 2.0) AS padj, g.locus_tag AS lt
+       coalesce(r.adjusted_p_value, r.adjusted_p_value_below, 2.0) AS padj, g.locus_tag AS lt
   ORDER BY tp, abs_fc DESC, padj ASC, lt ASC
   WITH tp, collect(r) AS edges
   UNWIND range(0, size(edges)-1) AS i
@@ -2187,6 +2189,13 @@ if [ -n "$git_prov_file" ] && [ -r "$git_prov_file" ]; then
   KG_GIT_BRANCH="${KG_GIT_BRANCH:-$(_gp git_branch)}"
   KG_GIT_DIRTY="${KG_GIT_DIRTY:-$(_gp git_dirty)}"
   echo "Found git_provenance.txt at $git_prov_file"
+fi
+# A build from a tree with uncommitted changes names no commit its data matches:
+# say so in the short sha itself, which is what consumers record (git_sha stays
+# the full HEAD commit, git_dirty the flag).
+if [ "${KG_GIT_DIRTY:-}" = "true" ] && [ -n "${KG_GIT_SHA_SHORT:-}" ] \
+   && [ "${KG_GIT_SHA_SHORT%-dirty}" = "$KG_GIT_SHA_SHORT" ]; then
+  KG_GIT_SHA_SHORT="${KG_GIT_SHA_SHORT}-dirty"
 fi
 
 KG_CHEBI_RELEASE=""

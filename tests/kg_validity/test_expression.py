@@ -831,3 +831,65 @@ def test_experiment_fulltext_indexes_design_notes(run_query):
         WHERE name = 'experimentFullText' RETURN properties
     """)
     assert rows and "design_notes" in rows[0]["properties"]
+
+
+# ---------------------------------------------------------------------------
+# Asterisk-marked tables (fold_change_provenance adjusted_p_value_is_significance_mark)
+# ---------------------------------------------------------------------------
+MARK = "adjusted_p_value_is_significance_mark"
+
+
+def test_asterisk_experiments_carry_marks_not_p_values(run_query):
+    """On a tagged experiment every edge has significance_mark and none has adjusted_p_value."""
+    rows = run_query("""
+        MATCH (e:Experiment)-[r:Changes_expression_of]->()
+        WHERE $mark IN e.fold_change_provenance
+        RETURN count(r) AS edges,
+               count(DISTINCT e) AS experiments,
+               sum(CASE WHEN r.significance_mark IS NULL THEN 1 ELSE 0 END) AS no_mark,
+               sum(CASE WHEN r.adjusted_p_value IS NOT NULL THEN 1 ELSE 0 END) AS with_p
+    """, mark=MARK)
+    r = rows[0]
+    assert r["experiments"] == 23, r
+    assert r["no_mark"] == 0 and r["with_p"] == 0, r
+
+
+def test_marks_only_on_tagged_experiments(run_query):
+    rows = run_query("""
+        MATCH (e:Experiment)-[r:Changes_expression_of]->()
+        WHERE (r.significance_mark IS NOT NULL OR r.adjusted_p_value_below IS NOT NULL)
+          AND NOT $mark IN e.fold_change_provenance
+        RETURN count(r) AS bad
+    """, mark=MARK)
+    assert rows[0]["bad"] == 0
+
+
+def test_p_value_bound_only_on_marked_edges(run_query):
+    """adjusted_p_value_below needs a mark, and a significant marked edge needs a bound."""
+    rows = run_query("""
+        MATCH ()-[r:Changes_expression_of]->()
+        WHERE r.significance_mark IS NOT NULL
+        RETURN sum(CASE WHEN r.adjusted_p_value_below IS NOT NULL AND r.significance_mark = 0
+                        THEN 1 ELSE 0 END) AS bound_on_unmarked,
+               sum(CASE WHEN r.significant = 'significant' AND r.significance_mark = 0
+                        THEN 1 ELSE 0 END) AS significant_unmarked,
+               sum(CASE WHEN r.significant = 'significant' AND r.adjusted_p_value_below IS NULL
+                        THEN 1 ELSE 0 END) AS significant_unbounded
+    """)
+    assert rows[0] == {"bound_on_unmarked": 0, "significant_unmarked": 0,
+                       "significant_unbounded": 0}, rows[0]
+
+
+def test_tolonen_single_star_is_bounded_not_significant(run_query):
+    """Tolonen 2006: * = 0.01 < q < 0.05 is not the paper's DE criterion (**)."""
+    rows = run_query("""
+        MATCH (e:Experiment)-[r:Changes_expression_of]->()
+        WHERE e.id ENDS WITH '_growth_medium_growth_on_urea_as_mit9313_microarray'
+        RETURN r.significance_mark AS mark, r.adjusted_p_value_below AS below,
+               collect(DISTINCT r.significant) AS calls, count(*) AS n
+        ORDER BY mark
+    """)
+    by = {r["mark"]: r for r in rows}
+    assert by[2]["below"] == 0.01 and by[2]["calls"] == ["significant"]
+    assert by[1]["below"] == 0.05 and by[1]["calls"] == ["not significant"]
+    assert by[0]["below"] is None and by[0]["calls"] == ["not significant"]

@@ -467,7 +467,9 @@ experiment to gene expression association:
     time_point_hours: float
     growth_phase: str
     log2_fold_change: float
-    adjusted_p_value: float
+    adjusted_p_value: float   # absent when the paper printed no p-value (incl. asterisk-marked tables)
+    significance_mark: int    # adapter-set, asterisk-marked tables only: asterisks printed (0 = unmarked)
+    adjusted_p_value_below: float   # adapter-set, sparse: q bound the mark certifies (an inequality; only a rank tie-break)
     expression_direction: str
     significant: str
     low_signal_reason: str    # adapter-set, sparse: condition_at_column_minimum | mean_in_bottom_decile; fold change rests on too little signal

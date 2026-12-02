@@ -118,6 +118,11 @@ class RowCall:
     log2_fold_change: float | None  # None when the conversion is invalid
     adjusted_p_value: float | None
     significant: str
+    # Asterisk analyses only (pvalue_asterisk_in_logfc), else None: the number of
+    # asterisks the paper printed (0 = unmarked) and the q bound that mark certifies
+    # (from the analysis's asterisk_levels; None when unmarked or the level has none).
+    significance_mark: int | None = None
+    adjusted_p_value_below: float | None = None
 
 
 def call_row(
@@ -146,6 +151,7 @@ def call_row(
     if fc_str == '' or fc_str == 'NA':
         return None
     asterisk_significant = None
+    n_stars = None
     # Handle asterisk-based significance markers in logFC column
     # Supports trailing "1.1 *", leading "* 1.1", or bare "1.1*"
     if pvalue_asterisk:
@@ -166,10 +172,11 @@ def call_row(
     log2fc = convert_fold_change(raw_fc, analysis.get('fold_change_type', None))
 
     pval = None
+    p_below = None
     if asterisk_significant is not None:
-        # Asterisk encodes significance at pvalue_threshold; use threshold as placeholder
-        pval_thresh = analysis.get('pvalue_threshold') or default_pvalue_threshold or 0.05
-        pval = pval_thresh if asterisk_significant else 1.0
+        # The paper printed a mark, not a p-value: store none. The mark and the q
+        # bound it certifies (asterisk_levels, from the paper's legend) go on the edge.
+        p_below = asterisk_bound(analysis, n_stars)
     elif p_value_col and p_value_col in columns and not pd.isna(row.get(p_value_col)):
         try:
             pval = float(row[p_value_col])
@@ -188,7 +195,19 @@ def call_row(
         default_logfc_threshold=default_logfc_threshold,
         p_missing=p_missing,
     )
-    return RowCall(raw_fc, log2fc, pval, significant)
+    return RowCall(raw_fc, log2fc, pval, significant, n_stars, p_below)
+
+
+def asterisk_levels(analysis: dict) -> dict[int, float]:
+    """The analysis's ``asterisk_levels`` legend as ``{mark count: q bound}``."""
+    return {int(k): float(v) for k, v in (analysis.get('asterisk_levels') or {}).items()}
+
+
+def asterisk_bound(analysis: dict, n_stars: int | None) -> float | None:
+    """The q bound a mark of ``n_stars`` asterisks certifies, or None (unmarked or no bound)."""
+    if not n_stars:
+        return None
+    return asterisk_levels(analysis).get(n_stars)
 
 
 def expression_status(significant: str, log2fc: float | None) -> str:
