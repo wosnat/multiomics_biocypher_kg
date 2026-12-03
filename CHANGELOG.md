@@ -66,49 +66,32 @@ tag with nothing logged.
   problems in the published data (fold changes inflated at low counts, no replicates, a table
   that may be a different comparison), what the KG itself did to the numbers (computed or
   sign-reversed fold changes, a significance rule that differs from the paper), and per time
-  point summaries such as the share of negative fold changes.
+  point summaries such as the share of negative fold changes. Tables that mark significance with
+  asterisks keep the marks and the bound each one stands for.
 - Domain and family annotations are current: every genome was rescanned with InterProScan 6
   against InterPro 111.0 and Pfam 39.0, and every Pfam family now has a name.
 - Each data source in the KG says how to cite it, with DOIs.
 
 ### Breaking
 
-- The generic `Phage` organism is retired; phage experiments point at the named cyanophage
-  (P-SSP7, P-HM2, P-SSM2, S-RSM4, S-SBP1, syn9). Filter phages by `o.lineage STARTS WITH 'Viruses'`.
-- An EC number Expasy split across several numbers now maps to the successors' common parent
-  class (`1.11.1.15` → `1.11.1.-`), not to every successor.
-- `ClusteringAnalysis.total_gene_count` counts distinct genes loaded into the clusters, not CSV rows.
-- InterPro, NCBIfam and Pfam annotations come from a full rescan (InterPro 111.0, Pfam 39.0);
-  gene sets and enrichment results over these ontologies shift.
-- KEGG KOs and reactions KEGG has deleted, and EC numbers Expasy has transferred, are no longer nodes.
 - UniProt is no longer a `curated` source: GO / EC / Pfam annotations backed only by UniProt read
   `family_inferred` (Pfam: `signature`). 142,813 gene annotation edges move off `curated`.
 - Expression edges of the 23 experiments whose paper marks significance with asterisks carry no
   `adjusted_p_value` (was a stand-in: the threshold on marked genes, 1.0 on the rest). Read
   `significant` / `expression_status`, or the new `significance_mark` / `adjusted_p_value_below`.
+- Significance calls change on four papers corrected against their original tables (Steglich
+  2006, Christie-Oleza 2017, Aharonovich 2016 HOT1A3, Martiny 2006); see `### Data`.
+- InterPro, NCBIfam and Pfam annotations come from a full rescan (InterPro 111.0, Pfam 39.0);
+  gene sets and enrichment results over these ontologies shift.
+- KEGG KOs and reactions KEGG has deleted, and EC numbers Expasy has transferred, are no longer nodes.
+- An EC number Expasy split across several numbers now maps to the successors' common parent
+  class (`1.11.1.15` → `1.11.1.-`), not to every successor.
+- The generic `Phage` organism is retired; phage experiments point at the named cyanophage
+  (P-SSP7, P-HM2, P-SSM2, S-RSM4, S-SBP1, syn9). Filter phages by `o.lineage STARTS WITH 'Viruses'`.
+- `ClusteringAnalysis.total_gene_count` counts distinct genes loaded into the clusters, not CSV rows.
 
 ### Breaking (details)
 
-- **Named cyanophages.** `ncbitaxon:10239` is gone. `Experiment.coculture_partner`,
-  `Publication.organisms` and `Tests_coculture_with` targets read e.g.
-  `Prochlorococcus phage P-SSP7` instead of `Phage`. `OrganismTaxon` 123 → 128.
-- **Split EC numbers.** `1.11.1.15` peroxiredoxin (501 genes) → `1.11.1.-`, not all six
-  peroxiredoxin types `1.11.1.24`–`29`; the `2.3.1.266` / `2.3.1.267` fan-out (407 genes) →
-  `2.3.1.-`. The old number does not say which successor a gene is. 803 genes change EC sets; a
-  split whose successors share no class is dropped (13 of 101 split entries).
-- **`ClusteringAnalysis.total_gene_count`** is computed post-import from `Gene_in_gene_cluster`
-  and now agrees with the clusters' `member_count`. Rows that resolve to no gene no longer count,
-  so it is lower on 12 of 26 analyses: Zinser 2009 1,756 → 1,697 (59 RNA probes and an intergenic
-  region), Steglich 2010 1,102 → 1,010, Alonso 2023 1,831 → 1,757.
-- **Domain annotations.** See `### Data` → Reference databases for counts. `InterproEntry`
-  13,314 → 14,663, `NcbifamFamily` 5,042 → 5,109 (the `family_type = 'retired'` value no longer
-  occurs), `Pfam` 6,874 → 8,449, `PfamClan` 540 → 674. Pfam families killed upstream are forwarded
-  to the family each was merged into, or dropped when killed with no successor: 87 genes lost
-  their only Pfam.
-- **Deleted upstream ids.** 34 KOs (817 gene edges) and 35 reactions KEGG deleted without a
-  successor (eggNOG still assigns them) are dropped; they had shipped named by their own id or
-  with a blank name. Listed in `kegg_data.json` `deleted_kos` / `deleted_reactions`. 10 EC nodes
-  Expasy transferred (e.g. `1.7.99.4`, `1.11.1.15`) are gone.
 - **UniProt evidence.** Every UniProt entry the KG loads is unreviewed (TrEMBL), whose GO and EC
   come from automatic rules and whose Pfam cross-reference is InterPro's HMM hit, so `evidence`
   no longer reads `curated` on its account (`curated` = NCBI or Cyanorak). Edges moved off
@@ -124,9 +107,34 @@ tag with nothing logged.
   experiments (tagged `fold_change_provenance` `adjusted_p_value_is_significance_mark`)
   `adjusted_p_value` is now absent on all 93,015 edges; it held the analysis threshold on marked
   genes and 1.0 on every other gene, so a plain `padj < 0.05` filter dropped genes the paper
-  marked at 0.05 and read unmarked genes as tested. `significant` / `expression_status` are
-  unchanged on every edge. Ranks break ties in absolute log2FC on the mark's q bound instead:
+  marked at 0.05 and read unmarked genes as tested. This change leaves `significant` /
+  `expression_status` as they were. Ranks break ties in absolute log2FC on the mark's q bound instead:
   `rank_by_effect` changed on 16 edges, `rank_up` / `rank_down` on 2 (Thompson 2011, Lindell 2007).
+- **Significance corrections.** Re-reading four papers against their original tables changes
+  `significant` / `expression_status`: Steglich 2006 (bold, not `*`, marks significance; e.g. RL
+  25 → 9 significant), Christie-Oleza 2017 Tables S5A / S7 (full-precision q and p; 231 → 216,
+  295 → 263), Aharonovich 2016 HOT1A3 (q < 0.05, not 0.01; 367 → 403, 112 → 138), Martiny 2006
+  (PMT0508 pstS1 no longer up). Per-paper detail under `### Data` → Corrections.
+- **Domain annotations.** See `### Data` → Reference databases for counts. `InterproEntry`
+  13,314 → 14,663, `NcbifamFamily` 5,042 → 5,109 (the `family_type = 'retired'` value no longer
+  occurs), `Pfam` 6,874 → 8,449, `PfamClan` 540 → 674. Pfam families killed upstream are forwarded
+  to the family each was merged into, or dropped when killed with no successor: 87 genes lost
+  their only Pfam.
+- **Deleted upstream ids.** 34 KOs (817 gene edges) and 35 reactions KEGG deleted without a
+  successor (eggNOG still assigns them) are dropped; they had shipped named by their own id or
+  with a blank name. Listed in `kegg_data.json` `deleted_kos` / `deleted_reactions`. 10 EC nodes
+  Expasy transferred (e.g. `1.7.99.4`, `1.11.1.15`) are gone.
+- **Split EC numbers.** `1.11.1.15` peroxiredoxin (501 genes) → `1.11.1.-`, not all six
+  peroxiredoxin types `1.11.1.24`–`29`; the `2.3.1.266` / `2.3.1.267` fan-out (407 genes) →
+  `2.3.1.-`. The old number does not say which successor a gene is. 803 genes change EC sets; a
+  split whose successors share no class is dropped (13 of 101 split entries).
+- **Named cyanophages.** `ncbitaxon:10239` is gone. `Experiment.coculture_partner`,
+  `Publication.organisms` and `Tests_coculture_with` targets read e.g.
+  `Prochlorococcus phage P-SSP7` instead of `Phage`. `OrganismTaxon` 123 → 128.
+- **`ClusteringAnalysis.total_gene_count`** is computed post-import from `Gene_in_gene_cluster`
+  and now agrees with the clusters' `member_count`. Rows that resolve to no gene no longer count,
+  so it is lower on 12 of 26 analyses: Zinser 2009 1,756 → 1,697 (59 RNA probes and an intergenic
+  region), Steglich 2010 1,102 → 1,010, Alonso 2023 1,831 → 1,757.
 
 ### Data
 
@@ -171,12 +179,10 @@ tag with nothing logged.
   Beliaev 2014, Christie-Oleza 2017 Table S2A, Doron 2016, Hackl 2023, He 2022, Hennon 2017,
   Weissberg 2025), so `low_signal_reason` / `time_point_low_signal_count` are filled there. Most
   flagged rows are genes with zero reads in one arm (Aharonovich 2016: 104–721 per table; Beliaev
-  2014: 4–244). Christie-Oleza 2017's early-coculture experiment gains
+  2014: 4–244). Christie-Oleza 2017's early-coculture experiment carries
   `fold_change_inflated_at_low_counts`. Other papers are not declared because their tables carry
   no levels, or the rule would flag detected genes (significant-only tables, iTRAQ ratios,
   normalised abundances with no zero floor).
-- One-sided sign splits reviewed (Doron 2016 syn9 on WH7803 / WH8102 / WH8109, Hennon 2017 and
-  Barreto 2022 axenic EZ55): no caveat applies; each gets a `data_notes` line saying why.
 
 **Corrections to existing papers**
 
@@ -198,7 +204,7 @@ tag with nothing logged.
   gene table and BioCyc, via the new `config/gene_name_overrides.yaml`). Twin copies encoding one
   protein each carried both numbers (PMM0816 and PMM1397 both read hli8 and hli18), and Cyanorak
   named PMM1317 `hli6` when it is hli13. 12 genes changed; PMM1317 `gene_name` is now `hli13`.
-  Steglich 2006 gene mentions resolve 51 of 51 (was 47), Thompson 2016 22 of 45 (was 20).
+  Steglich 2006 gene mentions now resolve 51 of 51, Thompson 2016 22 of 45.
 - MIT9313: 8 rows of the MIT9313 ID bridge named a paralog's RS locus tag; they are blanked.
   Biller 2022 Table S3 psbA1 (Q7TTH6) moves from PMT1532 (psbA2) to PMT0419 (psbA1).
 - Barreto 2022 (EZ55 RNA-seq): the three 800 ppm partner experiments (Tables S12–S14) are the
@@ -225,7 +231,7 @@ tag with nothing logged.
 - Papers whose table marks significance with asterisks and reports no p-values (Tolonen 2006,
   Thompson 2011, Steglich 2006, Lindell 2007, Biller 2016, Biller 2018, Coe 2024, Fang 2019; 23
   experiments) declare their legend (`asterisk_levels`) and say in `data_notes` what each mark
-  means. Lindell 2007 grades three marks (q < 0.05 / 0.01 / 0.001; its note had said one).
+  means. Lindell 2007 grades three marks (q < 0.05 / 0.01 / 0.001).
   Tolonen 2006 `*` (0.01 < q < 0.05, weaker evidence than `**`) and Thompson 2011 `*` (q < 0.01
   like `**`, but under the paper's 2-fold cutoff) are not the paper's DE call and stay not
   significant, now with their bound. Of 93,015 edges, 18,573 are marked: 17,776 significant,
@@ -233,27 +239,30 @@ tag with nothing logged.
   ids and per-experiment counts: `docs/kg-changes/asterisk-significance-marks.md`.
 - Corrections from a review of every paper's tables against its original files (2026-12-02):
   - Steglich 2006 (10.1128/JB.01097-06): the KG read a hand-made table whose `*` marked every ratio
-    of 2-fold or more; the paper marks significance (2-fold and FDR <= 0.05) in bold. Table S1 is now
-    read from the PDF: significant values per condition HL 174 -> 159, WL 72 -> 73, BL 104 -> 102,
-    RL 25 -> 9, GL 2 -> 1, DCMU 9 -> 4; about 40 genes the old table had and the paper does not are
+    of 2-fold or more; the paper marks significance (2-fold and FDR ≤ 0.05) in bold. Table S1 is now
+    read from the PDF: significant values per condition HL 174 → 159, WL 72 → 73, BL 104 → 102,
+    RL 25 → 9, GL 2 → 1, DCMU 9 → 4; about 40 genes the old table had and the paper does not are
     gone, and 40 it lacked are in (e.g. PMM1462, down in green light).
-  - Oleza 2017 (10.1038/nmicrobiol.2017.100): Tables S5A and S7 had been exported at 2-decimal
-    display precision, so q or p printed as 0.05 passed `<= 0.05`. Read at full precision: *R. pomeroyi*
-    S7 295 -> 263 significant (the paper's own call; the `significance_rule_differs_from_paper` tag is
-    removed), *Synechococcus* WH7803 S5A 231 -> 216.
+  - Christie-Oleza 2017 (10.1038/nmicrobiol.2017.100): Tables S5A and S7 had been exported at
+    2-decimal display precision, so q or p printed as 0.05 passed `<= 0.05`. Read at full precision:
+    *R. pomeroyi* S7 295 → 263 significant (now the paper's own call), *Synechococcus* WH7803 S5A
+    231 → 216.
   - Aharonovich 2016: the two HOT1A3 tables used q < 0.01; the paper uses q < 0.05 (and 2-fold), as
-    its *Prochlorococcus* tables already did. Significant edges 367 -> 403 and 112 -> 138.
+    its *Prochlorococcus* tables already did. Significant edges 367 → 403 and 112 → 138.
   - Martiny 2006: PMT0508 (pstS1) is no longer significantly up in MIT9313; the table's footnote
     attributes its signal to cross-hybridization, and the authors' qPCR showed no response.
   - Thompson 2011: one `**` lost in the PDF extraction restored (P9313_13381 at 16 h, significant).
   - Al-Hosani 2015: 17 genes with an infinite fold change (no reads in one arm) now have edges, at
-    +-10 log2 as the paper's Table 4 writes them; two are among its 627 DE genes.
+    ±10 log2 as the paper's Table 4 writes them; two are among its 627 DE genes. All 17 carry
+    `low_signal_reason` (one arm at 0 reads).
   - Kujawinski 2023: extracellular concentrations of metabolites with extraction efficiency below 1%
     are withheld (the paper does not report them; 16 nonzero values); detection flags stay. Oxidized
     glutathione no longer reads intracellular not detected (the paper: not available).
-  - Notes only: Lindell 2007 `table_scope` is `significant_any_timepoint` and says only increases
-    were marked; Doron 2016 points to the per-time-point calls in its Tables S9-S12; Domínguez 2017
-    says its p column is unadjusted; Moreno 2023's t-test is paired where the workbook shows it.
+  - Lindell 2007 `table_scope` is `significant_any_timepoint` (was `significant_only`).
+- Supplementary-table rows with an empty gene-ID cell now resolve through the table's other ID
+  columns (an older locus tag, a GFF CDS accession): +95 rows, +584 expression edges — Coe 2024
+  +427, Biller 2018 +108, Biller 2016 +35, Tetu 2019 +13, Capovilla 2023 +1. No loaded row
+  changed gene. Fang 2019's 238 unresolved rows are a separate problem and stay unresolved.
 - Three experiment pairs that shared one `name` have distinct names (Hennon 2017 EZ55, Aharonovich
   2016 MIT9313, Biller 2018 NATL2A). Ids unchanged.
 
@@ -317,14 +326,14 @@ For anyone building the KG from source:
   `config/gene_name_overrides.yaml`.
 - `validate_paperconfig.py` requires a caveat review on every DE experiment and a named partner
   for a `viral` background, and prints a curator QA report.
+- The lab deploy (`docker-compose.alpha.yml`) is sized for about five concurrent MCP users: 6 GB
+  page cache, 4 GB heap, a 120 s transaction timeout and a 3 GB transaction-memory cap.
 
 ### Fixed
 
-- Supplementary-table rows with an empty gene-ID cell are now matched through the table's other
-  ID columns (an older locus tag, a GFF CDS accession) instead of being dropped: 95 more rows
-  reach the KG as expression edges in Biller 2016 (+5), Biller 2018 Table S3 (+18), Coe 2024
-  Tables 2 / 4 (+17 / +45), Tetu 2019 MIT9312 / NATL2A (+5 / +4) and Capovilla 2023 MIT9313 (+1).
-  No previously loaded row changed gene.
+- Step 4 resolves a supplementary-table row whose gene-ID cell is empty through the table's
+  other declared ID columns instead of dropping it; only a row with no ID at all reads `empty`
+  (95 rows recovered, see `### Data`).
 - EC names: 131 enzyme names were cut to the last line of their Expasy entry (`1.5.1.1` read
   "[NAD(P)H]"), and 10 transferred entries read as a bare EC number, hiding that they had moved.
 - Publication text: symbol-font glyphs in ASM and PNAS PDFs are decoded (Steglich 2006's title
