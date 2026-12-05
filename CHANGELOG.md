@@ -334,6 +334,9 @@ For anyone building the KG from source:
 - Step 4 resolves a supplementary-table row whose gene-ID cell is empty through the table's
   other declared ID columns instead of dropping it; only a row with no ID at all reads `empty`
   (95 rows recovered, see `### Data`).
+- `Gene.contributing_sources`: `ncbi` is listed only for genes with an NCBI record (23,450
+  genes only Cyanorak calls had it), and `eggnog` only for an eggNOG-mapper hit (2,410 genes
+  listed it from the eggNOG ids in Cyanorak's own GFF).
 - EC names: 131 enzyme names were cut to the last line of their Expasy entry (`1.5.1.1` read
   "[NAD(P)H]"), and 10 transferred entries read as a bare EC number, hiding that they had moved.
 - Publication text: symbol-font glyphs in ASM and PNAS PDFs are decoded (Steglich 2006's title

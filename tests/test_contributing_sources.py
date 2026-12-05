@@ -10,7 +10,7 @@ from multiomics_kg.download.build_gene_annotations import _compute_contributing_
 
 def test_ncbi_only_gene_returns_ncbi():
     """A gene with no source-tagged fields beyond NCBI gets ['ncbi']."""
-    gene = {"locus_tag": "TX50_RS09500"}
+    gene = {"locus_tag": "TX50_RS09500", "locus_tag_ncbi": "TX50_RS09500"}
     assert _compute_contributing_sources(gene) == ["ncbi"]
 
 
@@ -18,6 +18,7 @@ def test_gene_with_eggnog_match():
     """Eggnog hit (seed_ortholog non-null) → eggnog in sources."""
     gene = {
         "locus_tag": "TX50_RS09501",
+        "locus_tag_ncbi": "TX50_RS09501",
         "seed_ortholog": "59919.PMM0001",
         "seed_ortholog_evalue": 1e-100,
     }
@@ -50,6 +51,7 @@ def test_full_house_gene():
     """A well-annotated gene shows all 4 sources."""
     gene = {
         "locus_tag": "PMM0001",
+        "locus_tag_ncbi": "TX50_RS00005",
         "locus_tag_cyanorak": "PMM0001",
         "uniprot_accession": "Q7VFD7",
         "seed_ortholog": "59919.PMM0001",
@@ -98,3 +100,17 @@ def test_contributing_sources_sees_union_cyanorak_go():
         "go_terms_source": {"GO:0009523": ["cyanorak"]},
     }
     assert "cyanorak" in _compute_contributing_sources(gene)
+
+
+def test_cyanorak_only_gene_has_no_ncbi():
+    """A gene only Cyanorak calls (no NCBI GFF row) does not list ncbi."""
+    gene = {"locus_tag": "EV11_0264", "locus_tag_cyanorak": "CK_Pro_SS52_00264",
+            "coordinate_source": "cyanorak", "product_source": "cyanorak"}
+    assert _compute_contributing_sources(gene) == ["cyanorak"]
+
+
+def test_cyanorak_eggnog_ogs_do_not_count_as_eggnog():
+    """eggnog_ogs from Cyanorak's GFF (no eggNOG-mapper seed) do not add eggnog."""
+    gene = {"locus_tag": "EV11_0264", "locus_tag_cyanorak": "CK_Pro_SS52_00264",
+            "eggnog_ogs": ["NOG256421", "bactNOG79992", "cyaNOG08921"]}
+    assert "eggnog" not in _compute_contributing_sources(gene)
