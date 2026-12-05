@@ -758,21 +758,26 @@ def _compute_contributing_sources(gene: dict) -> list[str]:
     """Return sorted list of data sources that contributed at least one field.
 
     Source presence rules:
-    - 'ncbi': always present (every Gene comes from an NCBI GFF row).
+    - 'ncbi': locus_tag_ncbi non-null (the gene has an NCBI GFF row). Genes
+      only Cyanorak calls have none, even when their coordinates were mapped
+      onto an NCBI contig.
     - 'cyanorak': locus_tag_cyanorak non-null OR any cyanorak-tagged field.
     - 'uniprot': uniprot_accession non-null OR any uniprot-tagged field.
-    - 'eggnog': seed_ortholog or eggnog_ogs non-null OR any eggnog-tagged field.
+    - 'eggnog': seed_ortholog non-null OR any eggnog-tagged field (an
+      eggNOG-mapper hit). Not `eggnog_ogs` alone: that field also takes the
+      eggNOG v4 ids in Cyanorak's own GFF, which `cyanorak` already credits.
     - 'tcdb_diamond': a diamond TC call (`tcdb_diamond_ids`). A best hit alone
       (`tcdb_best_hit_ids` without a call — ~188 genes whose top alignment is
       < 50 aa) deliberately does not count: it creates no edge.
     """
-    sources = {"ncbi"}
+    sources = set()
+    if gene.get("locus_tag_ncbi"):
+        sources.add("ncbi")
     if gene.get("locus_tag_cyanorak") or _has_source_label(gene, "cyanorak"):
         sources.add("cyanorak")
     if gene.get("uniprot_accession") or _has_source_label(gene, "uniprot"):
         sources.add("uniprot")
     if (gene.get("seed_ortholog")
-            or gene.get("eggnog_ogs")
             or _has_source_label(gene, "eggnog")):
         sources.add("eggnog")
     if (gene.get("psortb_localization")

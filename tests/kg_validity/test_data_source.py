@@ -89,11 +89,23 @@ def test_cyanorak_organism_restricted(run_query):
     assert result[0]["n"] > 0
 
 
-def test_every_gene_has_ncbi_in_contributing_sources(run_query):
-    """The ncbi source is universal — every Gene must list it."""
+def test_ncbi_in_contributing_sources_iff_ncbi_record(run_query):
+    """A gene lists ncbi iff it has an NCBI record (locus_tag_ncbi); genes only
+    Cyanorak calls (coordinate_source 'cyanorak' or unplaced) do not."""
     result = run_query("""
         MATCH (g:Gene)
-        WHERE NOT 'ncbi' IN g.contributing_sources
-        RETURN count(*) AS missing
+        WITH g, 'ncbi' IN g.contributing_sources AS has_ncbi,
+             coalesce(g.coordinate_source, 'none') <> 'ncbi' AS cyanorak_only
+        RETURN sum(CASE WHEN has_ncbi = cyanorak_only THEN 1 ELSE 0 END) AS wrong
     """)
-    assert result[0]["missing"] == 0
+    assert result[0]["wrong"] == 0
+
+
+def test_eggnog_in_contributing_sources_implies_eggnog_mapper_hit(run_query):
+    """eggnog means an eggNOG-mapper hit, not Cyanorak's own eggNOG ids."""
+    result = run_query("""
+        MATCH (g:Gene)
+        WHERE 'eggnog' IN g.contributing_sources AND g.protein_id IS NULL
+        RETURN count(*) AS n
+    """)
+    assert result[0]["n"] == 0

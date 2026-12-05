@@ -19,6 +19,30 @@ up — this file is the index, not the plan.
 
 ## KG semantics
 
+- [ ] **Annotate Cyanorak-only genes with the protein-level tools (explorer triage T1, 2026-12-03; target alpha.11).**
+      23,723 genes over 95 genomes have `sequence_source = 'cyanorak'` and no RefSeq `protein_id`
+      (3,837 over 21 strains on 2026-10-13; the Ford 2021 genomes added the rest). Every per-strain
+      tool runs on NCBI `protein.faa` and the step-2 merge joins on `protein_id`, so all of them have
+      0 eggNOG seeds / KOs, 0 InterPro, 0 TCDB, 0 PSORTb, 0 SignalP (live 2026-12-02 build). MED4 has
+      96, incl. hli19 PMM0815 / hli9 PMM1396 (their twins PMM0816 / PMM1397 are annotated).
+      Plan: (1) per strain, write `<strain>.cyanorak_only.faa` from the Cyanorak translations, header
+      = locus tag; (2) run eggNOG, InterProScan, tcdb-diamond, merops-diamond, PSORTb, SignalP on it
+      (~24K proteins; InterProScan is the long pole); (3) teach the step-2 merge a second join key
+      (`locus_tag`) for these outputs; (4) `prepare_data.sh --steps 2 3 4 6 8 --force`, rebuild;
+      `/omics-edge-snapshot` + `capture_annotation_state.py` before/after. Check: the explorer's
+      Cypher in `multiomics_explorer/docs/kg-specs/2026-12-03-backlog-triage-kg-asks.md` (T1) —
+      `no_seed` near the RefSeq-gene rate, `with_ko` > 0. (`contributing_sources` for these genes was
+      fixed in alpha.10: they read `['cyanorak']` until the tools run.)
+- [ ] **PCC 7942: move from the draft to the complete genome (explorer triage T2, 2026-12-03; target alpha.11).**
+      Loaded from `GCF_014698905.1` (contig level, 9 contigs, `H6G84_`, 2,717 genes), chosen because
+      Kratzl 2024 uses `H6G84_` ids. The draft collapses multi-copy genes: one psbA, no psbD, so no
+      M00161 edge. Plan: re-onboard on `GCF_000012525` (`Synpcc7942_`, complete) via `/add-a-strain`;
+      bridge Kratzl's `H6G84_` ids with a `diamond_protein_match` `id_translation` (EZ55 pattern);
+      Rubin 2015 (`Synpcc7942_` / `SYNPCC7942_RS*`, 122 of 2,723 rows unresolved on the draft) should
+      resolve directly. Re-run all per-strain tools; 3 experiments / 2 papers to re-verify with
+      `/check-gene-ids` and `/omics-edge-snapshot`. Check: `assembly_level = 'complete_genome'`,
+      a psbD gene with K02706, an M00161 edge for the strain. CHANGELOG `### Data` + `### Breaking`
+      (locus tags of the strain change).
 - [ ] **Load Swiss-Prot: the UniProt download is TrEMBL-only (QA, 2026-12-01).** `download_uniprot.py`
       calls pypath with `rev=False` → query `reviewed:false`, so all 68,647 cached entries and all
       Protein nodes are unreviewed; MED4 alone has 382 Swiss-Prot entries (e.g. psbA Q7V365) missing.
