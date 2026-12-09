@@ -186,6 +186,14 @@ tag with nothing logged.
 
 **Corrections to existing papers**
 
+- Hackl 2023 (10.1016/j.cell.2022.12.006), MIT0604 DNA damage (mitomycin C vs control, UV vs
+  control, mitomycin C vs UV): rows were on the wrong genes. The authors' `MIT0604_*` ids were
+  bridged to Cyanorak by number, but the two numberings drift apart along the genome, so 1,892 of
+  2,047 rows sat on a neighbouring gene (the authors' lexA was on thiS; an *hli* on
+  tyrosyl-tRNA synthetase). Rows are now bridged by genome position, using the coordinates the
+  authors publish. 2,015 rows resolve (was 2,003); 32 are genes our annotation does not call.
+  The SOS response now reads as the paper reports it: under mitomycin C recA +2.4, umuC +3.7,
+  lexA +0.8 log2, with prophage-like integrases on top.
 - Two table rows on one gene: in alpha.9, 85 genes over 10 papers got two rows of one table and
   the graph silently kept whichever came last. Where the duplicate was a resolution error it is
   fixed (85 → 14); a row naming a gene more directly (its own locus tag > a Tier-1 alias > an

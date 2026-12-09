@@ -33,6 +33,28 @@ up — this file is the index, not the plan.
       Cypher in `multiomics_explorer/docs/kg-specs/2026-12-03-backlog-triage-kg-asks.md` (T1) —
       `no_seed` near the RefSeq-gene rate, `with_ko` > 0. (`contributing_sources` for these genes was
       fixed in alpha.10: they read `['cyanorak']` until the tools run.)
+      Seen again in the spock *hli* non-MED4 analysis (2026-12-07): more than 25 Cyanorak *hli* genes
+      (SS120, MIT9312, MIT9301, MIT9303, Ford 2021 strains) have no eggNOG group, so they drop out of
+      cross-strain ortholog grouping.
+- [ ] **Audit author-id bridges derived from an id pattern (follow-up of the Hackl 2023 MIT0604 fix, 2026-12-09).**
+      Hackl 2023's bridge assumed the authors' `MIT0604_NNNNN` = Cyanorak `CK_Pro_MIT0604_NNNNN` and
+      put 1,892 of 2,047 rows on a neighbouring gene; its "97.9% tier-1" match rate measured that the
+      ids existed, not that they named the right gene. Fixed by a position bridge. Check every other
+      `id_translation` built from a naming rule (prefix strip, renumbering) rather than sequence or
+      coordinates: spot-check a few named genes per table against the paper's product column.
+      Spock `docs/release-0.2.0-alpha.3-open-issues.md` L2.
+- [ ] **Light phase of the control arm at each sampling time (spock *hli* non-MED4 analysis, 2026-12-07; target alpha.10).**
+      For experiments whose treatment changes the light regime (`treatment_type` ∋ light / darkness /
+      diel), and for experiments under a light–dark cycle when the paper reports it, write in the control
+      description (`control_condition` → `Experiment.control`) which light phase the control arm was in
+      at each sampled time. Why: in Biller 2018 NATL2A extended darkness, all three sampled times (36,
+      40, 48 h) fall in the controls' light period, and the analysis found this only in the PDF. That
+      overturned a planned darkness test, because hli genes cycle daily. Scope (live 2026-12-09): 74
+      experiments with a DE table over 16 papers, 14 of them time courses. Start with free text, curated
+      from each paper's Methods. Consider a structured per-time-point field parallel to
+      `time_point_orders` (closed vocabulary, e.g. light / dark / continuous_light) only if the explorer
+      needs to filter on it. Source: `spock_osnat/analyses/2026-12-04-hli_non_med4/gaps_and_friction.md`
+      (Evaluation milestone, S1).
 - [ ] **PCC 7942: move from the draft to the complete genome (explorer triage T2, 2026-12-03; target alpha.11).**
       Loaded from `GCF_014698905.1` (contig level, 9 contigs, `H6G84_`, 2,717 genes), chosen because
       Kratzl 2024 uses `H6G84_` ids. The draft collapses multi-copy genes: one psbA, no psbD, so no
@@ -619,6 +641,16 @@ papers. Zero-count fold-change magnitudes stay under KG semantics.
       cluster from Fig. 1 cross-checked with Table 1; the starred clusters are only in the figure image.
 
 ## Explorer / MCP coordination
+
+- [ ] **Apostrophes in Publication text: an encoding the explorer can undo (spock *hli* non-MED4 analysis, 2026-12-07; target alpha.10).**
+      `_clean_str` turns `'` into `^` because BioCypher's CSV quoting can't hold a single quote. Titles
+      and abstracts therefore reach the explorer and analysis references as "the ocean^s most abundant".
+      A bare `^` can't be reversed safely, because a real `^` (superscripts, formulas) looks the same.
+      Agree with the explorer on a token that never occurs in source text (for example a named
+      sequence), use it for `'` on Publication title / abstract / description (other labels can follow),
+      publish it on `Schema_info`, and have the MCP layer decode it. Check that the token survives
+      `publicationFullText` tokenisation, so a search for "ocean's" still matches. Source:
+      `spock_osnat/analyses/2026-12-04-hli_non_med4/gaps_and_friction.md` (Methods milestone).
 
 - [ ] **KEGG KO catalogue as a `KeggKoCatalog` node (open-items spec X4 / K4, after alpha.10).**
       QA found KEGG-valid KOs (ArgZ K27545/K27542, tnaA K01667, tpl K01668, PAL K10775) that are
