@@ -19,7 +19,7 @@ publication:
       treatment_type: [iron]
       background_factors: [axenic, darkness]
       treatment_condition: "Iron depleted: PC+ (peptone-casein + glucose) medium with no added iron, 50 uM EDTA, after 12 h iron-free preconditioning"
-      control_condition: "Iron replete: PC+ medium with 5 uM FeCl3 and 50 uM EDTA (calculated free Fe 6.5 nM)"
+      control_condition: "Iron replete: PC+ medium with 5 uM FeCl3 and 50 uM EDTA (calculated free Fe 6.5 nM). Light phase at sampling: dark (both arms grown and harvested in the dark)."
       experimental_context: "Axenic batch cultures in Chelex-cleaned seawater peptone-casein medium with glucose as carbon source, trace metal mix, in the dark at room temperature with shaking; biological triplicates"
       medium: "PC+ (peptone-casein seawater medium with 1.8 g glucose per 500 ml), no added iron"
       temperature: "room temperature"
@@ -40,7 +40,7 @@ publication:
       treatment_type: [carbon]
       background_factors: [axenic, darkness]
       treatment_condition: "Carbon depleted: PC medium (peptone-casein, no added glucose), after carbon-limited preconditioning"
-      control_condition: "Carbon replete: PC+ medium with glucose (1.8 g per 500 ml)"
+      control_condition: "Carbon replete: PC+ medium with glucose (1.8 g per 500 ml). Light phase at sampling: dark (both arms grown and harvested in the dark)."
       experimental_context: "Axenic batch cultures in Chelex-cleaned seawater peptone-casein medium, iron replete (5 uM FeCl3, 50 uM EDTA), trace metal mix, in the dark at room temperature with shaking; biological triplicates"
       medium: "PC (peptone-casein seawater medium without glucose), 5 uM FeCl3"
       temperature: "room temperature"

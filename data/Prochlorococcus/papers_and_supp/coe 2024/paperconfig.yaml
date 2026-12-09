@@ -8,7 +8,7 @@ publication:
         cycle (RNASEQ)
       organism: Prochlorococcus NATL2A
       treatment_condition: Dark-tolerant co-culture under 13:11 diel light:dark cycle
-      control_condition: Parental co-culture under 13:11 diel light:dark cycle
+      control_condition: "Parental co-culture under 13:11 diel light:dark cycle. Light phase at sampling: on the same 13:11 L:D cycle as the treatment arm: lights-on at 0 h and 24 h, light at 4 h and 8 h, lights-off at 13 h, dark at 16 h and 20 h (derived from the figure shading)."
       experimental_context: Co-culture with Alteromonas macleodii MIT1002 in Pro99 medium at 24C under 13:11 light:dark cycle
         at 37 umol photons m-2 s-1
       omics_type: RNASEQ
@@ -37,7 +37,7 @@ publication:
         cycle (RNASEQ)
       organism: Alteromonas macleodii MIT1002
       treatment_condition: Dark-tolerant co-culture under 13:11 diel light:dark cycle
-      control_condition: Parental co-culture under 13:11 diel light:dark cycle
+      control_condition: "Parental co-culture under 13:11 diel light:dark cycle. Light phase at sampling: on the same 13:11 L:D cycle as the treatment arm: lights-on at 0 h and 24 h, light at 4 h and 8 h, lights-off at 13 h, dark at 16 h and 20 h (derived from the figure shading)."
       experimental_context: Co-culture with Prochlorococcus NATL2A in Pro99 medium at 24C under 13:11 light:dark cycle at
         37 umol photons m-2 s-1
       omics_type: RNASEQ

@@ -195,11 +195,11 @@ publication:
       treatment_type: [darkness]
       background_factors: [axenic]
       treatment_condition: "10 h incubation in the dark"
-      control_condition: "10 h incubation in the light (10 umol photons m-2 s-1)"
+      control_condition: "10 h incubation in the light (10 umol photons m-2 s-1). Light phase at sampling: light for the 10 h incubation, while the treatment arm was dark (whether the light was continuous is not stated)."
       experimental_context: "Synechococcus WH8102 (axenic) washed and resuspended at 3e7 cells/ml in fresh ASW, 22C, 10 umol photons m-2 s-1; cell-free supernatant 0.22 um filtered, TCA-precipitated, shotgun nanoLC-MS/MS (LTQ-Orbitrap XL), % NSAF, triplicate cultures; PatternLab TFold test (Table S6), significant = p < 0.05 and fold change > 2x."
       medium: "ASW"
       temperature: "22C"
-      light_condition: "darkness (treatment) vs continuous light (control)"
+      light_condition: "darkness (treatment) vs light, 10 umol photons m-2 s-1 (control; continuous or cycled not stated)"
       light_intensity: "0 vs 10 umol photons m-2 s-1"
       table_scope: all_detected_genes
       table_scope_detail: "Every protein validated (>=2 unique peptides) in either arm, including p > 0.05"

@@ -195,6 +195,14 @@ tag with nothing logged.
 
 **Corrections to existing papers**
 
+- Experiments that change the light regime or run under a light–dark cycle (74 over 16 papers)
+  now say, in their control description, which light phase the control arm was in at each
+  sampled time, read from each paper's Methods: e.g. Biller 2018 extended darkness, where the
+  controls were in the light at 36 and 40 h and at dusk at 48 h. Where the paper never says
+  (barreto 2022, Hennon 2017, Fuszard 2012, Pandhal 2007, Ferrer 2020) the text reads "not
+  reported" with the reason. Two statements the papers do not support were corrected: Ferrer
+  2020's glucose control was said to be sampled in the light, Oleza 2015b's control in
+  continuous light.
 - Hackl 2023 (10.1016/j.cell.2022.12.006), MIT0604 DNA damage (mitomycin C vs control, UV vs
   control, mitomycin C vs UV): rows were on the wrong genes. The authors' `MIT0604_*` ids were
   bridged to Cyanorak by number, but the two numberings drift apart along the genome, so 1,892 of

@@ -16,7 +16,7 @@ publication:
       treatment_type: [darkness]
       background_factors: [axenic, diel]
       treatment_condition: "Extended darkness across dawn: lights NOT turned on at ZT 0, darkness continued into the subjective circadian day"
-      control_condition: "Normal diel light period (time-matched controls)"
+      control_condition: "Normal diel light period (time-matched controls). Light phase at sampling: light at 2 h and 4 h (ZT 2 and ZT 4; 12:12 L:D, lights on 06:00 to 18:00), while the treatment arm stayed dark (stated in the sample metadata)."
       experimental_context: "Diel-entrained MED4 monoculture in Pro99 at 21C, 12:12 light:dark (>=180 days entrainment); darkness extended past dawn (lights never turned on at ZT 0) and sampled at ZT 2 and 4 h (= 2 and 4 h into the extension); DESeq2 vs time-matched normal-light controls; authors' significance cutoff padj < 0.05. All 1,920 detected genes present in each contrast."
       medium: "Pro99"
       temperature: "21C"
@@ -44,7 +44,7 @@ publication:
       treatment_type: [light]
       background_factors: [axenic, diel]
       treatment_condition: "Extended light across dusk: lights NOT turned off at ZT 12, light continued into the subjective circadian night"
-      control_condition: "Normal diel dark period (time-matched controls)"
+      control_condition: "Normal diel dark period (time-matched controls). Light phase at sampling: dark at 14 h and 16 h (ZT 14 and ZT 16; 12:12 L:D, lights on 06:00 to 18:00), while the treatment arm stayed in light (stated in the sample metadata)."
       experimental_context: "Diel-entrained MED4 monoculture in Pro99 at 21C, 12:12 light:dark (>=180 days entrainment); light extended past dusk (lights never turned off at ZT 12) and sampled at ZT 14 and 16 h (= 2 and 4 h into the extension); DESeq2 vs time-matched normal-dark controls; authors' significance cutoff padj < 0.05. All 1,920 detected genes present in each contrast (one gene has NaN stats at 16 h)."
       medium: "Pro99"
       temperature: "21C"

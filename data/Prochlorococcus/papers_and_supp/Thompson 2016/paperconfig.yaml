@@ -7,7 +7,7 @@ publication:
       name: MED4 Constant dark vs Constant light (90 µE m-2 s-1) in phage P-HM2 infected cultures (RNASEQ)
       organism: Prochlorococcus MED4
       treatment_condition: Constant dark
-      control_condition: Constant light (90 µE m-2 s-1)
+      control_condition: "Constant light (90 µE m-2 s-1). Light phase at sampling: continuous light at every time point, while the treatment arm was in darkness (light and dark arms run on separate days, matched by hours after inoculation)."
       experimental_context: Prochlorococcus MED4 infected with cyanophage P-HM2 (MOI=1) in Pro99 natural seawater medium at
         19-22C; dark vs light treatment; prefiltered to significant DEGs
       omics_type: RNASEQ
@@ -31,7 +31,7 @@ publication:
       name: MED4 Constant dark vs Constant light (90 µE m-2 s-1) in uninfected cultures (spent medium, no phage) (RNASEQ)
       organism: Prochlorococcus MED4
       treatment_condition: Constant dark
-      control_condition: Constant light (90 µE m-2 s-1)
+      control_condition: "Constant light (90 µE m-2 s-1). Light phase at sampling: continuous light at every time point, while the treatment arm was in darkness (light and dark arms run on separate days, matched by hours after inoculation)."
       experimental_context: Prochlorococcus MED4 inoculated with spent medium (no phage) in Pro99 natural seawater medium
         at 19-22C; dark vs light treatment; prefiltered to significant DEGs
       omics_type: RNASEQ
@@ -72,7 +72,7 @@ publication:
       name: MED4 Phage (P-HM2) lysate vs Spent medium (uninfected) in dark (RNASEQ)
       organism: Prochlorococcus MED4
       treatment_condition: Phage (P-HM2) lysate
-      control_condition: Spent medium (uninfected)
+      control_condition: "Spent medium (uninfected). Light phase at sampling: dark, as the infected arm (dim light only during inoculation and sampling)."
       experimental_context: Prochlorococcus MED4 in complete darkness in Pro99 natural seawater medium at 19-22C; infected
         with cyanophage P-HM2 (MOI=1) vs uninfected spent medium control; prefiltered to significant DEGs
       omics_type: RNASEQ

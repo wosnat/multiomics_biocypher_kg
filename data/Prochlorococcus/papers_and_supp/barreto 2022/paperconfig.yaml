@@ -7,7 +7,7 @@ publication:
       name: MIT9312 Elevated pCO2 (800 ppm) vs Ambient pCO2 (400 ppm) (RNASEQ)
       organism: Prochlorococcus MIT9312
       treatment_condition: Elevated pCO2 (800 ppm)
-      control_condition: Ambient pCO2 (400 ppm)
+      control_condition: "Ambient pCO2 (400 ppm). Light phase at sampling: not reported (14:10 L:D; harvested by cell density, not at a stated time of day)."
       experimental_context: In PEv medium (artificial seawater), in coculture with Alteromonas EZ55 (the cyanobacteria were grown only in coculture)
       omics_type: RNASEQ
       test_type: edgeR
@@ -32,7 +32,7 @@ publication:
       name: CC9311 Elevated pCO2 (800 ppm) vs Ambient pCO2 (400 ppm) (RNASEQ)
       organism: Synechococcus CC9311
       treatment_condition: Elevated pCO2 (800 ppm)
-      control_condition: Ambient pCO2 (400 ppm)
+      control_condition: "Ambient pCO2 (400 ppm). Light phase at sampling: not reported (14:10 L:D; harvested by cell density, not at a stated time of day)."
       experimental_context: In SEv medium (artificial seawater), in coculture with Alteromonas EZ55 (the cyanobacteria were grown only in coculture)
       omics_type: RNASEQ
       test_type: edgeR
@@ -56,7 +56,7 @@ publication:
       name: WH8102 Elevated pCO2 (800 ppm) vs Ambient pCO2 (400 ppm) (RNASEQ)
       organism: Synechococcus WH8102
       treatment_condition: Elevated pCO2 (800 ppm)
-      control_condition: Ambient pCO2 (400 ppm)
+      control_condition: "Ambient pCO2 (400 ppm). Light phase at sampling: not reported (14:10 L:D; harvested by cell density, not at a stated time of day)."
       experimental_context: In SEv medium (artificial seawater), in coculture with Alteromonas EZ55 (the cyanobacteria were grown only in coculture)
       omics_type: RNASEQ
       test_type: edgeR
@@ -80,7 +80,7 @@ publication:
       name: EZ55 Elevated pCO2 (800 ppm) vs Ambient pCO2 (400 ppm) (RNASEQ)
       organism: Alteromonas macleodii EZ55
       treatment_condition: Elevated pCO2 (800 ppm)
-      control_condition: Ambient pCO2 (400 ppm)
+      control_condition: "Ambient pCO2 (400 ppm). Light phase at sampling: not reported (14:10 L:D; harvested by cell density, not at a stated time of day)."
       experimental_context: Axenic Alteromonas EZ55 in PEv medium (artificial seawater); pCO2 coefficient for the
         axenic reference level of the shared EZ55 edgeR GLM (Table S2), not an average over coculture conditions
       omics_type: RNASEQ
@@ -109,7 +109,7 @@ publication:
       name: EZ55 Coculture with Prochlorococcus MIT9312 vs Mean Coculture Response across Three Partners at 400 ppm pCO2 (RNASEQ)
       organism: Alteromonas macleodii EZ55
       treatment_condition: Coculture with Prochlorococcus MIT9312 at 400 ppm pCO2
-      control_condition: Mean coculture response across the three partners (MIT9312, CC9311, WH8102) at 400 ppm pCO2
+      control_condition: "Mean coculture response across the three partners (MIT9312, CC9311, WH8102) at 400 ppm pCO2. Light phase at sampling: not reported (14:10 L:D; the control is a model term over separately grown cultures harvested by cell density)."
       experimental_context: Partner-specific deviation of EZ55 transcription from the mean coculture response
         across the three partners at ambient pCO2 (400 ppm), not a comparison with axenic EZ55. Artificial seawater with PEv nutrients for axenic EZ55 and MIT9312 cocultures, SEv nutrients for Synechococcus cocultures
       omics_type: RNASEQ
@@ -137,7 +137,7 @@ publication:
       name: EZ55 Coculture with Synechococcus CC9311 vs Mean Coculture Response across Three Partners at 400 ppm pCO2 (RNASEQ)
       organism: Alteromonas macleodii EZ55
       treatment_condition: Coculture with Synechococcus CC9311 at 400 ppm pCO2
-      control_condition: Mean coculture response across the three partners (MIT9312, CC9311, WH8102) at 400 ppm pCO2
+      control_condition: "Mean coculture response across the three partners (MIT9312, CC9311, WH8102) at 400 ppm pCO2. Light phase at sampling: not reported (14:10 L:D; the control is a model term over separately grown cultures harvested by cell density)."
       experimental_context: Partner-specific deviation of EZ55 transcription from the mean coculture response
         across the three partners at ambient pCO2 (400 ppm), not a comparison with axenic EZ55. Artificial seawater with PEv nutrients for axenic EZ55 and MIT9312 cocultures, SEv nutrients for Synechococcus cocultures
       omics_type: RNASEQ
@@ -165,7 +165,7 @@ publication:
       name: EZ55 Coculture with Synechococcus WH8102 vs Mean Coculture Response across Three Partners at 400 ppm pCO2 (RNASEQ)
       organism: Alteromonas macleodii EZ55
       treatment_condition: Coculture with Synechococcus WH8102 at 400 ppm pCO2
-      control_condition: Mean coculture response across the three partners (MIT9312, CC9311, WH8102) at 400 ppm pCO2
+      control_condition: "Mean coculture response across the three partners (MIT9312, CC9311, WH8102) at 400 ppm pCO2. Light phase at sampling: not reported (14:10 L:D; the control is a model term over separately grown cultures harvested by cell density)."
       experimental_context: Partner-specific deviation of EZ55 transcription from the mean coculture response
         across the three partners at ambient pCO2 (400 ppm), not a comparison with axenic EZ55. Artificial seawater with PEv nutrients for axenic EZ55 and MIT9312 cocultures, SEv nutrients for Synechococcus cocultures
       omics_type: RNASEQ
@@ -193,7 +193,7 @@ publication:
       name: EZ55 pCO2 response in coculture with Prochlorococcus MIT9312 vs mean pCO2 response across three partners (partner x pCO2 interaction, RNASEQ)
       organism: Alteromonas macleodii EZ55
       treatment_condition: pCO2 response (800 vs 400 ppm) in coculture with Prochlorococcus MIT9312
-      control_condition: Mean pCO2 response (800 vs 400 ppm) across cocultures with the three partners (MIT9312, CC9311, WH8102)
+      control_condition: "Mean pCO2 response (800 vs 400 ppm) across cocultures with the three partners (MIT9312, CC9311, WH8102). Light phase at sampling: not reported (14:10 L:D; the control is a model term over separately grown cultures harvested by cell density)."
       experimental_context: Contrast 7 of the shared EZ55 edgeR GLM (design ~0+cyano+treatment+cyano:treatment), the
         MIT9312 cyano:treatment interaction coefficient minus the mean of the coefficients of the three partners. Positive logFC
         means the EZ55 gene responds more to elevated pCO2 with MIT9312 than with the average partner. Not a comparison with
@@ -228,7 +228,7 @@ publication:
       name: EZ55 pCO2 response in coculture with Synechococcus CC9311 vs mean pCO2 response across three partners (partner x pCO2 interaction, RNASEQ)
       organism: Alteromonas macleodii EZ55
       treatment_condition: pCO2 response (800 vs 400 ppm) in coculture with Synechococcus CC9311
-      control_condition: Mean pCO2 response (800 vs 400 ppm) across cocultures with the three partners (MIT9312, CC9311, WH8102)
+      control_condition: "Mean pCO2 response (800 vs 400 ppm) across cocultures with the three partners (MIT9312, CC9311, WH8102). Light phase at sampling: not reported (14:10 L:D; the control is a model term over separately grown cultures harvested by cell density)."
       experimental_context: Contrast 8 of the shared EZ55 edgeR GLM (design ~0+cyano+treatment+cyano:treatment), the
         CC9311 cyano:treatment interaction coefficient minus the mean of the coefficients of the three partners. Positive logFC
         means the EZ55 gene responds more to elevated pCO2 with CC9311 than with the average partner. Not a comparison with
@@ -263,7 +263,7 @@ publication:
       name: EZ55 pCO2 response in coculture with Synechococcus WH8102 vs mean pCO2 response across three partners (partner x pCO2 interaction, RNASEQ)
       organism: Alteromonas macleodii EZ55
       treatment_condition: pCO2 response (800 vs 400 ppm) in coculture with Synechococcus WH8102
-      control_condition: Mean pCO2 response (800 vs 400 ppm) across cocultures with the three partners (MIT9312, CC9311, WH8102)
+      control_condition: "Mean pCO2 response (800 vs 400 ppm) across cocultures with the three partners (MIT9312, CC9311, WH8102). Light phase at sampling: not reported (14:10 L:D; the control is a model term over separately grown cultures harvested by cell density)."
       experimental_context: Contrast 9 of the shared EZ55 edgeR GLM (design ~0+cyano+treatment+cyano:treatment), the
         WH8102 cyano:treatment interaction coefficient minus the mean of the coefficients of the three partners. Positive logFC
         means the EZ55 gene responds more to elevated pCO2 with WH8102 than with the average partner. Not a comparison with
@@ -298,7 +298,7 @@ publication:
       name: EZ55 Table S4 contrast, labelled pCO2 x coculture interaction by the authors (RNASEQ)
       organism: Alteromonas macleodii EZ55
       treatment_condition: Mean of the three partner-specific pCO2 interaction coefficients (MIT9312, CC9311, WH8102)
-      control_condition: Axenic EZ55 pCO2 coefficient (800 vs 400 ppm)
+      control_condition: "Axenic EZ55 pCO2 coefficient (800 vs 400 ppm). Light phase at sampling: not reported (14:10 L:D; the control is a model term over separately grown cultures harvested by cell density)."
       experimental_context: Contrast 6 of the shared EZ55 edgeR GLM (design ~0+cyano+treatment+cyano:treatment), computed
         by the author script as the mean of the three cyano:treatment coefficients minus the axenic treatment
         coefficient. The paper labels it the pCO2 by coculture interaction (Table S4 legend). Artificial seawater with PEv nutrients for axenic EZ55 and MIT9312 cocultures, SEv nutrients for Synechococcus cocultures

@@ -16,7 +16,7 @@ publication:
       name: "MIT9312 proteomics: Pi replete vs Pi deplete (iTRAQ)"
       organism: "Prochlorococcus MIT9312"
       treatment_condition: "Phosphate deplete (10 uM NaH2PO4)"
-      control_condition: "Phosphate replete (50 uM NaH2PO4)"
+      control_condition: "Phosphate replete (50 uM NaH2PO4). Light phase at sampling: not reported (13:11 L:D; arms harvested by growth stage, not at a stated time of day)."
       experimental_context: "Prochlorococcus MIT9312 grown in Pro99-based medium; iTRAQ 8-plex labeling (6 of 8 tags used: 113-115 replete, 116-118 deplete); SCX fractionation and ESI qQ-TOF (QStar XL) MS/MS; n=3 biological replicates per condition."
       omics_type: PROTEOMICS
       test_type: "iTRAQ_t-test"
@@ -40,7 +40,7 @@ publication:
       name: "NATL2A proteomics: Pi replete vs Pi deplete (iTRAQ)"
       organism: "Prochlorococcus NATL2A"
       treatment_condition: "Phosphate deplete (10 uM NaH2PO4)"
-      control_condition: "Phosphate replete (50 uM NaH2PO4)"
+      control_condition: "Phosphate replete (50 uM NaH2PO4). Light phase at sampling: not reported (13:11 L:D; arms harvested by growth stage, not at a stated time of day)."
       experimental_context: "Prochlorococcus NATL2A grown in Pro99-based medium; iTRAQ 8-plex labeling; SCX fractionation and ESI qQ-TOF (QStar XL) MS/MS; cells harvested mid-exponential (stock cultures collapsed at OD>0.4 so harvesting was done earlier than for MIT9312/SS120); n=3 biological replicates per condition."
       omics_type: PROTEOMICS
       test_type: "iTRAQ_t-test"
@@ -70,7 +70,7 @@ publication:
       name: "SS120 proteomics: Pi replete vs Pi deplete (iTRAQ)"
       organism: "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)"
       treatment_condition: "Phosphate deplete (10 uM NaH2PO4)"
-      control_condition: "Phosphate replete (50 uM NaH2PO4)"
+      control_condition: "Phosphate replete (50 uM NaH2PO4). Light phase at sampling: not reported (13:11 L:D; arms harvested by growth stage, not at a stated time of day)."
       experimental_context: "Prochlorococcus marinus SS120 grown in Pro99-based medium; iTRAQ 8-plex labeling; SCX fractionation and ESI qQ-TOF (QStar XL) MS/MS; n=3 biological replicates per condition."
       omics_type: PROTEOMICS
       test_type: "iTRAQ_t-test"

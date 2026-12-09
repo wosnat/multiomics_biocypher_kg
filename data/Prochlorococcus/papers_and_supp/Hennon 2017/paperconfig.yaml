@@ -7,7 +7,7 @@ publication:
       name: MIT9312 Elevated CO2 (800 ppm) vs Ambient CO2 (400 ppm) (RNASEQ)
       organism: Prochlorococcus MIT9312
       treatment_condition: Elevated CO2 (800 ppm)
-      control_condition: Ambient CO2 (400 ppm)
+      control_condition: "Ambient CO2 (400 ppm). Light phase at sampling: not reported (14:10 L:D; harvested by cell density, so the arms were likely harvested on different days)."
       experimental_context: Co-culture of Prochlorococcus MIT9312 (VOL4) with Alteromonas EZ55 in PEv medium at 21C, 150 umol
         photons m-2 s-1, 14:10 light-dark cycle, acclimated ~10 generations
       omics_type: RNASEQ
@@ -32,7 +32,7 @@ publication:
       name: EZ55 in coculture with MIT9312, Elevated CO2 (800 ppm) vs Ambient CO2 (400 ppm) (RNASEQ)
       organism: Alteromonas macleodii EZ55
       treatment_condition: Elevated CO2 (800 ppm)
-      control_condition: Ambient CO2 (400 ppm)
+      control_condition: "Ambient CO2 (400 ppm). Light phase at sampling: not reported (14:10 L:D; harvested by cell density, so the arms were likely harvested on different days)."
       experimental_context: Co-culture of Alteromonas EZ55 with Prochlorococcus MIT9312 (VOL4) in PEv medium at 21C, 150 umol
         photons m-2 s-1, 14:10 light-dark cycle, acclimated ~10 generations
       omics_type: RNASEQ
@@ -57,7 +57,7 @@ publication:
       name: Axenic EZ55 Elevated CO2 (800 ppm) vs Ambient CO2 (400 ppm) (RNASEQ)
       organism: Alteromonas macleodii EZ55
       treatment_condition: Elevated CO2 (800 ppm)
-      control_condition: Ambient CO2 (400 ppm)
+      control_condition: "Ambient CO2 (400 ppm). Light phase at sampling: not reported (14:10 L:D; harvested by cell density, so the arms were likely harvested on different days)."
       experimental_context: Axenic Alteromonas EZ55 in PEv medium at 21C, 150 umol photons m-2 s-1, 14:10 light-dark cycle,
         acclimated ~10 generations
       omics_type: RNASEQ

@@ -36,18 +36,16 @@ up — this file is the index, not the plan.
       Seen again in the spock *hli* non-MED4 analysis (2026-12-07): more than 25 Cyanorak *hli* genes
       (SS120, MIT9312, MIT9301, MIT9303, Ford 2021 strains) have no eggNOG group, so they drop out of
       cross-strain ortholog grouping.
-- [ ] **Light phase of the control arm at each sampling time (spock *hli* non-MED4 analysis, 2026-12-07; target alpha.10).**
-      For experiments whose treatment changes the light regime (`treatment_type` ∋ light / darkness /
-      diel), and for experiments under a light–dark cycle when the paper reports it, write in the control
-      description (`control_condition` → `Experiment.control`) which light phase the control arm was in
-      at each sampled time. Why: in Biller 2018 NATL2A extended darkness, all three sampled times (36,
-      40, 48 h) fall in the controls' light period, and the analysis found this only in the PDF. That
-      overturned a planned darkness test, because hli genes cycle daily. Scope (live 2026-12-09): 74
-      experiments with a DE table over 16 papers, 14 of them time courses. Start with free text, curated
-      from each paper's Methods. Consider a structured per-time-point field parallel to
-      `time_point_orders` (closed vocabulary, e.g. light / dark / continuous_light) only if the explorer
-      needs to filter on it. Source: `spock_osnat/analyses/2026-12-04-hli_non_med4/gaps_and_friction.md`
-      (Evaluation milestone, S1).
+- [ ] **Paperconfig light-field cleanups found during the control light-phase curation (2026-12-09).**
+      Read from the papers by the curation subagents, not yet fixed: Steglich 2006 DCMU experiment has
+      `treatment_type: [light]` but both arms had the same light (variable is DCMU: `chemical`);
+      Thompson 2016 `light_stress_constant_dark_*` use `treatment_type: [light]` for a darkness
+      treatment; Hackl 2023 UV-C shock is typed `light`; Moreno 2023 `dark_*` say `light_condition:
+      continuous darkness` and `growth_phase: darkness` for cultures grown in light then kept dark
+      24 h; Coe 2024 `darkness` is the selection history, both arms are on 13:11 at sampling; Oleza
+      2015b's other experiments claim `continuous light`, which the paper never states; barreto 2022
+      samples are "late log" per the paper, not mid-exponential; Biller 2018's folder holds
+      `41396_2016_bfismej201670_moesm47_esm.docx`, a legend from a different paper.
 - [ ] **PCC 7942: move from the draft to the complete genome (explorer triage T2, 2026-12-03; target alpha.11).**
       Loaded from `GCF_014698905.1` (contig level, 9 contigs, `H6G84_`, 2,717 genes), chosen because
       Kratzl 2024 uses `H6G84_` ids. The draft collapses multi-copy genes: one psbA, no psbD, so no

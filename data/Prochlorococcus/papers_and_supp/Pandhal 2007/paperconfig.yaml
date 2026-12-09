@@ -22,7 +22,7 @@ publication:
       name: "MED4 proteomics: high light (100 uE) vs low light (20 uE) (iTRAQ)"
       organism: "Prochlorococcus MED4"
       treatment_condition: "High light (100 umol photons m-2 s-1)"
-      control_condition: "Low light (20 umol photons m-2 s-1)"
+      control_condition: "Low light (20 umol photons m-2 s-1). Light phase at sampling: not reported (12:12 L:D; harvested at mid-exponential phase with no time of day)."
       experimental_context: "Prochlorococcus MED4 (RCC isolate, NW Mediterranean 1989) acclimated to each light intensity through three serial sub-culturings in late-exponential phase (~30 d) in 250 mL Pro99 (Channel seawater base, Hull UK coastline) at 24C, 12:12 L:D, 220 rpm shaking; 50 mL aliquots harvested at mid-exponential phase, protein extraction with urea/CHAPS/DTT/Pharmalyte/PVPP via mechanical cracking + liquid N2; iTRAQ 4-plex labeling (Applied Biosystems protocol), SCX -> nanoLC ESI-qQTOF MS/MS (QStar XL, Applied Biosystems/MDS-Sciex); ProQuant v1.1 + ProGroup Viewer v1.0.6 (>95% protein confidence); two biological-replicate iTRAQ experiments (iTRAQ1, iTRAQ2)."
       omics_type: PROTEOMICS
       test_type: "iTRAQ_t-test"
@@ -52,7 +52,7 @@ publication:
       name: "MED4 proteomics: medium light (60 uE) vs low light (20 uE) (iTRAQ)"
       organism: "Prochlorococcus MED4"
       treatment_condition: "Medium light (60 umol photons m-2 s-1)"
-      control_condition: "Low light (20 umol photons m-2 s-1)"
+      control_condition: "Low light (20 umol photons m-2 s-1). Light phase at sampling: not reported (12:12 L:D; harvested at mid-exponential phase with no time of day)."
       experimental_context: "Prochlorococcus MED4 (RCC isolate, NW Mediterranean 1989) acclimated to each light intensity through three serial sub-culturings in late-exponential phase (~30 d) in 250 mL Pro99 (Channel seawater base, Hull UK coastline) at 24C, 12:12 L:D, 220 rpm shaking; 50 mL aliquots harvested at mid-exponential phase, protein extraction with urea/CHAPS/DTT/Pharmalyte/PVPP via mechanical cracking + liquid N2; iTRAQ 4-plex labeling (Applied Biosystems protocol), SCX -> nanoLC ESI-qQTOF MS/MS (QStar XL, Applied Biosystems/MDS-Sciex); ProQuant v1.1 + ProGroup Viewer v1.0.6 (>95% protein confidence); two biological-replicate iTRAQ experiments (iTRAQ1, iTRAQ2)."
       omics_type: PROTEOMICS
       test_type: "iTRAQ_t-test"

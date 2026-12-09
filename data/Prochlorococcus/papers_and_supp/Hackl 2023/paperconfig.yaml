@@ -36,7 +36,7 @@ publication:
       treatment_type: [light]
       background_factors: [axenic]
       treatment_condition: "UV shock: 30 s at 254 nm (100 mW cm-2) in open petri dish, then 1 h recovery in normal culture conditions"
-      control_condition: "Untreated parallel cultures (same handling, no irradiation)"
+      control_condition: "Untreated parallel cultures (same handling, no irradiation). Light phase at sampling: continuous light, as the UV-shocked arm after its shock."
       experimental_context: "Triplicate 30 mL exponential-phase MIT0604 cultures; strand-specific RNA-seq; DESeq2 Wald test, BH correction, authors' significance cutoff padj < 0.1. UV shock did NOT significantly induce the integrase (the paper's negative control for mitomycin C's effect). Sense-strand quantification (antisense tables deferred)."
       medium: "Pro99 (Sargasso seawater based)"
       temperature: "24C"
