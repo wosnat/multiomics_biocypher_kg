@@ -633,17 +633,24 @@ papers. Zero-count fold-change magnitudes stay under KG semantics.
 
 ## Explorer / MCP coordination
 
-- [ ] **Apostrophes in Publication text: an encoding the explorer can undo (spock *hli* non-MED4 analysis, 2026-12-07; target alpha.10).**
-      `_clean_str` turns `'` into `^` because BioCypher's CSV quoting can't hold a single quote. Titles
-      and abstracts therefore reach the explorer and analysis references as "the ocean^s most abundant".
-      A bare `^` can't be reversed safely, because a real `^` (superscripts, formulas) looks the same.
-      Decided with the explorer and template (2026-12-09): store U+2019 (’) for `'` on **every**
-      string property; no decoding needed anywhere. Sites: `curie_utils` translation table, ~25
-      per-adapter `_clean_str` copies, step 1 `build_protein_annotations` (bakes `^` into the
-      committed caches; MED4 merged has 104). First check sources for genuine `^`. Then steps
-      1 2 3 4 8 for all strains + rebuild; CHANGELOG `### Breaking`. Explorer maps `'` → ’ in
-      `search_text` and updates its `^` docs / goldens. Source:
-      `spock_osnat/analyses/2026-12-04-hli_non_med4/gaps_and_friction.md` (Methods milestone).
+- [ ] **`DataSource.version` is empty on 7 sources (explorer ask after alpha.10; target alpha.11).**
+      `cazy`, `expasy_enzyme`, `kegg`, `ncbi`, `ncbi_taxonomy`, `tcdb_diamond` and `uniprot` ship
+      `version: ''` (`config/data_source_citations.yaml`). Stamp a release, else a retrieval date,
+      through new `version_from` readers (the `chebi_cache` / `go_release` / `pfam_reference`
+      pattern, so the value follows the committed cache, not a hand-edited literal):
+      - `kegg`: `kegg_data.json` `kegg_release` (per-database dates, already on
+        `Schema_info.kegg_release`; use the ko date or the whole string).
+      - `expasy_enzyme`: the Expasy `enzyme.dat` release date. `ec_data.json` holds no release
+        today (keys `ec_dict`, `enzymes`), so the EC builder must record it first (2026-12 release).
+      - `tcdb_diamond`: the TCDB FASTA download date the `/tcdb-diamond` runner used (record it in
+        the DB dir / calls.json if not already there).
+      - `ncbi`: per-strain `assembly_report.json` `fetched_at` (2026-11-18); a corpus-wide value is
+        "RefSeq annotations retrieved <date>", or the range if strains differ.
+      - `uniprot`: download date of the per-taxid caches (none recorded today; record at step 0).
+      - `ncbi_taxonomy`: retrieval date of `cache/data/taxonomy/*.json` (none recorded today).
+      - `cazy`: CAZy ids reach us through eggNOG and InterPro, with no CAZy download of our own;
+        say so in the version ("via eggNOG 5.0.2 / InterPro 111.0") rather than inventing a date.
+      Test: `tests/test_data_source_citations.py` asserts no empty `version`.
 
 - [ ] **KEGG KO catalogue as a `KeggKoCatalog` node (open-items spec X4 / K4, after alpha.10).**
       QA found KEGG-valid KOs (ArgZ K27545/K27542, tnaA K01667, tpl K01668, PAL K10775) that are
