@@ -84,8 +84,9 @@ tag with nothing logged.
 - Expression edges of the 23 experiments whose paper marks significance with asterisks carry no
   `adjusted_p_value` (was a stand-in: the threshold on marked genes, 1.0 on the rest). Read
   `significant` / `expression_status`, or the new `significance_mark` / `adjusted_p_value_below`.
-- Significance calls change on four papers corrected against their original tables (Steglich
-  2006, Christie-Oleza 2017, Aharonovich 2016 HOT1A3, Martiny 2006); see `### Data`.
+- Results change on papers corrected against their original tables: Hackl 2023 MIT0604 rows
+  move to the right genes (most had sat on a neighbour), and significance calls change on
+  Steglich 2006, Christie-Oleza 2017, Aharonovich 2016 HOT1A3 and Martiny 2006; see `### Data`.
 - InterPro, NCBIfam and Pfam annotations come from a full rescan (InterPro 111.0, Pfam 39.0);
   gene sets and enrichment results over these ontologies shift.
 - KEGG KOs and reactions KEGG has deleted, and EC numbers Expasy has transferred, are no longer nodes.
@@ -127,7 +128,7 @@ tag with nothing logged.
   their only Pfam.
 - **Deleted upstream ids.** 34 KOs (817 gene edges) and 35 reactions KEGG deleted without a
   successor (eggNOG still assigns them) are dropped; they had shipped named by their own id or
-  with a blank name. Listed in `kegg_data.json` `deleted_kos` / `deleted_reactions`. 10 EC nodes
+  with a blank name. 10 EC nodes
   Expasy transferred (e.g. `1.7.99.4`, `1.11.1.15`) are gone.
 - **Split EC numbers.** `1.11.1.15` peroxiredoxin (501 genes) → `1.11.1.-`, not all six
   peroxiredoxin types `1.11.1.24`–`29`; the `2.3.1.266` / `2.3.1.267` fan-out (407 genes) →
@@ -196,7 +197,7 @@ tag with nothing logged.
 **Corrections to existing papers**
 
 - Experiments that change the light regime or run under a light–dark cycle (74 over 16 papers)
-  now say, in their control description, which light phase the control arm was in at each
+  now say, in their control description (`Experiment.control`), which light phase the control arm was in at each
   sampled time, read from each paper's Methods: e.g. Biller 2018 extended darkness, where the
   controls were in the light at 36 and 40 h and at dusk at 48 h. Where the paper never says
   (barreto 2022, Hennon 2017, Fuszard 2012, Pandhal 2007, Ferrer 2020) the text reads "not
@@ -215,8 +216,8 @@ tag with nothing logged.
   product of the gene each row landed on, about 150 tables) found no other misassigned bridge.
 - Two table rows on one gene: in alpha.9, 85 genes over 10 papers got two rows of one table and
   the graph silently kept whichever came last. Where the duplicate was a resolution error it is
-  fixed (85 → 14); a row naming a gene more directly (its own locus tag > a Tier-1 alias > an
-  accession > a unique symbol) wins and the weaker row moves to its one other candidate or is left
+  fixed (85 → 14); a row naming a gene more directly (its own locus tag > another gene-unique id >
+  a protein accession > a unique symbol) wins and the weaker row moves to its one other candidate or is left
   unresolved. Domínguez 2017 (SS120 proteomics): rows resolve by UniProt accession instead of the
   shared `GN=` symbol, so sufB, hisB, metB, ompR and wecE pairs are no longer one gene each, 9
   proteins move to the gene their accession names and ~30 unresolved proteins gain an edge.
@@ -228,12 +229,12 @@ tag with nothing logged.
   unresolved. Still doubled: Biller 2018 nirA, Thompson 2016 (3 rows with the wrong locus tag in
   the source), Ma 2022 (exact repeats). Expression edges 358,913 → 358,949.
 - MED4 hli genes carry the paper numbering hli1–hli22, one number per gene (Tolonen 2006 master
-  gene table and BioCyc, via the new `config/gene_name_overrides.yaml`). Twin copies encoding one
+  gene table and BioCyc). Twin copies encoding one
   protein each carried both numbers (PMM0816 and PMM1397 both read hli8 and hli18), and Cyanorak
   named PMM1317 `hli6` when it is hli13. 12 genes changed; PMM1317 `gene_name` is now `hli13`.
   Steglich 2006 gene mentions now resolve 51 of 51, Thompson 2016 22 of 45.
-- MIT9313: 8 rows of the MIT9313 ID bridge named a paralog's RS locus tag; they are blanked.
-  Biller 2022 Table S3 psbA1 (Q7TTH6) moves from PMT1532 (psbA2) to PMT0419 (psbA1).
+- MIT9313: 8 entries of the table that maps old MIT9313 locus tags to current ones pointed at a
+  paralog; they are removed, so those ids no longer land on the wrong gene. Biller 2022 Table S3 psbA1 (Q7TTH6) moves from PMT1532 (psbA2) to PMT0419 (psbA1).
 - Barreto 2022 (EZ55 RNA-seq): the three 800 ppm partner experiments (Tables S12–S14) are the
   partner × pCO2 interaction — how much more or less an EZ55 gene responds to elevated pCO2 with
   that partner than with the average partner — not each partner's deviation from the mean
@@ -353,14 +354,13 @@ For anyone building the KG from source:
   `config/gene_name_overrides.yaml`.
 - `validate_paperconfig.py` requires a caveat review on every DE experiment and a named partner
   for a `viral` background, and prints a curator QA report.
-- The lab deploy (`docker-compose.alpha.yml`) is sized for about five concurrent MCP users: 6 GB
-  page cache, 4 GB heap, a 120 s transaction timeout and a 3 GB transaction-memory cap.
+- The hosted alpha server is sized for about five concurrent MCP users. A query that runs longer
+  than 120 s, or needs more than 3 GB of transaction memory, is stopped with an error.
 
 ### Fixed
 
-- Step 4 resolves a supplementary-table row whose gene-ID cell is empty through the table's
-  other declared ID columns instead of dropping it; only a row with no ID at all reads `empty`
-  (95 rows recovered, see `### Data`).
+- A supplementary-table row whose gene-ID cell is empty is resolved through the table's other ID
+  columns instead of being dropped (95 rows recovered, see `### Data`).
 - `Gene.contributing_sources`: `ncbi` is listed only for genes with an NCBI record (23,450
   genes only Cyanorak calls had it), and `eggnog` only for an eggNOG-mapper hit (2,410 genes
   listed it from the eggNOG ids in Cyanorak's own GFF).
