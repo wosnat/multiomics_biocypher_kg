@@ -194,6 +194,8 @@ tag with nothing logged.
   authors publish. 2,015 rows resolve (was 2,003); 32 are genes our annotation does not call.
   The SOS response now reads as the paper reports it: under mitomycin C recA +2.4, umuC +3.7,
   lexA +0.8 log2, with prophage-like integrases on top.
+  An audit of every other resolved paper table (the paper's product column against the KG
+  product of the gene each row landed on, about 150 tables) found no other misassigned bridge.
 - Two table rows on one gene: in alpha.9, 85 genes over 10 papers got two rows of one table and
   the graph silently kept whichever came last. Where the duplicate was a resolution error it is
   fixed (85 → 14); a row naming a gene more directly (its own locus tag > a Tier-1 alias > an

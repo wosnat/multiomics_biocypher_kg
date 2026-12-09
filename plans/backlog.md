@@ -36,13 +36,6 @@ up — this file is the index, not the plan.
       Seen again in the spock *hli* non-MED4 analysis (2026-12-07): more than 25 Cyanorak *hli* genes
       (SS120, MIT9312, MIT9301, MIT9303, Ford 2021 strains) have no eggNOG group, so they drop out of
       cross-strain ortholog grouping.
-- [ ] **Audit author-id bridges derived from an id pattern (follow-up of the Hackl 2023 MIT0604 fix, 2026-12-09).**
-      Hackl 2023's bridge assumed the authors' `MIT0604_NNNNN` = Cyanorak `CK_Pro_MIT0604_NNNNN` and
-      put 1,892 of 2,047 rows on a neighbouring gene; its "97.9% tier-1" match rate measured that the
-      ids existed, not that they named the right gene. Fixed by a position bridge. Check every other
-      `id_translation` built from a naming rule (prefix strip, renumbering) rather than sequence or
-      coordinates: spot-check a few named genes per table against the paper's product column.
-      Spock `docs/release-0.2.0-alpha.3-open-issues.md` L2.
 - [ ] **Light phase of the control arm at each sampling time (spock *hli* non-MED4 analysis, 2026-12-07; target alpha.10).**
       For experiments whose treatment changes the light regime (`treatment_type` ∋ light / darkness /
       diel), and for experiments under a light–dark cycle when the paper reports it, write in the control
@@ -646,10 +639,12 @@ papers. Zero-count fold-change magnitudes stay under KG semantics.
       `_clean_str` turns `'` into `^` because BioCypher's CSV quoting can't hold a single quote. Titles
       and abstracts therefore reach the explorer and analysis references as "the ocean^s most abundant".
       A bare `^` can't be reversed safely, because a real `^` (superscripts, formulas) looks the same.
-      Agree with the explorer on a token that never occurs in source text (for example a named
-      sequence), use it for `'` on Publication title / abstract / description (other labels can follow),
-      publish it on `Schema_info`, and have the MCP layer decode it. Check that the token survives
-      `publicationFullText` tokenisation, so a search for "ocean's" still matches. Source:
+      Decided with the explorer and template (2026-12-09): store U+2019 (’) for `'` on **every**
+      string property; no decoding needed anywhere. Sites: `curie_utils` translation table, ~25
+      per-adapter `_clean_str` copies, step 1 `build_protein_annotations` (bakes `^` into the
+      committed caches; MED4 merged has 104). First check sources for genuine `^`. Then steps
+      1 2 3 4 8 for all strains + rebuild; CHANGELOG `### Breaking`. Explorer maps `'` → ’ in
+      `search_text` and updates its `^` docs / goldens. Source:
       `spock_osnat/analyses/2026-12-04-hli_non_med4/gaps_and_friction.md` (Methods milestone).
 
 - [ ] **KEGG KO catalogue as a `KeggKoCatalog` node (open-items spec X4 / K4, after alpha.10).**
