@@ -48,7 +48,7 @@ _TC_SYSTEM_LEVEL = 4
 def _clean_str(value: str | None) -> str:
     if value is None:
         return ""
-    return value.replace("'", "^").replace("|", "")
+    return value.replace("'", "\u2019").replace("|", "")
 
 
 def _gene_node_id(locus_tag: str) -> str:

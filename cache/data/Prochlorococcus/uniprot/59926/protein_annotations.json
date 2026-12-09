@@ -2594,7 +2594,7 @@
     "annotation_score": 1.0,
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08128.1}.",
     "cofactor_names": [
-      "pyridoxal 5^-phosphate"
+      "pyridoxal 5\u2019-phosphate"
     ],
     "ec_numbers": [
       "2.5.1.48"
@@ -3448,7 +3448,7 @@
     "annotation_score": 2.0,
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG07966.1}.",
     "eggnog_ids": "COG1215",
-    "function_description": "Catalyzes the glycosylation of 4,4^-diaponeurosporenoate, i.e. the esterification of glucose at the C1^^ position with the carboxyl group of 4,4^-diaponeurosporenic acid, to form glycosyl-4,4^-diaponeurosporenoate. This is a step in the biosynthesis of staphyloxanthin, an orange pigment present in most staphylococci strains",
+    "function_description": "Catalyzes the glycosylation of 4,4\u2019-diaponeurosporenoate, i.e. the esterification of glucose at the C1\u2019\u2019 position with the carboxyl group of 4,4\u2019-diaponeurosporenic acid, to form glycosyl-4,4\u2019-diaponeurosporenoate. This is a step in the biosynthesis of staphyloxanthin, an orange pigment present in most staphylococci strains",
     "gene_names": [
       "EV02_0634"
     ],
@@ -3481,7 +3481,7 @@
       "PF00535"
     ],
     "protein_family": "Glycosyltransferase 2 family, CrtQ subfamily",
-    "protein_synonyms": "4,4^-diaponeurosporenoate glycosyltransferase",
+    "protein_synonyms": "4,4\u2019-diaponeurosporenoate glycosyltransferase",
     "proteome_ids": [
       "UP000030345: Unassembled WGS sequence"
     ],
@@ -3935,7 +3935,7 @@
       "PF00697"
     ],
     "protein_family": "TrpF family",
-    "protein_synonyms": "N-(5^-phosphoribosyl)anthranilate isomerase (PRAI) (EC 5.3.1.24)",
+    "protein_synonyms": "N-(5\u2019-phosphoribosyl)anthranilate isomerase (PRAI) (EC 5.3.1.24)",
     "proteome_ids": [
       "UP000030345: Unassembled WGS sequence"
     ],
@@ -4704,7 +4704,7 @@
   "A0A0A2B2G5": {
     "annotation_score": 3.0,
     "catalytic_activities": [
-      "Reaction=orotidine 5^-phosphate + diphosphate = orotate + 5-phospho-alpha-D-ribose 1-diphosphate; Xref=Rhea:RHEA:10380, ChEBI:CHEBI:30839, ChEBI:CHEBI:33019, ChEBI:CHEBI:57538, ChEBI:CHEBI:58017; EC=2.4.2.10; Evidence="
+      "Reaction=orotidine 5\u2019-phosphate + diphosphate = orotate + 5-phospho-alpha-D-ribose 1-diphosphate; Xref=Rhea:RHEA:10380, ChEBI:CHEBI:30839, ChEBI:CHEBI:33019, ChEBI:CHEBI:57538, ChEBI:CHEBI:58017; EC=2.4.2.10; Evidence="
     ],
     "caution_notes": "CAUTION: Lacks conserved residue(s) required for the propagation of feature annotation. {ECO:0000256,HAMAP-Rule:MF_01208}.; CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08278.1}.",
     "cofactor_names": [
@@ -4762,7 +4762,7 @@
     "annotation_score": 3.0,
     "catalytic_activities": [
       "Reaction=ATP + H2O = ADP + phosphate + H(+); Xref=Rhea:RHEA:13065, ChEBI:CHEBI:15377, ChEBI:CHEBI:15378, ChEBI:CHEBI:30616, ChEBI:CHEBI:43474, ChEBI:CHEBI:456216; EC=5.6.2.4; Evidence=",
-      "Reaction=Couples ATP hydrolysis with the unwinding of duplex DNA by translocating in the 3^-5^ direction.; EC=5.6.2.4; Evidence="
+      "Reaction=Couples ATP hydrolysis with the unwinding of duplex DNA by translocating in the 3\u2019-5\u2019 direction.; EC=5.6.2.4; Evidence="
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08031.1}.",
     "cofactor_names": [
@@ -4829,7 +4829,7 @@
       "PF18074"
     ],
     "protein_family": "Helicase family, PriA subfamily",
-    "protein_synonyms": "Replication restart protein PriA (ATP-dependent DNA helicase PriA) (EC 5.6.2.4) (DNA 3^-5^ helicase PriA)",
+    "protein_synonyms": "Replication restart protein PriA (ATP-dependent DNA helicase PriA) (EC 5.6.2.4) (DNA 3\u2019-5\u2019 helicase PriA)",
     "proteome_ids": [
       "UP000030345: Unassembled WGS sequence"
     ],
@@ -4843,7 +4843,7 @@
     "annotation_score": 3.0,
     "catalytic_activities": [
       "Reaction=alpha-ribazole + adenosylcob(III)inamide-GDP = adenosylcob(III)alamin + GMP + H(+); Xref=Rhea:RHEA:16049, ChEBI:CHEBI:10329, ChEBI:CHEBI:15378, ChEBI:CHEBI:18408, ChEBI:CHEBI:58115, ChEBI:CHEBI:60487; EC=2.7.8.26; Evidence=",
-      "Reaction=alpha-ribazole 5^-phosphate + adenosylcob(III)inamide-GDP = adenosylcob(III)alamin 5^-phosphate + GMP + H(+); Xref=Rhea:RHEA:23560, ChEBI:CHEBI:15378, ChEBI:CHEBI:57918, ChEBI:CHEBI:58115, ChEBI:CHEBI:60487, ChEBI:CHEBI:60493; EC=2.7.8.26; Evidence="
+      "Reaction=alpha-ribazole 5\u2019-phosphate + adenosylcob(III)inamide-GDP = adenosylcob(III)alamin 5\u2019-phosphate + GMP + H(+); Xref=Rhea:RHEA:23560, ChEBI:CHEBI:15378, ChEBI:CHEBI:57918, ChEBI:CHEBI:58115, ChEBI:CHEBI:60487, ChEBI:CHEBI:60493; EC=2.7.8.26; Evidence="
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08283.1}.",
     "cofactor_names": [
@@ -4853,7 +4853,7 @@
       "2.7.8.26"
     ],
     "eggnog_ids": "COG0368",
-    "function_description": "Joins adenosylcobinamide-GDP and alpha-ribazole to generate adenosylcobalamin (Ado-cobalamin). Also synthesizes adenosylcobalamin 5^-phosphate from adenosylcobinamide-GDP and alpha-ribazole 5^-phosphate",
+    "function_description": "Joins adenosylcobinamide-GDP and alpha-ribazole to generate adenosylcobalamin (Ado-cobalamin). Also synthesizes adenosylcobalamin 5\u2019-phosphate from adenosylcobinamide-GDP and alpha-ribazole 5\u2019-phosphate",
     "gene_names": [
       "cobS",
       "EV02_0951"
@@ -4898,7 +4898,7 @@
       "PF02654"
     ],
     "protein_family": "CobS family",
-    "protein_synonyms": "Adenosylcobinamide-GDP ribazoletransferase (EC 2.7.8.26) (Cobalamin synthase) (Cobalamin-5^-phosphate synthase)",
+    "protein_synonyms": "Adenosylcobinamide-GDP ribazoletransferase (EC 2.7.8.26) (Cobalamin synthase) (Cobalamin-5\u2019-phosphate synthase)",
     "proteome_ids": [
       "UP000030345: Unassembled WGS sequence"
     ],
@@ -5364,8 +5364,8 @@
   "A0A0A2B2L0": {
     "annotation_score": 4.0,
     "catalytic_activities": [
-      "Reaction=(R)-4^-phosphopantothenate + L-cysteine + CTP = N-[(R)-4-phosphopantothenoyl]-L-cysteine + CMP + diphosphate + H(+); Xref=Rhea:RHEA:19397, ChEBI:CHEBI:10986, ChEBI:CHEBI:15378, ChEBI:CHEBI:33019, ChEBI:CHEBI:35235, ChEBI:CHEBI:37563, ChEBI:CHEBI:59458, ChEBI:CHEBI:60377; EC=6.3.2.5; Evidence=",
-      "Reaction=N-[(R)-4-phosphopantothenoyl]-L-cysteine + H(+) = (R)-4^-phosphopantetheine + CO2; Xref=Rhea:RHEA:16793, ChEBI:CHEBI:15378, ChEBI:CHEBI:16526, ChEBI:CHEBI:59458, ChEBI:CHEBI:61723; EC=4.1.1.36; Evidence="
+      "Reaction=(R)-4\u2019-phosphopantothenate + L-cysteine + CTP = N-[(R)-4-phosphopantothenoyl]-L-cysteine + CMP + diphosphate + H(+); Xref=Rhea:RHEA:19397, ChEBI:CHEBI:10986, ChEBI:CHEBI:15378, ChEBI:CHEBI:33019, ChEBI:CHEBI:35235, ChEBI:CHEBI:37563, ChEBI:CHEBI:59458, ChEBI:CHEBI:60377; EC=6.3.2.5; Evidence=",
+      "Reaction=N-[(R)-4-phosphopantothenoyl]-L-cysteine + H(+) = (R)-4\u2019-phosphopantetheine + CO2; Xref=Rhea:RHEA:16793, ChEBI:CHEBI:15378, ChEBI:CHEBI:16526, ChEBI:CHEBI:59458, ChEBI:CHEBI:61723; EC=4.1.1.36; Evidence="
     ],
     "caution_notes": "CAUTION: Lacks conserved residue(s) required for the propagation of feature annotation. {ECO:0000256,HAMAP-Rule:MF_02225}.; CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08323.1}.",
     "cofactor_names": [
@@ -5377,7 +5377,7 @@
       "6.3.2.5"
     ],
     "eggnog_ids": "COG0452",
-    "function_description": "Catalyzes two sequential steps in the biosynthesis of coenzyme A. In the first step cysteine is conjugated to 4^-phosphopantothenate to form 4-phosphopantothenoylcysteine. In the second step the latter compound is decarboxylated to form 4^-phosphopantotheine. ; FUNCTION: Catalyzes two steps in the biosynthesis of coenzyme A. In the first step cysteine is conjugated to 4^-phosphopantothenate to form 4-phosphopantothenoylcysteine, in the latter compound is decarboxylated to form 4^-phosphopantotheine",
+    "function_description": "Catalyzes two sequential steps in the biosynthesis of coenzyme A. In the first step cysteine is conjugated to 4\u2019-phosphopantothenate to form 4-phosphopantothenoylcysteine. In the second step the latter compound is decarboxylated to form 4\u2019-phosphopantotheine. ; FUNCTION: Catalyzes two steps in the biosynthesis of coenzyme A. In the first step cysteine is conjugated to 4\u2019-phosphopantothenate to form 4-phosphopantothenoylcysteine, in the latter compound is decarboxylated to form 4\u2019-phosphopantotheine",
     "gene_names": [
       "coaBC",
       "EV02_0993"
@@ -5450,7 +5450,7 @@
     ],
     "eggnog_ids": "COG0008",
     "function_description": "Catalyzes the attachment of glutamate to tRNA(Glu) in a two-step reaction: glutamate is first activated by ATP to form Glu-AMP and then transferred to the acceptor end of tRNA(Glu)",
-    "functional_motifs": "MOTIF 9..19; /note=\"^HIGH^ region\"; /evidence=\"ECO:0000256,HAMAP-Rule:MF_00022\"; MOTIF 248..252; /note=\"^KMSKS^ region\"; /evidence=\"ECO:0000256,HAMAP-Rule:MF_00022\"",
+    "functional_motifs": "MOTIF 9..19; /note=\"\u2019HIGH\u2019 region\"; /evidence=\"ECO:0000256,HAMAP-Rule:MF_00022\"; MOTIF 248..252; /note=\"\u2019KMSKS\u2019 region\"; /evidence=\"ECO:0000256,HAMAP-Rule:MF_00022\"",
     "gene_names": [
       "gltX",
       "EV02_0724"
@@ -6001,7 +6001,7 @@
   "A0A0A2B2N7": {
     "annotation_score": 2.0,
     "catalytic_activities": [
-      "Reaction=Endonucleolytic cleavage to 5^-phosphomonoester.; EC=3.1.26.4; Evidence="
+      "Reaction=Endonucleolytic cleavage to 5\u2019-phosphomonoester.; EC=3.1.26.4; Evidence="
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08353.1}.",
     "cofactor_names": [
@@ -6512,7 +6512,7 @@
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08383.1}.",
     "cofactor_names": [
-      "pyridoxal 5^-phosphate"
+      "pyridoxal 5\u2019-phosphate"
     ],
     "ec_numbers": [
       "2.8.1.7"
@@ -6690,10 +6690,10 @@
     "annotation_score": 1.0,
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08141.1}.",
     "cofactor_names": [
-      "pyridoxal 5^-phosphate"
+      "pyridoxal 5\u2019-phosphate"
     ],
     "eggnog_ids": "COG0325",
-    "function_description": "Pyridoxal 5^-phosphate (PLP)-binding protein, which is involved in PLP homeostasis",
+    "function_description": "Pyridoxal 5\u2019-phosphate (PLP)-binding protein, which is involved in PLP homeostasis",
     "gene_names": [
       "EV02_0809"
     ],
@@ -7584,7 +7584,7 @@
   "A0A0A2B2X8": {
     "annotation_score": 2.0,
     "catalytic_activities": [
-      "Reaction=9,9^-di-cis-zeta-carotene + 2 a quinone = 7,7^,9,9^-tetra-cis-lycopene + 2 a quinol; Xref=Rhea:RHEA:30955, ChEBI:CHEBI:24646, ChEBI:CHEBI:48716, ChEBI:CHEBI:62466, ChEBI:CHEBI:132124; EC=1.3.5.6; Evidence="
+      "Reaction=9,9\u2019-di-cis-zeta-carotene + 2 a quinone = 7,7\u2019,9,9\u2019-tetra-cis-lycopene + 2 a quinol; Xref=Rhea:RHEA:30955, ChEBI:CHEBI:24646, ChEBI:CHEBI:48716, ChEBI:CHEBI:62466, ChEBI:CHEBI:132124; EC=1.3.5.6; Evidence="
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08438.1}.",
     "ec_numbers": [
@@ -7619,7 +7619,7 @@
       "PF01593"
     ],
     "protein_family": "Zeta carotene desaturase family",
-    "protein_synonyms": "9,9^-di-cis-zeta-carotene desaturase (EC 1.3.5.6)",
+    "protein_synonyms": "9,9\u2019-di-cis-zeta-carotene desaturase (EC 1.3.5.6)",
     "proteome_ids": [
       "UP000030345: Unassembled WGS sequence"
     ],
@@ -10020,7 +10020,7 @@
       "6.1.1.19"
     ],
     "eggnog_ids": "COG0018",
-    "functional_motifs": "MOTIF 142..152; /note=\"^HIGH^ region\"; /evidence=\"ECO:0000256,HAMAP-Rule:MF_00123\"",
+    "functional_motifs": "MOTIF 142..152; /note=\"\u2019HIGH\u2019 region\"; /evidence=\"ECO:0000256,HAMAP-Rule:MF_00123\"",
     "gene_names": [
       "argS",
       "EV02_1036"
@@ -10210,7 +10210,7 @@
       "3.1.-.-"
     ],
     "eggnog_ids": "COG0319",
-    "function_description": "Single strand-specific metallo-endoribonuclease involved in late-stage 70S ribosome quality control and in maturation of the 3^ terminus of the 16S rRNA",
+    "function_description": "Single strand-specific metallo-endoribonuclease involved in late-stage 70S ribosome quality control and in maturation of the 3\u2019 terminus of the 16S rRNA",
     "gene_names": [
       "ybeY",
       "EV02_1041"
@@ -11385,7 +11385,7 @@
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08421.1}.",
     "domain_description": "DOMAIN: The middle region has homology to RecA with ATPase motifs including the RadA KNRFG motif, while the C-terminus is homologous to Lon protease. {ECO:0000256,HAMAP-Rule:MF_01498}.",
     "eggnog_ids": "COG1066",
-    "function_description": "DNA-dependent ATPase involved in processing of recombination intermediates, plays a role in repairing DNA breaks. Stimulates the branch migration of RecA-mediated strand transfer reactions, allowing the 3^ invading strand to extend heteroduplex DNA faster. Binds ssDNA in the presence of ADP but not other nucleotides, has ATPase activity that is stimulated by ssDNA and various branched DNA structures, but inhibited by SSB. Does not have RecA^s homology-searching function. ; FUNCTION: Plays a role in repairing double-strand DNA breaks, probably involving stabilizing or processing branched DNA or blocked replication forks",
+    "function_description": "DNA-dependent ATPase involved in processing of recombination intermediates, plays a role in repairing DNA breaks. Stimulates the branch migration of RecA-mediated strand transfer reactions, allowing the 3\u2019 invading strand to extend heteroduplex DNA faster. Binds ssDNA in the presence of ADP but not other nucleotides, has ATPase activity that is stimulated by ssDNA and various branched DNA structures, but inhibited by SSB. Does not have RecA\u2019s homology-searching function. ; FUNCTION: Plays a role in repairing double-strand DNA breaks, probably involving stabilizing or processing branched DNA or blocked replication forks",
     "functional_motifs": "MOTIF 251..255; /note=\"RadA KNRFG motif\"; /evidence=\"ECO:0000256,HAMAP-Rule:MF_01498\"",
     "gene_names": [
       "radA",
@@ -11584,7 +11584,7 @@
       "3.1.-.-"
     ],
     "eggnog_ids": "COG0595",
-    "function_description": "An RNase that has 5^-3^ exonuclease and possibly endonuclease activity. Involved in maturation of rRNA and in some organisms also mRNA maturation and/or decay",
+    "function_description": "An RNase that has 5\u2019-3\u2019 exonuclease and possibly endonuclease activity. Involved in maturation of rRNA and in some organisms also mRNA maturation and/or decay",
     "gene_names": [
       "rnj",
       "EV02_1301"
@@ -11670,7 +11670,7 @@
   "A0A0A2B3K2": {
     "annotation_score": 2.0,
     "catalytic_activities": [
-      "Reaction=DNA(n) + a 2^-deoxyribonucleoside 5^-triphosphate = DNA(n+1) + diphosphate; Xref=Rhea:RHEA:22508, Rhea:RHEA-COMP:17339, Rhea:RHEA-COMP:17340, ChEBI:CHEBI:33019, ChEBI:CHEBI:61560, ChEBI:CHEBI:173112; EC=2.7.7.7; Evidence="
+      "Reaction=DNA(n) + a 2\u2019-deoxyribonucleoside 5\u2019-triphosphate = DNA(n+1) + diphosphate; Xref=Rhea:RHEA:22508, Rhea:RHEA-COMP:17339, Rhea:RHEA-COMP:17340, ChEBI:CHEBI:33019, ChEBI:CHEBI:61560, ChEBI:CHEBI:173112; EC=2.7.7.7; Evidence="
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08633.1}.",
     "ec_numbers": [
@@ -11765,7 +11765,7 @@
     "annotation_score": 2.0,
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08441.1}.",
     "eggnog_ids": "COG0858",
-    "function_description": "One of several proteins that assist in the late maturation steps of the functional core of the 30S ribosomal subunit. Associates with free 30S ribosomal subunits (but not with 30S subunits that are part of 70S ribosomes or polysomes). Required for efficient processing of 16S rRNA. May interact with the 5^-terminal helix region of 16S rRNA",
+    "function_description": "One of several proteins that assist in the late maturation steps of the functional core of the 30S ribosomal subunit. Associates with free 30S ribosomal subunits (but not with 30S subunits that are part of 70S ribosomes or polysomes). Required for efficient processing of 16S rRNA. May interact with the 5\u2019-terminal helix region of 16S rRNA",
     "gene_names": [
       "rbfA",
       "EV02_1113"
@@ -12013,8 +12013,8 @@
   "A0A0A2B3M3": {
     "annotation_score": 3.0,
     "catalytic_activities": [
-      "Reaction=L-aspartate(89)-[ribosomal protein uS12]-hydrogen + (sulfur carrier)-SH + AH2 + 2 S-adenosyl-L-methionine = 3-methylsulfanyl-L-aspartate(89)-[ribosomal protein uS12]-hydrogen + (sulfur carrier)-H + 5^-deoxyadenosine + L-methionine + A + S-adenosyl-L-homocysteine + 2 H(+); Xref=Rhea:RHEA:37087, Rhea:RHEA-COMP:10460, Rhea:RHEA-COMP:10461, Rhea:RHEA-COMP:14737, Rhea:RHEA-COMP:14739, ChEBI:CHEBI:13193, ChEBI:CHEBI:15378, ChEBI:CHEBI:17319, ChEBI:CHEBI:17499, ChEBI:CHEBI:29917, ChEBI:CHEBI:29961, ChEBI:CHEBI:57844, ChEBI:CHEBI:57856, ChEBI:CHEBI:59789, ChEBI:CHEBI:64428, ChEBI:CHEBI:73599; EC=2.8.4.4; Evidence=",
-      "Reaction=N(6)-dimethylallyladenosine(37) in tRNA + (sulfur carrier)-SH + AH2 + 2 S-adenosyl-L-methionine = 2-methylsulfanyl-N(6)-dimethylallyladenosine(37) in tRNA + (sulfur carrier)-H + 5^-deoxyadenosine + L-methionine + A + S-adenosyl-L-homocysteine + 2 H(+); Xref=Rhea:RHEA:37067, Rhea:RHEA-COMP:10375, Rhea:RHEA-COMP:10376, Rhea:RHEA-COMP:14737, Rhea:RHEA-COMP:14739, ChEBI:CHEBI:13193, ChEBI:CHEBI:15378, ChEBI:CHEBI:17319, ChEBI:CHEBI:17499, ChEBI:CHEBI:29917, ChEBI:CHEBI:57844, ChEBI:CHEBI:57856, ChEBI:CHEBI:59789, ChEBI:CHEBI:64428, ChEBI:CHEBI:74415, ChEBI:CHEBI:74417; EC=2.8.4.3; Evidence="
+      "Reaction=L-aspartate(89)-[ribosomal protein uS12]-hydrogen + (sulfur carrier)-SH + AH2 + 2 S-adenosyl-L-methionine = 3-methylsulfanyl-L-aspartate(89)-[ribosomal protein uS12]-hydrogen + (sulfur carrier)-H + 5\u2019-deoxyadenosine + L-methionine + A + S-adenosyl-L-homocysteine + 2 H(+); Xref=Rhea:RHEA:37087, Rhea:RHEA-COMP:10460, Rhea:RHEA-COMP:10461, Rhea:RHEA-COMP:14737, Rhea:RHEA-COMP:14739, ChEBI:CHEBI:13193, ChEBI:CHEBI:15378, ChEBI:CHEBI:17319, ChEBI:CHEBI:17499, ChEBI:CHEBI:29917, ChEBI:CHEBI:29961, ChEBI:CHEBI:57844, ChEBI:CHEBI:57856, ChEBI:CHEBI:59789, ChEBI:CHEBI:64428, ChEBI:CHEBI:73599; EC=2.8.4.4; Evidence=",
+      "Reaction=N(6)-dimethylallyladenosine(37) in tRNA + (sulfur carrier)-SH + AH2 + 2 S-adenosyl-L-methionine = 2-methylsulfanyl-N(6)-dimethylallyladenosine(37) in tRNA + (sulfur carrier)-H + 5\u2019-deoxyadenosine + L-methionine + A + S-adenosyl-L-homocysteine + 2 H(+); Xref=Rhea:RHEA:37067, Rhea:RHEA-COMP:10375, Rhea:RHEA-COMP:10376, Rhea:RHEA-COMP:14737, Rhea:RHEA-COMP:14739, ChEBI:CHEBI:13193, ChEBI:CHEBI:15378, ChEBI:CHEBI:17319, ChEBI:CHEBI:17499, ChEBI:CHEBI:29917, ChEBI:CHEBI:57844, ChEBI:CHEBI:57856, ChEBI:CHEBI:59789, ChEBI:CHEBI:64428, ChEBI:CHEBI:74415, ChEBI:CHEBI:74417; EC=2.8.4.3; Evidence="
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08451.1}.",
     "cofactor_names": [
@@ -12242,7 +12242,7 @@
     "annotation_score": 2.0,
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08668.1}.",
     "eggnog_ids": "COG0691",
-    "function_description": "Required for rescue of stalled ribosomes mediated by trans-translation. Binds to transfer-messenger RNA (tmRNA), required for stable association of tmRNA with ribosomes. tmRNA and SmpB together mimic tRNA shape, replacing the anticodon stem-loop with SmpB. tmRNA is encoded by the ssrA gene; the 2 termini fold to resemble tRNA(Ala) and it encodes a ^tag peptide^, a short internal open reading frame. During trans-translation Ala-aminoacylated tmRNA acts like a tRNA, entering the A-site of stalled ribosomes, displacing the stalled mRNA. The ribosome then switches to translate the ORF on the tmRNA; the nascent peptide is terminated with the ^tag peptide^ encoded by the tmRNA and targeted for degradation. The ribosome is freed to recommence translation, which seems to be the essential function of trans-translation",
+    "function_description": "Required for rescue of stalled ribosomes mediated by trans-translation. Binds to transfer-messenger RNA (tmRNA), required for stable association of tmRNA with ribosomes. tmRNA and SmpB together mimic tRNA shape, replacing the anticodon stem-loop with SmpB. tmRNA is encoded by the ssrA gene; the 2 termini fold to resemble tRNA(Ala) and it encodes a \u2019tag peptide\u2019, a short internal open reading frame. During trans-translation Ala-aminoacylated tmRNA acts like a tRNA, entering the A-site of stalled ribosomes, displacing the stalled mRNA. The ribosome then switches to translate the ORF on the tmRNA; the nascent peptide is terminated with the \u2019tag peptide\u2019 encoded by the tmRNA and targeted for degradation. The ribosome is freed to recommence translation, which seems to be the essential function of trans-translation",
     "gene_names": [
       "smpB",
       "EV02_1341"
@@ -12287,7 +12287,7 @@
   "A0A0A2B3P0": {
     "annotation_score": 3.0,
     "catalytic_activities": [
-      "Reaction=5-amino-1-(5-phospho-beta-D-ribosyl)imidazole + S-adenosyl-L-methionine = 4-amino-2-methyl-5-(phosphooxymethyl)pyrimidine + CO + 5^-deoxyadenosine + formate + L-methionine + 3 H(+); Xref=Rhea:RHEA:24840, ChEBI:CHEBI:15378, ChEBI:CHEBI:15740, ChEBI:CHEBI:17245, ChEBI:CHEBI:17319, ChEBI:CHEBI:57844, ChEBI:CHEBI:58354, ChEBI:CHEBI:59789, ChEBI:CHEBI:137981; EC=4.1.99.17; Evidence="
+      "Reaction=5-amino-1-(5-phospho-beta-D-ribosyl)imidazole + S-adenosyl-L-methionine = 4-amino-2-methyl-5-(phosphooxymethyl)pyrimidine + CO + 5\u2019-deoxyadenosine + formate + L-methionine + 3 H(+); Xref=Rhea:RHEA:24840, ChEBI:CHEBI:15378, ChEBI:CHEBI:15740, ChEBI:CHEBI:17245, ChEBI:CHEBI:17319, ChEBI:CHEBI:57844, ChEBI:CHEBI:58354, ChEBI:CHEBI:59789, ChEBI:CHEBI:137981; EC=4.1.99.17; Evidence="
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08673.1}.",
     "cofactor_names": [
@@ -12716,7 +12716,7 @@
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08486.1}.",
     "cofactor_names": [
-      "pyridoxal 5^-phosphate"
+      "pyridoxal 5\u2019-phosphate"
     ],
     "ec_numbers": [
       "2.8.1.7"
@@ -13177,7 +13177,7 @@
     "annotation_score": 2.0,
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08728.1}.",
     "eggnog_ids": "COG0088",
-    "function_description": "Forms part of the polypeptide exit tunnel. ; FUNCTION: One of the primary rRNA binding proteins, this protein initially binds near the 5^-end of the 23S rRNA. It is important during the early stages of 50S assembly. It makes multiple contacts with different domains of the 23S rRNA in the assembled 50S subunit and ribosome",
+    "function_description": "Forms part of the polypeptide exit tunnel. ; FUNCTION: One of the primary rRNA binding proteins, this protein initially binds near the 5\u2019-end of the 23S rRNA. It is important during the early stages of 50S assembly. It makes multiple contacts with different domains of the 23S rRNA in the assembled 50S subunit and ribosome",
     "gene_names": [
       "rplD",
       "rpl4",
@@ -13299,7 +13299,7 @@
     "annotation_score": 2.0,
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08738.1}.",
     "eggnog_ids": "COG0198",
-    "function_description": "One of the proteins that surrounds the polypeptide exit tunnel on the outside of the subunit. ; FUNCTION: One of two assembly initiator proteins, it binds directly to the 5^-end of the 23S rRNA, where it nucleates assembly of the 50S subunit",
+    "function_description": "One of the proteins that surrounds the polypeptide exit tunnel on the outside of the subunit. ; FUNCTION: One of two assembly initiator proteins, it binds directly to the 5\u2019-end of the 23S rRNA, where it nucleates assembly of the 50S subunit",
     "gene_names": [
       "rplX",
       "rpl24",
@@ -13426,14 +13426,14 @@
   "A0A0A2B3U6": {
     "annotation_score": 2.0,
     "catalytic_activities": [
-      "Reaction=3^-dephospho-CoA + ATP = ADP + CoA + H(+); Xref=Rhea:RHEA:18245, ChEBI:CHEBI:15378, ChEBI:CHEBI:30616, ChEBI:CHEBI:57287, ChEBI:CHEBI:57328, ChEBI:CHEBI:456216; EC=2.7.1.24; Evidence="
+      "Reaction=3\u2019-dephospho-CoA + ATP = ADP + CoA + H(+); Xref=Rhea:RHEA:18245, ChEBI:CHEBI:15378, ChEBI:CHEBI:30616, ChEBI:CHEBI:57287, ChEBI:CHEBI:57328, ChEBI:CHEBI:456216; EC=2.7.1.24; Evidence="
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08511.1}.",
     "ec_numbers": [
       "2.7.1.24"
     ],
     "eggnog_ids": "COG0237",
-    "function_description": "Catalyzes the phosphorylation of the 3^-hydroxyl group of dephosphocoenzyme A to form coenzyme A",
+    "function_description": "Catalyzes the phosphorylation of the 3\u2019-hydroxyl group of dephosphocoenzyme A to form coenzyme A",
     "gene_names": [
       "coaE",
       "EV02_1183"
@@ -14124,7 +14124,7 @@
   "A0A0A2B3Y9": {
     "annotation_score": 3.0,
     "catalytic_activities": [
-      "Reaction=RNA(n) + a ribonucleoside 5^-triphosphate = RNA(n+1) + diphosphate; Xref=Rhea:RHEA:21248, Rhea:RHEA-COMP:14527, Rhea:RHEA-COMP:17342, ChEBI:CHEBI:33019, ChEBI:CHEBI:61557, ChEBI:CHEBI:140395; EC=2.7.7.6; Evidence="
+      "Reaction=RNA(n) + a ribonucleoside 5\u2019-triphosphate = RNA(n+1) + diphosphate; Xref=Rhea:RHEA:21248, Rhea:RHEA-COMP:14527, Rhea:RHEA-COMP:17342, ChEBI:CHEBI:33019, ChEBI:CHEBI:61557, ChEBI:CHEBI:140395; EC=2.7.7.6; Evidence="
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08798.1}.",
     "ec_numbers": [
@@ -14212,7 +14212,7 @@
     "molecular_mass": 16192,
     "organism_id": 59926,
     "organism_name": "Prochlorococcus marinus str. SB",
-    "protein_synonyms": "Putative 5^-3^ exonuclease",
+    "protein_synonyms": "Putative 5\u2019-3\u2019 exonuclease",
     "proteome_ids": [
       "UP000030345: Unassembled WGS sequence"
     ],
@@ -15619,14 +15619,14 @@
   "A0A0A2B439": {
     "annotation_score": 2.0,
     "catalytic_activities": [
-      "Reaction=RNA(n) + a ribonucleoside 5^-triphosphate = RNA(n+1) + diphosphate; Xref=Rhea:RHEA:21248, Rhea:RHEA-COMP:14527, Rhea:RHEA-COMP:17342, ChEBI:CHEBI:33019, ChEBI:CHEBI:61557, ChEBI:CHEBI:140395; EC=2.7.7.6; Evidence="
+      "Reaction=RNA(n) + a ribonucleoside 5\u2019-triphosphate = RNA(n+1) + diphosphate; Xref=Rhea:RHEA:21248, Rhea:RHEA-COMP:14527, Rhea:RHEA-COMP:17342, ChEBI:CHEBI:33019, ChEBI:CHEBI:61557, ChEBI:CHEBI:140395; EC=2.7.7.6; Evidence="
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08853.1}.",
     "ec_numbers": [
       "2.7.7.6"
     ],
     "eggnog_ids": "ENOG5032RMS",
-    "function_description": "Promotes RNA polymerase assembly. Latches the N- and C-terminal regions of the beta^ subunit thereby facilitating its interaction with the beta and alpha subunits",
+    "function_description": "Promotes RNA polymerase assembly. Latches the N- and C-terminal regions of the beta\u2019 subunit thereby facilitating its interaction with the beta and alpha subunits",
     "gene_names": [
       "rpoZ",
       "EV02_1527"
@@ -15808,7 +15808,7 @@
       "5.6.2.3"
     ],
     "eggnog_ids": "COG0305",
-    "function_description": "The main replicative DNA helicase, it participates in initiation and elongation during chromosome replication. Travels ahead of the DNA replisome, separating dsDNA into templates for DNA synthesis. A processive ATP-dependent 5^-3^ DNA helicase it has DNA-dependent ATPase activity",
+    "function_description": "The main replicative DNA helicase, it participates in initiation and elongation during chromosome replication. Travels ahead of the DNA replisome, separating dsDNA into templates for DNA synthesis. A processive ATP-dependent 5\u2019-3\u2019 DNA helicase it has DNA-dependent ATPase activity",
     "gene_names": [
       "EV02_1279"
     ],
@@ -17271,7 +17271,7 @@
   "A0A0A2B499": {
     "annotation_score": 3.0,
     "catalytic_activities": [
-      "Reaction=Endonucleolytic cleavage to 5^-phosphomonoester.; EC=3.1.26.3; Evidence="
+      "Reaction=Endonucleolytic cleavage to 5\u2019-phosphomonoester.; EC=3.1.26.3; Evidence="
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08681.1}.",
     "cofactor_names": [
@@ -18010,7 +18010,7 @@
   "A0A0A2B4C8": {
     "annotation_score": 2.0,
     "catalytic_activities": [
-      "Reaction=GTP + H2O = 7,8-dihydroneopterin 3^-triphosphate + formate + H(+); Xref=Rhea:RHEA:17473, ChEBI:CHEBI:15377, ChEBI:CHEBI:15378, ChEBI:CHEBI:15740, ChEBI:CHEBI:37565, ChEBI:CHEBI:58462; EC=3.5.4.16; Evidence="
+      "Reaction=GTP + H2O = 7,8-dihydroneopterin 3\u2019-triphosphate + formate + H(+); Xref=Rhea:RHEA:17473, ChEBI:CHEBI:15377, ChEBI:CHEBI:15378, ChEBI:CHEBI:15740, ChEBI:CHEBI:37565, ChEBI:CHEBI:58462; EC=3.5.4.16; Evidence="
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG07992.1}.",
     "ec_numbers": [
@@ -18592,7 +18592,7 @@
     "annotation_score": 2.0,
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08736.1}.",
     "eggnog_ids": "COG0186",
-    "function_description": "One of the primary rRNA binding proteins, it binds specifically to the 5^-end of 16S ribosomal RNA",
+    "function_description": "One of the primary rRNA binding proteins, it binds specifically to the 5\u2019-end of 16S ribosomal RNA",
     "gene_names": [
       "rpsQ",
       "rps17",
@@ -18874,7 +18874,7 @@
     ],
     "eggnog_ids": "COG0162",
     "function_description": "Catalyzes the attachment of tyrosine to tRNA(Tyr) in a two-step reaction: tyrosine is first activated by ATP to form Tyr-AMP and then transferred to the acceptor end of tRNA(Tyr)",
-    "functional_motifs": "MOTIF 44..53; /note=\"^HIGH^ region\"; /evidence=\"ECO:0000256,HAMAP-Rule:MF_02007\"; MOTIF 238..242; /note=\"^KMSKS^ region\"; /evidence=\"ECO:0000256,HAMAP-Rule:MF_02007\"",
+    "functional_motifs": "MOTIF 44..53; /note=\"\u2019HIGH\u2019 region\"; /evidence=\"ECO:0000256,HAMAP-Rule:MF_02007\"; MOTIF 238..242; /note=\"\u2019KMSKS\u2019 region\"; /evidence=\"ECO:0000256,HAMAP-Rule:MF_02007\"",
     "gene_names": [
       "tyrS",
       "EV02_1641"
@@ -19780,7 +19780,7 @@
     "annotation_score": 1.0,
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08993.1}.",
     "cofactor_names": [
-      "pyridoxal 5^-phosphate"
+      "pyridoxal 5\u2019-phosphate"
     ],
     "ec_numbers": [
       "2.6.1.11"
@@ -20582,7 +20582,7 @@
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08816.1}.",
     "cofactor_names": [
-      "pyridoxal 5^-phosphate"
+      "pyridoxal 5\u2019-phosphate"
     ],
     "ec_numbers": [
       "2.3.1.47"
@@ -21416,14 +21416,14 @@
   "A0A0A2B4P5": {
     "annotation_score": 2.0,
     "catalytic_activities": [
-      "Reaction=guanosine(18) in tRNA + S-adenosyl-L-methionine = 2^-O-methylguanosine(18) in tRNA + S-adenosyl-L-homocysteine + H(+); Xref=Rhea:RHEA:20077, Rhea:RHEA-COMP:10190, Rhea:RHEA-COMP:10192, ChEBI:CHEBI:15378, ChEBI:CHEBI:57856, ChEBI:CHEBI:59789, ChEBI:CHEBI:74269, ChEBI:CHEBI:74445; EC=2.1.1.34; Evidence="
+      "Reaction=guanosine(18) in tRNA + S-adenosyl-L-methionine = 2\u2019-O-methylguanosine(18) in tRNA + S-adenosyl-L-homocysteine + H(+); Xref=Rhea:RHEA:20077, Rhea:RHEA-COMP:10190, Rhea:RHEA-COMP:10192, ChEBI:CHEBI:15378, ChEBI:CHEBI:57856, ChEBI:CHEBI:59789, ChEBI:CHEBI:74269, ChEBI:CHEBI:74445; EC=2.1.1.34; Evidence="
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08112.1}.",
     "ec_numbers": [
       "2.1.1.34"
     ],
     "eggnog_ids": "COG0566",
-    "function_description": "Catalyzes the 2^-O methylation of guanosine at position 18 in tRNA",
+    "function_description": "Catalyzes the 2\u2019-O methylation of guanosine at position 18 in tRNA",
     "gene_names": [
       "trmH",
       "EV02_0780"
@@ -21461,7 +21461,7 @@
       "PF00588"
     ],
     "protein_family": "Class IV-like SAM-binding methyltransferase superfamily, RNA methyltransferase TrmH family",
-    "protein_synonyms": "tRNA (guanosine(18)-2^-O)-methyltransferase (EC 2.1.1.34) (tRNA [Gm18] methyltransferase)",
+    "protein_synonyms": "tRNA (guanosine(18)-2\u2019-O)-methyltransferase (EC 2.1.1.34) (tRNA [Gm18] methyltransferase)",
     "proteome_ids": [
       "UP000030345: Unassembled WGS sequence"
     ],
@@ -21672,7 +21672,7 @@
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08127.1}.",
     "cofactor_names": [
-      "pyridoxal 5^-phosphate"
+      "pyridoxal 5\u2019-phosphate"
     ],
     "ec_numbers": [
       "4.4.1.2"
@@ -22578,7 +22578,7 @@
     "pfam_ids": [
       "PF00459"
     ],
-    "protein_synonyms": "3^(2^),5^-bisphosphate nucleotidase (EC 3.1.3.7)",
+    "protein_synonyms": "3\u2019(2\u2019),5\u2019-bisphosphate nucleotidase (EC 3.1.3.7)",
     "proteome_ids": [
       "UP000030345: Unassembled WGS sequence"
     ],
@@ -23259,8 +23259,8 @@
   "A0A0A2B4Y5": {
     "annotation_score": 2.0,
     "catalytic_activities": [
-      "Reaction=a 2^-deoxyribonucleoside 5^-triphosphate + H2O = a 2^-deoxyribonucleoside 5^-phosphate + diphosphate + H(+); Xref=Rhea:RHEA:44644, ChEBI:CHEBI:15377, ChEBI:CHEBI:15378, ChEBI:CHEBI:33019, ChEBI:CHEBI:61560, ChEBI:CHEBI:65317; EC=3.6.1.9; Evidence=",
-      "Reaction=a ribonucleoside 5^-triphosphate + H2O = a ribonucleoside 5^-phosphate + diphosphate + H(+); Xref=Rhea:RHEA:23996, ChEBI:CHEBI:15377, ChEBI:CHEBI:15378, ChEBI:CHEBI:33019, ChEBI:CHEBI:58043, ChEBI:CHEBI:61557; EC=3.6.1.9; Evidence="
+      "Reaction=a 2\u2019-deoxyribonucleoside 5\u2019-triphosphate + H2O = a 2\u2019-deoxyribonucleoside 5\u2019-phosphate + diphosphate + H(+); Xref=Rhea:RHEA:44644, ChEBI:CHEBI:15377, ChEBI:CHEBI:15378, ChEBI:CHEBI:33019, ChEBI:CHEBI:61560, ChEBI:CHEBI:65317; EC=3.6.1.9; Evidence=",
+      "Reaction=a ribonucleoside 5\u2019-triphosphate + H2O = a ribonucleoside 5\u2019-phosphate + diphosphate + H(+); Xref=Rhea:RHEA:23996, ChEBI:CHEBI:15377, ChEBI:CHEBI:15378, ChEBI:CHEBI:33019, ChEBI:CHEBI:58043, ChEBI:CHEBI:61557; EC=3.6.1.9; Evidence="
     ],
     "caution_notes": "CAUTION: Lacks conserved residue(s) required for the propagation of feature annotation. {ECO:0000256,HAMAP-Rule:MF_00528}.; CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG09113.1}.",
     "cofactor_names": [
@@ -23714,14 +23714,14 @@
   "A0A0A2B4Z9": {
     "annotation_score": 2.0,
     "catalytic_activities": [
-      "Reaction=DNA(n) + a 2^-deoxyribonucleoside 5^-triphosphate = DNA(n+1) + diphosphate; Xref=Rhea:RHEA:22508, Rhea:RHEA-COMP:17339, Rhea:RHEA-COMP:17340, ChEBI:CHEBI:33019, ChEBI:CHEBI:61560, ChEBI:CHEBI:173112; EC=2.7.7.7; Evidence="
+      "Reaction=DNA(n) + a 2\u2019-deoxyribonucleoside 5\u2019-triphosphate = DNA(n+1) + diphosphate; Xref=Rhea:RHEA:22508, Rhea:RHEA-COMP:17339, Rhea:RHEA-COMP:17340, ChEBI:CHEBI:33019, ChEBI:CHEBI:61560, ChEBI:CHEBI:173112; EC=2.7.7.7; Evidence="
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG09133.1}.",
     "ec_numbers": [
       "2.7.7.7"
     ],
     "eggnog_ids": "COG0258;COG0749",
-    "function_description": "In addition to polymerase activity, this DNA polymerase exhibits 3^-5^ and 5^-3^ exonuclease activity",
+    "function_description": "In addition to polymerase activity, this DNA polymerase exhibits 3\u2019-5\u2019 and 5\u2019-3\u2019 exonuclease activity",
     "gene_names": [
       "polA",
       "EV02_1812"
@@ -24359,14 +24359,14 @@
   "A0A0A2B517": {
     "annotation_score": 3.0,
     "catalytic_activities": [
-      "Reaction=S-methyl-5^-thioadenosine + phosphate = 5-(methylsulfanyl)-alpha-D-ribose 1-phosphate + adenine; Xref=Rhea:RHEA:11852, ChEBI:CHEBI:16708, ChEBI:CHEBI:17509, ChEBI:CHEBI:43474, ChEBI:CHEBI:58533; EC=2.4.2.28; Evidence="
+      "Reaction=S-methyl-5\u2019-thioadenosine + phosphate = 5-(methylsulfanyl)-alpha-D-ribose 1-phosphate + adenine; Xref=Rhea:RHEA:11852, ChEBI:CHEBI:16708, ChEBI:CHEBI:17509, ChEBI:CHEBI:43474, ChEBI:CHEBI:58533; EC=2.4.2.28; Evidence="
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08252.1}.",
     "ec_numbers": [
       "2.4.2.28"
     ],
     "eggnog_ids": "COG0005",
-    "function_description": "Catalyzes the reversible phosphorylation of S-methyl-5^-thioadenosine (MTA) to adenine and 5-methylthioribose-1-phosphate. Involved in the breakdown of MTA, a major by-product of polyamine biosynthesis. Responsible for the first step in the methionine salvage pathway after MTA has been generated from S-adenosylmethionine. Has broad substrate specificity with 6-aminopurine nucleosides as preferred substrates",
+    "function_description": "Catalyzes the reversible phosphorylation of S-methyl-5\u2019-thioadenosine (MTA) to adenine and 5-methylthioribose-1-phosphate. Involved in the breakdown of MTA, a major by-product of polyamine biosynthesis. Responsible for the first step in the methionine salvage pathway after MTA has been generated from S-adenosylmethionine. Has broad substrate specificity with 6-aminopurine nucleosides as preferred substrates",
     "gene_names": [
       "mtnP",
       "EV02_0920"
@@ -24397,13 +24397,13 @@
     "organism_id": 59926,
     "organism_name": "Prochlorococcus marinus str. SB",
     "pathways": [
-      "Amino-acid biosynthesis; L-methionine biosynthesis via salvage pathway; S-methyl-5-thio-alpha-D-ribose 1-phosphate from S-methyl-5^-thioadenosine (phosphorylase route): step 1/1"
+      "Amino-acid biosynthesis; L-methionine biosynthesis via salvage pathway; S-methyl-5-thio-alpha-D-ribose 1-phosphate from S-methyl-5\u2019-thioadenosine (phosphorylase route): step 1/1"
     ],
     "pfam_ids": [
       "PF01048"
     ],
     "protein_family": "PNP/MTAP phosphorylase family, MTAP subfamily",
-    "protein_synonyms": "S-methyl-5^-thioadenosine phosphorylase (EC 2.4.2.28) (5^-methylthioadenosine phosphorylase) (MTA phosphorylase) (MTAP)",
+    "protein_synonyms": "S-methyl-5\u2019-thioadenosine phosphorylase (EC 2.4.2.28) (5\u2019-methylthioadenosine phosphorylase) (MTA phosphorylase) (MTAP)",
     "proteome_ids": [
       "UP000030345: Unassembled WGS sequence"
     ],
@@ -24417,7 +24417,7 @@
     "annotation_score": 2.0,
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG07885.1}.",
     "cofactor_names": [
-      "pyridoxal 5^-phosphate"
+      "pyridoxal 5\u2019-phosphate"
     ],
     "ec_numbers": [
       "2.5.1.48",
@@ -25374,7 +25374,7 @@
       "2.4.2.29"
     ],
     "eggnog_ids": "COG0343",
-    "function_description": "Catalyzes the base-exchange of a guanine (G) residue with the queuine precursor 7-aminomethyl-7-deazaguanine (PreQ1) at position 34 (anticodon wobble position) in tRNAs with GU(N) anticodons (tRNA-Asp, -Asn, -His and -Tyr). Catalysis occurs through a double-displacement mechanism. The nucleophile active site attacks the C1^ of nucleotide 34 to detach the guanine base from the RNA, forming a covalent enzyme-RNA intermediate. The proton acceptor active site deprotonates the incoming PreQ1, allowing a nucleophilic attack on the C1^ of the ribose to form the product. After dissociation, two additional enzymatic reactions on the tRNA convert PreQ1 to queuine (Q), resulting in the hypermodified nucleoside queuosine (7-(((4,5-cis-dihydroxy-2-cyclopenten-1-yl)amino)methyl)-7-deazaguanosine)",
+    "function_description": "Catalyzes the base-exchange of a guanine (G) residue with the queuine precursor 7-aminomethyl-7-deazaguanine (PreQ1) at position 34 (anticodon wobble position) in tRNAs with GU(N) anticodons (tRNA-Asp, -Asn, -His and -Tyr). Catalysis occurs through a double-displacement mechanism. The nucleophile active site attacks the C1\u2019 of nucleotide 34 to detach the guanine base from the RNA, forming a covalent enzyme-RNA intermediate. The proton acceptor active site deprotonates the incoming PreQ1, allowing a nucleophilic attack on the C1\u2019 of the ribose to form the product. After dissociation, two additional enzymatic reactions on the tRNA convert PreQ1 to queuine (Q), resulting in the hypermodified nucleoside queuosine (7-(((4,5-cis-dihydroxy-2-cyclopenten-1-yl)amino)methyl)-7-deazaguanosine)",
     "gene_names": [
       "tgt",
       "EV02_0950"
@@ -26380,7 +26380,7 @@
     ],
     "eggnog_ids": "COG0180",
     "function_description": "Catalyzes the attachment of tryptophan to tRNA(Trp)",
-    "functional_motifs": "MOTIF 13..21; /note=\"^HIGH^ region\"; /evidence=\"ECO:0000256,HAMAP-Rule:MF_00140\"; MOTIF 200..204; /note=\"^KMSKS^ region\"; /evidence=\"ECO:0000256,HAMAP-Rule:MF_00140\"",
+    "functional_motifs": "MOTIF 13..21; /note=\"\u2019HIGH\u2019 region\"; /evidence=\"ECO:0000256,HAMAP-Rule:MF_00140\"; MOTIF 200..204; /note=\"\u2019KMSKS\u2019 region\"; /evidence=\"ECO:0000256,HAMAP-Rule:MF_00140\"",
     "gene_names": [
       "trpS",
       "EV02_0598"
@@ -26457,7 +26457,7 @@
   "A0A0A2B577": {
     "annotation_score": 2.0,
     "catalytic_activities": [
-      "Reaction=Hydrolysis of oligopeptides, with broad specificity. Gly or Ala commonly occur as P1 or P1^ residues, but more distant residues are also important, as is shown by the fact that Z-Gly-Pro-Gly-,-Gly-Pro-Ala is cleaved, but not Z-(Gly)(5).; EC=3.4.24.70; Evidence="
+      "Reaction=Hydrolysis of oligopeptides, with broad specificity. Gly or Ala commonly occur as P1 or P1\u2019 residues, but more distant residues are also important, as is shown by the fact that Z-Gly-Pro-Gly-,-Gly-Pro-Ala is cleaved, but not Z-(Gly)(5).; EC=3.4.24.70; Evidence="
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG07935.1}.",
     "cofactor_names": [
@@ -26932,8 +26932,8 @@
   "A0A0A2B592": {
     "annotation_score": 3.0,
     "catalytic_activities": [
-      "Reaction=1-(5-phospho-beta-D-ribosyl)-5^-AMP + H2O = 1-(5-phospho-beta-D-ribosyl)-5-[(5-phospho-beta-D-ribosylamino)methylideneamino]imidazole-4-carboxamide; Xref=Rhea:RHEA:20049, ChEBI:CHEBI:15377, ChEBI:CHEBI:58435, ChEBI:CHEBI:59457; EC=3.5.4.19; Evidence=",
-      "Reaction=1-(5-phospho-beta-D-ribosyl)-ATP + H2O = 1-(5-phospho-beta-D-ribosyl)-5^-AMP + diphosphate + H(+); Xref=Rhea:RHEA:22828, ChEBI:CHEBI:15377, ChEBI:CHEBI:15378, ChEBI:CHEBI:33019, ChEBI:CHEBI:59457, ChEBI:CHEBI:73183; EC=3.6.1.31; Evidence="
+      "Reaction=1-(5-phospho-beta-D-ribosyl)-5\u2019-AMP + H2O = 1-(5-phospho-beta-D-ribosyl)-5-[(5-phospho-beta-D-ribosylamino)methylideneamino]imidazole-4-carboxamide; Xref=Rhea:RHEA:20049, ChEBI:CHEBI:15377, ChEBI:CHEBI:58435, ChEBI:CHEBI:59457; EC=3.5.4.19; Evidence=",
+      "Reaction=1-(5-phospho-beta-D-ribosyl)-ATP + H2O = 1-(5-phospho-beta-D-ribosyl)-5\u2019-AMP + diphosphate + H(+); Xref=Rhea:RHEA:22828, ChEBI:CHEBI:15377, ChEBI:CHEBI:15378, ChEBI:CHEBI:33019, ChEBI:CHEBI:59457, ChEBI:CHEBI:73183; EC=3.6.1.31; Evidence="
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG07950.1}.",
     "ec_numbers": [
@@ -27603,7 +27603,7 @@
       "3.5.4.26"
     ],
     "eggnog_ids": "COG0117;COG1985",
-    "function_description": "Converts 2,5-diamino-6-(ribosylamino)-4(3h)-pyrimidinone 5^-phosphate into 5-amino-6-(ribosylamino)-2,4(1h,3h)-pyrimidinedione 5^-phosphate",
+    "function_description": "Converts 2,5-diamino-6-(ribosylamino)-4(3h)-pyrimidinone 5\u2019-phosphate into 5-amino-6-(ribosylamino)-2,4(1h,3h)-pyrimidinedione 5\u2019-phosphate",
     "gene_names": [
       "EV02_1709"
     ],
@@ -27697,7 +27697,7 @@
       "3.1.7.2"
     ],
     "eggnog_ids": "COG0317",
-    "function_description": "In eubacteria ppGpp (guanosine 3^-diphosphate 5^-diphosphate) is a mediator of the stringent response that coordinates a variety of cellular activities in response to changes in nutritional abundance",
+    "function_description": "In eubacteria ppGpp (guanosine 3\u2019-diphosphate 5\u2019-diphosphate) is a mediator of the stringent response that coordinates a variety of cellular activities in response to changes in nutritional abundance",
     "gene_names": [
       "EV02_1032"
     ],
@@ -27793,7 +27793,7 @@
     "annotation_score": 1.0,
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08367.1}.",
     "cofactor_names": [
-      "pyridoxal 5^-phosphate"
+      "pyridoxal 5\u2019-phosphate"
     ],
     "ec_numbers": [
       "2.6.1.-"
@@ -28199,14 +28199,14 @@
   "A0A0A2B5D8": {
     "annotation_score": 2.0,
     "catalytic_activities": [
-      "Reaction=S-methyl-5^-thioadenosine + phosphate = 5-(methylsulfanyl)-alpha-D-ribose 1-phosphate + adenine; Xref=Rhea:RHEA:11852, ChEBI:CHEBI:16708, ChEBI:CHEBI:17509, ChEBI:CHEBI:43474, ChEBI:CHEBI:58533; EC=2.4.2.28; Evidence= ; PhysiologicalDirection=left-to-right; Xref=Rhea:RHEA:11853; Evidence=",
+      "Reaction=S-methyl-5\u2019-thioadenosine + phosphate = 5-(methylsulfanyl)-alpha-D-ribose 1-phosphate + adenine; Xref=Rhea:RHEA:11852, ChEBI:CHEBI:16708, ChEBI:CHEBI:17509, ChEBI:CHEBI:43474, ChEBI:CHEBI:58533; EC=2.4.2.28; Evidence= ; PhysiologicalDirection=left-to-right; Xref=Rhea:RHEA:11853; Evidence=",
       "Reaction=adenosine + H2O + H(+) = inosine + NH4(+); Xref=Rhea:RHEA:24408, ChEBI:CHEBI:15377, ChEBI:CHEBI:15378, ChEBI:CHEBI:16335, ChEBI:CHEBI:17596, ChEBI:CHEBI:28938; EC=3.5.4.4; Evidence= ; PhysiologicalDirection=left-to-right; Xref=Rhea:RHEA:24409; Evidence=",
       "Reaction=adenosine + phosphate = alpha-D-ribose 1-phosphate + adenine; Xref=Rhea:RHEA:27642, ChEBI:CHEBI:16335, ChEBI:CHEBI:16708, ChEBI:CHEBI:43474, ChEBI:CHEBI:57720; EC=2.4.2.1; Evidence= ; PhysiologicalDirection=left-to-right; Xref=Rhea:RHEA:27643; Evidence=",
       "Reaction=inosine + phosphate = alpha-D-ribose 1-phosphate + hypoxanthine; Xref=Rhea:RHEA:27646, ChEBI:CHEBI:17368, ChEBI:CHEBI:17596, ChEBI:CHEBI:43474, ChEBI:CHEBI:57720; EC=2.4.2.1; Evidence= ; PhysiologicalDirection=left-to-right; Xref=Rhea:RHEA:27647; Evidence="
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08000.1}.",
     "eggnog_ids": "COG1496",
-    "function_description": "Purine nucleoside enzyme that catalyzes the phosphorolysis of adenosine and inosine nucleosides, yielding D-ribose 1-phosphate and the respective free bases, adenine and hypoxanthine. Also catalyzes the phosphorolysis of S-methyl-5^-thioadenosine into adenine and S-methyl-5-thio-alpha-D-ribose 1-phosphate. Also has adenosine deaminase activity",
+    "function_description": "Purine nucleoside enzyme that catalyzes the phosphorolysis of adenosine and inosine nucleosides, yielding D-ribose 1-phosphate and the respective free bases, adenine and hypoxanthine. Also catalyzes the phosphorolysis of S-methyl-5\u2019-thioadenosine into adenine and S-methyl-5-thio-alpha-D-ribose 1-phosphate. Also has adenosine deaminase activity",
     "gene_names": [
       "EV02_0668"
     ],
@@ -28245,7 +28245,7 @@
   "A0A0A2B5E0": {
     "annotation_score": 3.0,
     "catalytic_activities": [
-      "Reaction=adenosine 5^-phosphosulfate + ATP = 3^-phosphoadenylyl sulfate + ADP + H(+); Xref=Rhea:RHEA:24152, ChEBI:CHEBI:15378, ChEBI:CHEBI:30616, ChEBI:CHEBI:58243, ChEBI:CHEBI:58339, ChEBI:CHEBI:456216; EC=2.7.1.25; Evidence="
+      "Reaction=adenosine 5\u2019-phosphosulfate + ATP = 3\u2019-phosphoadenylyl sulfate + ADP + H(+); Xref=Rhea:RHEA:24152, ChEBI:CHEBI:15378, ChEBI:CHEBI:30616, ChEBI:CHEBI:58243, ChEBI:CHEBI:58339, ChEBI:CHEBI:456216; EC=2.7.1.25; Evidence="
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08387.1}.",
     "ec_numbers": [
@@ -28302,7 +28302,7 @@
       "PF01583"
     ],
     "protein_family": "APS kinase family",
-    "protein_synonyms": "Adenylyl-sulfate kinase (EC 2.7.1.25) (APS kinase) (ATP adenosine-5^-phosphosulfate 3^-phosphotransferase) (Adenosine-5^-phosphosulfate kinase)",
+    "protein_synonyms": "Adenylyl-sulfate kinase (EC 2.7.1.25) (APS kinase) (ATP adenosine-5\u2019-phosphosulfate 3\u2019-phosphotransferase) (Adenosine-5\u2019-phosphosulfate kinase)",
     "proteome_ids": [
       "UP000030345: Unassembled WGS sequence"
     ],
@@ -28618,7 +28618,7 @@
       "2.7.1.23"
     ],
     "eggnog_ids": "COG0061",
-    "function_description": "Involved in the regulation of the intracellular balance of NAD and NADP, and is a key enzyme in the biosynthesis of NADP. Catalyzes specifically the phosphorylation on 2^-hydroxyl of the adenosine moiety of NAD to yield NADP",
+    "function_description": "Involved in the regulation of the intracellular balance of NAD and NADP, and is a key enzyme in the biosynthesis of NADP. Catalyzes specifically the phosphorylation on 2\u2019-hydroxyl of the adenosine moiety of NAD to yield NADP",
     "gene_names": [
       "nadK",
       "EV02_1067"
@@ -29230,14 +29230,14 @@
   "A0A0A2B5H9": {
     "annotation_score": 2.0,
     "catalytic_activities": [
-      "Reaction=Endonucleolytic cleavage of RNA, removing 5^-extranucleotides from tRNA precursor.; EC=3.1.26.5; Evidence="
+      "Reaction=Endonucleolytic cleavage of RNA, removing 5\u2019-extranucleotides from tRNA precursor.; EC=3.1.26.5; Evidence="
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG09081.1}.",
     "ec_numbers": [
       "3.1.26.5"
     ],
     "eggnog_ids": "COG0594",
-    "function_description": "RNaseP catalyzes the removal of the 5^-leader sequence from pre-tRNA to produce the mature 5^-terminus. It can also cleave other RNA substrates such as 4.5S RNA. The protein component plays an auxiliary but essential role in vivo by binding to the 5^-leader sequence and broadening the substrate specificity of the ribozyme",
+    "function_description": "RNaseP catalyzes the removal of the 5\u2019-leader sequence from pre-tRNA to produce the mature 5\u2019-terminus. It can also cleave other RNA substrates such as 4.5S RNA. The protein component plays an auxiliary but essential role in vivo by binding to the 5\u2019-leader sequence and broadening the substrate specificity of the ribozyme",
     "gene_names": [
       "rnpA",
       "EV02_1760"
@@ -29605,7 +29605,7 @@
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08432.1}.",
     "cofactor_names": [
-      "pyridoxal 5^-phosphate"
+      "pyridoxal 5\u2019-phosphate"
     ],
     "ec_numbers": [
       "2.5.1.47"
@@ -30173,7 +30173,7 @@
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08045.1}.",
     "cofactor_names": [
-      "pyridoxal 5^-phosphate"
+      "pyridoxal 5\u2019-phosphate"
     ],
     "ec_numbers": [
       "5.4.3.8"
@@ -30238,7 +30238,7 @@
   "A0A0A2B5K9": {
     "annotation_score": 2.0,
     "catalytic_activities": [
-      "Reaction=7,8-dihydroneopterin 3^-triphosphate + H2O = 6-carboxy-5,6,7,8-tetrahydropterin + triphosphate + acetaldehyde + 2 H(+); Xref=Rhea:RHEA:27966, ChEBI:CHEBI:15343, ChEBI:CHEBI:15377, ChEBI:CHEBI:15378, ChEBI:CHEBI:18036, ChEBI:CHEBI:58462, ChEBI:CHEBI:61032; EC=4.1.2.50; Evidence="
+      "Reaction=7,8-dihydroneopterin 3\u2019-triphosphate + H2O = 6-carboxy-5,6,7,8-tetrahydropterin + triphosphate + acetaldehyde + 2 H(+); Xref=Rhea:RHEA:27966, ChEBI:CHEBI:15343, ChEBI:CHEBI:15377, ChEBI:CHEBI:15378, ChEBI:CHEBI:18036, ChEBI:CHEBI:58462, ChEBI:CHEBI:61032; EC=4.1.2.50; Evidence="
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08447.1}.",
     "cofactor_names": [
@@ -31604,14 +31604,14 @@
   "A0A0A2B5P7": {
     "annotation_score": 2.0,
     "catalytic_activities": [
-      "Reaction=(8S)-3^,8-cyclo-7,8-dihydroguanosine 5^-triphosphate = cyclic pyranopterin phosphate + diphosphate; Xref=Rhea:RHEA:49580, ChEBI:CHEBI:33019, ChEBI:CHEBI:59648, ChEBI:CHEBI:131766; EC=4.6.1.17; Evidence="
+      "Reaction=(8S)-3\u2019,8-cyclo-7,8-dihydroguanosine 5\u2019-triphosphate = cyclic pyranopterin phosphate + diphosphate; Xref=Rhea:RHEA:49580, ChEBI:CHEBI:33019, ChEBI:CHEBI:59648, ChEBI:CHEBI:131766; EC=4.6.1.17; Evidence="
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG09171.1}.",
     "ec_numbers": [
       "4.6.1.17"
     ],
     "eggnog_ids": "COG0315",
-    "function_description": "Catalyzes the conversion of (8S)-3^,8-cyclo-7,8-dihydroguanosine 5^-triphosphate to cyclic pyranopterin monophosphate (cPMP)",
+    "function_description": "Catalyzes the conversion of (8S)-3\u2019,8-cyclo-7,8-dihydroguanosine 5\u2019-triphosphate to cyclic pyranopterin monophosphate (cPMP)",
     "gene_names": [
       "moaC",
       "EV02_1850"
@@ -31670,7 +31670,7 @@
     "molecular_mass": 25744,
     "organism_id": 59926,
     "organism_name": "Prochlorococcus marinus str. SB",
-    "protein_synonyms": "Putative 4^-phosphopantetheinyl transferase family protein",
+    "protein_synonyms": "Putative 4\u2019-phosphopantetheinyl transferase family protein",
     "proteome_ids": [
       "UP000030345: Unassembled WGS sequence"
     ],
@@ -32019,12 +32019,12 @@
   "A0A0A2B5Q6": {
     "annotation_score": 4.0,
     "catalytic_activities": [
-      "Reaction=L-histidyl-[protein] + UTP = N(tele)-(5^-uridylyl)-L-histidyl-[protein] + diphosphate; Xref=Rhea:RHEA:83891, Rhea:RHEA-COMP:9745, Rhea:RHEA-COMP:20239, ChEBI:CHEBI:29979, ChEBI:CHEBI:33019, ChEBI:CHEBI:46398, ChEBI:CHEBI:233474; Evidence=",
-      "Reaction=L-seryl-[protein] + ATP = 3-O-(5^-adenylyl)-L-seryl-[protein] + diphosphate; Xref=Rhea:RHEA:58120, Rhea:RHEA-COMP:9863, Rhea:RHEA-COMP:15073, ChEBI:CHEBI:29999, ChEBI:CHEBI:30616, ChEBI:CHEBI:33019, ChEBI:CHEBI:142516; EC=2.7.7.108; Evidence=",
-      "Reaction=L-seryl-[protein] + UTP = O-(5^-uridylyl)-L-seryl-[protein] + diphosphate; Xref=Rhea:RHEA:64604, Rhea:RHEA-COMP:9863, Rhea:RHEA-COMP:16635, ChEBI:CHEBI:29999, ChEBI:CHEBI:33019, ChEBI:CHEBI:46398, ChEBI:CHEBI:156051; Evidence=",
-      "Reaction=L-threonyl-[protein] + ATP = 3-O-(5^-adenylyl)-L-threonyl-[protein] + diphosphate; Xref=Rhea:RHEA:54292, Rhea:RHEA-COMP:11060, Rhea:RHEA-COMP:13847, ChEBI:CHEBI:30013, ChEBI:CHEBI:30616, ChEBI:CHEBI:33019, ChEBI:CHEBI:138113; EC=2.7.7.108; Evidence=",
-      "Reaction=L-tyrosyl-[protein] + ATP = O-(5^-adenylyl)-L-tyrosyl-[protein] + diphosphate; Xref=Rhea:RHEA:54288, Rhea:RHEA-COMP:10136, Rhea:RHEA-COMP:13846, ChEBI:CHEBI:30616, ChEBI:CHEBI:33019, ChEBI:CHEBI:46858, ChEBI:CHEBI:83624; EC=2.7.7.108; Evidence=",
-      "Reaction=L-tyrosyl-[protein] + UTP = O-(5^-uridylyl)-L-tyrosyl-[protein] + diphosphate; Xref=Rhea:RHEA:83887, Rhea:RHEA-COMP:10136, Rhea:RHEA-COMP:20238, ChEBI:CHEBI:33019, ChEBI:CHEBI:46398, ChEBI:CHEBI:46858, ChEBI:CHEBI:90602; Evidence="
+      "Reaction=L-histidyl-[protein] + UTP = N(tele)-(5\u2019-uridylyl)-L-histidyl-[protein] + diphosphate; Xref=Rhea:RHEA:83891, Rhea:RHEA-COMP:9745, Rhea:RHEA-COMP:20239, ChEBI:CHEBI:29979, ChEBI:CHEBI:33019, ChEBI:CHEBI:46398, ChEBI:CHEBI:233474; Evidence=",
+      "Reaction=L-seryl-[protein] + ATP = 3-O-(5\u2019-adenylyl)-L-seryl-[protein] + diphosphate; Xref=Rhea:RHEA:58120, Rhea:RHEA-COMP:9863, Rhea:RHEA-COMP:15073, ChEBI:CHEBI:29999, ChEBI:CHEBI:30616, ChEBI:CHEBI:33019, ChEBI:CHEBI:142516; EC=2.7.7.108; Evidence=",
+      "Reaction=L-seryl-[protein] + UTP = O-(5\u2019-uridylyl)-L-seryl-[protein] + diphosphate; Xref=Rhea:RHEA:64604, Rhea:RHEA-COMP:9863, Rhea:RHEA-COMP:16635, ChEBI:CHEBI:29999, ChEBI:CHEBI:33019, ChEBI:CHEBI:46398, ChEBI:CHEBI:156051; Evidence=",
+      "Reaction=L-threonyl-[protein] + ATP = 3-O-(5\u2019-adenylyl)-L-threonyl-[protein] + diphosphate; Xref=Rhea:RHEA:54292, Rhea:RHEA-COMP:11060, Rhea:RHEA-COMP:13847, ChEBI:CHEBI:30013, ChEBI:CHEBI:30616, ChEBI:CHEBI:33019, ChEBI:CHEBI:138113; EC=2.7.7.108; Evidence=",
+      "Reaction=L-tyrosyl-[protein] + ATP = O-(5\u2019-adenylyl)-L-tyrosyl-[protein] + diphosphate; Xref=Rhea:RHEA:54288, Rhea:RHEA-COMP:10136, Rhea:RHEA-COMP:13846, ChEBI:CHEBI:30616, ChEBI:CHEBI:33019, ChEBI:CHEBI:46858, ChEBI:CHEBI:83624; EC=2.7.7.108; Evidence=",
+      "Reaction=L-tyrosyl-[protein] + UTP = O-(5\u2019-uridylyl)-L-tyrosyl-[protein] + diphosphate; Xref=Rhea:RHEA:83887, Rhea:RHEA-COMP:10136, Rhea:RHEA-COMP:20238, ChEBI:CHEBI:33019, ChEBI:CHEBI:46398, ChEBI:CHEBI:46858, ChEBI:CHEBI:90602; Evidence="
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG09181.1}.",
     "cofactor_names": [
@@ -32394,7 +32394,7 @@
   "A0A0A2B5R6": {
     "annotation_score": 2.0,
     "catalytic_activities": [
-      "Reaction=7,8-dihydroneopterin 3^-triphosphate + H2O = 6-carboxy-5,6,7,8-tetrahydropterin + triphosphate + acetaldehyde + 2 H(+); Xref=Rhea:RHEA:27966, ChEBI:CHEBI:15343, ChEBI:CHEBI:15377, ChEBI:CHEBI:15378, ChEBI:CHEBI:18036, ChEBI:CHEBI:58462, ChEBI:CHEBI:61032; EC=4.1.2.50; Evidence="
+      "Reaction=7,8-dihydroneopterin 3\u2019-triphosphate + H2O = 6-carboxy-5,6,7,8-tetrahydropterin + triphosphate + acetaldehyde + 2 H(+); Xref=Rhea:RHEA:27966, ChEBI:CHEBI:15343, ChEBI:CHEBI:15377, ChEBI:CHEBI:15378, ChEBI:CHEBI:18036, ChEBI:CHEBI:58462, ChEBI:CHEBI:61032; EC=4.1.2.50; Evidence="
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG07949.1}.",
     "ec_numbers": [
@@ -32908,7 +32908,7 @@
     "caution_notes": "CAUTION: Lacks conserved residue(s) required for the propagation of feature annotation. {ECO:0000256,HAMAP-Rule:MF_00377}.; CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG07964.1}.",
     "domain_description": "DOMAIN: Domain I is involved in oligomerization and binding regulators, domain II is flexibile and of varying length in different bacteria, domain III forms the AAA+ region, while domain IV binds dsDNA. {ECO:0000256,HAMAP-Rule:MF_00377}.",
     "eggnog_ids": "COG0593",
-    "function_description": "Plays an essential role in the initiation and regulation of chromosomal replication. ATP-DnaA binds to the origin of replication (oriC) to initiate formation of the DNA replication initiation complex once per cell cycle. Binds the DnaA box (a 9 base pair repeat at the origin) and separates the double-stranded (ds)DNA. Forms a right-handed helical filament on oriC DNA; dsDNA binds to the exterior of the filament while single-stranded (ss)DNA is stabiized in the filament^s interior. The ATP-DnaA-oriC complex binds and stabilizes one strand of the AT-rich DNA unwinding element (DUE), permitting loading of DNA polymerase. After initiation quickly degrades to an ADP-DnaA complex that is not apt for DNA replication. Binds acidic phospholipids",
+    "function_description": "Plays an essential role in the initiation and regulation of chromosomal replication. ATP-DnaA binds to the origin of replication (oriC) to initiate formation of the DNA replication initiation complex once per cell cycle. Binds the DnaA box (a 9 base pair repeat at the origin) and separates the double-stranded (ds)DNA. Forms a right-handed helical filament on oriC DNA; dsDNA binds to the exterior of the filament while single-stranded (ss)DNA is stabiized in the filament\u2019s interior. The ATP-DnaA-oriC complex binds and stabilizes one strand of the AT-rich DNA unwinding element (DUE), permitting loading of DNA polymerase. After initiation quickly degrades to an ADP-DnaA complex that is not apt for DNA replication. Binds acidic phospholipids",
     "gene_names": [
       "dnaA",
       "EV02_0632"
@@ -33163,7 +33163,7 @@
       "2.4.2.17"
     ],
     "eggnog_ids": "COG0040",
-    "function_description": "Catalyzes the condensation of ATP and 5-phosphoribose 1-diphosphate to form N^-(5^-phosphoribosyl)-ATP (PR-ATP). Has a crucial role in the pathway because the rate of histidine biosynthesis seems to be controlled primarily by regulation of HisG enzymatic activity",
+    "function_description": "Catalyzes the condensation of ATP and 5-phosphoribose 1-diphosphate to form N\u2019-(5\u2019-phosphoribosyl)-ATP (PR-ATP). Has a crucial role in the pathway because the rate of histidine biosynthesis seems to be controlled primarily by regulation of HisG enzymatic activity",
     "gene_names": [
       "hisG",
       "EV02_0637"
@@ -34608,7 +34608,7 @@
   "A0A0A2B5X6": {
     "annotation_score": 2.0,
     "catalytic_activities": [
-      "Reaction=ATP + (deoxyribonucleotide)n-3^-hydroxyl + 5^-phospho-(deoxyribonucleotide)m = (deoxyribonucleotide)n+m + AMP + diphosphate.; EC=6.5.1.1; Evidence="
+      "Reaction=ATP + (deoxyribonucleotide)n-3\u2019-hydroxyl + 5\u2019-phospho-(deoxyribonucleotide)m = (deoxyribonucleotide)n+m + AMP + diphosphate.; EC=6.5.1.1; Evidence="
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG09493.1}.",
     "ec_numbers": [
@@ -35194,7 +35194,7 @@
       "6.1.1.15"
     ],
     "eggnog_ids": "COG0442",
-    "function_description": "Catalyzes the attachment of proline to tRNA(Pro) in a two-step reaction: proline is first activated by ATP to form Pro-AMP and then transferred to the acceptor end of tRNA(Pro). As ProRS can inadvertently accommodate and process non-cognate amino acids such as alanine and cysteine, to avoid such errors it has two additional distinct editing activities against alanine. One activity is designated as ^pretransfer^ editing and involves the tRNA(Pro)-independent hydrolysis of activated Ala-AMP. The other activity is designated ^posttransfer^ editing and involves deacylation of mischarged Ala-tRNA(Pro). The misacylated Cys-tRNA(Pro) is not edited by ProRS",
+    "function_description": "Catalyzes the attachment of proline to tRNA(Pro) in a two-step reaction: proline is first activated by ATP to form Pro-AMP and then transferred to the acceptor end of tRNA(Pro). As ProRS can inadvertently accommodate and process non-cognate amino acids such as alanine and cysteine, to avoid such errors it has two additional distinct editing activities against alanine. One activity is designated as \u2019pretransfer\u2019 editing and involves the tRNA(Pro)-independent hydrolysis of activated Ala-AMP. The other activity is designated \u2019posttransfer\u2019 editing and involves deacylation of mischarged Ala-tRNA(Pro). The misacylated Cys-tRNA(Pro) is not edited by ProRS",
     "gene_names": [
       "proS",
       "EV02_0687"
@@ -36402,8 +36402,8 @@
       "6.1.1.9"
     ],
     "eggnog_ids": "COG0525",
-    "function_description": "Catalyzes the attachment of valine to tRNA(Val). As ValRS can inadvertently accommodate and process structurally similar amino acids such as threonine, to avoid such errors, it has a ^posttransfer^ editing activity that hydrolyzes mischarged Thr-tRNA(Val) in a tRNA-dependent manner",
-    "functional_motifs": "MOTIF 50..60; /note=\"^HIGH^ region\"; /evidence=\"ECO:0000256,HAMAP-Rule:MF_02004\"; MOTIF 548..552; /note=\"^KMSKS^ region\"; /evidence=\"ECO:0000256,HAMAP-Rule:MF_02004\"",
+    "function_description": "Catalyzes the attachment of valine to tRNA(Val). As ValRS can inadvertently accommodate and process structurally similar amino acids such as threonine, to avoid such errors, it has a \u2019posttransfer\u2019 editing activity that hydrolyzes mischarged Thr-tRNA(Val) in a tRNA-dependent manner",
+    "functional_motifs": "MOTIF 50..60; /note=\"\u2019HIGH\u2019 region\"; /evidence=\"ECO:0000256,HAMAP-Rule:MF_02004\"; MOTIF 548..552; /note=\"\u2019KMSKS\u2019 region\"; /evidence=\"ECO:0000256,HAMAP-Rule:MF_02004\"",
     "gene_names": [
       "valS",
       "EV02_1270"
@@ -36899,7 +36899,7 @@
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08612.1}.",
     "cofactor_names": [
-      "pyridoxal 5^-phosphate"
+      "pyridoxal 5\u2019-phosphate"
     ],
     "ec_numbers": [
       "1.4.4.2"
@@ -37110,14 +37110,14 @@
   "A0A0A2B649": {
     "annotation_score": 3.0,
     "catalytic_activities": [
-      "Reaction=DNA(n) + a 2^-deoxyribonucleoside 5^-triphosphate = DNA(n+1) + diphosphate; Xref=Rhea:RHEA:22508, Rhea:RHEA-COMP:17339, Rhea:RHEA-COMP:17340, ChEBI:CHEBI:33019, ChEBI:CHEBI:61560, ChEBI:CHEBI:173112; EC=2.7.7.7; Evidence="
+      "Reaction=DNA(n) + a 2\u2019-deoxyribonucleoside 5\u2019-triphosphate = DNA(n+1) + diphosphate; Xref=Rhea:RHEA:22508, Rhea:RHEA-COMP:17339, Rhea:RHEA-COMP:17340, ChEBI:CHEBI:33019, ChEBI:CHEBI:61560, ChEBI:CHEBI:173112; EC=2.7.7.7; Evidence="
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08622.1}.",
     "ec_numbers": [
       "2.7.7.7"
     ],
     "eggnog_ids": "COG2812",
-    "function_description": "DNA polymerase III is a complex, multichain enzyme responsible for most of the replicative synthesis in bacteria. This DNA polymerase also exhibits 3^ to 5^ exonuclease activity",
+    "function_description": "DNA polymerase III is a complex, multichain enzyme responsible for most of the replicative synthesis in bacteria. This DNA polymerase also exhibits 3\u2019 to 5\u2019 exonuclease activity",
     "gene_names": [
       "dnaX",
       "EV02_1295"
@@ -37526,7 +37526,7 @@
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08295.1}.",
     "cofactor_names": [
-      "pyridoxal 5^-phosphate"
+      "pyridoxal 5\u2019-phosphate"
     ],
     "ec_numbers": [
       "2.1.2.1"
@@ -37663,7 +37663,7 @@
   "A0A0A2B660": {
     "annotation_score": 2.0,
     "catalytic_activities": [
-      "Reaction=L-cysteinyl-[prolipoprotein] + a 1,2-diacyl-sn-glycero-3-phospho-(1^-sn-glycerol) = an S-1,2-diacyl-sn-glyceryl-L-cysteinyl-[prolipoprotein] + sn-glycerol 1-phosphate + H(+); Xref=Rhea:RHEA:56712, Rhea:RHEA-COMP:14679, Rhea:RHEA-COMP:14680, ChEBI:CHEBI:15378, ChEBI:CHEBI:29950, ChEBI:CHEBI:57685, ChEBI:CHEBI:64716, ChEBI:CHEBI:140658; EC=2.5.1.145; Evidence="
+      "Reaction=L-cysteinyl-[prolipoprotein] + a 1,2-diacyl-sn-glycero-3-phospho-(1\u2019-sn-glycerol) = an S-1,2-diacyl-sn-glyceryl-L-cysteinyl-[prolipoprotein] + sn-glycerol 1-phosphate + H(+); Xref=Rhea:RHEA:56712, Rhea:RHEA-COMP:14679, Rhea:RHEA-COMP:14680, ChEBI:CHEBI:15378, ChEBI:CHEBI:29950, ChEBI:CHEBI:57685, ChEBI:CHEBI:64716, ChEBI:CHEBI:140658; EC=2.5.1.145; Evidence="
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08069.1}.",
     "ec_numbers": [
@@ -38360,8 +38360,8 @@
       "6.1.1.5"
     ],
     "eggnog_ids": "COG0060",
-    "function_description": "Catalyzes the attachment of isoleucine to tRNA(Ile). As IleRS can inadvertently accommodate and process structurally similar amino acids such as valine, to avoid such errors it has two additional distinct tRNA(Ile)-dependent editing activities. One activity is designated as ^pretransfer^ editing and involves the hydrolysis of activated Val-AMP. The other activity is designated ^posttransfer^ editing and involves deacylation of mischarged Val-tRNA(Ile)",
-    "functional_motifs": "MOTIF 68..78; /note=\"^HIGH^ region\"; /evidence=\"ECO:0000256,HAMAP-Rule:MF_02002\"; MOTIF 623..627; /note=\"^KMSKS^ region\"; /evidence=\"ECO:0000256,HAMAP-Rule:MF_02002\"",
+    "function_description": "Catalyzes the attachment of isoleucine to tRNA(Ile). As IleRS can inadvertently accommodate and process structurally similar amino acids such as valine, to avoid such errors it has two additional distinct tRNA(Ile)-dependent editing activities. One activity is designated as \u2019pretransfer\u2019 editing and involves the hydrolysis of activated Val-AMP. The other activity is designated \u2019posttransfer\u2019 editing and involves deacylation of mischarged Val-tRNA(Ile)",
+    "functional_motifs": "MOTIF 68..78; /note=\"\u2019HIGH\u2019 region\"; /evidence=\"ECO:0000256,HAMAP-Rule:MF_02002\"; MOTIF 623..627; /note=\"\u2019KMSKS\u2019 region\"; /evidence=\"ECO:0000256,HAMAP-Rule:MF_02002\"",
     "gene_names": [
       "ileS",
       "EV02_0984"
@@ -38574,7 +38574,7 @@
       "5.6.2.1"
     ],
     "eggnog_ids": "COG0550",
-    "function_description": "Releases the supercoiling and torsional tension of DNA, which is introduced during the DNA replication and transcription, by transiently cleaving and rejoining one strand of the DNA duplex. Introduces a single-strand break via transesterification at a target site in duplex DNA. The scissile phosphodiester is attacked by the catalytic tyrosine of the enzyme, resulting in the formation of a DNA-(5^-phosphotyrosyl)-enzyme intermediate and the expulsion of a 3^-OH DNA strand. The free DNA strand then undergoes passage around the unbroken strand, thus removing DNA supercoils. Finally, in the religation step, the DNA 3^-OH attacks the covalent intermediate to expel the active-site tyrosine and restore the DNA phosphodiester backbone",
+    "function_description": "Releases the supercoiling and torsional tension of DNA, which is introduced during the DNA replication and transcription, by transiently cleaving and rejoining one strand of the DNA duplex. Introduces a single-strand break via transesterification at a target site in duplex DNA. The scissile phosphodiester is attacked by the catalytic tyrosine of the enzyme, resulting in the formation of a DNA-(5\u2019-phosphotyrosyl)-enzyme intermediate and the expulsion of a 3\u2019-OH DNA strand. The free DNA strand then undergoes passage around the unbroken strand, thus removing DNA supercoils. Finally, in the religation step, the DNA 3\u2019-OH attacks the covalent intermediate to expel the active-site tyrosine and restore the DNA phosphodiester backbone",
     "gene_names": [
       "topA",
       "EV02_0762"
@@ -38665,7 +38665,7 @@
   "A0A0A2B685": {
     "annotation_score": 2.0,
     "catalytic_activities": [
-      "Reaction=2^-deoxyribonucleotide-(2^-deoxyribose 5^-phosphate)-2^-deoxyribonucleotide-DNA = a 3^-end 2^-deoxyribonucleotide-(2,3-dehydro-2,3-deoxyribose 5^-phosphate)-DNA + a 5^-end 5^-phospho-2^-deoxyribonucleoside-DNA + H(+); Xref=Rhea:RHEA:66592, Rhea:RHEA-COMP:13180, Rhea:RHEA-COMP:16897, Rhea:RHEA-COMP:17067, ChEBI:CHEBI:15378, ChEBI:CHEBI:136412, ChEBI:CHEBI:157695, ChEBI:CHEBI:167181; EC=4.2.99.18; Evidence="
+      "Reaction=2\u2019-deoxyribonucleotide-(2\u2019-deoxyribose 5\u2019-phosphate)-2\u2019-deoxyribonucleotide-DNA = a 3\u2019-end 2\u2019-deoxyribonucleotide-(2,3-dehydro-2,3-deoxyribose 5\u2019-phosphate)-DNA + a 5\u2019-end 5\u2019-phospho-2\u2019-deoxyribonucleoside-DNA + H(+); Xref=Rhea:RHEA:66592, Rhea:RHEA-COMP:13180, Rhea:RHEA-COMP:16897, Rhea:RHEA-COMP:17067, ChEBI:CHEBI:15378, ChEBI:CHEBI:136412, ChEBI:CHEBI:157695, ChEBI:CHEBI:167181; EC=4.2.99.18; Evidence="
     ],
     "caution_notes": "CAUTION: Lacks conserved residue(s) required for the propagation of feature annotation. {ECO:0000256,HAMAP-Rule:MF_00942}.; CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG09573.1}.",
     "cofactor_names": [
@@ -38675,7 +38675,7 @@
       "4.2.99.18"
     ],
     "eggnog_ids": "COG0177",
-    "function_description": "DNA repair enzyme that has both DNA N-glycosylase activity and AP-lyase activity. The DNA N-glycosylase activity releases various damaged pyrimidines from DNA by cleaving the N-glycosidic bond, leaving an AP (apurinic/apyrimidinic) site. The AP-lyase activity cleaves the phosphodiester bond 3^ to the AP site by a beta-elimination, leaving a 3^-terminal unsaturated sugar and a product with a terminal 5^-phosphate",
+    "function_description": "DNA repair enzyme that has both DNA N-glycosylase activity and AP-lyase activity. The DNA N-glycosylase activity releases various damaged pyrimidines from DNA by cleaving the N-glycosidic bond, leaving an AP (apurinic/apyrimidinic) site. The AP-lyase activity cleaves the phosphodiester bond 3\u2019 to the AP site by a beta-elimination, leaving a 3\u2019-terminal unsaturated sugar and a product with a terminal 5\u2019-phosphate",
     "gene_names": [
       "nth",
       "EV02_0158"
@@ -38882,7 +38882,7 @@
   "A0A0A2B690": {
     "annotation_score": 2.0,
     "catalytic_activities": [
-      "Reaction=sulfate + ATP + H(+) = adenosine 5^-phosphosulfate + diphosphate; Xref=Rhea:RHEA:18133, ChEBI:CHEBI:15378, ChEBI:CHEBI:16189, ChEBI:CHEBI:30616, ChEBI:CHEBI:33019, ChEBI:CHEBI:58243; EC=2.7.7.4; Evidence="
+      "Reaction=sulfate + ATP + H(+) = adenosine 5\u2019-phosphosulfate + diphosphate; Xref=Rhea:RHEA:18133, ChEBI:CHEBI:15378, ChEBI:CHEBI:16189, ChEBI:CHEBI:30616, ChEBI:CHEBI:33019, ChEBI:CHEBI:58243; EC=2.7.7.4; Evidence="
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08325.1}.",
     "ec_numbers": [
@@ -39659,7 +39659,7 @@
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08129.1}.",
     "cofactor_names": [
-      "pyridoxal 5^-phosphate"
+      "pyridoxal 5\u2019-phosphate"
     ],
     "ec_numbers": [
       "2.5.1.47"
@@ -40097,7 +40097,7 @@
       "2.4.2.18"
     ],
     "eggnog_ids": "COG0547",
-    "function_description": "Catalyzes the transfer of the phosphoribosyl group of 5-phosphorylribose-1-pyrophosphate (PRPP) to anthranilate to yield N-(5^-phosphoribosyl)-anthranilate (PRA)",
+    "function_description": "Catalyzes the transfer of the phosphoribosyl group of 5-phosphorylribose-1-pyrophosphate (PRPP) to anthranilate to yield N-(5\u2019-phosphoribosyl)-anthranilate (PRA)",
     "gene_names": [
       "trpD",
       "EV02_0199"
@@ -40258,7 +40258,7 @@
     "annotation_score": 1.0,
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08355.1}.",
     "cofactor_names": [
-      "pyridoxal 5^-phosphate"
+      "pyridoxal 5\u2019-phosphate"
     ],
     "ec_numbers": [
       "2.6.1.-"
@@ -40326,7 +40326,7 @@
   "A0A0A2B6C8": {
     "annotation_score": 2.0,
     "caution_notes": "CAUTION: Lacks conserved residue(s) required for the propagation of feature annotation. {ECO:0000256,HAMAP-Rule:MF_00031}.; CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG09623.1}.",
-    "domain_description": "DOMAIN: Has three domains with a flexible linker between the domains II and III and assumes an ^L^ shape. Domain III is highly mobile and contacts RuvB. {ECO:0000256,HAMAP-Rule:MF_00031}.",
+    "domain_description": "DOMAIN: Has three domains with a flexible linker between the domains II and III and assumes an \u2019L\u2019 shape. Domain III is highly mobile and contacts RuvB. {ECO:0000256,HAMAP-Rule:MF_00031}.",
     "eggnog_ids": "COG0632",
     "function_description": "The RuvA-RuvB-RuvC complex processes Holliday junction (HJ) DNA during genetic recombination and DNA repair, while the RuvA-RuvB complex plays an important role in the rescue of blocked DNA replication forks via replication fork reversal (RFR). RuvA specifically binds to HJ cruciform DNA, conferring on it an open structure. The RuvB hexamer acts as an ATP-dependent pump, pulling dsDNA into and through the RuvAB complex. HJ branch migration allows RuvC to scan DNA until it finds its consensus sequence, where it cleaves and resolves the cruciform DNA",
     "gene_names": [
@@ -40744,7 +40744,7 @@
       "PF00288"
     ],
     "protein_family": "GHMP kinase family, IspE subfamily",
-    "protein_synonyms": "4-diphosphocytidyl-2-C-methyl-D-erythritol kinase (CMK) (EC 2.7.1.148) (4-(cytidine-5^-diphospho)-2-C-methyl-D-erythritol kinase)",
+    "protein_synonyms": "4-diphosphocytidyl-2-C-methyl-D-erythritol kinase (CMK) (EC 2.7.1.148) (4-(cytidine-5\u2019-diphospho)-2-C-methyl-D-erythritol kinase)",
     "proteome_ids": [
       "UP000030345: Unassembled WGS sequence"
     ],
@@ -41225,7 +41225,7 @@
     "annotation_score": 2.0,
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08727.1}.",
     "eggnog_ids": "COG0087",
-    "function_description": "One of the primary rRNA binding proteins, it binds directly near the 3^-end of the 23S rRNA, where it nucleates assembly of the 50S subunit",
+    "function_description": "One of the primary rRNA binding proteins, it binds directly near the 3\u2019-end of the 23S rRNA, where it nucleates assembly of the 50S subunit",
     "gene_names": [
       "rplC",
       "rpl3",
@@ -42380,7 +42380,7 @@
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08757.1}.",
     "cofactor_names": [
-      "pyridoxal 5^-phosphate"
+      "pyridoxal 5\u2019-phosphate"
     ],
     "ec_numbers": [
       "5.1.1.1"
@@ -42823,7 +42823,7 @@
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG09688.1}.",
     "cofactor_names": [
-      "pyridoxal 5^-phosphate"
+      "pyridoxal 5\u2019-phosphate"
     ],
     "ec_numbers": [
       "2.6.1.42"
@@ -42954,7 +42954,7 @@
       "1.3.5.5"
     ],
     "eggnog_ids": "COG0493;COG3349",
-    "function_description": "This enzyme converts phytoene into zeta-carotene via the intermediary of phytofluene by the symmetrical introduction of two double bonds at the C-11 and C-11^ positions of phytoene",
+    "function_description": "This enzyme converts phytoene into zeta-carotene via the intermediary of phytofluene by the symmetrical introduction of two double bonds at the C-11 and C-11\u2019 positions of phytoene",
     "gene_names": [
       "EV02_1080"
     ],
@@ -43359,7 +43359,7 @@
   "A0A0A2B6J9": {
     "annotation_score": 3.0,
     "catalytic_activities": [
-      "Reaction=Endonucleolytic cleavage to 5^-phosphomonoester.; EC=3.1.26.4; Evidence="
+      "Reaction=Endonucleolytic cleavage to 5\u2019-phosphomonoester.; EC=3.1.26.4; Evidence="
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08782.1}.",
     "cofactor_names": [
@@ -43505,7 +43505,7 @@
   "A0A0A2B6K2": {
     "annotation_score": 3.0,
     "catalytic_activities": [
-      "Reaction=2^-deoxyribonucleotide-(2^-deoxyribose 5^-phosphate)-2^-deoxyribonucleotide-DNA = a 3^-end 2^-deoxyribonucleotide-(2,3-dehydro-2,3-deoxyribose 5^-phosphate)-DNA + a 5^-end 5^-phospho-2^-deoxyribonucleoside-DNA + H(+); Xref=Rhea:RHEA:66592, Rhea:RHEA-COMP:13180, Rhea:RHEA-COMP:16897, Rhea:RHEA-COMP:17067, ChEBI:CHEBI:15378, ChEBI:CHEBI:136412, ChEBI:CHEBI:157695, ChEBI:CHEBI:167181; EC=4.2.99.18; Evidence=",
+      "Reaction=2\u2019-deoxyribonucleotide-(2\u2019-deoxyribose 5\u2019-phosphate)-2\u2019-deoxyribonucleotide-DNA = a 3\u2019-end 2\u2019-deoxyribonucleotide-(2,3-dehydro-2,3-deoxyribose 5\u2019-phosphate)-DNA + a 5\u2019-end 5\u2019-phospho-2\u2019-deoxyribonucleoside-DNA + H(+); Xref=Rhea:RHEA:66592, Rhea:RHEA-COMP:13180, Rhea:RHEA-COMP:16897, Rhea:RHEA-COMP:17067, ChEBI:CHEBI:15378, ChEBI:CHEBI:136412, ChEBI:CHEBI:157695, ChEBI:CHEBI:167181; EC=4.2.99.18; Evidence=",
       "Reaction=Hydrolysis of DNA containing ring-opened 7-methylguanine residues, releasing 2,6-diamino-4-hydroxy-5-(N-methyl)formamidopyrimidine.; EC=3.2.2.23; Evidence="
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08224.1}.",
@@ -43517,7 +43517,7 @@
       "4.2.99.18"
     ],
     "eggnog_ids": "COG0266",
-    "function_description": "Involved in base excision repair of DNA damaged by oxidation or by mutagenic agents. Acts as DNA glycosylase that recognizes and removes damaged bases. Has a preference for oxidized purines, such as 7,8-dihydro-8-oxoguanine (8-oxoG). Has AP (apurinic/apyrimidinic) lyase activity and introduces nicks in the DNA strand. Cleaves the DNA backbone by beta-delta elimination to generate a single-strand break at the site of the removed base with both 3^- and 5^-phosphates. ; FUNCTION: Involved in base excision repair of DNA damaged by oxidation or by mutagenic agents. Acts as a DNA glycosylase that recognizes and removes damaged bases. Has a preference for oxidized purines, such as 7,8-dihydro-8-oxoguanine (8-oxoG). Has AP (apurinic/apyrimidinic) lyase activity and introduces nicks in the DNA strand. Cleaves the DNA backbone by beta-delta elimination to generate a single-strand break at the site of the removed base with both 3^- and 5^-phosphates",
+    "function_description": "Involved in base excision repair of DNA damaged by oxidation or by mutagenic agents. Acts as DNA glycosylase that recognizes and removes damaged bases. Has a preference for oxidized purines, such as 7,8-dihydro-8-oxoguanine (8-oxoG). Has AP (apurinic/apyrimidinic) lyase activity and introduces nicks in the DNA strand. Cleaves the DNA backbone by beta-delta elimination to generate a single-strand break at the site of the removed base with both 3\u2019- and 5\u2019-phosphates. ; FUNCTION: Involved in base excision repair of DNA damaged by oxidation or by mutagenic agents. Acts as a DNA glycosylase that recognizes and removes damaged bases. Has a preference for oxidized purines, such as 7,8-dihydro-8-oxoguanine (8-oxoG). Has AP (apurinic/apyrimidinic) lyase activity and introduces nicks in the DNA strand. Cleaves the DNA backbone by beta-delta elimination to generate a single-strand break at the site of the removed base with both 3\u2019- and 5\u2019-phosphates",
     "gene_names": [
       "mutM",
       "fpg",
@@ -44142,8 +44142,8 @@
   "A0A0A2B6L7": {
     "annotation_score": 4.0,
     "catalytic_activities": [
-      "Reaction=adenosine(2503) in 23S rRNA + 2 reduced [2Fe-2S]-[ferredoxin] + 2 S-adenosyl-L-methionine = 2-methyladenosine(2503) in 23S rRNA + 5^-deoxyadenosine + L-methionine + 2 oxidized [2Fe-2S]-[ferredoxin] + S-adenosyl-L-homocysteine; Xref=Rhea:RHEA:42916, Rhea:RHEA-COMP:10000, Rhea:RHEA-COMP:10001, Rhea:RHEA-COMP:10152, Rhea:RHEA-COMP:10282, ChEBI:CHEBI:17319, ChEBI:CHEBI:33737, ChEBI:CHEBI:33738, ChEBI:CHEBI:57844, ChEBI:CHEBI:57856, ChEBI:CHEBI:59789, ChEBI:CHEBI:74411, ChEBI:CHEBI:74497; EC=2.1.1.192; Evidence=",
-      "Reaction=adenosine(37) in tRNA + 2 reduced [2Fe-2S]-[ferredoxin] + 2 S-adenosyl-L-methionine = 2-methyladenosine(37) in tRNA + 5^-deoxyadenosine + L-methionine + 2 oxidized [2Fe-2S]-[ferredoxin] + S-adenosyl-L-homocysteine; Xref=Rhea:RHEA:43332, Rhea:RHEA-COMP:10000, Rhea:RHEA-COMP:10001, Rhea:RHEA-COMP:10162, Rhea:RHEA-COMP:10485, ChEBI:CHEBI:17319, ChEBI:CHEBI:33737, ChEBI:CHEBI:33738, ChEBI:CHEBI:57844, ChEBI:CHEBI:57856, ChEBI:CHEBI:59789, ChEBI:CHEBI:74411, ChEBI:CHEBI:74497; EC=2.1.1.192; Evidence="
+      "Reaction=adenosine(2503) in 23S rRNA + 2 reduced [2Fe-2S]-[ferredoxin] + 2 S-adenosyl-L-methionine = 2-methyladenosine(2503) in 23S rRNA + 5\u2019-deoxyadenosine + L-methionine + 2 oxidized [2Fe-2S]-[ferredoxin] + S-adenosyl-L-homocysteine; Xref=Rhea:RHEA:42916, Rhea:RHEA-COMP:10000, Rhea:RHEA-COMP:10001, Rhea:RHEA-COMP:10152, Rhea:RHEA-COMP:10282, ChEBI:CHEBI:17319, ChEBI:CHEBI:33737, ChEBI:CHEBI:33738, ChEBI:CHEBI:57844, ChEBI:CHEBI:57856, ChEBI:CHEBI:59789, ChEBI:CHEBI:74411, ChEBI:CHEBI:74497; EC=2.1.1.192; Evidence=",
+      "Reaction=adenosine(37) in tRNA + 2 reduced [2Fe-2S]-[ferredoxin] + 2 S-adenosyl-L-methionine = 2-methyladenosine(37) in tRNA + 5\u2019-deoxyadenosine + L-methionine + 2 oxidized [2Fe-2S]-[ferredoxin] + S-adenosyl-L-homocysteine; Xref=Rhea:RHEA:43332, Rhea:RHEA-COMP:10000, Rhea:RHEA-COMP:10001, Rhea:RHEA-COMP:10162, Rhea:RHEA-COMP:10485, ChEBI:CHEBI:17319, ChEBI:CHEBI:33737, ChEBI:CHEBI:33738, ChEBI:CHEBI:57844, ChEBI:CHEBI:57856, ChEBI:CHEBI:59789, ChEBI:CHEBI:74411, ChEBI:CHEBI:74497; EC=2.1.1.192; Evidence="
     ],
     "caution_notes": "CAUTION: Lacks conserved residue(s) required for the propagation of feature annotation. {ECO:0000256,HAMAP-Rule:MF_01849}.; CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08802.1}.",
     "cofactor_names": [
@@ -44534,7 +44534,7 @@
     "annotation_score": 2.0,
     "catalytic_activities": [
       "Reaction=ATP + H2O = ADP + phosphate + H(+); Xref=Rhea:RHEA:13065, ChEBI:CHEBI:15377, ChEBI:CHEBI:15378, ChEBI:CHEBI:30616, ChEBI:CHEBI:43474, ChEBI:CHEBI:456216; EC=5.6.2.4; Evidence=",
-      "Reaction=Couples ATP hydrolysis with the unwinding of duplex DNA by translocating in the 3^-5^ direction.; EC=5.6.2.4; Evidence="
+      "Reaction=Couples ATP hydrolysis with the unwinding of duplex DNA by translocating in the 3\u2019-5\u2019 direction.; EC=5.6.2.4; Evidence="
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08249.1}.",
     "ec_numbers": [
@@ -44584,7 +44584,7 @@
       "PF13361"
     ],
     "protein_family": "Helicase family, UvrD subfamily",
-    "protein_synonyms": "DNA 3^-5^ helicase (EC 5.6.2.4)",
+    "protein_synonyms": "DNA 3\u2019-5\u2019 helicase (EC 5.6.2.4)",
     "proteome_ids": [
       "UP000030345: Unassembled WGS sequence"
     ],
@@ -44621,7 +44621,7 @@
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08812.1}.",
     "cofactor_names": [
-      "pyridoxal 5^-phosphate"
+      "pyridoxal 5\u2019-phosphate"
     ],
     "ec_numbers": [
       "2.6.1.62"
@@ -46375,7 +46375,7 @@
   "A0A0A2B6R7": {
     "annotation_score": 2.0,
     "catalytic_activities": [
-      "Reaction=(R)-pantothenate + ATP = (R)-4^-phosphopantothenate + ADP + H(+); Xref=Rhea:RHEA:16373, ChEBI:CHEBI:10986, ChEBI:CHEBI:15378, ChEBI:CHEBI:29032, ChEBI:CHEBI:30616, ChEBI:CHEBI:456216; EC=2.7.1.33; Evidence="
+      "Reaction=(R)-pantothenate + ATP = (R)-4\u2019-phosphopantothenate + ADP + H(+); Xref=Rhea:RHEA:16373, ChEBI:CHEBI:10986, ChEBI:CHEBI:15378, ChEBI:CHEBI:29032, ChEBI:CHEBI:30616, ChEBI:CHEBI:456216; EC=2.7.1.33; Evidence="
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08475.1}.",
     "cofactor_names": [
@@ -47188,7 +47188,7 @@
     "molecular_mass": 14233,
     "organism_id": 59926,
     "organism_name": "Prochlorococcus marinus str. SB",
-    "protein_synonyms": "DNA ligase D 3^-phosphoesterase domain-containing protein",
+    "protein_synonyms": "DNA ligase D 3\u2019-phosphoesterase domain-containing protein",
     "proteome_ids": [
       "UP000030345: Unassembled WGS sequence"
     ],
@@ -47777,7 +47777,7 @@
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08515.1}.",
     "cofactor_names": [
       "Mg(2+)",
-      "pyridoxal 5^-phosphate"
+      "pyridoxal 5\u2019-phosphate"
     ],
     "ec_numbers": [
       "4.1.1.19"
@@ -49309,15 +49309,15 @@
   "A0A0A2B6Z8": {
     "annotation_score": 3.0,
     "catalytic_activities": [
-      "Reaction=cytidine(32) in tRNA + S-adenosyl-L-methionine = 2^-O-methylcytidine(32) in tRNA + S-adenosyl-L-homocysteine + H(+); Xref=Rhea:RHEA:42932, Rhea:RHEA-COMP:10288, Rhea:RHEA-COMP:10289, ChEBI:CHEBI:15378, ChEBI:CHEBI:57856, ChEBI:CHEBI:59789, ChEBI:CHEBI:74495, ChEBI:CHEBI:82748; EC=2.1.1.200; Evidence=",
-      "Reaction=uridine(32) in tRNA + S-adenosyl-L-methionine = 2^-O-methyluridine(32) in tRNA + S-adenosyl-L-homocysteine + H(+); Xref=Rhea:RHEA:42936, Rhea:RHEA-COMP:10107, Rhea:RHEA-COMP:10290, ChEBI:CHEBI:15378, ChEBI:CHEBI:57856, ChEBI:CHEBI:59789, ChEBI:CHEBI:65315, ChEBI:CHEBI:74478; EC=2.1.1.200; Evidence="
+      "Reaction=cytidine(32) in tRNA + S-adenosyl-L-methionine = 2\u2019-O-methylcytidine(32) in tRNA + S-adenosyl-L-homocysteine + H(+); Xref=Rhea:RHEA:42932, Rhea:RHEA-COMP:10288, Rhea:RHEA-COMP:10289, ChEBI:CHEBI:15378, ChEBI:CHEBI:57856, ChEBI:CHEBI:59789, ChEBI:CHEBI:74495, ChEBI:CHEBI:82748; EC=2.1.1.200; Evidence=",
+      "Reaction=uridine(32) in tRNA + S-adenosyl-L-methionine = 2\u2019-O-methyluridine(32) in tRNA + S-adenosyl-L-homocysteine + H(+); Xref=Rhea:RHEA:42936, Rhea:RHEA-COMP:10107, Rhea:RHEA-COMP:10290, ChEBI:CHEBI:15378, ChEBI:CHEBI:57856, ChEBI:CHEBI:59789, ChEBI:CHEBI:65315, ChEBI:CHEBI:74478; EC=2.1.1.200; Evidence="
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG09873.1}.",
     "ec_numbers": [
       "2.1.1.200"
     ],
     "eggnog_ids": "COG0565",
-    "function_description": "Catalyzes the formation of 2^O-methylated cytidine (Cm32) or 2^O-methylated uridine (Um32) at position 32 in tRNA",
+    "function_description": "Catalyzes the formation of 2\u2019O-methylated cytidine (Cm32) or 2\u2019O-methylated uridine (Um32) at position 32 in tRNA",
     "gene_names": [
       "trmJ",
       "EV02_0463"
@@ -49356,7 +49356,7 @@
       "PF00588"
     ],
     "protein_family": "Class IV-like SAM-binding methyltransferase superfamily, RNA methyltransferase TrmH family",
-    "protein_synonyms": "tRNA (cytidine/uridine-2^-O-)-methyltransferase TrmJ (EC 2.1.1.200) (tRNA (cytidine(32)/uridine(32)-2^-O)-methyltransferase) (tRNA Cm32/Um32 methyltransferase)",
+    "protein_synonyms": "tRNA (cytidine/uridine-2\u2019-O-)-methyltransferase TrmJ (EC 2.1.1.200) (tRNA (cytidine(32)/uridine(32)-2\u2019-O)-methyltransferase) (tRNA Cm32/Um32 methyltransferase)",
     "proteome_ids": [
       "UP000030345: Unassembled WGS sequence"
     ],
@@ -49458,7 +49458,7 @@
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08389.1}.",
     "cofactor_names": [
-      "pyridoxal 5^-phosphate"
+      "pyridoxal 5\u2019-phosphate"
     ],
     "ec_numbers": [
       "4.2.1.20"
@@ -49566,7 +49566,7 @@
       "3.1.26.-"
     ],
     "eggnog_ids": "COG1939",
-    "function_description": "Involved in correct processing of both the 5^ and 3^ ends of 23S rRNA precursor. Processes 30S rRNA precursor transcript even in absence of ribonuclease 3 (Rnc); Rnc processes 30S rRNA into smaller rRNA precursors",
+    "function_description": "Involved in correct processing of both the 5\u2019 and 3\u2019 ends of 23S rRNA precursor. Processes 30S rRNA precursor transcript even in absence of ribonuclease 3 (Rnc); Rnc processes 30S rRNA into smaller rRNA precursors",
     "gene_names": [
       "mrnC",
       "EV02_0202"
@@ -51021,7 +51021,7 @@
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08565.1}.",
     "cofactor_names": [
-      "pyridoxal 5^-phosphate"
+      "pyridoxal 5\u2019-phosphate"
     ],
     "ec_numbers": [
       "4.2.3.1"
@@ -52071,7 +52071,7 @@
       "PF00117"
     ],
     "protein_family": "CTP synthase family",
-    "protein_synonyms": "CTP synthase (EC 6.3.4.2) (Cytidine 5^-triphosphate synthase) (Cytidine triphosphate synthetase) (CTP synthetase) (CTPS) (UTP--ammonia ligase)",
+    "protein_synonyms": "CTP synthase (EC 6.3.4.2) (Cytidine 5\u2019-triphosphate synthase) (Cytidine triphosphate synthetase) (CTP synthetase) (CTPS) (UTP--ammonia ligase)",
     "proteome_ids": [
       "UP000030345: Unassembled WGS sequence"
     ],
@@ -52281,7 +52281,7 @@
   "A0A0A2B760": {
     "annotation_score": 1.0,
     "catalytic_activities": [
-      "Reaction=ATP + (deoxyribonucleotide)n-3^-hydroxyl + 5^-phospho-(deoxyribonucleotide)m = (deoxyribonucleotide)n+m + AMP + diphosphate.; EC=6.5.1.1; Evidence="
+      "Reaction=ATP + (deoxyribonucleotide)n-3\u2019-hydroxyl + 5\u2019-phospho-(deoxyribonucleotide)m = (deoxyribonucleotide)n+m + AMP + diphosphate.; EC=6.5.1.1; Evidence="
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08600.1}.",
     "cofactor_names": [
@@ -53449,14 +53449,14 @@
   "A0A0A2B795": {
     "annotation_score": 3.0,
     "catalytic_activities": [
-      "Reaction=[thioredoxin]-disulfide + sulfite + adenosine 3^,5^-bisphosphate + 2 H(+) = [thioredoxin]-dithiol + 3^-phosphoadenylyl sulfate; Xref=Rhea:RHEA:11724, Rhea:RHEA-COMP:10698, Rhea:RHEA-COMP:10700, ChEBI:CHEBI:15378, ChEBI:CHEBI:17359, ChEBI:CHEBI:29950, ChEBI:CHEBI:50058, ChEBI:CHEBI:58339, ChEBI:CHEBI:58343; EC=1.8.4.8; Evidence="
+      "Reaction=[thioredoxin]-disulfide + sulfite + adenosine 3\u2019,5\u2019-bisphosphate + 2 H(+) = [thioredoxin]-dithiol + 3\u2019-phosphoadenylyl sulfate; Xref=Rhea:RHEA:11724, Rhea:RHEA-COMP:10698, Rhea:RHEA-COMP:10700, ChEBI:CHEBI:15378, ChEBI:CHEBI:17359, ChEBI:CHEBI:29950, ChEBI:CHEBI:50058, ChEBI:CHEBI:58339, ChEBI:CHEBI:58343; EC=1.8.4.8; Evidence="
     ],
     "caution_notes": "CAUTION: Lacks conserved residue(s) required for the propagation of feature annotation. {ECO:0000256,HAMAP-Rule:MF_00063}.; CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08474.1}.",
     "ec_numbers": [
       "1.8.4.8"
     ],
     "eggnog_ids": "COG0175",
-    "function_description": "Catalyzes the formation of sulfite from phosphoadenosine 5^-phosphosulfate (PAPS) using thioredoxin as an electron donor",
+    "function_description": "Catalyzes the formation of sulfite from phosphoadenosine 5\u2019-phosphosulfate (PAPS) using thioredoxin as an electron donor",
     "gene_names": [
       "cysH",
       "EV02_1146"
@@ -53491,7 +53491,7 @@
       "PF01507"
     ],
     "protein_family": "PAPS reductase family, CysH subfamily",
-    "protein_synonyms": "Phosphoadenosine 5^-phosphosulfate reductase (PAPS reductase) (EC 1.8.4.8) (3^-phosphoadenylylsulfate reductase) (PAPS reductase, thioredoxin dependent) (PAPS sulfotransferase) (PAdoPS reductase)",
+    "protein_synonyms": "Phosphoadenosine 5\u2019-phosphosulfate reductase (PAPS reductase) (EC 1.8.4.8) (3\u2019-phosphoadenylylsulfate reductase) (PAPS reductase, thioredoxin dependent) (PAPS sulfotransferase) (PAdoPS reductase)",
     "proteome_ids": [
       "UP000030345: Unassembled WGS sequence"
     ],
@@ -54004,7 +54004,7 @@
       "2.7.1.23"
     ],
     "eggnog_ids": "COG0061",
-    "function_description": "Involved in the regulation of the intracellular balance of NAD and NADP, and is a key enzyme in the biosynthesis of NADP. Catalyzes specifically the phosphorylation on 2^-hydroxyl of the adenosine moiety of NAD to yield NADP",
+    "function_description": "Involved in the regulation of the intracellular balance of NAD and NADP, and is a key enzyme in the biosynthesis of NADP. Catalyzes specifically the phosphorylation on 2\u2019-hydroxyl of the adenosine moiety of NAD to yield NADP",
     "gene_names": [
       "nadK",
       "EV02_1705"
@@ -54251,7 +54251,7 @@
     "pfam_ids": [
       "PF11969"
     ],
-    "protein_synonyms": "Bis(5^-nucleosyl)-tetraphosphatasee (Asymmetrical) (EC 3.6.1.17)",
+    "protein_synonyms": "Bis(5\u2019-nucleosyl)-tetraphosphatasee (Asymmetrical) (EC 3.6.1.17)",
     "proteome_ids": [
       "UP000030345: Unassembled WGS sequence"
     ],
@@ -54511,7 +54511,7 @@
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08685.1}.",
     "cofactor_names": [
-      "pyridoxal 5^-phosphate"
+      "pyridoxal 5\u2019-phosphate"
     ],
     "ec_numbers": [
       "2.4.1.1"
@@ -55103,8 +55103,8 @@
   "A0A0A2B7D8": {
     "annotation_score": 3.0,
     "catalytic_activities": [
-      "Reaction=a 2^-deoxyribonucleoside 5^-diphosphate + ATP = a 2^-deoxyribonucleoside 5^-triphosphate + ADP; Xref=Rhea:RHEA:44640, ChEBI:CHEBI:30616, ChEBI:CHEBI:61560, ChEBI:CHEBI:73316, ChEBI:CHEBI:456216; EC=2.7.4.6; Evidence=",
-      "Reaction=a ribonucleoside 5^-diphosphate + ATP = a ribonucleoside 5^-triphosphate + ADP; Xref=Rhea:RHEA:18113, ChEBI:CHEBI:30616, ChEBI:CHEBI:57930, ChEBI:CHEBI:61557, ChEBI:CHEBI:456216; EC=2.7.4.6; Evidence=",
+      "Reaction=a 2\u2019-deoxyribonucleoside 5\u2019-diphosphate + ATP = a 2\u2019-deoxyribonucleoside 5\u2019-triphosphate + ADP; Xref=Rhea:RHEA:44640, ChEBI:CHEBI:30616, ChEBI:CHEBI:61560, ChEBI:CHEBI:73316, ChEBI:CHEBI:456216; EC=2.7.4.6; Evidence=",
+      "Reaction=a ribonucleoside 5\u2019-diphosphate + ATP = a ribonucleoside 5\u2019-triphosphate + ADP; Xref=Rhea:RHEA:18113, ChEBI:CHEBI:30616, ChEBI:CHEBI:57930, ChEBI:CHEBI:61557, ChEBI:CHEBI:456216; EC=2.7.4.6; Evidence=",
       "Reaction=dZDP + ATP = dZTP + ADP; Xref=Rhea:RHEA:67644, ChEBI:CHEBI:30616, ChEBI:CHEBI:172929, ChEBI:CHEBI:172931, ChEBI:CHEBI:456216; Evidence="
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08514.1}.",
@@ -55115,7 +55115,7 @@
       "2.7.4.6"
     ],
     "eggnog_ids": "COG0105",
-    "function_description": "(Microbial infection) Catalyzes the phosphorylation of dZDP to dZTP, when the bacterium is infected by a phage that produces the substrate for the synthesis of dZTP (2- amino-2^-deoxyadenosine 5^-triphosphate), which is then used by the phage as a DNA polymerase substrate. ; FUNCTION: Major role in the synthesis of nucleoside triphosphates other than ATP. The ATP gamma phosphate is transferred to the NDP beta phosphate via a ping-pong mechanism, using a phosphorylated active-site intermediate",
+    "function_description": "(Microbial infection) Catalyzes the phosphorylation of dZDP to dZTP, when the bacterium is infected by a phage that produces the substrate for the synthesis of dZTP (2- amino-2\u2019-deoxyadenosine 5\u2019-triphosphate), which is then used by the phage as a DNA polymerase substrate. ; FUNCTION: Major role in the synthesis of nucleoside triphosphates other than ATP. The ATP gamma phosphate is transferred to the NDP beta phosphate via a ping-pong mechanism, using a phosphorylated active-site intermediate",
     "gene_names": [
       "ndk",
       "EV02_1186"
@@ -55530,7 +55530,7 @@
     "annotation_score": 2.0,
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08529.1}.",
     "cofactor_names": [
-      "pyridoxal 5^-phosphate"
+      "pyridoxal 5\u2019-phosphate"
     ],
     "ec_numbers": [
       "2.6.1.45"
@@ -56356,7 +56356,7 @@
   "A0A0A2B7H5": {
     "annotation_score": 2.0,
     "catalytic_activities": [
-      "Reaction=RNA(n) + a ribonucleoside 5^-triphosphate = RNA(n+1) + diphosphate; Xref=Rhea:RHEA:21248, Rhea:RHEA-COMP:14527, Rhea:RHEA-COMP:17342, ChEBI:CHEBI:33019, ChEBI:CHEBI:61557, ChEBI:CHEBI:140395; EC=2.7.7.6; Evidence="
+      "Reaction=RNA(n) + a ribonucleoside 5\u2019-triphosphate = RNA(n+1) + diphosphate; Xref=Rhea:RHEA:21248, Rhea:RHEA-COMP:14527, Rhea:RHEA-COMP:17342, ChEBI:CHEBI:33019, ChEBI:CHEBI:61557, ChEBI:CHEBI:140395; EC=2.7.7.6; Evidence="
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08750.1}.",
     "ec_numbers": [
@@ -56450,14 +56450,14 @@
   "A0A0A2B7H8": {
     "annotation_score": 2.0,
     "catalytic_activities": [
-      "Reaction=cytidine(1402) in 16S rRNA + S-adenosyl-L-methionine = 2^-O-methylcytidine(1402) in 16S rRNA + S-adenosyl-L-homocysteine + H(+); Xref=Rhea:RHEA:42924, Rhea:RHEA-COMP:10285, Rhea:RHEA-COMP:10286, ChEBI:CHEBI:15378, ChEBI:CHEBI:57856, ChEBI:CHEBI:59789, ChEBI:CHEBI:74495, ChEBI:CHEBI:82748; EC=2.1.1.198; Evidence="
+      "Reaction=cytidine(1402) in 16S rRNA + S-adenosyl-L-methionine = 2\u2019-O-methylcytidine(1402) in 16S rRNA + S-adenosyl-L-homocysteine + H(+); Xref=Rhea:RHEA:42924, Rhea:RHEA-COMP:10285, Rhea:RHEA-COMP:10286, ChEBI:CHEBI:15378, ChEBI:CHEBI:57856, ChEBI:CHEBI:59789, ChEBI:CHEBI:74495, ChEBI:CHEBI:82748; EC=2.1.1.198; Evidence="
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG09072.1}.",
     "ec_numbers": [
       "2.1.1.198"
     ],
     "eggnog_ids": "COG0313",
-    "function_description": "Catalyzes the 2^-O-methylation of the ribose of cytidine 1402 (C1402) in 16S rRNA",
+    "function_description": "Catalyzes the 2\u2019-O-methylation of the ribose of cytidine 1402 (C1402) in 16S rRNA",
     "gene_names": [
       "rsmI",
       "EV02_1751"
@@ -56491,7 +56491,7 @@
       "PF00590"
     ],
     "protein_family": "Methyltransferase superfamily, RsmI family",
-    "protein_synonyms": "Ribosomal RNA small subunit methyltransferase I (EC 2.1.1.198) (16S rRNA 2^-O-ribose C1402 methyltransferase) (rRNA (cytidine-2^-O-)-methyltransferase RsmI)",
+    "protein_synonyms": "Ribosomal RNA small subunit methyltransferase I (EC 2.1.1.198) (16S rRNA 2\u2019-O-ribose C1402 methyltransferase) (rRNA (cytidine-2\u2019-O-)-methyltransferase RsmI)",
     "proteome_ids": [
       "UP000030345: Unassembled WGS sequence"
     ],
@@ -57092,7 +57092,7 @@
     "annotation_score": 2.0,
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08564.1}.",
     "eggnog_ids": "COG0592",
-    "function_description": "Confers DNA tethering and processivity to DNA polymerases and other proteins. Acts as a clamp, forming a ring around DNA (a reaction catalyzed by the clamp-loading complex) which diffuses in an ATP-independent manner freely and bidirectionally along dsDNA. Initially characterized for its ability to contact the catalytic subunit of DNA polymerase III (Pol III), a complex, multichain enzyme responsible for most of the replicative synthesis in bacteria; Pol III exhibits 3^-5^ exonuclease proofreading activity. The beta chain is required for initiation of replication as well as for processivity of DNA replication",
+    "function_description": "Confers DNA tethering and processivity to DNA polymerases and other proteins. Acts as a clamp, forming a ring around DNA (a reaction catalyzed by the clamp-loading complex) which diffuses in an ATP-independent manner freely and bidirectionally along dsDNA. Initially characterized for its ability to contact the catalytic subunit of DNA polymerase III (Pol III), a complex, multichain enzyme responsible for most of the replicative synthesis in bacteria; Pol III exhibits 3\u2019-5\u2019 exonuclease proofreading activity. The beta chain is required for initiation of replication as well as for processivity of DNA replication",
     "gene_names": [
       "EV02_1236"
     ],
@@ -57405,7 +57405,7 @@
   "A0A0A2B7J8": {
     "annotation_score": 3.0,
     "catalytic_activities": [
-      "Reaction=[[Fe-S] cluster scaffold protein carrying a second [4Fe-4S](2+) cluster] + N(6)-octanoyl-L-lysyl-[protein] + 2 oxidized [2Fe-2S]-[ferredoxin] + 2 S-adenosyl-L-methionine + 4 H(+) = [[Fe-S] cluster scaffold protein] + N(6)-[(R)-dihydrolipoyl]-L-lysyl-[protein] + 4 Fe(3+) + 2 hydrogen sulfide + 2 5^-deoxyadenosine + 2 L-methionine + 2 reduced [2Fe-2S]-[ferredoxin]; Xref=Rhea:RHEA:16585, Rhea:RHEA-COMP:9928, Rhea:RHEA-COMP:10000, Rhea:RHEA-COMP:10001, Rhea:RHEA-COMP:10475, Rhea:RHEA-COMP:14568, Rhea:RHEA-COMP:14569, ChEBI:CHEBI:15378, ChEBI:CHEBI:17319, ChEBI:CHEBI:29034, ChEBI:CHEBI:29919, ChEBI:CHEBI:33722, ChEBI:CHEBI:33737, ChEBI:CHEBI:33738, ChEBI:CHEBI:57844, ChEBI:CHEBI:59789, ChEBI:CHEBI:78809, ChEBI:CHEBI:83100; EC=2.8.1.8; Evidence="
+      "Reaction=[[Fe-S] cluster scaffold protein carrying a second [4Fe-4S](2+) cluster] + N(6)-octanoyl-L-lysyl-[protein] + 2 oxidized [2Fe-2S]-[ferredoxin] + 2 S-adenosyl-L-methionine + 4 H(+) = [[Fe-S] cluster scaffold protein] + N(6)-[(R)-dihydrolipoyl]-L-lysyl-[protein] + 4 Fe(3+) + 2 hydrogen sulfide + 2 5\u2019-deoxyadenosine + 2 L-methionine + 2 reduced [2Fe-2S]-[ferredoxin]; Xref=Rhea:RHEA:16585, Rhea:RHEA-COMP:9928, Rhea:RHEA-COMP:10000, Rhea:RHEA-COMP:10001, Rhea:RHEA-COMP:10475, Rhea:RHEA-COMP:14568, Rhea:RHEA-COMP:14569, ChEBI:CHEBI:15378, ChEBI:CHEBI:17319, ChEBI:CHEBI:29034, ChEBI:CHEBI:29919, ChEBI:CHEBI:33722, ChEBI:CHEBI:33737, ChEBI:CHEBI:33738, ChEBI:CHEBI:57844, ChEBI:CHEBI:59789, ChEBI:CHEBI:78809, ChEBI:CHEBI:83100; EC=2.8.1.8; Evidence="
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08770.1}.",
     "cofactor_names": [
@@ -57582,7 +57582,7 @@
       "3.1.21.10"
     ],
     "eggnog_ids": "COG0817",
-    "function_description": "The RuvA-RuvB-RuvC complex processes Holliday junction (HJ) DNA during genetic recombination and DNA repair. Endonuclease that resolves HJ intermediates. Cleaves cruciform DNA by making single-stranded nicks across the HJ at symmetrical positions within the homologous arms, yielding a 5^-phosphate and a 3^-hydroxyl group; requires a central core of homology in the junction. The consensus cleavage sequence is 5^-(A/T)TT(C/G)-3^. Cleavage occurs on the 3^-side of the TT dinucleotide at the point of strand exchange. HJ branch migration catalyzed by RuvA-RuvB allows RuvC to scan DNA until it finds its consensus sequence, where it cleaves and resolves the cruciform DNA",
+    "function_description": "The RuvA-RuvB-RuvC complex processes Holliday junction (HJ) DNA during genetic recombination and DNA repair. Endonuclease that resolves HJ intermediates. Cleaves cruciform DNA by making single-stranded nicks across the HJ at symmetrical positions within the homologous arms, yielding a 5\u2019-phosphate and a 3\u2019-hydroxyl group; requires a central core of homology in the junction. The consensus cleavage sequence is 5\u2019-(A/T)TT(C/G)-3\u2019. Cleavage occurs on the 3\u2019-side of the TT dinucleotide at the point of strand exchange. HJ branch migration catalyzed by RuvA-RuvB allows RuvC to scan DNA until it finds its consensus sequence, where it cleaves and resolves the cruciform DNA",
     "gene_names": [
       "ruvC",
       "EV02_0461"
@@ -57961,7 +57961,7 @@
   "A0A0A2B7K9": {
     "annotation_score": 3.0,
     "catalytic_activities": [
-      "Reaction=S-adenosyl 3-(methylsulfanyl)propylamine + putrescine = S-methyl-5^-thioadenosine + spermidine + H(+); Xref=Rhea:RHEA:12721, ChEBI:CHEBI:15378, ChEBI:CHEBI:17509, ChEBI:CHEBI:57443, ChEBI:CHEBI:57834, ChEBI:CHEBI:326268; EC=2.5.1.16; Evidence="
+      "Reaction=S-adenosyl 3-(methylsulfanyl)propylamine + putrescine = S-methyl-5\u2019-thioadenosine + spermidine + H(+); Xref=Rhea:RHEA:12721, ChEBI:CHEBI:15378, ChEBI:CHEBI:17509, ChEBI:CHEBI:57443, ChEBI:CHEBI:57834, ChEBI:CHEBI:326268; EC=2.5.1.16; Evidence="
     ],
     "caution_notes": "CAUTION: Lacks conserved residue(s) required for the propagation of feature annotation. {ECO:0000256,HAMAP-Rule:MF_00198}.; CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08594.1}.",
     "ec_numbers": [
@@ -58505,7 +58505,7 @@
       "6.1.1.16"
     ],
     "eggnog_ids": "COG0215",
-    "functional_motifs": "MOTIF 29..39; /note=\"^HIGH^ region\"; /evidence=\"ECO:0000256,HAMAP-Rule:MF_00041\"; MOTIF 268..272; /note=\"^KMSKS^ region\"; /evidence=\"ECO:0000256,HAMAP-Rule:MF_00041\"",
+    "functional_motifs": "MOTIF 29..39; /note=\"\u2019HIGH\u2019 region\"; /evidence=\"ECO:0000256,HAMAP-Rule:MF_00041\"; MOTIF 268..272; /note=\"\u2019KMSKS\u2019 region\"; /evidence=\"ECO:0000256,HAMAP-Rule:MF_00041\"",
     "gene_names": [
       "cysS",
       "EV02_1811"
@@ -58769,7 +58769,7 @@
   "A0A0A2B7M7": {
     "annotation_score": 3.0,
     "catalytic_activities": [
-      "Reaction=RNA(n) + a ribonucleoside 5^-triphosphate = RNA(n+1) + diphosphate; Xref=Rhea:RHEA:21248, Rhea:RHEA-COMP:14527, Rhea:RHEA-COMP:17342, ChEBI:CHEBI:33019, ChEBI:CHEBI:61557, ChEBI:CHEBI:140395; EC=2.7.7.6; Evidence="
+      "Reaction=RNA(n) + a ribonucleoside 5\u2019-triphosphate = RNA(n+1) + diphosphate; Xref=Rhea:RHEA:21248, Rhea:RHEA-COMP:14527, Rhea:RHEA-COMP:17342, ChEBI:CHEBI:33019, ChEBI:CHEBI:61557, ChEBI:CHEBI:140395; EC=2.7.7.6; Evidence="
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08800.1}.",
     "cofactor_names": [
@@ -58821,8 +58821,8 @@
       "PF05000",
       "PF04998"
     ],
-    "protein_family": "RNA polymerase beta^ chain family, RpoC2 subfamily",
-    "protein_synonyms": "DNA-directed RNA polymerase subunit beta^ (RNAP subunit beta^) (EC 2.7.7.6) (RNA polymerase subunit beta^) (Transcriptase subunit beta^)",
+    "protein_family": "RNA polymerase beta\u2019 chain family, RpoC2 subfamily",
+    "protein_synonyms": "DNA-directed RNA polymerase subunit beta\u2019 (RNAP subunit beta\u2019) (EC 2.7.7.6) (RNA polymerase subunit beta\u2019) (Transcriptase subunit beta\u2019)",
     "proteome_ids": [
       "UP000030345: Unassembled WGS sequence"
     ],
@@ -59388,7 +59388,7 @@
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG09906.1}.",
     "cofactor_names": [
-      "pyridoxal 5^-phosphate"
+      "pyridoxal 5\u2019-phosphate"
     ],
     "ec_numbers": [
       "4.1.1.20"
@@ -59971,7 +59971,7 @@
     "annotation_score": 3.0,
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08830.1}.",
     "eggnog_ids": "COG0711",
-    "function_description": "Component of the F(0) channel, it forms part of the peripheral stalk, linking F(1) to F(0). The b^-subunit is a diverged and duplicated form of b found in plants and photosynthetic bacteria. ; FUNCTION: F(1)F(0) ATP synthase produces ATP from ADP in the presence of a proton or sodium gradient. F-type ATPases consist of two structural domains, F(1) containing the extramembraneous catalytic core and F(0) containing the membrane proton channel, linked together by a central stalk and a peripheral stalk. During catalysis, ATP synthesis in the catalytic domain of F(1) is coupled via a rotary mechanism of the central stalk subunits to proton translocation",
+    "function_description": "Component of the F(0) channel, it forms part of the peripheral stalk, linking F(1) to F(0). The b\u2019-subunit is a diverged and duplicated form of b found in plants and photosynthetic bacteria. ; FUNCTION: F(1)F(0) ATP synthase produces ATP from ADP in the presence of a proton or sodium gradient. F-type ATPases consist of two structural domains, F(1) containing the extramembraneous catalytic core and F(0) containing the membrane proton channel, linked together by a central stalk and a peripheral stalk. During catalysis, ATP synthesis in the catalytic domain of F(1) is coupled via a rotary mechanism of the central stalk subunits to proton translocation",
     "gene_names": [
       "atpF2",
       "atpG",
@@ -60022,7 +60022,7 @@
       "PF00430"
     ],
     "protein_family": "ATPase B chain family",
-    "protein_synonyms": "ATP synthase subunit b^ (ATP synthase F(0) sector subunit b^) (ATPase subunit II) (F-type ATPase subunit b^) (F-ATPase subunit b^)",
+    "protein_synonyms": "ATP synthase subunit b\u2019 (ATP synthase F(0) sector subunit b\u2019) (ATPase subunit II) (F-type ATPase subunit b\u2019) (F-ATPase subunit b\u2019)",
     "proteome_ids": [
       "UP000030345: Unassembled WGS sequence"
     ],
@@ -62474,7 +62474,7 @@
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08784.1}.",
     "cofactor_names": [
-      "pyridoxal 5^-phosphate"
+      "pyridoxal 5\u2019-phosphate"
     ],
     "ec_numbers": [
       "2.6.1.83"
@@ -62779,7 +62779,7 @@
   "A0A0A2B851": {
     "annotation_score": 3.0,
     "catalytic_activities": [
-      "Reaction=RNA(n) + a ribonucleoside 5^-triphosphate = RNA(n+1) + diphosphate; Xref=Rhea:RHEA:21248, Rhea:RHEA-COMP:14527, Rhea:RHEA-COMP:17342, ChEBI:CHEBI:33019, ChEBI:CHEBI:61557, ChEBI:CHEBI:140395; EC=2.7.7.6; Evidence="
+      "Reaction=RNA(n) + a ribonucleoside 5\u2019-triphosphate = RNA(n+1) + diphosphate; Xref=Rhea:RHEA:21248, Rhea:RHEA-COMP:14527, Rhea:RHEA-COMP:17342, ChEBI:CHEBI:33019, ChEBI:CHEBI:61557, ChEBI:CHEBI:140395; EC=2.7.7.6; Evidence="
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08799.1}.",
     "cofactor_names": [
@@ -62837,7 +62837,7 @@
       "PF00623",
       "PF04983"
     ],
-    "protein_family": "RNA polymerase beta^ chain family, RpoC1 subfamily",
+    "protein_family": "RNA polymerase beta\u2019 chain family, RpoC1 subfamily",
     "protein_synonyms": "DNA-directed RNA polymerase subunit gamma (RNAP subunit gamma) (EC 2.7.7.6) (RNA polymerase subunit gamma) (Transcriptase subunit gamma)",
     "proteome_ids": [
       "UP000030345: Unassembled WGS sequence"
@@ -64209,7 +64209,7 @@
   "A0A0A2B8D3": {
     "annotation_score": 2.0,
     "catalytic_activities": [
-      "Reaction=a ribonucleoside 5^-phosphate + H2O = a ribonucleoside + phosphate; Xref=Rhea:RHEA:12484, ChEBI:CHEBI:15377, ChEBI:CHEBI:18254, ChEBI:CHEBI:43474, ChEBI:CHEBI:58043; EC=3.1.3.5; Evidence="
+      "Reaction=a ribonucleoside 5\u2019-phosphate + H2O = a ribonucleoside + phosphate; Xref=Rhea:RHEA:12484, ChEBI:CHEBI:15377, ChEBI:CHEBI:18254, ChEBI:CHEBI:43474, ChEBI:CHEBI:58043; EC=3.1.3.5; Evidence="
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG09025.1}.",
     "cofactor_names": [
@@ -64219,7 +64219,7 @@
       "3.1.3.5"
     ],
     "eggnog_ids": "COG0496",
-    "function_description": "Nucleotidase that shows phosphatase activity on nucleoside 5^-monophosphates",
+    "function_description": "Nucleotidase that shows phosphatase activity on nucleoside 5\u2019-monophosphates",
     "gene_names": [
       "surE",
       "EV02_1703"
@@ -64255,7 +64255,7 @@
       "PF01975"
     ],
     "protein_family": "SurE nucleotidase family",
-    "protein_synonyms": "5^-nucleotidase SurE (EC 3.1.3.5) (Nucleoside 5^-monophosphate phosphohydrolase)",
+    "protein_synonyms": "5\u2019-nucleotidase SurE (EC 3.1.3.5) (Nucleoside 5\u2019-monophosphate phosphohydrolase)",
     "proteome_ids": [
       "UP000030345: Unassembled WGS sequence"
     ],
@@ -65202,7 +65202,7 @@
   "A0A0A2B8J0": {
     "annotation_score": 3.0,
     "catalytic_activities": [
-      "Reaction=Endonucleolytic cleavage of RNA, removing extra 3^ nucleotides from tRNA precursor, generating 3^ termini of tRNAs. A 3^-hydroxy group is left at the tRNA terminus and a 5^-phosphoryl group is left at the trailer molecule.; EC=3.1.26.11; Evidence="
+      "Reaction=Endonucleolytic cleavage of RNA, removing extra 3\u2019 nucleotides from tRNA precursor, generating 3\u2019 termini of tRNAs. A 3\u2019-hydroxy group is left at the tRNA terminus and a 5\u2019-phosphoryl group is left at the trailer molecule.; EC=3.1.26.11; Evidence="
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08944.1}.",
     "cofactor_names": [
@@ -65212,7 +65212,7 @@
       "3.1.26.11"
     ],
     "eggnog_ids": "COG1234",
-    "function_description": "Zinc phosphodiesterase, which displays some tRNA 3^-processing endonuclease activity. Probably involved in tRNA maturation, by removing a 3^-trailer from precursor tRNA",
+    "function_description": "Zinc phosphodiesterase, which displays some tRNA 3\u2019-processing endonuclease activity. Probably involved in tRNA maturation, by removing a 3\u2019-trailer from precursor tRNA",
     "gene_names": [
       "rnz",
       "EV02_1621"
@@ -65802,14 +65802,14 @@
   "A0A0A2B8L5": {
     "annotation_score": 3.0,
     "catalytic_activities": [
-      "Reaction=orotidine 5^-phosphate + H(+) = UMP + CO2; Xref=Rhea:RHEA:11596, ChEBI:CHEBI:15378, ChEBI:CHEBI:16526, ChEBI:CHEBI:57538, ChEBI:CHEBI:57865; EC=4.1.1.23; Evidence="
+      "Reaction=orotidine 5\u2019-phosphate + H(+) = UMP + CO2; Xref=Rhea:RHEA:11596, ChEBI:CHEBI:15378, ChEBI:CHEBI:16526, ChEBI:CHEBI:57538, ChEBI:CHEBI:57865; EC=4.1.1.23; Evidence="
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08964.1}.",
     "ec_numbers": [
       "4.1.1.23"
     ],
     "eggnog_ids": "COG0284",
-    "function_description": "Catalyzes the decarboxylation of orotidine 5^-monophosphate (OMP) to uridine 5^-monophosphate (UMP)",
+    "function_description": "Catalyzes the decarboxylation of orotidine 5\u2019-monophosphate (OMP) to uridine 5\u2019-monophosphate (UMP)",
     "gene_names": [
       "pyrF",
       "EV02_1642"
@@ -65846,7 +65846,7 @@
       "PF00215"
     ],
     "protein_family": "OMP decarboxylase family, Type 1 subfamily",
-    "protein_synonyms": "Orotidine 5^-phosphate decarboxylase (EC 4.1.1.23) (OMP decarboxylase) (OMPDCase) (OMPdecase)",
+    "protein_synonyms": "Orotidine 5\u2019-phosphate decarboxylase (EC 4.1.1.23) (OMP decarboxylase) (OMPDCase) (OMPdecase)",
     "proteome_ids": [
       "UP000030345: Unassembled WGS sequence"
     ],
@@ -66500,7 +66500,7 @@
   "A0A0A2B8P3": {
     "annotation_score": 3.0,
     "catalytic_activities": [
-      "Reaction=N(6)-dimethylallyladenosine(37) in tRNA + (sulfur carrier)-SH + AH2 + 2 S-adenosyl-L-methionine = 2-methylsulfanyl-N(6)-dimethylallyladenosine(37) in tRNA + (sulfur carrier)-H + 5^-deoxyadenosine + L-methionine + A + S-adenosyl-L-homocysteine + 2 H(+); Xref=Rhea:RHEA:37067, Rhea:RHEA-COMP:10375, Rhea:RHEA-COMP:10376, Rhea:RHEA-COMP:14737, Rhea:RHEA-COMP:14739, ChEBI:CHEBI:13193, ChEBI:CHEBI:15378, ChEBI:CHEBI:17319, ChEBI:CHEBI:17499, ChEBI:CHEBI:29917, ChEBI:CHEBI:57844, ChEBI:CHEBI:57856, ChEBI:CHEBI:59789, ChEBI:CHEBI:64428, ChEBI:CHEBI:74415, ChEBI:CHEBI:74417; EC=2.8.4.3; Evidence="
+      "Reaction=N(6)-dimethylallyladenosine(37) in tRNA + (sulfur carrier)-SH + AH2 + 2 S-adenosyl-L-methionine = 2-methylsulfanyl-N(6)-dimethylallyladenosine(37) in tRNA + (sulfur carrier)-H + 5\u2019-deoxyadenosine + L-methionine + A + S-adenosyl-L-homocysteine + 2 H(+); Xref=Rhea:RHEA:37067, Rhea:RHEA-COMP:10375, Rhea:RHEA-COMP:10376, Rhea:RHEA-COMP:14737, Rhea:RHEA-COMP:14739, ChEBI:CHEBI:13193, ChEBI:CHEBI:15378, ChEBI:CHEBI:17319, ChEBI:CHEBI:17499, ChEBI:CHEBI:29917, ChEBI:CHEBI:57844, ChEBI:CHEBI:57856, ChEBI:CHEBI:59789, ChEBI:CHEBI:64428, ChEBI:CHEBI:74415, ChEBI:CHEBI:74417; EC=2.8.4.3; Evidence="
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG08989.1}.",
     "cofactor_names": [
@@ -67528,7 +67528,7 @@
       "Reaction=(S)-4-amino-5-oxopentanoate + tRNA(Glu) + NADP(+) = L-glutamyl-tRNA(Glu) + NADPH + H(+); Xref=Rhea:RHEA:12344, Rhea:RHEA-COMP:9663, Rhea:RHEA-COMP:9680, ChEBI:CHEBI:15378, ChEBI:CHEBI:57501, ChEBI:CHEBI:57783, ChEBI:CHEBI:58349, ChEBI:CHEBI:78442, ChEBI:CHEBI:78520; EC=1.2.1.70; Evidence="
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG09537.1}.",
-    "domain_description": "DOMAIN: Possesses an unusual extended V-shaped dimeric structure with each monomer consisting of three distinct domains arranged along a curved ^spinal^ alpha-helix. The N-terminal catalytic domain specifically recognizes the glutamate moiety of the substrate. The second domain is the NADPH-binding domain, and the third C-terminal domain is responsible for dimerization. {ECO:0000256,HAMAP-Rule:MF_00087}.",
+    "domain_description": "DOMAIN: Possesses an unusual extended V-shaped dimeric structure with each monomer consisting of three distinct domains arranged along a curved \u2019spinal\u2019 alpha-helix. The N-terminal catalytic domain specifically recognizes the glutamate moiety of the substrate. The second domain is the NADPH-binding domain, and the third C-terminal domain is responsible for dimerization. {ECO:0000256,HAMAP-Rule:MF_00087}.",
     "ec_numbers": [
       "1.2.1.70"
     ],
@@ -67957,7 +67957,7 @@
       "3.1.-.-"
     ],
     "eggnog_ids": "COG0816",
-    "function_description": "Could be a nuclease involved in processing of the 5^-end of pre-16S rRNA",
+    "function_description": "Could be a nuclease involved in processing of the 5\u2019-end of pre-16S rRNA",
     "gene_names": [
       "EV02_0147"
     ],
@@ -68498,7 +68498,7 @@
   "A0A0A2B8Z2": {
     "annotation_score": 3.0,
     "catalytic_activities": [
-      "Reaction=RNA(n+1) + phosphate = RNA(n) + a ribonucleoside 5^-diphosphate; Xref=Rhea:RHEA:22096, Rhea:RHEA-COMP:14527, Rhea:RHEA-COMP:17342, ChEBI:CHEBI:43474, ChEBI:CHEBI:57930, ChEBI:CHEBI:140395; EC=2.7.7.8; Evidence="
+      "Reaction=RNA(n+1) + phosphate = RNA(n) + a ribonucleoside 5\u2019-diphosphate; Xref=Rhea:RHEA:22096, Rhea:RHEA-COMP:14527, Rhea:RHEA-COMP:17342, ChEBI:CHEBI:43474, ChEBI:CHEBI:57930, ChEBI:CHEBI:140395; EC=2.7.7.8; Evidence="
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG09074.1}.",
     "cofactor_names": [
@@ -68508,7 +68508,7 @@
       "2.7.7.8"
     ],
     "eggnog_ids": "COG1185",
-    "function_description": "Involved in mRNA degradation. Catalyzes the phosphorolysis of single-stranded polyribonucleotides processively in the 3^- to 5^-direction",
+    "function_description": "Involved in mRNA degradation. Catalyzes the phosphorolysis of single-stranded polyribonucleotides processively in the 3\u2019- to 5\u2019-direction",
     "gene_names": [
       "pnp",
       "EV02_1753"
@@ -69153,7 +69153,7 @@
       "PF08032"
     ],
     "protein_family": "Class IV-like SAM-binding methyltransferase superfamily, RNA methyltransferase TrmH family",
-    "protein_synonyms": "23S rRNA (Guanosine-2^-O-)-methyltransferase rlmB LSU rRNA Gm2251 (EC 2.1.1.-)",
+    "protein_synonyms": "23S rRNA (Guanosine-2\u2019-O-)-methyltransferase rlmB LSU rRNA Gm2251 (EC 2.1.1.-)",
     "proteome_ids": [
       "UP000030345: Unassembled WGS sequence"
     ],
@@ -69354,7 +69354,7 @@
       "2.1.1.182"
     ],
     "eggnog_ids": "COG0030",
-    "function_description": "Specifically dimethylates two adjacent adenosines (A1518 and A1519) in the loop of a conserved hairpin near the 3^-end of 16S rRNA in the 30S particle. May play a critical role in biogenesis of 30S subunits",
+    "function_description": "Specifically dimethylates two adjacent adenosines (A1518 and A1519) in the loop of a conserved hairpin near the 3\u2019-end of 16S rRNA in the 30S particle. May play a critical role in biogenesis of 30S subunits",
     "gene_names": [
       "rsmA",
       "ksgA",
@@ -69392,7 +69392,7 @@
       "PF00398"
     ],
     "protein_family": "Class I-like SAM-binding methyltransferase superfamily, rRNA adenine N(6)-methyltransferase family, RsmA subfamily",
-    "protein_synonyms": "Ribosomal RNA small subunit methyltransferase A (EC 2.1.1.182) (16S rRNA (adenine(1518)-N(6)/adenine(1519)-N(6))-dimethyltransferase) (16S rRNA dimethyladenosine transferase) (16S rRNA dimethylase) (S-adenosylmethionine-6-N^, N^-adenosyl(rRNA) dimethyltransferase)",
+    "protein_synonyms": "Ribosomal RNA small subunit methyltransferase A (EC 2.1.1.182) (16S rRNA (adenine(1518)-N(6)/adenine(1519)-N(6))-dimethyltransferase) (16S rRNA dimethyladenosine transferase) (16S rRNA dimethylase) (S-adenosylmethionine-6-N\u2019, N\u2019-adenosyl(rRNA) dimethyltransferase)",
     "proteome_ids": [
       "UP000030345: Unassembled WGS sequence"
     ],
@@ -69667,7 +69667,7 @@
     "annotation_score": 2.0,
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG09647.1}.",
     "cofactor_names": [
-      "pyridoxal 5^-phosphate"
+      "pyridoxal 5\u2019-phosphate"
     ],
     "ec_numbers": [
       "2.6.1.44",
@@ -70158,7 +70158,7 @@
       "6.1.1.4"
     ],
     "eggnog_ids": "COG0495",
-    "functional_motifs": "MOTIF 53..63; /note=\"^HIGH^ region\"; /evidence=\"ECO:0000256,HAMAP-Rule:MF_00049\"; MOTIF 622..626; /note=\"^KMSKS^ region\"; /evidence=\"ECO:0000256,HAMAP-Rule:MF_00049\"",
+    "functional_motifs": "MOTIF 53..63; /note=\"\u2019HIGH\u2019 region\"; /evidence=\"ECO:0000256,HAMAP-Rule:MF_00049\"; MOTIF 622..626; /note=\"\u2019KMSKS\u2019 region\"; /evidence=\"ECO:0000256,HAMAP-Rule:MF_00049\"",
     "gene_names": [
       "leuS",
       "EV02_0264"
@@ -70236,7 +70236,7 @@
   "A0A0A2B976": {
     "annotation_score": 3.0,
     "catalytic_activities": [
-      "Reaction=(R)-4^-phosphopantetheine + ATP + H(+) = 3^-dephospho-CoA + diphosphate; Xref=Rhea:RHEA:19801, ChEBI:CHEBI:15378, ChEBI:CHEBI:30616, ChEBI:CHEBI:33019, ChEBI:CHEBI:57328, ChEBI:CHEBI:61723; EC=2.7.7.3; Evidence="
+      "Reaction=(R)-4\u2019-phosphopantetheine + ATP + H(+) = 3\u2019-dephospho-CoA + diphosphate; Xref=Rhea:RHEA:19801, ChEBI:CHEBI:15378, ChEBI:CHEBI:30616, ChEBI:CHEBI:33019, ChEBI:CHEBI:57328, ChEBI:CHEBI:61723; EC=2.7.7.3; Evidence="
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG09682.1}.",
     "cofactor_names": [
@@ -70246,7 +70246,7 @@
       "2.7.7.3"
     ],
     "eggnog_ids": "COG0669",
-    "function_description": "Reversibly transfers an adenylyl group from ATP to 4^-phosphopantetheine, yielding dephospho-CoA (dPCoA) and pyrophosphate",
+    "function_description": "Reversibly transfers an adenylyl group from ATP to 4\u2019-phosphopantetheine, yielding dephospho-CoA (dPCoA) and pyrophosphate",
     "gene_names": [
       "coaD",
       "EV02_0269"
@@ -71529,7 +71529,7 @@
       "PF22660"
     ],
     "protein_family": "PurK/PurT family",
-    "protein_synonyms": "Formate-dependent phosphoribosylglycinamide formyltransferase (EC 6.3.1.21) (5^-phosphoribosylglycinamide transformylase 2) (Formate-dependent GAR transformylase) (GAR transformylase 2) (GART 2) (Non-folate glycinamide ribonucleotide transformylase) (Phosphoribosylglycinamide formyltransferase 2)",
+    "protein_synonyms": "Formate-dependent phosphoribosylglycinamide formyltransferase (EC 6.3.1.21) (5\u2019-phosphoribosylglycinamide transformylase 2) (Formate-dependent GAR transformylase) (GAR transformylase 2) (GART 2) (Non-folate glycinamide ribonucleotide transformylase) (Phosphoribosylglycinamide formyltransferase 2)",
     "proteome_ids": [
       "UP000030345: Unassembled WGS sequence"
     ],
@@ -71543,7 +71543,7 @@
     "annotation_score": 1.0,
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG09440.1}.",
     "cofactor_names": [
-      "pyridoxal 5^-phosphate"
+      "pyridoxal 5\u2019-phosphate"
     ],
     "ec_numbers": [
       "2.6.1.-"
@@ -72748,14 +72748,14 @@
     "annotation_score": 2.0,
     "catalytic_activities": [
       "Reaction=ATP + H2O = ADP + phosphate + H(+); Xref=Rhea:RHEA:13065, ChEBI:CHEBI:15377, ChEBI:CHEBI:15378, ChEBI:CHEBI:30616, ChEBI:CHEBI:43474, ChEBI:CHEBI:456216; EC=5.6.2.4; Evidence=",
-      "Reaction=Couples ATP hydrolysis with the unwinding of duplex DNA by translocating in the 3^-5^ direction.; EC=5.6.2.4; Evidence="
+      "Reaction=Couples ATP hydrolysis with the unwinding of duplex DNA by translocating in the 3\u2019-5\u2019 direction.; EC=5.6.2.4; Evidence="
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG09525.1}.",
     "ec_numbers": [
       "5.6.2.4"
     ],
     "eggnog_ids": "COG1200",
-    "function_description": "Plays a critical role in recombination and DNA repair. Helps process Holliday junction intermediates to mature products by catalyzing branch migration. Has replication fork regression activity, unwinds stalled or blocked replication forks to make a HJ that can be resolved. Has a DNA unwinding activity characteristic of a DNA helicase with 3^-5^ polarity",
+    "function_description": "Plays a critical role in recombination and DNA repair. Helps process Holliday junction intermediates to mature products by catalyzing branch migration. Has replication fork regression activity, unwinds stalled or blocked replication forks to make a HJ that can be resolved. Has a DNA unwinding activity characteristic of a DNA helicase with 3\u2019-5\u2019 polarity",
     "gene_names": [
       "EV02_0110"
     ],
@@ -72947,7 +72947,7 @@
   "A0A0A2B9U3": {
     "annotation_score": 2.0,
     "catalytic_activities": [
-      "Reaction=2 ATP = 3^,3^-c-di-AMP + 2 diphosphate; Xref=Rhea:RHEA:35655, ChEBI:CHEBI:30616, ChEBI:CHEBI:33019, ChEBI:CHEBI:71500; EC=2.7.7.85; Evidence="
+      "Reaction=2 ATP = 3\u2019,3\u2019-c-di-AMP + 2 diphosphate; Xref=Rhea:RHEA:35655, ChEBI:CHEBI:30616, ChEBI:CHEBI:33019, ChEBI:CHEBI:71500; EC=2.7.7.85; Evidence="
     ],
     "caution_notes": "CAUTION: Lacks conserved residue(s) required for the propagation of feature annotation. {ECO:0000256,HAMAP-Rule:MF_01499}.; CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG09907.1}.",
     "ec_numbers": [
@@ -73013,7 +73013,7 @@
   "A0A0A2B9U8": {
     "annotation_score": 3.0,
     "catalytic_activities": [
-      "Reaction=[[Fe-S] cluster scaffold protein carrying a second [4Fe-4S](2+) cluster] + N(6)-octanoyl-L-lysyl-[protein] + 2 oxidized [2Fe-2S]-[ferredoxin] + 2 S-adenosyl-L-methionine + 4 H(+) = [[Fe-S] cluster scaffold protein] + N(6)-[(R)-dihydrolipoyl]-L-lysyl-[protein] + 4 Fe(3+) + 2 hydrogen sulfide + 2 5^-deoxyadenosine + 2 L-methionine + 2 reduced [2Fe-2S]-[ferredoxin]; Xref=Rhea:RHEA:16585, Rhea:RHEA-COMP:9928, Rhea:RHEA-COMP:10000, Rhea:RHEA-COMP:10001, Rhea:RHEA-COMP:10475, Rhea:RHEA-COMP:14568, Rhea:RHEA-COMP:14569, ChEBI:CHEBI:15378, ChEBI:CHEBI:17319, ChEBI:CHEBI:29034, ChEBI:CHEBI:29919, ChEBI:CHEBI:33722, ChEBI:CHEBI:33737, ChEBI:CHEBI:33738, ChEBI:CHEBI:57844, ChEBI:CHEBI:59789, ChEBI:CHEBI:78809, ChEBI:CHEBI:83100; EC=2.8.1.8; Evidence="
+      "Reaction=[[Fe-S] cluster scaffold protein carrying a second [4Fe-4S](2+) cluster] + N(6)-octanoyl-L-lysyl-[protein] + 2 oxidized [2Fe-2S]-[ferredoxin] + 2 S-adenosyl-L-methionine + 4 H(+) = [[Fe-S] cluster scaffold protein] + N(6)-[(R)-dihydrolipoyl]-L-lysyl-[protein] + 4 Fe(3+) + 2 hydrogen sulfide + 2 5\u2019-deoxyadenosine + 2 L-methionine + 2 reduced [2Fe-2S]-[ferredoxin]; Xref=Rhea:RHEA:16585, Rhea:RHEA-COMP:9928, Rhea:RHEA-COMP:10000, Rhea:RHEA-COMP:10001, Rhea:RHEA-COMP:10475, Rhea:RHEA-COMP:14568, Rhea:RHEA-COMP:14569, ChEBI:CHEBI:15378, ChEBI:CHEBI:17319, ChEBI:CHEBI:29034, ChEBI:CHEBI:29919, ChEBI:CHEBI:33722, ChEBI:CHEBI:33737, ChEBI:CHEBI:33738, ChEBI:CHEBI:57844, ChEBI:CHEBI:59789, ChEBI:CHEBI:78809, ChEBI:CHEBI:83100; EC=2.8.1.8; Evidence="
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG09912.1}.",
     "cofactor_names": [
@@ -74440,7 +74440,7 @@
   "A0A0A2BA30": {
     "annotation_score": 2.0,
     "catalytic_activities": [
-      "Reaction=DNA(n) + a 2^-deoxyribonucleoside 5^-triphosphate = DNA(n+1) + diphosphate; Xref=Rhea:RHEA:22508, Rhea:RHEA-COMP:17339, Rhea:RHEA-COMP:17340, ChEBI:CHEBI:33019, ChEBI:CHEBI:61560, ChEBI:CHEBI:173112; EC=2.7.7.7; Evidence="
+      "Reaction=DNA(n) + a 2\u2019-deoxyribonucleoside 5\u2019-triphosphate = DNA(n+1) + diphosphate; Xref=Rhea:RHEA:22508, Rhea:RHEA-COMP:17339, Rhea:RHEA-COMP:17340, ChEBI:CHEBI:33019, ChEBI:CHEBI:61560, ChEBI:CHEBI:173112; EC=2.7.7.7; Evidence="
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG09620.1}.",
     "ec_numbers": [
@@ -75515,7 +75515,7 @@
     ],
     "eggnog_ids": "COG0143",
     "function_description": "Is required not only for elongation of protein synthesis but also for the initiation of all mRNA translation through initiator tRNA(fMet) aminoacylation",
-    "functional_motifs": "MOTIF 10..20; /note=\"^HIGH^ region\"; /evidence=\"ECO:0000256,HAMAP-Rule:MF_01228\"; MOTIF 297..301; /note=\"^KMSKS^ region\"; /evidence=\"ECO:0000256,HAMAP-Rule:MF_01228\"",
+    "functional_motifs": "MOTIF 10..20; /note=\"\u2019HIGH\u2019 region\"; /evidence=\"ECO:0000256,HAMAP-Rule:MF_01228\"; MOTIF 297..301; /note=\"\u2019KMSKS\u2019 region\"; /evidence=\"ECO:0000256,HAMAP-Rule:MF_01228\"",
     "gene_names": [
       "metG",
       "EV02_0287"
@@ -75575,8 +75575,8 @@
   "A0A0A2BA93": {
     "annotation_score": 3.0,
     "catalytic_activities": [
-      "Reaction=5-carboxymethylaminomethyluridine(34) in tRNA(Leu) + S-adenosyl-L-methionine = 5-carboxymethylaminomethyl-2^-O-methyluridine(34) in tRNA(Leu) + S-adenosyl-L-homocysteine + H(+); Xref=Rhea:RHEA:43088, Rhea:RHEA-COMP:10333, Rhea:RHEA-COMP:10334, ChEBI:CHEBI:15378, ChEBI:CHEBI:57856, ChEBI:CHEBI:59789, ChEBI:CHEBI:74508, ChEBI:CHEBI:74511; EC=2.1.1.207; Evidence=",
-      "Reaction=cytidine(34) in tRNA + S-adenosyl-L-methionine = 2^-O-methylcytidine(34) in tRNA + S-adenosyl-L-homocysteine + H(+); Xref=Rhea:RHEA:43084, Rhea:RHEA-COMP:10331, Rhea:RHEA-COMP:10332, ChEBI:CHEBI:15378, ChEBI:CHEBI:57856, ChEBI:CHEBI:59789, ChEBI:CHEBI:74495, ChEBI:CHEBI:82748; EC=2.1.1.207; Evidence="
+      "Reaction=5-carboxymethylaminomethyluridine(34) in tRNA(Leu) + S-adenosyl-L-methionine = 5-carboxymethylaminomethyl-2\u2019-O-methyluridine(34) in tRNA(Leu) + S-adenosyl-L-homocysteine + H(+); Xref=Rhea:RHEA:43088, Rhea:RHEA-COMP:10333, Rhea:RHEA-COMP:10334, ChEBI:CHEBI:15378, ChEBI:CHEBI:57856, ChEBI:CHEBI:59789, ChEBI:CHEBI:74508, ChEBI:CHEBI:74511; EC=2.1.1.207; Evidence=",
+      "Reaction=cytidine(34) in tRNA + S-adenosyl-L-methionine = 2\u2019-O-methylcytidine(34) in tRNA + S-adenosyl-L-homocysteine + H(+); Xref=Rhea:RHEA:43084, Rhea:RHEA-COMP:10331, Rhea:RHEA-COMP:10332, ChEBI:CHEBI:15378, ChEBI:CHEBI:57856, ChEBI:CHEBI:59789, ChEBI:CHEBI:74495, ChEBI:CHEBI:82748; EC=2.1.1.207; Evidence="
     ],
     "caution_notes": "CAUTION: Lacks conserved residue(s) required for the propagation of feature annotation. {ECO:0000256,HAMAP-Rule:MF_01885}.; CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG09705.1}.",
     "ec_numbers": [
@@ -75620,7 +75620,7 @@
       "PF00588"
     ],
     "protein_family": "Class IV-like SAM-binding methyltransferase superfamily, RNA methyltransferase TrmH family, TrmL subfamily",
-    "protein_synonyms": "Putative tRNA (cytidine(34)-2^-O)-methyltransferase (EC 2.1.1.207) (tRNA (cytidine/uridine-2^-O-)-methyltransferase)",
+    "protein_synonyms": "Putative tRNA (cytidine(34)-2\u2019-O)-methyltransferase (EC 2.1.1.207) (tRNA (cytidine/uridine-2\u2019-O-)-methyltransferase)",
     "proteome_ids": [
       "UP000030345: Unassembled WGS sequence"
     ],
@@ -75887,7 +75887,7 @@
       "PF00773",
       "PF00575"
     ],
-    "protein_synonyms": "3^-to-5^ exoribonuclease RNase R",
+    "protein_synonyms": "3\u2019-to-5\u2019 exoribonuclease RNase R",
     "proteome_ids": [
       "UP000030345: Unassembled WGS sequence"
     ],
@@ -77278,7 +77278,7 @@
     "annotation_score": 1.0,
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG09649.1}.",
     "cofactor_names": [
-      "pyridoxal 5^-phosphate"
+      "pyridoxal 5\u2019-phosphate"
     ],
     "eggnog_ids": "COG0076",
     "gene_names": [
@@ -77417,7 +77417,7 @@
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG09659.1}.",
     "cofactor_names": [
-      "pyridoxal 5^-phosphate"
+      "pyridoxal 5\u2019-phosphate"
     ],
     "ec_numbers": [
       "4.3.1.19"
@@ -77675,7 +77675,7 @@
       "4.1.99.12"
     ],
     "eggnog_ids": "COG0108;COG0807",
-    "function_description": "Catalyzes the conversion of D-ribulose 5-phosphate to formate and 3,4-dihydroxy-2-butanone 4-phosphate. ; FUNCTION: Catalyzes the conversion of GTP to 2,5-diamino-6-ribosylamino-4(3H)-pyrimidinone 5^-phosphate (DARP), formate and pyrophosphate",
+    "function_description": "Catalyzes the conversion of D-ribulose 5-phosphate to formate and 3,4-dihydroxy-2-butanone 4-phosphate. ; FUNCTION: Catalyzes the conversion of GTP to 2,5-diamino-6-ribosylamino-4(3H)-pyrimidinone 5\u2019-phosphate (DARP), formate and pyrophosphate",
     "gene_names": [
       "ribBA",
       "EV02_0260"
@@ -77749,7 +77749,7 @@
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG09679.1}.",
     "cofactor_names": [
-      "pyridoxal 5^-phosphate"
+      "pyridoxal 5\u2019-phosphate"
     ],
     "ec_numbers": [
       "2.8.1.7"
@@ -77830,7 +77830,7 @@
     "annotation_score": 2.0,
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG09684.1}.",
     "eggnog_ids": "COG0322",
-    "function_description": "The UvrABC repair system catalyzes the recognition and processing of DNA lesions. UvrC both incises the 5^ and 3^ sides of the lesion. The N-terminal half is responsible for the 3^ incision and the C-terminal half is responsible for the 5^ incision",
+    "function_description": "The UvrABC repair system catalyzes the recognition and processing of DNA lesions. UvrC both incises the 5\u2019 and 3\u2019 sides of the lesion. The N-terminal half is responsible for the 3\u2019 incision and the C-terminal half is responsible for the 5\u2019 incision",
     "gene_names": [
       "uvrC",
       "EV02_0271"
@@ -79191,7 +79191,7 @@
     "annotation_score": 1.0,
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG09900.1}.",
     "cofactor_names": [
-      "pyridoxal 5^-phosphate"
+      "pyridoxal 5\u2019-phosphate"
     ],
     "ec_numbers": [
       "4.1.1.18"
@@ -79691,7 +79691,7 @@
   "A0A0A2BAZ0": {
     "annotation_score": 2.0,
     "catalytic_activities": [
-      "Reaction=7,7^,9,9^-tetra-cis-lycopene = all-trans-lycopene; Xref=Rhea:RHEA:30971, ChEBI:CHEBI:15948, ChEBI:CHEBI:62466; EC=5.2.1.13; Evidence="
+      "Reaction=7,7\u2019,9,9\u2019-tetra-cis-lycopene = all-trans-lycopene; Xref=Rhea:RHEA:30971, ChEBI:CHEBI:15948, ChEBI:CHEBI:62466; EC=5.2.1.13; Evidence="
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG09930.1}.",
     "cofactor_names": [
@@ -80502,7 +80502,7 @@
   "A0A0A2BB99": {
     "annotation_score": 3.0,
     "catalytic_activities": [
-      "Reaction=(4R,5S)-dethiobiotin + (sulfur carrier)-SH + 2 reduced [2Fe-2S]-[ferredoxin] + 2 S-adenosyl-L-methionine = (sulfur carrier)-H + biotin + 2 5^-deoxyadenosine + 2 L-methionine + 2 oxidized [2Fe-2S]-[ferredoxin]; Xref=Rhea:RHEA:22060, Rhea:RHEA-COMP:10000, Rhea:RHEA-COMP:10001, Rhea:RHEA-COMP:14737, Rhea:RHEA-COMP:14739, ChEBI:CHEBI:17319, ChEBI:CHEBI:29917, ChEBI:CHEBI:33737, ChEBI:CHEBI:33738, ChEBI:CHEBI:57586, ChEBI:CHEBI:57844, ChEBI:CHEBI:59789, ChEBI:CHEBI:64428, ChEBI:CHEBI:149473; EC=2.8.1.6; Evidence="
+      "Reaction=(4R,5S)-dethiobiotin + (sulfur carrier)-SH + 2 reduced [2Fe-2S]-[ferredoxin] + 2 S-adenosyl-L-methionine = (sulfur carrier)-H + biotin + 2 5\u2019-deoxyadenosine + 2 L-methionine + 2 oxidized [2Fe-2S]-[ferredoxin]; Xref=Rhea:RHEA:22060, Rhea:RHEA-COMP:10000, Rhea:RHEA-COMP:10001, Rhea:RHEA-COMP:14737, Rhea:RHEA-COMP:14739, ChEBI:CHEBI:17319, ChEBI:CHEBI:29917, ChEBI:CHEBI:33737, ChEBI:CHEBI:33738, ChEBI:CHEBI:57586, ChEBI:CHEBI:57844, ChEBI:CHEBI:59789, ChEBI:CHEBI:64428, ChEBI:CHEBI:149473; EC=2.8.1.6; Evidence="
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG09909.1}.",
     "cofactor_names": [
@@ -80616,7 +80616,7 @@
     "annotation_score": 2.0,
     "catalytic_activities": [
       "Reaction=ATP + H2O = ADP + phosphate + H(+); Xref=Rhea:RHEA:13065, ChEBI:CHEBI:15377, ChEBI:CHEBI:15378, ChEBI:CHEBI:30616, ChEBI:CHEBI:43474, ChEBI:CHEBI:456216; EC=5.6.2.4; Evidence=",
-      "Reaction=Couples ATP hydrolysis with the unwinding of duplex DNA by translocating in the 3^-5^ direction.; EC=5.6.2.4; Evidence="
+      "Reaction=Couples ATP hydrolysis with the unwinding of duplex DNA by translocating in the 3\u2019-5\u2019 direction.; EC=5.6.2.4; Evidence="
     ],
     "caution_notes": "CAUTION: The sequence shown here is derived from an EMBL/GenBank/DDBJ whole genome shotgun (WGS) entry which is preliminary data. {ECO:0000313,EMBL:KGG09919.1}.",
     "ec_numbers": [
@@ -80677,7 +80677,7 @@
       "PF00580",
       "PF13361"
     ],
-    "protein_synonyms": "DNA 3^-5^ helicase (EC 5.6.2.4)",
+    "protein_synonyms": "DNA 3\u2019-5\u2019 helicase (EC 5.6.2.4)",
     "proteome_ids": [
       "UP000030345: Unassembled WGS sequence"
     ],
@@ -80763,7 +80763,7 @@
   "Q0VUQ2": {
     "annotation_score": 2.0,
     "catalytic_activities": [
-      "Reaction=RNA(n) + a ribonucleoside 5^-triphosphate = RNA(n+1) + diphosphate; Xref=Rhea:RHEA:21248, Rhea:RHEA-COMP:14527, Rhea:RHEA-COMP:17342, ChEBI:CHEBI:33019, ChEBI:CHEBI:61557, ChEBI:CHEBI:140395; EC=2.7.7.6; Evidence="
+      "Reaction=RNA(n) + a ribonucleoside 5\u2019-triphosphate = RNA(n+1) + diphosphate; Xref=Rhea:RHEA:21248, Rhea:RHEA-COMP:14527, Rhea:RHEA-COMP:17342, ChEBI:CHEBI:33019, ChEBI:CHEBI:61557, ChEBI:CHEBI:140395; EC=2.7.7.6; Evidence="
     ],
     "cofactor_names": [
       "Zn(2+)"
@@ -80816,7 +80816,7 @@
       "PF00623",
       "PF04983"
     ],
-    "protein_family": "RNA polymerase beta^ chain family, RpoC1 subfamily",
+    "protein_family": "RNA polymerase beta\u2019 chain family, RpoC1 subfamily",
     "protein_synonyms": "DNA-directed RNA polymerase subunit (EC 2.7.7.6)",
     "sequence_length": 550
   },

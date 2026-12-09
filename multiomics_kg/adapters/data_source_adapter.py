@@ -21,7 +21,7 @@ from multiomics_kg.utils.data_source_citations import load_citations, resolve_ve
 
 def _clean_str(value: str) -> str:
     """Sanitize string for BioCypher CSV output (avoid ' and |)."""
-    return value.replace("'", "^").replace("|", "")
+    return value.replace("'", "\u2019").replace("|", "")
 
 
 def data_source_ids(config: dict) -> set[str]:

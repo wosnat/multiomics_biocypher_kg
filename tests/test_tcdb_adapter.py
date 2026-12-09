@@ -395,8 +395,8 @@ def test_node_props(tmp_path):
     assert nodes["tcdb:1.A.1.5"]["display_name"] == "VIC family — subfamily 1.A.1.5"
     assert nodes["tcdb:1.A"]["display_name"] == "1.A"   # unnamed subclass keeps the TCID
     assert leaf["superfamily"] == "VIC Superfamily"
-    assert leaf["description"] == "Epsilon leaf curated text with ^quote^ and pipe."
-    assert leaf["proteins"] == "NaChBac of Bacillus; NaChBac (M) ^x^y"
+    assert leaf["description"] == "Epsilon leaf curated text with ’quote’ and pipe."
+    assert leaf["proteins"] == "NaChBac of Bacillus; NaChBac (M) ’x’y"
     assert "proteins" not in nodes["tcdb:1.A.1.5"]
     assert "description" not in nodes["tcdb:1.A.1.5"]
     # ABC numbering; a system's own name; family names never decide

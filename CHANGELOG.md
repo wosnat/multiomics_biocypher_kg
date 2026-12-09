@@ -74,6 +74,11 @@ tag with nothing logged.
 
 ### Breaking
 
+- Apostrophes and primes in text are stored as ’ (U+2019) instead of `^`: "5’-nucleotidase",
+  "the ocean’s most abundant". Applies to every string property (gene products and summaries,
+  ortholog-group descriptions, publication titles, ontology names). A `^` left in the graph is now
+  a real caret (NCBIfam restriction sites "GC^NGC", ChEBI names). Full-text search for a word with
+  an apostrophe must use ’.
 - UniProt is no longer a `curated` source: GO / EC / Pfam annotations backed only by UniProt read
   `family_inferred` (Pfam: `signature`). 142,813 gene annotation edges move off `curated`.
 - Expression edges of the 23 experiments whose paper marks significance with asterisks carry no

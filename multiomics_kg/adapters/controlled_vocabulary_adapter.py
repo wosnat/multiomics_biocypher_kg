@@ -15,7 +15,7 @@ from multiomics_kg.utils.controlled_vocab import DEFAULT_PATH, load_vocabularies
 
 def _clean_str(value: str) -> str:
     """Sanitize string for BioCypher CSV output (avoid ' and |)."""
-    return value.replace("'", "^").replace("|", "")
+    return value.replace("'", "\u2019").replace("|", "")
 
 
 def _b(value: bool) -> str:

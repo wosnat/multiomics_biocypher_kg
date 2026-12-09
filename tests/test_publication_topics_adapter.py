@@ -82,7 +82,7 @@ def test_string_sanitization(tmp_path):
     edges = list(PublicationTopicsAdapter(str(pc)).get_edges())
     ev = edges[0][4]["evidence"]
     assert "'" not in ev and "|" not in ev
-    assert ev == "it^s a risky quote"
+    assert ev == "it’s a risky quote"
 
 
 def test_no_doi_skips_edges(tmp_path):

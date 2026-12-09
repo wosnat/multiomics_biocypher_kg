@@ -15,7 +15,7 @@ logger = logging.getLogger(__name__)
 
 
 def _clean_str(value: str) -> str:
-    return value.replace("'", "^").replace("|", "") if isinstance(value, str) else value
+    return value.replace("'", "\u2019").replace("|", "") if isinstance(value, str) else value
 
 
 class MetaboliteClassAdapter:

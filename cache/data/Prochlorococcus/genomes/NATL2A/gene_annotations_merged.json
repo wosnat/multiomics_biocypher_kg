@@ -10,7 +10,7 @@
       "[cyanorak] chromosomal replication initiator protein",
       "[ncbi] chromosomal replication initiator protein DnaA",
       "[eggnog] it binds specifically double-stranded DNA at a 9 bp consensus (dnaA box) 5'-TTATC CA A CA A-3'. DnaA binds to ATP and to acidic phospholipids",
-      "[uniprot] Plays an essential role in the initiation and regulation of chromosomal replication. ATP-DnaA binds to the origin of replication (oriC) to initiate formation of the DNA replication initiation complex once per cell cycle. Binds the DnaA box (a 9 base pair repeat at the origin) and separates the double-stranded (ds)DNA. Forms a right-handed helical filament on oriC DNA; dsDNA binds to the exterior of the filament while single-stranded (ss)DNA is stabiized in the filament^s interior. The ATP-DnaA-oriC complex binds and stabilizes one strand of the AT-rich DNA unwinding element (DUE), permitting loading of DNA polymerase. After initiation quickly degrades to an ADP-DnaA complex that is not apt for DNA replication. Binds acidic phospholipids",
+      "[uniprot] Plays an essential role in the initiation and regulation of chromosomal replication. ATP-DnaA binds to the origin of replication (oriC) to initiate formation of the DNA replication initiation complex once per cell cycle. Binds the DnaA box (a 9 base pair repeat at the origin) and separates the double-stranded (ds)DNA. Forms a right-handed helical filament on oriC DNA; dsDNA binds to the exterior of the filament while single-stranded (ss)DNA is stabiized in the filament\u2019s interior. The ATP-DnaA-oriC complex binds and stabilizes one strand of the AT-rich DNA unwinding element (DUE), permitting loading of DNA polymerase. After initiation quickly degrades to an ADP-DnaA complex that is not apt for DNA replication. Binds acidic phospholipids",
       "[protein_family] DnaA family",
       "[cyanorak_role] DNA replication, recombination, and repair",
       "[tigr_role] DNA metabolism / DNA replication, recombination, and repair",
@@ -70,12 +70,12 @@
     ],
     "end": 551895,
     "end_cyanorak": 551895,
-    "function_description": "Plays an essential role in the initiation and regulation of chromosomal replication. ATP-DnaA binds to the origin of replication (oriC) to initiate formation of the DNA replication initiation complex once per cell cycle. Binds the DnaA box (a 9 base pair repeat at the origin) and separates the double-stranded (ds)DNA. Forms a right-handed helical filament on oriC DNA; dsDNA binds to the exterior of the filament while single-stranded (ss)DNA is stabiized in the filament^s interior. The ATP-DnaA-oriC complex binds and stabilizes one strand of the AT-rich DNA unwinding element (DUE), permitting loading of DNA polymerase. After initiation quickly degrades to an ADP-DnaA complex that is not apt for DNA replication. Binds acidic phospholipids",
+    "function_description": "Plays an essential role in the initiation and regulation of chromosomal replication. ATP-DnaA binds to the origin of replication (oriC) to initiate formation of the DNA replication initiation complex once per cell cycle. Binds the DnaA box (a 9 base pair repeat at the origin) and separates the double-stranded (ds)DNA. Forms a right-handed helical filament on oriC DNA; dsDNA binds to the exterior of the filament while single-stranded (ss)DNA is stabiized in the filament\u2019s interior. The ATP-DnaA-oriC complex binds and stabilizes one strand of the AT-rich DNA unwinding element (DUE), permitting loading of DNA polymerase. After initiation quickly degrades to an ADP-DnaA complex that is not apt for DNA replication. Binds acidic phospholipids",
     "function_description_source": "uniprot",
     "gene_category": "Replication and repair",
     "gene_name": "dnaA",
     "gene_name_source": "cyanorak",
-    "gene_summary": "dnaA :: chromosomal replication initiator protein :: Plays an essential role in the initiation and regulation of chromosomal replication. ATP-DnaA binds to the origin of replication (oriC) to initiate formation of the DNA replication initiation complex once per cell cycle. Binds the DnaA box (a 9 base pair repeat at the origin) and separates the double-stranded (ds)DNA. Forms a right-handed helical filament on oriC DNA; dsDNA binds to the exterior of the filament while single-stranded (ss)DNA is stabiized in the filament^s interior. The ATP-DnaA-oriC complex binds and stabilizes one strand of the AT-rich DNA unwinding element (DUE), permitting loading of DNA polymerase. After initiation quickly degrades to an ADP-DnaA complex that is not apt for DNA replication. Binds acidic phospholipids",
+    "gene_summary": "dnaA :: chromosomal replication initiator protein :: Plays an essential role in the initiation and regulation of chromosomal replication. ATP-DnaA binds to the origin of replication (oriC) to initiate formation of the DNA replication initiation complex once per cell cycle. Binds the DnaA box (a 9 base pair repeat at the origin) and separates the double-stranded (ds)DNA. Forms a right-handed helical filament on oriC DNA; dsDNA binds to the exterior of the filament while single-stranded (ss)DNA is stabiized in the filament\u2019s interior. The ATP-DnaA-oriC complex binds and stabilizes one strand of the AT-rich DNA unwinding element (DUE), permitting loading of DNA polymerase. After initiation quickly degrades to an ADP-DnaA complex that is not apt for DNA replication. Binds acidic phospholipids",
     "gene_synonyms": [
       "PMN2A_0001"
     ],
@@ -3360,8 +3360,8 @@
     ],
     "bacteria_cog_og": "COG0139",
     "catalytic_activities": [
-      "Reaction=1-(5-phospho-beta-D-ribosyl)-5^-AMP + H2O = 1-(5-phospho-beta-D-ribosyl)-5-[(5-phospho-beta-D-ribosylamino)methylideneamino]imidazole-4-carboxamide; Xref=Rhea:RHEA:20049, ChEBI:CHEBI:15377, ChEBI:CHEBI:58435, ChEBI:CHEBI:59457; EC=3.5.4.19; Evidence=",
-      "Reaction=1-(5-phospho-beta-D-ribosyl)-ATP + H2O = 1-(5-phospho-beta-D-ribosyl)-5^-AMP + diphosphate + H(+); Xref=Rhea:RHEA:22828, ChEBI:CHEBI:15377, ChEBI:CHEBI:15378, ChEBI:CHEBI:33019, ChEBI:CHEBI:59457, ChEBI:CHEBI:73183; EC=3.6.1.31; Evidence="
+      "Reaction=1-(5-phospho-beta-D-ribosyl)-5\u2019-AMP + H2O = 1-(5-phospho-beta-D-ribosyl)-5-[(5-phospho-beta-D-ribosylamino)methylideneamino]imidazole-4-carboxamide; Xref=Rhea:RHEA:20049, ChEBI:CHEBI:15377, ChEBI:CHEBI:58435, ChEBI:CHEBI:59457; EC=3.5.4.19; Evidence=",
+      "Reaction=1-(5-phospho-beta-D-ribosyl)-ATP + H2O = 1-(5-phospho-beta-D-ribosyl)-5\u2019-AMP + diphosphate + H(+); Xref=Rhea:RHEA:22828, ChEBI:CHEBI:15377, ChEBI:CHEBI:15378, ChEBI:CHEBI:33019, ChEBI:CHEBI:59457, ChEBI:CHEBI:73183; EC=3.6.1.31; Evidence="
     ],
     "cluster_number": "CK_00000942",
     "cog_category": [
@@ -3642,7 +3642,7 @@
     ],
     "bacteria_cog_og": "COG0720",
     "catalytic_activities": [
-      "Reaction=7,8-dihydroneopterin 3^-triphosphate + H2O = 6-carboxy-5,6,7,8-tetrahydropterin + triphosphate + acetaldehyde + 2 H(+); Xref=Rhea:RHEA:27966, ChEBI:CHEBI:15343, ChEBI:CHEBI:15377, ChEBI:CHEBI:15378, ChEBI:CHEBI:18036, ChEBI:CHEBI:58462, ChEBI:CHEBI:61032; EC=4.1.2.50; Evidence="
+      "Reaction=7,8-dihydroneopterin 3\u2019-triphosphate + H2O = 6-carboxy-5,6,7,8-tetrahydropterin + triphosphate + acetaldehyde + 2 H(+); Xref=Rhea:RHEA:27966, ChEBI:CHEBI:15343, ChEBI:CHEBI:15377, ChEBI:CHEBI:15378, ChEBI:CHEBI:18036, ChEBI:CHEBI:58462, ChEBI:CHEBI:61032; EC=4.1.2.50; Evidence="
     ],
     "cluster_number": "CK_00000941",
     "cog_category": [
@@ -6884,7 +6884,7 @@
     ],
     "bacteria_cog_og": "COG0339",
     "catalytic_activities": [
-      "Reaction=Hydrolysis of oligopeptides, with broad specificity. Gly or Ala commonly occur as P1 or P1^ residues, but more distant residues are also important, as is shown by the fact that Z-Gly-Pro-Gly-,-Gly-Pro-Ala is cleaved, but not Z-(Gly)(5).; EC=3.4.24.70; Evidence="
+      "Reaction=Hydrolysis of oligopeptides, with broad specificity. Gly or Ala commonly occur as P1 or P1\u2019 residues, but more distant residues are also important, as is shown by the fact that Z-Gly-Pro-Gly-,-Gly-Pro-Ala is cleaved, but not Z-(Gly)(5).; EC=3.4.24.70; Evidence="
     ],
     "cluster_number": "CK_00000932",
     "cog_category": [
@@ -35408,7 +35408,7 @@
       "[cyanorak] ATP-dependent DNA helicase",
       "[ncbi] ATP-dependent DNA helicase RecG",
       "[eggnog] Critical role in recombination and DNA repair. Helps process Holliday junction intermediates to mature products by catalyzing branch migration. Has a DNA unwinding activity characteristic of a DNA helicase with a 3'- to 5'- polarity. Unwinds branched duplex DNA (Y-DNA)",
-      "[uniprot] Plays a critical role in recombination and DNA repair. Helps process Holliday junction intermediates to mature products by catalyzing branch migration. Has replication fork regression activity, unwinds stalled or blocked replication forks to make a HJ that can be resolved. Has a DNA unwinding activity characteristic of a DNA helicase with 3^-5^ polarity",
+      "[uniprot] Plays a critical role in recombination and DNA repair. Helps process Holliday junction intermediates to mature products by catalyzing branch migration. Has replication fork regression activity, unwinds stalled or blocked replication forks to make a HJ that can be resolved. Has a DNA unwinding activity characteristic of a DNA helicase with 3\u2019-5\u2019 polarity",
       "[protein_family] Helicase family, RecG subfamily",
       "[cyanorak_role] Homologous recombination",
       "[tigr_role] DNA metabolism / DNA replication, recombination, and repair",
@@ -35435,7 +35435,7 @@
     "bacteria_cog_og": "COG1200",
     "catalytic_activities": [
       "Reaction=ATP + H2O = ADP + phosphate + H(+); Xref=Rhea:RHEA:13065, ChEBI:CHEBI:15377, ChEBI:CHEBI:15378, ChEBI:CHEBI:30616, ChEBI:CHEBI:43474, ChEBI:CHEBI:456216; EC=5.6.2.4; Evidence=",
-      "Reaction=Couples ATP hydrolysis with the unwinding of duplex DNA by translocating in the 3^-5^ direction.; EC=5.6.2.4; Evidence="
+      "Reaction=Couples ATP hydrolysis with the unwinding of duplex DNA by translocating in the 3\u2019-5\u2019 direction.; EC=5.6.2.4; Evidence="
     ],
     "cluster_number": "CK_00000889",
     "cog_category": [
@@ -35492,12 +35492,12 @@
     ],
     "end": 713447,
     "end_cyanorak": 713447,
-    "function_description": "Plays a critical role in recombination and DNA repair. Helps process Holliday junction intermediates to mature products by catalyzing branch migration. Has replication fork regression activity, unwinds stalled or blocked replication forks to make a HJ that can be resolved. Has a DNA unwinding activity characteristic of a DNA helicase with 3^-5^ polarity",
+    "function_description": "Plays a critical role in recombination and DNA repair. Helps process Holliday junction intermediates to mature products by catalyzing branch migration. Has replication fork regression activity, unwinds stalled or blocked replication forks to make a HJ that can be resolved. Has a DNA unwinding activity characteristic of a DNA helicase with 3\u2019-5\u2019 polarity",
     "function_description_source": "uniprot",
     "gene_category": "Replication and repair",
     "gene_name": "recG",
     "gene_name_source": "cyanorak",
-    "gene_summary": "recG :: ATP-dependent DNA helicase :: Plays a critical role in recombination and DNA repair. Helps process Holliday junction intermediates to mature products by catalyzing branch migration. Has replication fork regression activity, unwinds stalled or blocked replication forks to make a HJ that can be resolved. Has a DNA unwinding activity characteristic of a DNA helicase with 3^-5^ polarity",
+    "gene_summary": "recG :: ATP-dependent DNA helicase :: Plays a critical role in recombination and DNA repair. Helps process Holliday junction intermediates to mature products by catalyzing branch migration. Has replication fork regression activity, unwinds stalled or blocked replication forks to make a HJ that can be resolved. Has a DNA unwinding activity characteristic of a DNA helicase with 3\u2019-5\u2019 polarity",
     "gene_synonyms": [
       "PMN2A_0160"
     ],
@@ -47665,7 +47665,7 @@
       "[cyanorak] endonuclease III",
       "[ncbi] endonuclease III",
       "[eggnog] DNA repair enzyme that has both DNA N-glycosylase activity and AP-lyase activity. The DNA N-glycosylase activity releases various damaged pyrimidines from DNA by cleaving the N- glycosidic bond, leaving an AP (apurinic apyrimidinic) site. The AP-lyase activity cleaves the phosphodiester bond 3' to the AP site by a beta-elimination, leaving a 3'-terminal unsaturated sugar and a product with a terminal 5'-phosphate",
-      "[uniprot] DNA repair enzyme that has both DNA N-glycosylase activity and AP-lyase activity. The DNA N-glycosylase activity releases various damaged pyrimidines from DNA by cleaving the N-glycosidic bond, leaving an AP (apurinic/apyrimidinic) site. The AP-lyase activity cleaves the phosphodiester bond 3^ to the AP site by a beta-elimination, leaving a 3^-terminal unsaturated sugar and a product with a terminal 5^-phosphate",
+      "[uniprot] DNA repair enzyme that has both DNA N-glycosylase activity and AP-lyase activity. The DNA N-glycosylase activity releases various damaged pyrimidines from DNA by cleaving the N-glycosidic bond, leaving an AP (apurinic/apyrimidinic) site. The AP-lyase activity cleaves the phosphodiester bond 3\u2019 to the AP site by a beta-elimination, leaving a 3\u2019-terminal unsaturated sugar and a product with a terminal 5\u2019-phosphate",
       "[protein_family] Nth/MutY family",
       "[cyanorak_role] Base excision repair",
       "[tigr_role] DNA metabolism / DNA replication, recombination, and repair",
@@ -47685,7 +47685,7 @@
     ],
     "bacteria_cog_og": "COG0177",
     "catalytic_activities": [
-      "Reaction=2^-deoxyribonucleotide-(2^-deoxyribose 5^-phosphate)-2^-deoxyribonucleotide-DNA = a 3^-end 2^-deoxyribonucleotide-(2,3-dehydro-2,3-deoxyribose 5^-phosphate)-DNA + a 5^-end 5^-phospho-2^-deoxyribonucleoside-DNA + H(+); Xref=Rhea:RHEA:66592, Rhea:RHEA-COMP:13180, Rhea:RHEA-COMP:16897, Rhea:RHEA-COMP:17067, ChEBI:CHEBI:15378, ChEBI:CHEBI:136412, ChEBI:CHEBI:157695, ChEBI:CHEBI:167181; EC=4.2.99.18; Evidence="
+      "Reaction=2\u2019-deoxyribonucleotide-(2\u2019-deoxyribose 5\u2019-phosphate)-2\u2019-deoxyribonucleotide-DNA = a 3\u2019-end 2\u2019-deoxyribonucleotide-(2,3-dehydro-2,3-deoxyribose 5\u2019-phosphate)-DNA + a 5\u2019-end 5\u2019-phospho-2\u2019-deoxyribonucleoside-DNA + H(+); Xref=Rhea:RHEA:66592, Rhea:RHEA-COMP:13180, Rhea:RHEA-COMP:16897, Rhea:RHEA-COMP:17067, ChEBI:CHEBI:15378, ChEBI:CHEBI:136412, ChEBI:CHEBI:157695, ChEBI:CHEBI:167181; EC=4.2.99.18; Evidence="
     ],
     "cluster_number": "CK_00000920",
     "cog_category": [
@@ -47738,12 +47738,12 @@
     ],
     "end": 762018,
     "end_cyanorak": 762018,
-    "function_description": "DNA repair enzyme that has both DNA N-glycosylase activity and AP-lyase activity. The DNA N-glycosylase activity releases various damaged pyrimidines from DNA by cleaving the N-glycosidic bond, leaving an AP (apurinic/apyrimidinic) site. The AP-lyase activity cleaves the phosphodiester bond 3^ to the AP site by a beta-elimination, leaving a 3^-terminal unsaturated sugar and a product with a terminal 5^-phosphate",
+    "function_description": "DNA repair enzyme that has both DNA N-glycosylase activity and AP-lyase activity. The DNA N-glycosylase activity releases various damaged pyrimidines from DNA by cleaving the N-glycosidic bond, leaving an AP (apurinic/apyrimidinic) site. The AP-lyase activity cleaves the phosphodiester bond 3\u2019 to the AP site by a beta-elimination, leaving a 3\u2019-terminal unsaturated sugar and a product with a terminal 5\u2019-phosphate",
     "function_description_source": "uniprot",
     "gene_category": "Replication and repair",
     "gene_name": "nth",
     "gene_name_source": "cyanorak",
-    "gene_summary": "nth :: endonuclease III :: DNA repair enzyme that has both DNA N-glycosylase activity and AP-lyase activity. The DNA N-glycosylase activity releases various damaged pyrimidines from DNA by cleaving the N-glycosidic bond, leaving an AP (apurinic/apyrimidinic) site. The AP-lyase activity cleaves the phosphodiester bond 3^ to the AP site by a beta-elimination, leaving a 3^-terminal unsaturated sugar and a product with a terminal 5^-phosphate",
+    "gene_summary": "nth :: endonuclease III :: DNA repair enzyme that has both DNA N-glycosylase activity and AP-lyase activity. The DNA N-glycosylase activity releases various damaged pyrimidines from DNA by cleaving the N-glycosidic bond, leaving an AP (apurinic/apyrimidinic) site. The AP-lyase activity cleaves the phosphodiester bond 3\u2019 to the AP site by a beta-elimination, leaving a 3\u2019-terminal unsaturated sugar and a product with a terminal 5\u2019-phosphate",
     "gene_synonyms": [
       "PMN2A_0210"
     ],
@@ -57780,7 +57780,7 @@
       "[cyanorak] ribonuclease III domain protein",
       "[ncbi] Mini-ribonuclease 3",
       "[eggnog] Involved in correct processing of both the 5' and 3' ends of 23S rRNA precursor. Processes 30S rRNA precursor transcript even in absence of ribonuclease 3 (Rnc)",
-      "[uniprot] Involved in correct processing of both the 5^ and 3^ ends of 23S rRNA precursor. Processes 30S rRNA precursor transcript even in absence of ribonuclease 3 (Rnc); Rnc processes 30S rRNA into smaller rRNA precursors",
+      "[uniprot] Involved in correct processing of both the 5\u2019 and 3\u2019 ends of 23S rRNA precursor. Processes 30S rRNA precursor transcript even in absence of ribonuclease 3 (Rnc); Rnc processes 30S rRNA into smaller rRNA precursors",
       "[protein_family] MrnC RNase family",
       "[cyanorak_role] Other",
       "[cyanorak_role] RNA processing",
@@ -57850,12 +57850,12 @@
     ],
     "end": 804394,
     "end_cyanorak": 804394,
-    "function_description": "Involved in correct processing of both the 5^ and 3^ ends of 23S rRNA precursor. Processes 30S rRNA precursor transcript even in absence of ribonuclease 3 (Rnc); Rnc processes 30S rRNA into smaller rRNA precursors",
+    "function_description": "Involved in correct processing of both the 5\u2019 and 3\u2019 ends of 23S rRNA precursor. Processes 30S rRNA precursor transcript even in absence of ribonuclease 3 (Rnc); Rnc processes 30S rRNA into smaller rRNA precursors",
     "function_description_source": "uniprot",
     "gene_category": "Stress response and adaptation",
     "gene_name": "mrnC",
     "gene_name_source": "uniprot",
-    "gene_summary": "mrnC :: ribonuclease III domain protein :: Involved in correct processing of both the 5^ and 3^ ends of 23S rRNA precursor. Processes 30S rRNA precursor transcript even in absence of ribonuclease 3 (Rnc); Rnc processes 30S rRNA into smaller rRNA precursors",
+    "gene_summary": "mrnC :: ribonuclease III domain protein :: Involved in correct processing of both the 5\u2019 and 3\u2019 ends of 23S rRNA precursor. Processes 30S rRNA precursor transcript even in absence of ribonuclease 3 (Rnc); Rnc processes 30S rRNA into smaller rRNA precursors",
     "gene_synonyms": [
       "PMN2A_RS04240",
       "PMN2A_0261"
@@ -58908,7 +58908,7 @@
     ],
     "bacteria_cog_og": "COG0587",
     "catalytic_activities": [
-      "Reaction=DNA(n) + a 2^-deoxyribonucleoside 5^-triphosphate = DNA(n+1) + diphosphate; Xref=Rhea:RHEA:22508, Rhea:RHEA-COMP:17339, Rhea:RHEA-COMP:17340, ChEBI:CHEBI:33019, ChEBI:CHEBI:61560, ChEBI:CHEBI:173112; EC=2.7.7.7; Evidence="
+      "Reaction=DNA(n) + a 2\u2019-deoxyribonucleoside 5\u2019-triphosphate = DNA(n+1) + diphosphate; Xref=Rhea:RHEA:22508, Rhea:RHEA-COMP:17339, Rhea:RHEA-COMP:17340, ChEBI:CHEBI:33019, ChEBI:CHEBI:61560, ChEBI:CHEBI:173112; EC=2.7.7.7; Evidence="
     ],
     "cluster_number": "CK_00000787",
     "cog_category": [
@@ -71200,7 +71200,7 @@
       "[cyanorak] 3,4-dihydroxy 2-butanone 4-phosphate synthase / GTP cyclohydrolase II",
       "[ncbi] bifunctional 3,4-dihydroxy-2-butanone-4-phosphate synthase/GTP cyclohydrolase II",
       "[eggnog] Catalyzes the conversion of D-ribulose 5-phosphate to formate and 3,4-dihydroxy-2-butanone 4-phosphate",
-      "[uniprot] Catalyzes the conversion of D-ribulose 5-phosphate to formate and 3,4-dihydroxy-2-butanone 4-phosphate. ; FUNCTION: Catalyzes the conversion of GTP to 2,5-diamino-6-ribosylamino-4(3H)-pyrimidinone 5^-phosphate (DARP), formate and pyrophosphate",
+      "[uniprot] Catalyzes the conversion of D-ribulose 5-phosphate to formate and 3,4-dihydroxy-2-butanone 4-phosphate. ; FUNCTION: Catalyzes the conversion of GTP to 2,5-diamino-6-ribosylamino-4(3H)-pyrimidinone 5\u2019-phosphate (DARP), formate and pyrophosphate",
       "[protein_family] GTP cyclohydrolase II family; DHBP synthase family",
       "[cyanorak_role] Riboflavin, FMN and FAD",
       "[tigr_role] Biosynthesis of cofactors, prosthetic groups, and carriers / Riboflavin, FMN, and FAD",
@@ -71302,12 +71302,12 @@
     ],
     "end": 856441,
     "end_cyanorak": 856441,
-    "function_description": "Catalyzes the conversion of D-ribulose 5-phosphate to formate and 3,4-dihydroxy-2-butanone 4-phosphate. ; FUNCTION: Catalyzes the conversion of GTP to 2,5-diamino-6-ribosylamino-4(3H)-pyrimidinone 5^-phosphate (DARP), formate and pyrophosphate",
+    "function_description": "Catalyzes the conversion of D-ribulose 5-phosphate to formate and 3,4-dihydroxy-2-butanone 4-phosphate. ; FUNCTION: Catalyzes the conversion of GTP to 2,5-diamino-6-ribosylamino-4(3H)-pyrimidinone 5\u2019-phosphate (DARP), formate and pyrophosphate",
     "function_description_source": "uniprot",
     "gene_category": "Coenzyme metabolism",
     "gene_name": "ribBA",
     "gene_name_source": "cyanorak",
-    "gene_summary": "ribBA :: 3,4-dihydroxy 2-butanone 4-phosphate synthase / GTP cyclohydrolase II :: Catalyzes the conversion of D-ribulose 5-phosphate to formate and 3,4-dihydroxy-2-butanone 4-phosphate. ; FUNCTION: Catalyzes the conversion of GTP to 2,5-diamino-6-ribosylamino-4(3H)-pyrimidinone 5^-phosphate (DARP), formate and pyrophosphate",
+    "gene_summary": "ribBA :: 3,4-dihydroxy 2-butanone 4-phosphate synthase / GTP cyclohydrolase II :: Catalyzes the conversion of D-ribulose 5-phosphate to formate and 3,4-dihydroxy-2-butanone 4-phosphate. ; FUNCTION: Catalyzes the conversion of GTP to 2,5-diamino-6-ribosylamino-4(3H)-pyrimidinone 5\u2019-phosphate (DARP), formate and pyrophosphate",
     "gene_synonyms": [
       "PMN2A_0317"
     ],
@@ -79511,8 +79511,8 @@
     ],
     "bacteria_cog_og": "COG0219",
     "catalytic_activities": [
-      "Reaction=5-carboxymethylaminomethyluridine(34) in tRNA(Leu) + S-adenosyl-L-methionine = 5-carboxymethylaminomethyl-2^-O-methyluridine(34) in tRNA(Leu) + S-adenosyl-L-homocysteine + H(+); Xref=Rhea:RHEA:43088, Rhea:RHEA-COMP:10333, Rhea:RHEA-COMP:10334, ChEBI:CHEBI:15378, ChEBI:CHEBI:57856, ChEBI:CHEBI:59789, ChEBI:CHEBI:74508, ChEBI:CHEBI:74511; EC=2.1.1.207; Evidence=",
-      "Reaction=cytidine(34) in tRNA + S-adenosyl-L-methionine = 2^-O-methylcytidine(34) in tRNA + S-adenosyl-L-homocysteine + H(+); Xref=Rhea:RHEA:43084, Rhea:RHEA-COMP:10331, Rhea:RHEA-COMP:10332, ChEBI:CHEBI:15378, ChEBI:CHEBI:57856, ChEBI:CHEBI:59789, ChEBI:CHEBI:74495, ChEBI:CHEBI:82748; EC=2.1.1.207; Evidence="
+      "Reaction=5-carboxymethylaminomethyluridine(34) in tRNA(Leu) + S-adenosyl-L-methionine = 5-carboxymethylaminomethyl-2\u2019-O-methyluridine(34) in tRNA(Leu) + S-adenosyl-L-homocysteine + H(+); Xref=Rhea:RHEA:43088, Rhea:RHEA-COMP:10333, Rhea:RHEA-COMP:10334, ChEBI:CHEBI:15378, ChEBI:CHEBI:57856, ChEBI:CHEBI:59789, ChEBI:CHEBI:74508, ChEBI:CHEBI:74511; EC=2.1.1.207; Evidence=",
+      "Reaction=cytidine(34) in tRNA + S-adenosyl-L-methionine = 2\u2019-O-methylcytidine(34) in tRNA + S-adenosyl-L-homocysteine + H(+); Xref=Rhea:RHEA:43084, Rhea:RHEA-COMP:10331, Rhea:RHEA-COMP:10332, ChEBI:CHEBI:15378, ChEBI:CHEBI:57856, ChEBI:CHEBI:59789, ChEBI:CHEBI:74495, ChEBI:CHEBI:82748; EC=2.1.1.207; Evidence="
     ],
     "cluster_number": "CK_00000849",
     "cog_category": [
@@ -109545,12 +109545,12 @@
     ],
     "bacteria_cog_og": "COG0397",
     "catalytic_activities": [
-      "Reaction=L-histidyl-[protein] + UTP = N(tele)-(5^-uridylyl)-L-histidyl-[protein] + diphosphate; Xref=Rhea:RHEA:83891, Rhea:RHEA-COMP:9745, Rhea:RHEA-COMP:20239, ChEBI:CHEBI:29979, ChEBI:CHEBI:33019, ChEBI:CHEBI:46398, ChEBI:CHEBI:233474; Evidence=",
-      "Reaction=L-seryl-[protein] + ATP = 3-O-(5^-adenylyl)-L-seryl-[protein] + diphosphate; Xref=Rhea:RHEA:58120, Rhea:RHEA-COMP:9863, Rhea:RHEA-COMP:15073, ChEBI:CHEBI:29999, ChEBI:CHEBI:30616, ChEBI:CHEBI:33019, ChEBI:CHEBI:142516; EC=2.7.7.108; Evidence=",
-      "Reaction=L-seryl-[protein] + UTP = O-(5^-uridylyl)-L-seryl-[protein] + diphosphate; Xref=Rhea:RHEA:64604, Rhea:RHEA-COMP:9863, Rhea:RHEA-COMP:16635, ChEBI:CHEBI:29999, ChEBI:CHEBI:33019, ChEBI:CHEBI:46398, ChEBI:CHEBI:156051; Evidence=",
-      "Reaction=L-threonyl-[protein] + ATP = 3-O-(5^-adenylyl)-L-threonyl-[protein] + diphosphate; Xref=Rhea:RHEA:54292, Rhea:RHEA-COMP:11060, Rhea:RHEA-COMP:13847, ChEBI:CHEBI:30013, ChEBI:CHEBI:30616, ChEBI:CHEBI:33019, ChEBI:CHEBI:138113; EC=2.7.7.108; Evidence=",
-      "Reaction=L-tyrosyl-[protein] + ATP = O-(5^-adenylyl)-L-tyrosyl-[protein] + diphosphate; Xref=Rhea:RHEA:54288, Rhea:RHEA-COMP:10136, Rhea:RHEA-COMP:13846, ChEBI:CHEBI:30616, ChEBI:CHEBI:33019, ChEBI:CHEBI:46858, ChEBI:CHEBI:83624; EC=2.7.7.108; Evidence=",
-      "Reaction=L-tyrosyl-[protein] + UTP = O-(5^-uridylyl)-L-tyrosyl-[protein] + diphosphate; Xref=Rhea:RHEA:83887, Rhea:RHEA-COMP:10136, Rhea:RHEA-COMP:20238, ChEBI:CHEBI:33019, ChEBI:CHEBI:46398, ChEBI:CHEBI:46858, ChEBI:CHEBI:90602; Evidence="
+      "Reaction=L-histidyl-[protein] + UTP = N(tele)-(5\u2019-uridylyl)-L-histidyl-[protein] + diphosphate; Xref=Rhea:RHEA:83891, Rhea:RHEA-COMP:9745, Rhea:RHEA-COMP:20239, ChEBI:CHEBI:29979, ChEBI:CHEBI:33019, ChEBI:CHEBI:46398, ChEBI:CHEBI:233474; Evidence=",
+      "Reaction=L-seryl-[protein] + ATP = 3-O-(5\u2019-adenylyl)-L-seryl-[protein] + diphosphate; Xref=Rhea:RHEA:58120, Rhea:RHEA-COMP:9863, Rhea:RHEA-COMP:15073, ChEBI:CHEBI:29999, ChEBI:CHEBI:30616, ChEBI:CHEBI:33019, ChEBI:CHEBI:142516; EC=2.7.7.108; Evidence=",
+      "Reaction=L-seryl-[protein] + UTP = O-(5\u2019-uridylyl)-L-seryl-[protein] + diphosphate; Xref=Rhea:RHEA:64604, Rhea:RHEA-COMP:9863, Rhea:RHEA-COMP:16635, ChEBI:CHEBI:29999, ChEBI:CHEBI:33019, ChEBI:CHEBI:46398, ChEBI:CHEBI:156051; Evidence=",
+      "Reaction=L-threonyl-[protein] + ATP = 3-O-(5\u2019-adenylyl)-L-threonyl-[protein] + diphosphate; Xref=Rhea:RHEA:54292, Rhea:RHEA-COMP:11060, Rhea:RHEA-COMP:13847, ChEBI:CHEBI:30013, ChEBI:CHEBI:30616, ChEBI:CHEBI:33019, ChEBI:CHEBI:138113; EC=2.7.7.108; Evidence=",
+      "Reaction=L-tyrosyl-[protein] + ATP = O-(5\u2019-adenylyl)-L-tyrosyl-[protein] + diphosphate; Xref=Rhea:RHEA:54288, Rhea:RHEA-COMP:10136, Rhea:RHEA-COMP:13846, ChEBI:CHEBI:30616, ChEBI:CHEBI:33019, ChEBI:CHEBI:46858, ChEBI:CHEBI:83624; EC=2.7.7.108; Evidence=",
+      "Reaction=L-tyrosyl-[protein] + UTP = O-(5\u2019-uridylyl)-L-tyrosyl-[protein] + diphosphate; Xref=Rhea:RHEA:83887, Rhea:RHEA-COMP:10136, Rhea:RHEA-COMP:20238, ChEBI:CHEBI:33019, ChEBI:CHEBI:46398, ChEBI:CHEBI:46858, ChEBI:CHEBI:90602; Evidence="
     ],
     "cluster_number": "CK_00000739",
     "cog_category": [
@@ -122428,7 +122428,7 @@
     ],
     "bacteria_cog_og": "COG1233",
     "catalytic_activities": [
-      "Reaction=7,7^,9,9^-tetra-cis-lycopene = all-trans-lycopene; Xref=Rhea:RHEA:30971, ChEBI:CHEBI:15948, ChEBI:CHEBI:62466; EC=5.2.1.13; Evidence="
+      "Reaction=7,7\u2019,9,9\u2019-tetra-cis-lycopene = all-trans-lycopene; Xref=Rhea:RHEA:30971, ChEBI:CHEBI:15948, ChEBI:CHEBI:62466; EC=5.2.1.13; Evidence="
     ],
     "cluster_number": "CK_00000740",
     "cog_category": [
@@ -124551,7 +124551,7 @@
     "bacteria_cog_og": "COG1074",
     "catalytic_activities": [
       "Reaction=ATP + H2O = ADP + phosphate + H(+); Xref=Rhea:RHEA:13065, ChEBI:CHEBI:15377, ChEBI:CHEBI:15378, ChEBI:CHEBI:30616, ChEBI:CHEBI:43474, ChEBI:CHEBI:456216; EC=5.6.2.4; Evidence=",
-      "Reaction=Couples ATP hydrolysis with the unwinding of duplex DNA by translocating in the 3^-5^ direction.; EC=5.6.2.4; Evidence="
+      "Reaction=Couples ATP hydrolysis with the unwinding of duplex DNA by translocating in the 3\u2019-5\u2019 direction.; EC=5.6.2.4; Evidence="
     ],
     "cluster_number": "CK_00000749",
     "cog_category": [
@@ -126350,7 +126350,7 @@
     ],
     "bacteria_cog_og": "COG0320",
     "catalytic_activities": [
-      "Reaction=[[Fe-S] cluster scaffold protein carrying a second [4Fe-4S](2+) cluster] + N(6)-octanoyl-L-lysyl-[protein] + 2 oxidized [2Fe-2S]-[ferredoxin] + 2 S-adenosyl-L-methionine + 4 H(+) = [[Fe-S] cluster scaffold protein] + N(6)-[(R)-dihydrolipoyl]-L-lysyl-[protein] + 4 Fe(3+) + 2 hydrogen sulfide + 2 5^-deoxyadenosine + 2 L-methionine + 2 reduced [2Fe-2S]-[ferredoxin]; Xref=Rhea:RHEA:16585, Rhea:RHEA-COMP:9928, Rhea:RHEA-COMP:10000, Rhea:RHEA-COMP:10001, Rhea:RHEA-COMP:10475, Rhea:RHEA-COMP:14568, Rhea:RHEA-COMP:14569, ChEBI:CHEBI:15378, ChEBI:CHEBI:17319, ChEBI:CHEBI:29034, ChEBI:CHEBI:29919, ChEBI:CHEBI:33722, ChEBI:CHEBI:33737, ChEBI:CHEBI:33738, ChEBI:CHEBI:57844, ChEBI:CHEBI:59789, ChEBI:CHEBI:78809, ChEBI:CHEBI:83100; EC=2.8.1.8; Evidence="
+      "Reaction=[[Fe-S] cluster scaffold protein carrying a second [4Fe-4S](2+) cluster] + N(6)-octanoyl-L-lysyl-[protein] + 2 oxidized [2Fe-2S]-[ferredoxin] + 2 S-adenosyl-L-methionine + 4 H(+) = [[Fe-S] cluster scaffold protein] + N(6)-[(R)-dihydrolipoyl]-L-lysyl-[protein] + 4 Fe(3+) + 2 hydrogen sulfide + 2 5\u2019-deoxyadenosine + 2 L-methionine + 2 reduced [2Fe-2S]-[ferredoxin]; Xref=Rhea:RHEA:16585, Rhea:RHEA-COMP:9928, Rhea:RHEA-COMP:10000, Rhea:RHEA-COMP:10001, Rhea:RHEA-COMP:10475, Rhea:RHEA-COMP:14568, Rhea:RHEA-COMP:14569, ChEBI:CHEBI:15378, ChEBI:CHEBI:17319, ChEBI:CHEBI:29034, ChEBI:CHEBI:29919, ChEBI:CHEBI:33722, ChEBI:CHEBI:33737, ChEBI:CHEBI:33738, ChEBI:CHEBI:57844, ChEBI:CHEBI:59789, ChEBI:CHEBI:78809, ChEBI:CHEBI:83100; EC=2.8.1.8; Evidence="
     ],
     "cluster_number": "CK_00000031",
     "cog_category": [
@@ -127829,7 +127829,7 @@
     ],
     "bacteria_cog_og": "COG1624",
     "catalytic_activities": [
-      "Reaction=2 ATP = 3^,3^-c-di-AMP + 2 diphosphate; Xref=Rhea:RHEA:35655, ChEBI:CHEBI:30616, ChEBI:CHEBI:33019, ChEBI:CHEBI:71500; EC=2.7.7.85; Evidence="
+      "Reaction=2 ATP = 3\u2019,3\u2019-c-di-AMP + 2 diphosphate; Xref=Rhea:RHEA:35655, ChEBI:CHEBI:30616, ChEBI:CHEBI:33019, ChEBI:CHEBI:71500; EC=2.7.7.85; Evidence="
     ],
     "cluster_number": "CK_00000757",
     "cog_category": [
@@ -137115,7 +137115,7 @@
       "[cyanorak] RNA methyltransferase, TrmH , group 1 family protein",
       "[ncbi] RNA methyltransferase",
       "[eggnog] Catalyzes the formation of 2'O-methylated cytidine (Cm32) or 2'O-methylated uridine (Um32) at position 32 in tRNA",
-      "[uniprot] Catalyzes the formation of 2^O-methylated cytidine (Cm32) or 2^O-methylated uridine (Um32) at position 32 in tRNA",
+      "[uniprot] Catalyzes the formation of 2\u2019O-methylated cytidine (Cm32) or 2\u2019O-methylated uridine (Um32) at position 32 in tRNA",
       "[protein_family] Class IV-like SAM-binding methyltransferase superfamily, RNA methyltransferase TrmH family",
       "[cyanorak_role] Other",
       "[cyanorak_role] tRNA and rRNA base modification",
@@ -137136,8 +137136,8 @@
     ],
     "bacteria_cog_og": "COG0565",
     "catalytic_activities": [
-      "Reaction=cytidine(32) in tRNA + S-adenosyl-L-methionine = 2^-O-methylcytidine(32) in tRNA + S-adenosyl-L-homocysteine + H(+); Xref=Rhea:RHEA:42932, Rhea:RHEA-COMP:10288, Rhea:RHEA-COMP:10289, ChEBI:CHEBI:15378, ChEBI:CHEBI:57856, ChEBI:CHEBI:59789, ChEBI:CHEBI:74495, ChEBI:CHEBI:82748; EC=2.1.1.200; Evidence=",
-      "Reaction=uridine(32) in tRNA + S-adenosyl-L-methionine = 2^-O-methyluridine(32) in tRNA + S-adenosyl-L-homocysteine + H(+); Xref=Rhea:RHEA:42936, Rhea:RHEA-COMP:10107, Rhea:RHEA-COMP:10290, ChEBI:CHEBI:15378, ChEBI:CHEBI:57856, ChEBI:CHEBI:59789, ChEBI:CHEBI:65315, ChEBI:CHEBI:74478; EC=2.1.1.200; Evidence="
+      "Reaction=cytidine(32) in tRNA + S-adenosyl-L-methionine = 2\u2019-O-methylcytidine(32) in tRNA + S-adenosyl-L-homocysteine + H(+); Xref=Rhea:RHEA:42932, Rhea:RHEA-COMP:10288, Rhea:RHEA-COMP:10289, ChEBI:CHEBI:15378, ChEBI:CHEBI:57856, ChEBI:CHEBI:59789, ChEBI:CHEBI:74495, ChEBI:CHEBI:82748; EC=2.1.1.200; Evidence=",
+      "Reaction=uridine(32) in tRNA + S-adenosyl-L-methionine = 2\u2019-O-methyluridine(32) in tRNA + S-adenosyl-L-homocysteine + H(+); Xref=Rhea:RHEA:42936, Rhea:RHEA-COMP:10107, Rhea:RHEA-COMP:10290, ChEBI:CHEBI:15378, ChEBI:CHEBI:57856, ChEBI:CHEBI:59789, ChEBI:CHEBI:65315, ChEBI:CHEBI:74478; EC=2.1.1.200; Evidence="
     ],
     "cluster_number": "CK_00001008",
     "cog_category": [
@@ -137197,12 +137197,12 @@
     ],
     "end": 1194186,
     "end_cyanorak": 1194186,
-    "function_description": "Catalyzes the formation of 2^O-methylated cytidine (Cm32) or 2^O-methylated uridine (Um32) at position 32 in tRNA",
+    "function_description": "Catalyzes the formation of 2\u2019O-methylated cytidine (Cm32) or 2\u2019O-methylated uridine (Um32) at position 32 in tRNA",
     "function_description_source": "uniprot",
     "gene_category": "Stress response and adaptation",
     "gene_name": "trmJ",
     "gene_name_source": "uniprot",
-    "gene_summary": "trmJ :: RNA methyltransferase, TrmH , group 1 family protein :: Catalyzes the formation of 2^O-methylated cytidine (Cm32) or 2^O-methylated uridine (Um32) at position 32 in tRNA",
+    "gene_summary": "trmJ :: RNA methyltransferase, TrmH , group 1 family protein :: Catalyzes the formation of 2\u2019O-methylated cytidine (Cm32) or 2\u2019O-methylated uridine (Um32) at position 32 in tRNA",
     "gene_synonyms": [
       "PMN2A_RS06645",
       "PMN2A_0696"
@@ -146908,7 +146908,7 @@
       "[cyanorak] DNA polymerase I",
       "[ncbi] DNA polymerase I",
       "[eggnog] In addition to polymerase activity, this DNA polymerase exhibits 5'-3' exonuclease activity",
-      "[uniprot] In addition to polymerase activity, this DNA polymerase exhibits 3^-5^ and 5^-3^ exonuclease activity",
+      "[uniprot] In addition to polymerase activity, this DNA polymerase exhibits 3\u2019-5\u2019 and 5\u2019-3\u2019 exonuclease activity",
       "[protein_family] DNA polymerase type-A family",
       "[cyanorak_role] DNA replication, recombination, and repair",
       "[tigr_role] DNA metabolism / DNA replication, recombination, and repair",
@@ -146933,7 +146933,7 @@
     ],
     "bacteria_cog_og": "COG0258",
     "catalytic_activities": [
-      "Reaction=DNA(n) + a 2^-deoxyribonucleoside 5^-triphosphate = DNA(n+1) + diphosphate; Xref=Rhea:RHEA:22508, Rhea:RHEA-COMP:17339, Rhea:RHEA-COMP:17340, ChEBI:CHEBI:33019, ChEBI:CHEBI:61560, ChEBI:CHEBI:173112; EC=2.7.7.7; Evidence="
+      "Reaction=DNA(n) + a 2\u2019-deoxyribonucleoside 5\u2019-triphosphate = DNA(n+1) + diphosphate; Xref=Rhea:RHEA:22508, Rhea:RHEA-COMP:17339, Rhea:RHEA-COMP:17340, ChEBI:CHEBI:33019, ChEBI:CHEBI:61560, ChEBI:CHEBI:173112; EC=2.7.7.7; Evidence="
     ],
     "cluster_number": "CK_00001019",
     "cog_category": [
@@ -146990,12 +146990,12 @@
     ],
     "end": 1259867,
     "end_cyanorak": 1259867,
-    "function_description": "In addition to polymerase activity, this DNA polymerase exhibits 3^-5^ and 5^-3^ exonuclease activity",
+    "function_description": "In addition to polymerase activity, this DNA polymerase exhibits 3\u2019-5\u2019 and 5\u2019-3\u2019 exonuclease activity",
     "function_description_source": "uniprot",
     "gene_category": "Replication and repair",
     "gene_name": "polA",
     "gene_name_source": "cyanorak",
-    "gene_summary": "polA :: DNA polymerase I :: In addition to polymerase activity, this DNA polymerase exhibits 3^-5^ and 5^-3^ exonuclease activity",
+    "gene_summary": "polA :: DNA polymerase I :: In addition to polymerase activity, this DNA polymerase exhibits 3\u2019-5\u2019 and 5\u2019-3\u2019 exonuclease activity",
     "gene_synonyms": [
       "PMN2A_0748"
     ],
@@ -161033,7 +161033,7 @@
       "[cyanorak] 2-O-methyltransferase",
       "[ncbi] 16S rRNA (cytidine(1402)-2'-O)-methyltransferase",
       "[eggnog] Catalyzes the 2'-O-methylation of the ribose of cytidine 1402 (C1402) in 16S rRNA",
-      "[uniprot] Catalyzes the 2^-O-methylation of the ribose of cytidine 1402 (C1402) in 16S rRNA",
+      "[uniprot] Catalyzes the 2\u2019-O-methylation of the ribose of cytidine 1402 (C1402) in 16S rRNA",
       "[protein_family] Methyltransferase superfamily, RsmI family",
       "[cyanorak_role] Ribosomal proteins: synthesis and modification",
       "[tigr_role] Protein synthesis / tRNA and rRNA base modification",
@@ -161051,7 +161051,7 @@
     ],
     "bacteria_cog_og": "COG0313",
     "catalytic_activities": [
-      "Reaction=cytidine(1402) in 16S rRNA + S-adenosyl-L-methionine = 2^-O-methylcytidine(1402) in 16S rRNA + S-adenosyl-L-homocysteine + H(+); Xref=Rhea:RHEA:42924, Rhea:RHEA-COMP:10285, Rhea:RHEA-COMP:10286, ChEBI:CHEBI:15378, ChEBI:CHEBI:57856, ChEBI:CHEBI:59789, ChEBI:CHEBI:74495, ChEBI:CHEBI:82748; EC=2.1.1.198; Evidence="
+      "Reaction=cytidine(1402) in 16S rRNA + S-adenosyl-L-methionine = 2\u2019-O-methylcytidine(1402) in 16S rRNA + S-adenosyl-L-homocysteine + H(+); Xref=Rhea:RHEA:42924, Rhea:RHEA-COMP:10285, Rhea:RHEA-COMP:10286, ChEBI:CHEBI:15378, ChEBI:CHEBI:57856, ChEBI:CHEBI:59789, ChEBI:CHEBI:74495, ChEBI:CHEBI:82748; EC=2.1.1.198; Evidence="
     ],
     "cluster_number": "CK_00000590",
     "cog_category": [
@@ -161103,12 +161103,12 @@
     ],
     "end": 1316345,
     "end_cyanorak": 1316345,
-    "function_description": "Catalyzes the 2^-O-methylation of the ribose of cytidine 1402 (C1402) in 16S rRNA",
+    "function_description": "Catalyzes the 2\u2019-O-methylation of the ribose of cytidine 1402 (C1402) in 16S rRNA",
     "function_description_source": "uniprot",
     "gene_category": "Translation",
     "gene_name": "rsmI",
     "gene_name_source": "cyanorak",
-    "gene_summary": "rsmI :: 2-O-methyltransferase :: Catalyzes the 2^-O-methylation of the ribose of cytidine 1402 (C1402) in 16S rRNA",
+    "gene_summary": "rsmI :: 2-O-methyltransferase :: Catalyzes the 2\u2019-O-methylation of the ribose of cytidine 1402 (C1402) in 16S rRNA",
     "gene_synonyms": [
       "PMN2A_0812"
     ],
@@ -165401,7 +165401,7 @@
       "[cyanorak] diaminohydroxyphosphoribosylaminopyrimidine deaminase / 5-amino-6-(5-phosphoribosylamino)uracil reductase",
       "[ncbi] bifunctional diaminohydroxyphosphoribosylaminopyrimidine deaminase/5-amino-6-(5-phosphoribosylamino)uracil reductase RibD",
       "[eggnog] Converts 2,5-diamino-6-(ribosylamino)-4(3h)-pyrimidinone 5'-phosphate into 5-amino-6-(ribosylamino)-2,4(1h,3h)- pyrimidinedione 5'-phosphate",
-      "[uniprot] Converts 2,5-diamino-6-(ribosylamino)-4(3h)-pyrimidinone 5^-phosphate into 5-amino-6-(ribosylamino)-2,4(1h,3h)-pyrimidinedione 5^-phosphate",
+      "[uniprot] Converts 2,5-diamino-6-(ribosylamino)-4(3h)-pyrimidinone 5\u2019-phosphate into 5-amino-6-(ribosylamino)-2,4(1h,3h)-pyrimidinedione 5\u2019-phosphate",
       "[protein_family] HTP reductase family; Cytidine and deoxycytidylate deaminase family",
       "[cyanorak_role] Riboflavin, FMN and FAD",
       "[tigr_role] Biosynthesis of cofactors, prosthetic groups, and carriers / Riboflavin, FMN, and FAD",
@@ -165491,12 +165491,12 @@
     ],
     "end": 1339303,
     "end_cyanorak": 1339303,
-    "function_description": "Converts 2,5-diamino-6-(ribosylamino)-4(3h)-pyrimidinone 5^-phosphate into 5-amino-6-(ribosylamino)-2,4(1h,3h)-pyrimidinedione 5^-phosphate",
+    "function_description": "Converts 2,5-diamino-6-(ribosylamino)-4(3h)-pyrimidinone 5\u2019-phosphate into 5-amino-6-(ribosylamino)-2,4(1h,3h)-pyrimidinedione 5\u2019-phosphate",
     "function_description_source": "uniprot",
     "gene_category": "Coenzyme metabolism",
     "gene_name": "ribD",
     "gene_name_source": "cyanorak",
-    "gene_summary": "ribD :: diaminohydroxyphosphoribosylaminopyrimidine deaminase / 5-amino-6-(5-phosphoribosylamino)uracil reductase :: Converts 2,5-diamino-6-(ribosylamino)-4(3h)-pyrimidinone 5^-phosphate into 5-amino-6-(ribosylamino)-2,4(1h,3h)-pyrimidinedione 5^-phosphate",
+    "gene_summary": "ribD :: diaminohydroxyphosphoribosylaminopyrimidine deaminase / 5-amino-6-(5-phosphoribosylamino)uracil reductase :: Converts 2,5-diamino-6-(ribosylamino)-4(3h)-pyrimidinone 5\u2019-phosphate into 5-amino-6-(ribosylamino)-2,4(1h,3h)-pyrimidinedione 5\u2019-phosphate",
     "gene_synonyms": [
       "PMN2A_0831"
     ],
@@ -211575,7 +211575,7 @@
       "iJN678.folE"
     ],
     "catalytic_activities": [
-      "Reaction=GTP + H2O = 7,8-dihydroneopterin 3^-triphosphate + formate + H(+); Xref=Rhea:RHEA:17473, ChEBI:CHEBI:15377, ChEBI:CHEBI:15378, ChEBI:CHEBI:15740, ChEBI:CHEBI:37565, ChEBI:CHEBI:58462; EC=3.5.4.16; Evidence="
+      "Reaction=GTP + H2O = 7,8-dihydroneopterin 3\u2019-triphosphate + formate + H(+); Xref=Rhea:RHEA:17473, ChEBI:CHEBI:15377, ChEBI:CHEBI:15378, ChEBI:CHEBI:15740, ChEBI:CHEBI:37565, ChEBI:CHEBI:58462; EC=3.5.4.16; Evidence="
     ],
     "cluster_number": "CK_00048608",
     "cog_category": [
@@ -223764,7 +223764,7 @@
     ],
     "bacteria_cog_og": "COG0320",
     "catalytic_activities": [
-      "Reaction=[[Fe-S] cluster scaffold protein carrying a second [4Fe-4S](2+) cluster] + N(6)-octanoyl-L-lysyl-[protein] + 2 oxidized [2Fe-2S]-[ferredoxin] + 2 S-adenosyl-L-methionine + 4 H(+) = [[Fe-S] cluster scaffold protein] + N(6)-[(R)-dihydrolipoyl]-L-lysyl-[protein] + 4 Fe(3+) + 2 hydrogen sulfide + 2 5^-deoxyadenosine + 2 L-methionine + 2 reduced [2Fe-2S]-[ferredoxin]; Xref=Rhea:RHEA:16585, Rhea:RHEA-COMP:9928, Rhea:RHEA-COMP:10000, Rhea:RHEA-COMP:10001, Rhea:RHEA-COMP:10475, Rhea:RHEA-COMP:14568, Rhea:RHEA-COMP:14569, ChEBI:CHEBI:15378, ChEBI:CHEBI:17319, ChEBI:CHEBI:29034, ChEBI:CHEBI:29919, ChEBI:CHEBI:33722, ChEBI:CHEBI:33737, ChEBI:CHEBI:33738, ChEBI:CHEBI:57844, ChEBI:CHEBI:59789, ChEBI:CHEBI:78809, ChEBI:CHEBI:83100; EC=2.8.1.8; Evidence="
+      "Reaction=[[Fe-S] cluster scaffold protein carrying a second [4Fe-4S](2+) cluster] + N(6)-octanoyl-L-lysyl-[protein] + 2 oxidized [2Fe-2S]-[ferredoxin] + 2 S-adenosyl-L-methionine + 4 H(+) = [[Fe-S] cluster scaffold protein] + N(6)-[(R)-dihydrolipoyl]-L-lysyl-[protein] + 4 Fe(3+) + 2 hydrogen sulfide + 2 5\u2019-deoxyadenosine + 2 L-methionine + 2 reduced [2Fe-2S]-[ferredoxin]; Xref=Rhea:RHEA:16585, Rhea:RHEA-COMP:9928, Rhea:RHEA-COMP:10000, Rhea:RHEA-COMP:10001, Rhea:RHEA-COMP:10475, Rhea:RHEA-COMP:14568, Rhea:RHEA-COMP:14569, ChEBI:CHEBI:15378, ChEBI:CHEBI:17319, ChEBI:CHEBI:29034, ChEBI:CHEBI:29919, ChEBI:CHEBI:33722, ChEBI:CHEBI:33737, ChEBI:CHEBI:33738, ChEBI:CHEBI:57844, ChEBI:CHEBI:59789, ChEBI:CHEBI:78809, ChEBI:CHEBI:83100; EC=2.8.1.8; Evidence="
     ],
     "cluster_number": "CK_00008046",
     "cog_category": [
@@ -250562,7 +250562,7 @@
     ],
     "bacteria_cog_og": "COG0571",
     "catalytic_activities": [
-      "Reaction=Endonucleolytic cleavage to 5^-phosphomonoester.; EC=3.1.26.3; Evidence="
+      "Reaction=Endonucleolytic cleavage to 5\u2019-phosphomonoester.; EC=3.1.26.3; Evidence="
     ],
     "cluster_number": "CK_00000285",
     "cog_category": [
@@ -265551,7 +265551,7 @@
       "[cyanorak] dTDP-4-dehydrorhamnose 3,5-epimerase",
       "[ncbi] dTDP-4-dehydrorhamnose 3,5-epimerase",
       "[eggnog] Catalyzes the epimerization of the C3' and C5'positions of dTDP-6-deoxy-D-xylo-4-hexulose, forming dTDP-6-deoxy-L-lyxo-4- hexulose",
-      "[uniprot] Catalyzes the epimerization of the C3^ and C5^positions of dTDP-6-deoxy-D-xylo-4-hexulose, forming dTDP-6-deoxy-L-lyxo-4-hexulose",
+      "[uniprot] Catalyzes the epimerization of the C3\u2019 and C5\u2019positions of dTDP-6-deoxy-D-xylo-4-hexulose, forming dTDP-6-deoxy-L-lyxo-4-hexulose",
       "[protein_family] DTDP-4-dehydrorhamnose 3,5-epimerase family",
       "[cyanorak_role] Surface polysaccharides and lipopolysaccharides",
       "[tigr_role] Cell envelope / Biosynthesis and degradation of surface polysaccharides and lipopolysaccharides",
@@ -265628,12 +265628,12 @@
     ],
     "end": 1742652,
     "end_cyanorak": 1742652,
-    "function_description": "Catalyzes the epimerization of the C3^ and C5^positions of dTDP-6-deoxy-D-xylo-4-hexulose, forming dTDP-6-deoxy-L-lyxo-4-hexulose",
+    "function_description": "Catalyzes the epimerization of the C3\u2019 and C5\u2019positions of dTDP-6-deoxy-D-xylo-4-hexulose, forming dTDP-6-deoxy-L-lyxo-4-hexulose",
     "function_description_source": "uniprot",
     "gene_category": "Cell wall and membrane",
     "gene_name": "rfbC",
     "gene_name_source": "cyanorak",
-    "gene_summary": "rfbC :: dTDP-4-dehydrorhamnose 3,5-epimerase :: Catalyzes the epimerization of the C3^ and C5^positions of dTDP-6-deoxy-D-xylo-4-hexulose, forming dTDP-6-deoxy-L-lyxo-4-hexulose",
+    "gene_summary": "rfbC :: dTDP-4-dehydrorhamnose 3,5-epimerase :: Catalyzes the epimerization of the C3\u2019 and C5\u2019positions of dTDP-6-deoxy-D-xylo-4-hexulose, forming dTDP-6-deoxy-L-lyxo-4-hexulose",
     "gene_synonyms": [
       "PMN2A_1240"
     ],
@@ -267079,7 +267079,7 @@
     ],
     "bacteria_cog_og": "COG1466",
     "catalytic_activities": [
-      "Reaction=DNA(n) + a 2^-deoxyribonucleoside 5^-triphosphate = DNA(n+1) + diphosphate; Xref=Rhea:RHEA:22508, Rhea:RHEA-COMP:17339, Rhea:RHEA-COMP:17340, ChEBI:CHEBI:33019, ChEBI:CHEBI:61560, ChEBI:CHEBI:173112; EC=2.7.7.7; Evidence="
+      "Reaction=DNA(n) + a 2\u2019-deoxyribonucleoside 5\u2019-triphosphate = DNA(n+1) + diphosphate; Xref=Rhea:RHEA:22508, Rhea:RHEA-COMP:17339, Rhea:RHEA-COMP:17340, ChEBI:CHEBI:33019, ChEBI:CHEBI:61560, ChEBI:CHEBI:173112; EC=2.7.7.7; Evidence="
     ],
     "cluster_number": "CK_00000321",
     "cog_category": [
@@ -270327,7 +270327,7 @@
       "[cyanorak] DNA polymerase III, gamma and tau subunits",
       "[ncbi] DNA polymerase III subunit gamma/tau",
       "[eggnog] DNA polymerase III is a complex, multichain enzyme responsible for most of the replicative synthesis in bacteria. This DNA polymerase also exhibits 3' to 5' exonuclease activity",
-      "[uniprot] DNA polymerase III is a complex, multichain enzyme responsible for most of the replicative synthesis in bacteria. This DNA polymerase also exhibits 3^ to 5^ exonuclease activity",
+      "[uniprot] DNA polymerase III is a complex, multichain enzyme responsible for most of the replicative synthesis in bacteria. This DNA polymerase also exhibits 3\u2019 to 5\u2019 exonuclease activity",
       "[protein_family] DnaX/STICHEL family",
       "[cyanorak_role] DNA replication, recombination, and repair",
       "[tigr_role] DNA metabolism / DNA replication, recombination, and repair",
@@ -270353,7 +270353,7 @@
     ],
     "bacteria_cog_og": "COG2812",
     "catalytic_activities": [
-      "Reaction=DNA(n) + a 2^-deoxyribonucleoside 5^-triphosphate = DNA(n+1) + diphosphate; Xref=Rhea:RHEA:22508, Rhea:RHEA-COMP:17339, Rhea:RHEA-COMP:17340, ChEBI:CHEBI:33019, ChEBI:CHEBI:61560, ChEBI:CHEBI:173112; EC=2.7.7.7; Evidence="
+      "Reaction=DNA(n) + a 2\u2019-deoxyribonucleoside 5\u2019-triphosphate = DNA(n+1) + diphosphate; Xref=Rhea:RHEA:22508, Rhea:RHEA-COMP:17339, Rhea:RHEA-COMP:17340, ChEBI:CHEBI:33019, ChEBI:CHEBI:61560, ChEBI:CHEBI:173112; EC=2.7.7.7; Evidence="
     ],
     "cluster_number": "CK_00000326",
     "cog_category": [
@@ -270402,12 +270402,12 @@
     ],
     "end": 1764215,
     "end_cyanorak": 1764215,
-    "function_description": "DNA polymerase III is a complex, multichain enzyme responsible for most of the replicative synthesis in bacteria. This DNA polymerase also exhibits 3^ to 5^ exonuclease activity",
+    "function_description": "DNA polymerase III is a complex, multichain enzyme responsible for most of the replicative synthesis in bacteria. This DNA polymerase also exhibits 3\u2019 to 5\u2019 exonuclease activity",
     "function_description_source": "uniprot",
     "gene_category": "Replication and repair",
     "gene_name": "dnaX",
     "gene_name_source": "cyanorak",
-    "gene_summary": "dnaX :: DNA polymerase III, gamma and tau subunits :: DNA polymerase III is a complex, multichain enzyme responsible for most of the replicative synthesis in bacteria. This DNA polymerase also exhibits 3^ to 5^ exonuclease activity",
+    "gene_summary": "dnaX :: DNA polymerase III, gamma and tau subunits :: DNA polymerase III is a complex, multichain enzyme responsible for most of the replicative synthesis in bacteria. This DNA polymerase also exhibits 3\u2019 to 5\u2019 exonuclease activity",
     "gene_synonyms": [
       "PMN2A_RS09565",
       "PMN2A_1256"
@@ -274540,7 +274540,7 @@
       "[cyanorak] replicative DNA helicase",
       "[ncbi] replicative DNA helicase",
       "[eggnog] Participates in initiation and elongation during chromosome replication",
-      "[uniprot] The main replicative DNA helicase, it participates in initiation and elongation during chromosome replication. Travels ahead of the DNA replisome, separating dsDNA into templates for DNA synthesis. A processive ATP-dependent 5^-3^ DNA helicase it has DNA-dependent ATPase activity",
+      "[uniprot] The main replicative DNA helicase, it participates in initiation and elongation during chromosome replication. Travels ahead of the DNA replisome, separating dsDNA into templates for DNA synthesis. A processive ATP-dependent 5\u2019-3\u2019 DNA helicase it has DNA-dependent ATPase activity",
       "[protein_family] Helicase family, DnaB subfamily",
       "[cyanorak_role] DNA replication, recombination, and repair",
       "[tigr_role] DNA metabolism / DNA replication, recombination, and repair",
@@ -274619,12 +274619,12 @@
     ],
     "end": 1780853,
     "end_cyanorak": 1780853,
-    "function_description": "The main replicative DNA helicase, it participates in initiation and elongation during chromosome replication. Travels ahead of the DNA replisome, separating dsDNA into templates for DNA synthesis. A processive ATP-dependent 5^-3^ DNA helicase it has DNA-dependent ATPase activity",
+    "function_description": "The main replicative DNA helicase, it participates in initiation and elongation during chromosome replication. Travels ahead of the DNA replisome, separating dsDNA into templates for DNA synthesis. A processive ATP-dependent 5\u2019-3\u2019 DNA helicase it has DNA-dependent ATPase activity",
     "function_description_source": "uniprot",
     "gene_category": "Replication and repair",
     "gene_name": "dnaB",
     "gene_name_source": "cyanorak",
-    "gene_summary": "dnaB :: replicative DNA helicase :: The main replicative DNA helicase, it participates in initiation and elongation during chromosome replication. Travels ahead of the DNA replisome, separating dsDNA into templates for DNA synthesis. A processive ATP-dependent 5^-3^ DNA helicase it has DNA-dependent ATPase activity",
+    "gene_summary": "dnaB :: replicative DNA helicase :: The main replicative DNA helicase, it participates in initiation and elongation during chromosome replication. Travels ahead of the DNA replisome, separating dsDNA into templates for DNA synthesis. A processive ATP-dependent 5\u2019-3\u2019 DNA helicase it has DNA-dependent ATPase activity",
     "gene_synonyms": [
       "PMN2A_1273"
     ],
@@ -288015,7 +288015,7 @@
       "[cyanorak] DNA polymerase III, beta subunit",
       "[ncbi] DNA polymerase III subunit beta",
       "[eggnog] Confers DNA tethering and processivity to DNA polymerases and other proteins. Acts as a clamp, forming a ring around DNA (a reaction catalyzed by the clamp-loading complex) which diffuses in an ATP-independent manner freely and bidirectionally along dsDNA. Initially characterized for its ability to contact the catalytic subunit of DNA polymerase III (Pol III), a complex, multichain enzyme responsible for most of the replicative synthesis in bacteria",
-      "[uniprot] Confers DNA tethering and processivity to DNA polymerases and other proteins. Acts as a clamp, forming a ring around DNA (a reaction catalyzed by the clamp-loading complex) which diffuses in an ATP-independent manner freely and bidirectionally along dsDNA. Initially characterized for its ability to contact the catalytic subunit of DNA polymerase III (Pol III), a complex, multichain enzyme responsible for most of the replicative synthesis in bacteria; Pol III exhibits 3^-5^ exonuclease proofreading activity. The beta chain is required for initiation of replication as well as for processivity of DNA replication",
+      "[uniprot] Confers DNA tethering and processivity to DNA polymerases and other proteins. Acts as a clamp, forming a ring around DNA (a reaction catalyzed by the clamp-loading complex) which diffuses in an ATP-independent manner freely and bidirectionally along dsDNA. Initially characterized for its ability to contact the catalytic subunit of DNA polymerase III (Pol III), a complex, multichain enzyme responsible for most of the replicative synthesis in bacteria; Pol III exhibits 3\u2019-5\u2019 exonuclease proofreading activity. The beta chain is required for initiation of replication as well as for processivity of DNA replication",
       "[protein_family] Beta sliding clamp family",
       "[cyanorak_role] DNA replication, recombination, and repair",
       "[tigr_role] DNA metabolism / DNA replication, recombination, and repair",
@@ -288083,12 +288083,12 @@
     ],
     "end": 1349,
     "end_cyanorak": 1349,
-    "function_description": "Confers DNA tethering and processivity to DNA polymerases and other proteins. Acts as a clamp, forming a ring around DNA (a reaction catalyzed by the clamp-loading complex) which diffuses in an ATP-independent manner freely and bidirectionally along dsDNA. Initially characterized for its ability to contact the catalytic subunit of DNA polymerase III (Pol III), a complex, multichain enzyme responsible for most of the replicative synthesis in bacteria; Pol III exhibits 3^-5^ exonuclease proofreading activity. The beta chain is required for initiation of replication as well as for processivity of DNA replication",
+    "function_description": "Confers DNA tethering and processivity to DNA polymerases and other proteins. Acts as a clamp, forming a ring around DNA (a reaction catalyzed by the clamp-loading complex) which diffuses in an ATP-independent manner freely and bidirectionally along dsDNA. Initially characterized for its ability to contact the catalytic subunit of DNA polymerase III (Pol III), a complex, multichain enzyme responsible for most of the replicative synthesis in bacteria; Pol III exhibits 3\u2019-5\u2019 exonuclease proofreading activity. The beta chain is required for initiation of replication as well as for processivity of DNA replication",
     "function_description_source": "uniprot",
     "gene_category": "Replication and repair",
     "gene_name": "dnaN",
     "gene_name_source": "cyanorak",
-    "gene_summary": "dnaN :: DNA polymerase III, beta subunit :: Confers DNA tethering and processivity to DNA polymerases and other proteins. Acts as a clamp, forming a ring around DNA (a reaction catalyzed by the clamp-loading complex) which diffuses in an ATP-independent manner freely and bidirectionally along dsDNA. Initially characterized for its ability to contact the catalytic subunit of DNA polymerase III (Pol III), a complex, multichain enzyme responsible for most of the replicative synthesis in bacteria; Pol III exhibits 3^-5^ exonuclease proofreading activity. The beta chain is required for initiation of replication as well as for processivity of DNA replication",
+    "gene_summary": "dnaN :: DNA polymerase III, beta subunit :: Confers DNA tethering and processivity to DNA polymerases and other proteins. Acts as a clamp, forming a ring around DNA (a reaction catalyzed by the clamp-loading complex) which diffuses in an ATP-independent manner freely and bidirectionally along dsDNA. Initially characterized for its ability to contact the catalytic subunit of DNA polymerase III (Pol III), a complex, multichain enzyme responsible for most of the replicative synthesis in bacteria; Pol III exhibits 3\u2019-5\u2019 exonuclease proofreading activity. The beta chain is required for initiation of replication as well as for processivity of DNA replication",
     "gene_synonyms": [
       "PMN2A_1328"
     ],
@@ -312524,7 +312524,7 @@
     ],
     "bacteria_cog_og": "COG1521",
     "catalytic_activities": [
-      "Reaction=(R)-pantothenate + ATP = (R)-4^-phosphopantothenate + ADP + H(+); Xref=Rhea:RHEA:16373, ChEBI:CHEBI:10986, ChEBI:CHEBI:15378, ChEBI:CHEBI:29032, ChEBI:CHEBI:30616, ChEBI:CHEBI:456216; EC=2.7.1.33; Evidence="
+      "Reaction=(R)-pantothenate + ATP = (R)-4\u2019-phosphopantothenate + ADP + H(+); Xref=Rhea:RHEA:16373, ChEBI:CHEBI:10986, ChEBI:CHEBI:15378, ChEBI:CHEBI:29032, ChEBI:CHEBI:30616, ChEBI:CHEBI:456216; EC=2.7.1.33; Evidence="
     ],
     "cluster_number": "CK_00001148",
     "cog_category": [
@@ -312748,7 +312748,7 @@
       "[cyanorak] phosphoadenylyl-sulfate reductase",
       "[ncbi] phosphoadenylyl-sulfate reductase",
       "[eggnog] Belongs to the PAPS reductase family. CysH subfamily",
-      "[uniprot] Catalyzes the formation of sulfite from phosphoadenosine 5^-phosphosulfate (PAPS) using thioredoxin as an electron donor",
+      "[uniprot] Catalyzes the formation of sulfite from phosphoadenosine 5\u2019-phosphosulfate (PAPS) using thioredoxin as an electron donor",
       "[protein_family] PAPS reductase family, CysH subfamily",
       "[cyanorak_role] Sulfur metabolism",
       "[tigr_role] Central intermediary metabolism / Sulfur metabolism",
@@ -312771,7 +312771,7 @@
     ],
     "bacteria_cog_og": "COG0175",
     "catalytic_activities": [
-      "Reaction=[thioredoxin]-disulfide + sulfite + adenosine 3^,5^-bisphosphate + 2 H(+) = [thioredoxin]-dithiol + 3^-phosphoadenylyl sulfate; Xref=Rhea:RHEA:11724, Rhea:RHEA-COMP:10698, Rhea:RHEA-COMP:10700, ChEBI:CHEBI:15378, ChEBI:CHEBI:17359, ChEBI:CHEBI:29950, ChEBI:CHEBI:50058, ChEBI:CHEBI:58339, ChEBI:CHEBI:58343; EC=1.8.4.8; Evidence="
+      "Reaction=[thioredoxin]-disulfide + sulfite + adenosine 3\u2019,5\u2019-bisphosphate + 2 H(+) = [thioredoxin]-dithiol + 3\u2019-phosphoadenylyl sulfate; Xref=Rhea:RHEA:11724, Rhea:RHEA-COMP:10698, Rhea:RHEA-COMP:10700, ChEBI:CHEBI:15378, ChEBI:CHEBI:17359, ChEBI:CHEBI:29950, ChEBI:CHEBI:50058, ChEBI:CHEBI:58339, ChEBI:CHEBI:58343; EC=1.8.4.8; Evidence="
     ],
     "cluster_number": "CK_00001149",
     "cog_category": [
@@ -312830,12 +312830,12 @@
     ],
     "end": 126631,
     "end_cyanorak": 126631,
-    "function_description": "Catalyzes the formation of sulfite from phosphoadenosine 5^-phosphosulfate (PAPS) using thioredoxin as an electron donor",
+    "function_description": "Catalyzes the formation of sulfite from phosphoadenosine 5\u2019-phosphosulfate (PAPS) using thioredoxin as an electron donor",
     "function_description_source": "uniprot",
     "gene_category": "Central intermediary metabolism",
     "gene_name": "cysH",
     "gene_name_source": "cyanorak",
-    "gene_summary": "cysH :: phosphoadenylyl-sulfate reductase :: Catalyzes the formation of sulfite from phosphoadenosine 5^-phosphosulfate (PAPS) using thioredoxin as an electron donor",
+    "gene_summary": "cysH :: phosphoadenylyl-sulfate reductase :: Catalyzes the formation of sulfite from phosphoadenosine 5\u2019-phosphosulfate (PAPS) using thioredoxin as an electron donor",
     "gene_synonyms": [
       "PMN2A_RS00615",
       "PMN2A_1445"
@@ -315713,7 +315713,7 @@
     ],
     "bacteria_cog_og": "COG1570",
     "catalytic_activities": [
-      "Reaction=Exonucleolytic cleavage in either 5^- to 3^- or 3^- to 5^-direction to yield nucleoside 5^-phosphates.; EC=3.1.11.6; Evidence="
+      "Reaction=Exonucleolytic cleavage in either 5\u2019- to 3\u2019- or 3\u2019- to 5\u2019-direction to yield nucleoside 5\u2019-phosphates.; EC=3.1.11.6; Evidence="
     ],
     "cluster_number": "CK_00001316",
     "cog_category": [
@@ -318597,7 +318597,7 @@
     ],
     "bacteria_cog_og": "COG0720",
     "catalytic_activities": [
-      "Reaction=7,8-dihydroneopterin 3^-triphosphate + H2O = 6-carboxy-5,6,7,8-tetrahydropterin + triphosphate + acetaldehyde + 2 H(+); Xref=Rhea:RHEA:27966, ChEBI:CHEBI:15343, ChEBI:CHEBI:15377, ChEBI:CHEBI:15378, ChEBI:CHEBI:18036, ChEBI:CHEBI:58462, ChEBI:CHEBI:61032; EC=4.1.2.50; Evidence="
+      "Reaction=7,8-dihydroneopterin 3\u2019-triphosphate + H2O = 6-carboxy-5,6,7,8-tetrahydropterin + triphosphate + acetaldehyde + 2 H(+); Xref=Rhea:RHEA:27966, ChEBI:CHEBI:15343, ChEBI:CHEBI:15377, ChEBI:CHEBI:15378, ChEBI:CHEBI:18036, ChEBI:CHEBI:58462, ChEBI:CHEBI:61032; EC=4.1.2.50; Evidence="
     ],
     "cluster_number": "CK_00000201",
     "cog_category": [
@@ -320512,7 +320512,7 @@
     ],
     "bacteria_cog_og": "COG3349",
     "catalytic_activities": [
-      "Reaction=9,9^-di-cis-zeta-carotene + 2 a quinone = 7,7^,9,9^-tetra-cis-lycopene + 2 a quinol; Xref=Rhea:RHEA:30955, ChEBI:CHEBI:24646, ChEBI:CHEBI:48716, ChEBI:CHEBI:62466, ChEBI:CHEBI:132124; EC=1.3.5.6; Evidence="
+      "Reaction=9,9\u2019-di-cis-zeta-carotene + 2 a quinone = 7,7\u2019,9,9\u2019-tetra-cis-lycopene + 2 a quinol; Xref=Rhea:RHEA:30955, ChEBI:CHEBI:24646, ChEBI:CHEBI:48716, ChEBI:CHEBI:62466, ChEBI:CHEBI:132124; EC=1.3.5.6; Evidence="
     ],
     "cluster_number": "CK_00000208",
     "cog_category": [
@@ -324359,7 +324359,7 @@
       "[cyanorak] DNA repair protein Sms/RadA",
       "[ncbi] DNA repair protein RadA",
       "[eggnog] DNA-dependent ATPase involved in processing of recombination intermediates, plays a role in repairing DNA breaks. Stimulates the branch migration of RecA-mediated strand transfer reactions, allowing the 3' invading strand to extend heteroduplex DNA faster. Binds ssDNA in the presence of ADP but not other nucleotides, has ATPase activity that is stimulated by ssDNA and various branched DNA structures, but inhibited by SSB. Does not have RecA's homology-searching function",
-      "[uniprot] DNA-dependent ATPase involved in processing of recombination intermediates, plays a role in repairing DNA breaks. Stimulates the branch migration of RecA-mediated strand transfer reactions, allowing the 3^ invading strand to extend heteroduplex DNA faster. Binds ssDNA in the presence of ADP but not other nucleotides, has ATPase activity that is stimulated by ssDNA and various branched DNA structures, but inhibited by SSB. Does not have RecA^s homology-searching function. ; FUNCTION: Plays a role in repairing double-strand DNA breaks, probably involving stabilizing or processing branched DNA or blocked replication forks",
+      "[uniprot] DNA-dependent ATPase involved in processing of recombination intermediates, plays a role in repairing DNA breaks. Stimulates the branch migration of RecA-mediated strand transfer reactions, allowing the 3\u2019 invading strand to extend heteroduplex DNA faster. Binds ssDNA in the presence of ADP but not other nucleotides, has ATPase activity that is stimulated by ssDNA and various branched DNA structures, but inhibited by SSB. Does not have RecA\u2019s homology-searching function. ; FUNCTION: Plays a role in repairing double-strand DNA breaks, probably involving stabilizing or processing branched DNA or blocked replication forks",
       "[protein_family] RecA family, RadA subfamily",
       "[cyanorak_role] DNA replication, recombination, and repair",
       "[tigr_role] DNA metabolism / DNA replication, recombination, and repair",
@@ -324430,12 +324430,12 @@
     ],
     "end": 174396,
     "end_cyanorak": 174396,
-    "function_description": "DNA-dependent ATPase involved in processing of recombination intermediates, plays a role in repairing DNA breaks. Stimulates the branch migration of RecA-mediated strand transfer reactions, allowing the 3^ invading strand to extend heteroduplex DNA faster. Binds ssDNA in the presence of ADP but not other nucleotides, has ATPase activity that is stimulated by ssDNA and various branched DNA structures, but inhibited by SSB. Does not have RecA^s homology-searching function. ; FUNCTION: Plays a role in repairing double-strand DNA breaks, probably involving stabilizing or processing branched DNA or blocked replication forks",
+    "function_description": "DNA-dependent ATPase involved in processing of recombination intermediates, plays a role in repairing DNA breaks. Stimulates the branch migration of RecA-mediated strand transfer reactions, allowing the 3\u2019 invading strand to extend heteroduplex DNA faster. Binds ssDNA in the presence of ADP but not other nucleotides, has ATPase activity that is stimulated by ssDNA and various branched DNA structures, but inhibited by SSB. Does not have RecA\u2019s homology-searching function. ; FUNCTION: Plays a role in repairing double-strand DNA breaks, probably involving stabilizing or processing branched DNA or blocked replication forks",
     "function_description_source": "uniprot",
     "gene_category": "Replication and repair",
     "gene_name": "radA",
     "gene_name_source": "cyanorak",
-    "gene_summary": "radA :: DNA repair protein Sms/RadA :: DNA-dependent ATPase involved in processing of recombination intermediates, plays a role in repairing DNA breaks. Stimulates the branch migration of RecA-mediated strand transfer reactions, allowing the 3^ invading strand to extend heteroduplex DNA faster. Binds ssDNA in the presence of ADP but not other nucleotides, has ATPase activity that is stimulated by ssDNA and various branched DNA structures, but inhibited by SSB. Does not have RecA^s homology-searching function. ; FUNCTION: Plays a role in repairing double-strand DNA breaks, probably involving stabilizing or processing branched DNA or blocked replication forks",
+    "gene_summary": "radA :: DNA repair protein Sms/RadA :: DNA-dependent ATPase involved in processing of recombination intermediates, plays a role in repairing DNA breaks. Stimulates the branch migration of RecA-mediated strand transfer reactions, allowing the 3\u2019 invading strand to extend heteroduplex DNA faster. Binds ssDNA in the presence of ADP but not other nucleotides, has ATPase activity that is stimulated by ssDNA and various branched DNA structures, but inhibited by SSB. Does not have RecA\u2019s homology-searching function. ; FUNCTION: Plays a role in repairing double-strand DNA breaks, probably involving stabilizing or processing branched DNA or blocked replication forks",
     "gene_synonyms": [
       "PMN2A_1499"
     ],
@@ -327062,7 +327062,7 @@
       "[cyanorak] phytoene dehydrogenase",
       "[ncbi] 15-cis-phytoene desaturase",
       "[eggnog] Phytoene desaturase",
-      "[uniprot] This enzyme converts phytoene into zeta-carotene via the intermediary of phytofluene by the symmetrical introduction of two double bonds at the C-11 and C-11^ positions of phytoene",
+      "[uniprot] This enzyme converts phytoene into zeta-carotene via the intermediary of phytofluene by the symmetrical introduction of two double bonds at the C-11 and C-11\u2019 positions of phytoene",
       "[protein_family] Carotenoid/retinoid oxidoreductase family",
       "[cyanorak_role] Carotenoids",
       "[tigr_role] Biosynthesis of cofactors, prosthetic groups, and carriers / Other",
@@ -327143,7 +327143,7 @@
     ],
     "end": 184366,
     "end_cyanorak": 184366,
-    "function_description": "This enzyme converts phytoene into zeta-carotene via the intermediary of phytofluene by the symmetrical introduction of two double bonds at the C-11 and C-11^ positions of phytoene",
+    "function_description": "This enzyme converts phytoene into zeta-carotene via the intermediary of phytofluene by the symmetrical introduction of two double bonds at the C-11 and C-11\u2019 positions of phytoene",
     "function_description_source": "uniprot",
     "gene_category": "Coenzyme metabolism",
     "gene_name": "crtP",
@@ -327151,7 +327151,7 @@
     "gene_name_synonyms": [
       "pds"
     ],
-    "gene_summary": "crtP :: phytoene dehydrogenase :: This enzyme converts phytoene into zeta-carotene via the intermediary of phytofluene by the symmetrical introduction of two double bonds at the C-11 and C-11^ positions of phytoene",
+    "gene_summary": "crtP :: phytoene dehydrogenase :: This enzyme converts phytoene into zeta-carotene via the intermediary of phytofluene by the symmetrical introduction of two double bonds at the C-11 and C-11\u2019 positions of phytoene",
     "gene_synonyms": [
       "pds",
       "PMN2A_1510"
@@ -333127,7 +333127,7 @@
     ],
     "bacteria_cog_og": "COG0529",
     "catalytic_activities": [
-      "Reaction=adenosine 5^-phosphosulfate + ATP = 3^-phosphoadenylyl sulfate + ADP + H(+); Xref=Rhea:RHEA:24152, ChEBI:CHEBI:15378, ChEBI:CHEBI:30616, ChEBI:CHEBI:58243, ChEBI:CHEBI:58339, ChEBI:CHEBI:456216; EC=2.7.1.25; Evidence="
+      "Reaction=adenosine 5\u2019-phosphosulfate + ATP = 3\u2019-phosphoadenylyl sulfate + ADP + H(+); Xref=Rhea:RHEA:24152, ChEBI:CHEBI:15378, ChEBI:CHEBI:30616, ChEBI:CHEBI:58243, ChEBI:CHEBI:58339, ChEBI:CHEBI:456216; EC=2.7.1.25; Evidence="
     ],
     "cluster_number": "CK_00000454",
     "cog_category": [
@@ -339962,7 +339962,7 @@
       "[cyanorak] bifunctional GTP diphosphokinase / guanosine-3',5'-bis(diphosphate) 3'-diphosphatase",
       "[ncbi] RelA/SpoT family protein",
       "[eggnog] In eubacteria ppGpp (guanosine 3'-diphosphate 5-' diphosphate) is a mediator of the stringent response that coordinates a variety of cellular activities in response to changes in nutritional abundance",
-      "[uniprot] In eubacteria ppGpp (guanosine 3^-diphosphate 5^-diphosphate) is a mediator of the stringent response that coordinates a variety of cellular activities in response to changes in nutritional abundance",
+      "[uniprot] In eubacteria ppGpp (guanosine 3\u2019-diphosphate 5\u2019-diphosphate) is a mediator of the stringent response that coordinates a variety of cellular activities in response to changes in nutritional abundance",
       "[protein_family] RelA/spoT family",
       "[cyanorak_role] Trace metals, Other",
       "[cyanorak_role] Purine ribonucleotide biosynthesis",
@@ -340044,12 +340044,12 @@
     ],
     "end": 229187,
     "end_cyanorak": 229187,
-    "function_description": "In eubacteria ppGpp (guanosine 3^-diphosphate 5^-diphosphate) is a mediator of the stringent response that coordinates a variety of cellular activities in response to changes in nutritional abundance",
+    "function_description": "In eubacteria ppGpp (guanosine 3\u2019-diphosphate 5\u2019-diphosphate) is a mediator of the stringent response that coordinates a variety of cellular activities in response to changes in nutritional abundance",
     "function_description_source": "uniprot",
     "gene_category": "Stress response and adaptation",
     "gene_name": "spoT",
     "gene_name_source": "cyanorak",
-    "gene_summary": "spoT :: bifunctional GTP diphosphokinase / guanosine-3',5'-bis(diphosphate) 3'-diphosphatase :: In eubacteria ppGpp (guanosine 3^-diphosphate 5^-diphosphate) is a mediator of the stringent response that coordinates a variety of cellular activities in response to changes in nutritional abundance",
+    "gene_summary": "spoT :: bifunctional GTP diphosphokinase / guanosine-3',5'-bis(diphosphate) 3'-diphosphatase :: In eubacteria ppGpp (guanosine 3\u2019-diphosphate 5\u2019-diphosphate) is a mediator of the stringent response that coordinates a variety of cellular activities in response to changes in nutritional abundance",
     "gene_synonyms": [
       "PMN2A_RS01185",
       "PMN2A_1558"
@@ -351136,7 +351136,7 @@
       "[cyanorak] phosphopantothenoylcysteine decarboxylase / phosphopantothenate--cysteine ligase",
       "[ncbi] bifunctional phosphopantothenoylcysteine decarboxylase/phosphopantothenate--cysteine ligase CoaBC",
       "[eggnog] Catalyzes two steps in the biosynthesis of coenzyme A. In the first step cysteine is conjugated to 4'-phosphopantothenate to form 4-phosphopantothenoylcysteine, in the latter compound is decarboxylated to form 4'-phosphopantotheine",
-      "[uniprot] Catalyzes two sequential steps in the biosynthesis of coenzyme A. In the first step cysteine is conjugated to 4^-phosphopantothenate to form 4-phosphopantothenoylcysteine. In the second step the latter compound is decarboxylated to form 4^-phosphopantotheine. ; FUNCTION: Catalyzes two steps in the biosynthesis of coenzyme A. In the first step cysteine is conjugated to 4^-phosphopantothenate to form 4-phosphopantothenoylcysteine, in the latter compound is decarboxylated to form 4^-phosphopantotheine",
+      "[uniprot] Catalyzes two sequential steps in the biosynthesis of coenzyme A. In the first step cysteine is conjugated to 4\u2019-phosphopantothenate to form 4-phosphopantothenoylcysteine. In the second step the latter compound is decarboxylated to form 4\u2019-phosphopantotheine. ; FUNCTION: Catalyzes two steps in the biosynthesis of coenzyme A. In the first step cysteine is conjugated to 4\u2019-phosphopantothenate to form 4-phosphopantothenoylcysteine, in the latter compound is decarboxylated to form 4\u2019-phosphopantotheine",
       "[protein_family] PPC synthetase family; HFCD (homo-oligomeric flavin containing Cys decarboxylase) superfamily",
       "[cyanorak_role] Pantothenate and coenzyme A",
       "[tigr_role] Biosynthesis of cofactors, prosthetic groups, and carriers / Pantothenate and coenzyme A",
@@ -351158,8 +351158,8 @@
     ],
     "bacteria_cog_og": "COG0452",
     "catalytic_activities": [
-      "Reaction=(R)-4^-phosphopantothenate + L-cysteine + CTP = N-[(R)-4-phosphopantothenoyl]-L-cysteine + CMP + diphosphate + H(+); Xref=Rhea:RHEA:19397, ChEBI:CHEBI:10986, ChEBI:CHEBI:15378, ChEBI:CHEBI:33019, ChEBI:CHEBI:35235, ChEBI:CHEBI:37563, ChEBI:CHEBI:59458, ChEBI:CHEBI:60377; EC=6.3.2.5; Evidence=",
-      "Reaction=N-[(R)-4-phosphopantothenoyl]-L-cysteine + H(+) = (R)-4^-phosphopantetheine + CO2; Xref=Rhea:RHEA:16793, ChEBI:CHEBI:15378, ChEBI:CHEBI:16526, ChEBI:CHEBI:59458, ChEBI:CHEBI:61723; EC=4.1.1.36; Evidence="
+      "Reaction=(R)-4\u2019-phosphopantothenate + L-cysteine + CTP = N-[(R)-4-phosphopantothenoyl]-L-cysteine + CMP + diphosphate + H(+); Xref=Rhea:RHEA:19397, ChEBI:CHEBI:10986, ChEBI:CHEBI:15378, ChEBI:CHEBI:33019, ChEBI:CHEBI:35235, ChEBI:CHEBI:37563, ChEBI:CHEBI:59458, ChEBI:CHEBI:60377; EC=6.3.2.5; Evidence=",
+      "Reaction=N-[(R)-4-phosphopantothenoyl]-L-cysteine + H(+) = (R)-4\u2019-phosphopantetheine + CO2; Xref=Rhea:RHEA:16793, ChEBI:CHEBI:15378, ChEBI:CHEBI:16526, ChEBI:CHEBI:59458, ChEBI:CHEBI:61723; EC=4.1.1.36; Evidence="
     ],
     "cluster_number": "CK_00000479",
     "cog_category": [
@@ -351214,12 +351214,12 @@
     ],
     "end": 271352,
     "end_cyanorak": 271352,
-    "function_description": "Catalyzes two sequential steps in the biosynthesis of coenzyme A. In the first step cysteine is conjugated to 4^-phosphopantothenate to form 4-phosphopantothenoylcysteine. In the second step the latter compound is decarboxylated to form 4^-phosphopantotheine. ; FUNCTION: Catalyzes two steps in the biosynthesis of coenzyme A. In the first step cysteine is conjugated to 4^-phosphopantothenate to form 4-phosphopantothenoylcysteine, in the latter compound is decarboxylated to form 4^-phosphopantotheine",
+    "function_description": "Catalyzes two sequential steps in the biosynthesis of coenzyme A. In the first step cysteine is conjugated to 4\u2019-phosphopantothenate to form 4-phosphopantothenoylcysteine. In the second step the latter compound is decarboxylated to form 4\u2019-phosphopantotheine. ; FUNCTION: Catalyzes two steps in the biosynthesis of coenzyme A. In the first step cysteine is conjugated to 4\u2019-phosphopantothenate to form 4-phosphopantothenoylcysteine, in the latter compound is decarboxylated to form 4\u2019-phosphopantotheine",
     "function_description_source": "uniprot",
     "gene_category": "Coenzyme metabolism",
     "gene_name": "coaBC",
     "gene_name_source": "cyanorak",
-    "gene_summary": "coaBC :: phosphopantothenoylcysteine decarboxylase / phosphopantothenate--cysteine ligase :: Catalyzes two sequential steps in the biosynthesis of coenzyme A. In the first step cysteine is conjugated to 4^-phosphopantothenate to form 4-phosphopantothenoylcysteine. In the second step the latter compound is decarboxylated to form 4^-phosphopantotheine. ; FUNCTION: Catalyzes two steps in the biosynthesis of coenzyme A. In the first step cysteine is conjugated to 4^-phosphopantothenate to form 4-phosphopantothenoylcysteine, in the latter compound is decarboxylated to form 4^-phosphopantotheine",
+    "gene_summary": "coaBC :: phosphopantothenoylcysteine decarboxylase / phosphopantothenate--cysteine ligase :: Catalyzes two sequential steps in the biosynthesis of coenzyme A. In the first step cysteine is conjugated to 4\u2019-phosphopantothenate to form 4-phosphopantothenoylcysteine. In the second step the latter compound is decarboxylated to form 4\u2019-phosphopantotheine. ; FUNCTION: Catalyzes two steps in the biosynthesis of coenzyme A. In the first step cysteine is conjugated to 4\u2019-phosphopantothenate to form 4-phosphopantothenoylcysteine, in the latter compound is decarboxylated to form 4\u2019-phosphopantotheine",
     "gene_synonyms": [
       "PMN2A_1598"
     ],
@@ -360384,7 +360384,7 @@
       "[cyanorak] queuine tRNA-ribosyltransferase",
       "[ncbi] tRNA guanosine(34) transglycosylase Tgt",
       "[eggnog] Catalyzes the base-exchange of a guanine (G) residue with the queuine precursor 7-aminomethyl-7-deazaguanine (PreQ1) at position 34 (anticodon wobble position) in tRNAs with GU(N) anticodons (tRNA-Asp, -Asn, -His and -Tyr). Catalysis occurs through a double-displacement mechanism. The nucleophile active site attacks the C1' of nucleotide 34 to detach the guanine base from the RNA, forming a covalent enzyme-RNA intermediate. The proton acceptor active site deprotonates the incoming PreQ1, allowing a nucleophilic attack on the C1' of the ribose to form the product. After dissociation, two additional enzymatic reactions on the tRNA convert PreQ1 to queuine (Q), resulting in the hypermodified nucleoside queuosine (7-(((4,5-cis-dihydroxy-2- cyclopenten-1-yl)amino)methyl)-7-deazaguanosine)",
-      "[uniprot] Catalyzes the base-exchange of a guanine (G) residue with the queuine precursor 7-aminomethyl-7-deazaguanine (PreQ1) at position 34 (anticodon wobble position) in tRNAs with GU(N) anticodons (tRNA-Asp, -Asn, -His and -Tyr). Catalysis occurs through a double-displacement mechanism. The nucleophile active site attacks the C1^ of nucleotide 34 to detach the guanine base from the RNA, forming a covalent enzyme-RNA intermediate. The proton acceptor active site deprotonates the incoming PreQ1, allowing a nucleophilic attack on the C1^ of the ribose to form the product. After dissociation, two additional enzymatic reactions on the tRNA convert PreQ1 to queuine (Q), resulting in the hypermodified nucleoside queuosine (7-(((4,5-cis-dihydroxy-2-cyclopenten-1-yl)amino)methyl)-7-deazaguanosine)",
+      "[uniprot] Catalyzes the base-exchange of a guanine (G) residue with the queuine precursor 7-aminomethyl-7-deazaguanine (PreQ1) at position 34 (anticodon wobble position) in tRNAs with GU(N) anticodons (tRNA-Asp, -Asn, -His and -Tyr). Catalysis occurs through a double-displacement mechanism. The nucleophile active site attacks the C1\u2019 of nucleotide 34 to detach the guanine base from the RNA, forming a covalent enzyme-RNA intermediate. The proton acceptor active site deprotonates the incoming PreQ1, allowing a nucleophilic attack on the C1\u2019 of the ribose to form the product. After dissociation, two additional enzymatic reactions on the tRNA convert PreQ1 to queuine (Q), resulting in the hypermodified nucleoside queuosine (7-(((4,5-cis-dihydroxy-2-cyclopenten-1-yl)amino)methyl)-7-deazaguanosine)",
       "[protein_family] Queuine tRNA-ribosyltransferase family",
       "[tigr_role] Protein synthesis / tRNA and rRNA base modification",
       "[cog] COG: INFORMATION STORAGE AND PROCESSING [J] Translation, ribosomal structure and biogenesis",
@@ -360446,12 +360446,12 @@
     ],
     "end": 307061,
     "end_cyanorak": 307061,
-    "function_description": "Catalyzes the base-exchange of a guanine (G) residue with the queuine precursor 7-aminomethyl-7-deazaguanine (PreQ1) at position 34 (anticodon wobble position) in tRNAs with GU(N) anticodons (tRNA-Asp, -Asn, -His and -Tyr). Catalysis occurs through a double-displacement mechanism. The nucleophile active site attacks the C1^ of nucleotide 34 to detach the guanine base from the RNA, forming a covalent enzyme-RNA intermediate. The proton acceptor active site deprotonates the incoming PreQ1, allowing a nucleophilic attack on the C1^ of the ribose to form the product. After dissociation, two additional enzymatic reactions on the tRNA convert PreQ1 to queuine (Q), resulting in the hypermodified nucleoside queuosine (7-(((4,5-cis-dihydroxy-2-cyclopenten-1-yl)amino)methyl)-7-deazaguanosine)",
+    "function_description": "Catalyzes the base-exchange of a guanine (G) residue with the queuine precursor 7-aminomethyl-7-deazaguanine (PreQ1) at position 34 (anticodon wobble position) in tRNAs with GU(N) anticodons (tRNA-Asp, -Asn, -His and -Tyr). Catalysis occurs through a double-displacement mechanism. The nucleophile active site attacks the C1\u2019 of nucleotide 34 to detach the guanine base from the RNA, forming a covalent enzyme-RNA intermediate. The proton acceptor active site deprotonates the incoming PreQ1, allowing a nucleophilic attack on the C1\u2019 of the ribose to form the product. After dissociation, two additional enzymatic reactions on the tRNA convert PreQ1 to queuine (Q), resulting in the hypermodified nucleoside queuosine (7-(((4,5-cis-dihydroxy-2-cyclopenten-1-yl)amino)methyl)-7-deazaguanosine)",
     "function_description_source": "uniprot",
     "gene_category": "Translation",
     "gene_name": "tgt",
     "gene_name_source": "cyanorak",
-    "gene_summary": "tgt :: queuine tRNA-ribosyltransferase :: Catalyzes the base-exchange of a guanine (G) residue with the queuine precursor 7-aminomethyl-7-deazaguanine (PreQ1) at position 34 (anticodon wobble position) in tRNAs with GU(N) anticodons (tRNA-Asp, -Asn, -His and -Tyr). Catalysis occurs through a double-displacement mechanism. The nucleophile active site attacks the C1^ of nucleotide 34 to detach the guanine base from the RNA, forming a covalent enzyme-RNA intermediate. The proton acceptor active site deprotonates the incoming PreQ1, allowing a nucleophilic attack on the C1^ of the ribose to form the product. After dissociation, two additional enzymatic reactions on the tRNA convert PreQ1 to queuine (Q), resulting in the hypermodified nucleoside queuosine (7-(((4,5-cis-dihydroxy-2-cyclopenten-1-yl)amino)methyl)-7-deazaguanosine)",
+    "gene_summary": "tgt :: queuine tRNA-ribosyltransferase :: Catalyzes the base-exchange of a guanine (G) residue with the queuine precursor 7-aminomethyl-7-deazaguanine (PreQ1) at position 34 (anticodon wobble position) in tRNAs with GU(N) anticodons (tRNA-Asp, -Asn, -His and -Tyr). Catalysis occurs through a double-displacement mechanism. The nucleophile active site attacks the C1\u2019 of nucleotide 34 to detach the guanine base from the RNA, forming a covalent enzyme-RNA intermediate. The proton acceptor active site deprotonates the incoming PreQ1, allowing a nucleophilic attack on the C1\u2019 of the ribose to form the product. After dissociation, two additional enzymatic reactions on the tRNA convert PreQ1 to queuine (Q), resulting in the hypermodified nucleoside queuosine (7-(((4,5-cis-dihydroxy-2-cyclopenten-1-yl)amino)methyl)-7-deazaguanosine)",
     "gene_synonyms": [
       "PMN2A_1637"
     ],
@@ -368820,7 +368820,7 @@
     "bacteria_cog_og": "COG0210",
     "catalytic_activities": [
       "Reaction=ATP + H2O = ADP + phosphate + H(+); Xref=Rhea:RHEA:13065, ChEBI:CHEBI:15377, ChEBI:CHEBI:15378, ChEBI:CHEBI:30616, ChEBI:CHEBI:43474, ChEBI:CHEBI:456216; EC=5.6.2.4; Evidence=",
-      "Reaction=Couples ATP hydrolysis with the unwinding of duplex DNA by translocating in the 3^-5^ direction.; EC=5.6.2.4; Evidence="
+      "Reaction=Couples ATP hydrolysis with the unwinding of duplex DNA by translocating in the 3\u2019-5\u2019 direction.; EC=5.6.2.4; Evidence="
     ],
     "cluster_number": "CK_00000116",
     "cog_category": [
@@ -381258,7 +381258,7 @@
       "[cyanorak] conserved hypothetical protein YlmE",
       "[ncbi] YggS family pyridoxal phosphate-dependent enzyme",
       "[eggnog] Pyridoxal 5'-phosphate (PLP)-binding protein, which is involved in PLP homeostasis",
-      "[uniprot] Pyridoxal 5^-phosphate (PLP)-binding protein, which is involved in PLP homeostasis",
+      "[uniprot] Pyridoxal 5\u2019-phosphate (PLP)-binding protein, which is involved in PLP homeostasis",
       "[protein_family] Pyridoxal phosphate-binding protein YggS/PROSC family",
       "[cyanorak_role] Other",
       "[tigr_role] Cellular processes / Other",
@@ -381314,12 +381314,12 @@
     ],
     "end": 396459,
     "end_cyanorak": 396459,
-    "function_description": "Pyridoxal 5^-phosphate (PLP)-binding protein, which is involved in PLP homeostasis",
+    "function_description": "Pyridoxal 5\u2019-phosphate (PLP)-binding protein, which is involved in PLP homeostasis",
     "function_description_source": "uniprot",
     "gene_category": "Cellular processes",
     "gene_name": "ylmE",
     "gene_name_source": "cyanorak",
-    "gene_summary": "ylmE :: conserved hypothetical protein YlmE :: Pyridoxal 5^-phosphate (PLP)-binding protein, which is involved in PLP homeostasis",
+    "gene_summary": "ylmE :: conserved hypothetical protein YlmE :: Pyridoxal 5\u2019-phosphate (PLP)-binding protein, which is involved in PLP homeostasis",
     "gene_synonyms": [
       "PMN2A_RS02105",
       "PMN2A_1729"
@@ -388068,7 +388068,7 @@
       "[cyanorak] tRNA guanosine-2'-O-methyltransferase",
       "[ncbi] tRNA (guanosine(18)-2'-O)-methyltransferase TrmH",
       "[eggnog] Catalyzes the 2'-O methylation of guanosine at position 18 in tRNA",
-      "[uniprot] Catalyzes the 2^-O methylation of guanosine at position 18 in tRNA",
+      "[uniprot] Catalyzes the 2\u2019-O methylation of guanosine at position 18 in tRNA",
       "[protein_family] Class IV-like SAM-binding methyltransferase superfamily, RNA methyltransferase TrmH family",
       "[cyanorak_role] tRNA and rRNA base modification",
       "[tigr_role] Protein synthesis / tRNA and rRNA base modification",
@@ -388089,7 +388089,7 @@
     ],
     "bacteria_cog_og": "COG0566",
     "catalytic_activities": [
-      "Reaction=guanosine(18) in tRNA + S-adenosyl-L-methionine = 2^-O-methylguanosine(18) in tRNA + S-adenosyl-L-homocysteine + H(+); Xref=Rhea:RHEA:20077, Rhea:RHEA-COMP:10190, Rhea:RHEA-COMP:10192, ChEBI:CHEBI:15378, ChEBI:CHEBI:57856, ChEBI:CHEBI:59789, ChEBI:CHEBI:74269, ChEBI:CHEBI:74445; EC=2.1.1.34; Evidence="
+      "Reaction=guanosine(18) in tRNA + S-adenosyl-L-methionine = 2\u2019-O-methylguanosine(18) in tRNA + S-adenosyl-L-homocysteine + H(+); Xref=Rhea:RHEA:20077, Rhea:RHEA-COMP:10190, Rhea:RHEA-COMP:10192, ChEBI:CHEBI:15378, ChEBI:CHEBI:57856, ChEBI:CHEBI:59789, ChEBI:CHEBI:74269, ChEBI:CHEBI:74445; EC=2.1.1.34; Evidence="
     ],
     "cluster_number": "CK_00000696",
     "cog_category": [
@@ -388143,12 +388143,12 @@
     ],
     "end": 423320,
     "end_cyanorak": 423320,
-    "function_description": "Catalyzes the 2^-O methylation of guanosine at position 18 in tRNA",
+    "function_description": "Catalyzes the 2\u2019-O methylation of guanosine at position 18 in tRNA",
     "function_description_source": "uniprot",
     "gene_category": "Translation",
     "gene_name": "trmH",
     "gene_name_source": "cyanorak",
-    "gene_summary": "trmH :: tRNA guanosine-2'-O-methyltransferase :: Catalyzes the 2^-O methylation of guanosine at position 18 in tRNA",
+    "gene_summary": "trmH :: tRNA guanosine-2'-O-methyltransferase :: Catalyzes the 2\u2019-O methylation of guanosine at position 18 in tRNA",
     "gene_synonyms": [
       "PMN2A_1756"
     ],
@@ -391181,7 +391181,7 @@
       "[cyanorak] DNA topoisomerase I, omega subunit",
       "[ncbi] type I DNA topoisomerase",
       "[eggnog] Releases the supercoiling and torsional tension of DNA, which is introduced during the DNA replication and transcription, by transiently cleaving and rejoining one strand of the DNA duplex. Introduces a single-strand break via transesterification at a target site in duplex DNA. The scissile phosphodiester is attacked by the catalytic tyrosine of the enzyme, resulting in the formation of a DNA-(5'-phosphotyrosyl)-enzyme intermediate and the expulsion of a 3'-OH DNA strand. The free DNA strand then undergoes passage around the unbroken strand, thus removing DNA supercoils. Finally, in the religation step, the DNA 3'-OH attacks the covalent intermediate to expel the active-site tyrosine and restore the DNA phosphodiester backbone",
-      "[uniprot] Releases the supercoiling and torsional tension of DNA, which is introduced during the DNA replication and transcription, by transiently cleaving and rejoining one strand of the DNA duplex. Introduces a single-strand break via transesterification at a target site in duplex DNA. The scissile phosphodiester is attacked by the catalytic tyrosine of the enzyme, resulting in the formation of a DNA-(5^-phosphotyrosyl)-enzyme intermediate and the expulsion of a 3^-OH DNA strand. The free DNA strand then undergoes passage around the unbroken strand, thus removing DNA supercoils. Finally, in the religation step, the DNA 3^-OH attacks the covalent intermediate to expel the active-site tyrosine and restore the DNA phosphodiester backbone",
+      "[uniprot] Releases the supercoiling and torsional tension of DNA, which is introduced during the DNA replication and transcription, by transiently cleaving and rejoining one strand of the DNA duplex. Introduces a single-strand break via transesterification at a target site in duplex DNA. The scissile phosphodiester is attacked by the catalytic tyrosine of the enzyme, resulting in the formation of a DNA-(5\u2019-phosphotyrosyl)-enzyme intermediate and the expulsion of a 3\u2019-OH DNA strand. The free DNA strand then undergoes passage around the unbroken strand, thus removing DNA supercoils. Finally, in the religation step, the DNA 3\u2019-OH attacks the covalent intermediate to expel the active-site tyrosine and restore the DNA phosphodiester backbone",
       "[protein_family] Type IA topoisomerase family",
       "[cyanorak_role] DNA replication, recombination, and repair",
       "[tigr_role] DNA metabolism / DNA replication, recombination, and repair",
@@ -391262,12 +391262,12 @@
     ],
     "end": 436350,
     "end_cyanorak": 436350,
-    "function_description": "Releases the supercoiling and torsional tension of DNA, which is introduced during the DNA replication and transcription, by transiently cleaving and rejoining one strand of the DNA duplex. Introduces a single-strand break via transesterification at a target site in duplex DNA. The scissile phosphodiester is attacked by the catalytic tyrosine of the enzyme, resulting in the formation of a DNA-(5^-phosphotyrosyl)-enzyme intermediate and the expulsion of a 3^-OH DNA strand. The free DNA strand then undergoes passage around the unbroken strand, thus removing DNA supercoils. Finally, in the religation step, the DNA 3^-OH attacks the covalent intermediate to expel the active-site tyrosine and restore the DNA phosphodiester backbone",
+    "function_description": "Releases the supercoiling and torsional tension of DNA, which is introduced during the DNA replication and transcription, by transiently cleaving and rejoining one strand of the DNA duplex. Introduces a single-strand break via transesterification at a target site in duplex DNA. The scissile phosphodiester is attacked by the catalytic tyrosine of the enzyme, resulting in the formation of a DNA-(5\u2019-phosphotyrosyl)-enzyme intermediate and the expulsion of a 3\u2019-OH DNA strand. The free DNA strand then undergoes passage around the unbroken strand, thus removing DNA supercoils. Finally, in the religation step, the DNA 3\u2019-OH attacks the covalent intermediate to expel the active-site tyrosine and restore the DNA phosphodiester backbone",
     "function_description_source": "uniprot",
     "gene_category": "Replication and repair",
     "gene_name": "topA",
     "gene_name_source": "cyanorak",
-    "gene_summary": "topA :: DNA topoisomerase I, omega subunit :: Releases the supercoiling and torsional tension of DNA, which is introduced during the DNA replication and transcription, by transiently cleaving and rejoining one strand of the DNA duplex. Introduces a single-strand break via transesterification at a target site in duplex DNA. The scissile phosphodiester is attacked by the catalytic tyrosine of the enzyme, resulting in the formation of a DNA-(5^-phosphotyrosyl)-enzyme intermediate and the expulsion of a 3^-OH DNA strand. The free DNA strand then undergoes passage around the unbroken strand, thus removing DNA supercoils. Finally, in the religation step, the DNA 3^-OH attacks the covalent intermediate to expel the active-site tyrosine and restore the DNA phosphodiester backbone",
+    "gene_summary": "topA :: DNA topoisomerase I, omega subunit :: Releases the supercoiling and torsional tension of DNA, which is introduced during the DNA replication and transcription, by transiently cleaving and rejoining one strand of the DNA duplex. Introduces a single-strand break via transesterification at a target site in duplex DNA. The scissile phosphodiester is attacked by the catalytic tyrosine of the enzyme, resulting in the formation of a DNA-(5\u2019-phosphotyrosyl)-enzyme intermediate and the expulsion of a 3\u2019-OH DNA strand. The free DNA strand then undergoes passage around the unbroken strand, thus removing DNA supercoils. Finally, in the religation step, the DNA 3\u2019-OH attacks the covalent intermediate to expel the active-site tyrosine and restore the DNA phosphodiester backbone",
     "gene_synonyms": [
       "PMN2A_1768"
     ],
@@ -405940,7 +405940,7 @@
     "bacteria_cog_og": "COG1198",
     "catalytic_activities": [
       "Reaction=ATP + H2O = ADP + phosphate + H(+); Xref=Rhea:RHEA:13065, ChEBI:CHEBI:15377, ChEBI:CHEBI:15378, ChEBI:CHEBI:30616, ChEBI:CHEBI:43474, ChEBI:CHEBI:456216; EC=5.6.2.4; Evidence=",
-      "Reaction=Couples ATP hydrolysis with the unwinding of duplex DNA by translocating in the 3^-5^ direction.; EC=5.6.2.4; Evidence="
+      "Reaction=Couples ATP hydrolysis with the unwinding of duplex DNA by translocating in the 3\u2019-5\u2019 direction.; EC=5.6.2.4; Evidence="
     ],
     "cluster_number": "CK_00000644",
     "cog_category": [
@@ -421249,7 +421249,7 @@
     "alternate_functional_descriptions": [
       "[cyanorak] beta-glycosyltransferase, family 2",
       "[ncbi] TIGR04283 family arsenosugar biosynthesis glycosyltransferase",
-      "[uniprot] Catalyzes the glycosylation of 4,4^-diaponeurosporenoate, i.e. the esterification of glucose at the C1^^ position with the carboxyl group of 4,4^-diaponeurosporenic acid, to form glycosyl-4,4^-diaponeurosporenoate. This is a step in the biosynthesis of staphyloxanthin, an orange pigment present in most staphylococci strains",
+      "[uniprot] Catalyzes the glycosylation of 4,4\u2019-diaponeurosporenoate, i.e. the esterification of glucose at the C1\u2019\u2019 position with the carboxyl group of 4,4\u2019-diaponeurosporenic acid, to form glycosyl-4,4\u2019-diaponeurosporenoate. This is a step in the biosynthesis of staphyloxanthin, an orange pigment present in most staphylococci strains",
       "[protein_family] Glycosyltransferase 2 family, CrtQ subfamily",
       "[cyanorak_role] Surface polysaccharides and lipopolysaccharides",
       "[tigr_role] Cell envelope / Biosynthesis and degradation of surface polysaccharides and lipopolysaccharides",
@@ -421319,12 +421319,12 @@
     ],
     "end": 549591,
     "end_cyanorak": 549591,
-    "function_description": "Catalyzes the glycosylation of 4,4^-diaponeurosporenoate, i.e. the esterification of glucose at the C1^^ position with the carboxyl group of 4,4^-diaponeurosporenic acid, to form glycosyl-4,4^-diaponeurosporenoate. This is a step in the biosynthesis of staphyloxanthin, an orange pigment present in most staphylococci strains",
+    "function_description": "Catalyzes the glycosylation of 4,4\u2019-diaponeurosporenoate, i.e. the esterification of glucose at the C1\u2019\u2019 position with the carboxyl group of 4,4\u2019-diaponeurosporenic acid, to form glycosyl-4,4\u2019-diaponeurosporenoate. This is a step in the biosynthesis of staphyloxanthin, an orange pigment present in most staphylococci strains",
     "function_description_source": "uniprot",
     "gene_category": "Cell wall and membrane",
     "gene_name": "PMN2A_RS02930",
     "gene_name_source": "ncbi",
-    "gene_summary": "PMN2A_RS02930 :: beta-glycosyltransferase, family 2 :: Catalyzes the glycosylation of 4,4^-diaponeurosporenoate, i.e. the esterification of glucose at the C1^^ position with the carboxyl group of 4,4^-diaponeurosporenic acid, to form glycosyl-4,4^-diaponeurosporenoate. This is a step in the biosynthesis of staphyloxanthin, an orange pigment present in most staphylococci strains",
+    "gene_summary": "PMN2A_RS02930 :: beta-glycosyltransferase, family 2 :: Catalyzes the glycosylation of 4,4\u2019-diaponeurosporenoate, i.e. the esterification of glucose at the C1\u2019\u2019 position with the carboxyl group of 4,4\u2019-diaponeurosporenic acid, to form glycosyl-4,4\u2019-diaponeurosporenoate. This is a step in the biosynthesis of staphyloxanthin, an orange pigment present in most staphylococci strains",
     "gene_synonyms": [
       "PMN2A_1893"
     ],

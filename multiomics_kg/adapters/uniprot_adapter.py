@@ -35,7 +35,7 @@ PROJECT_ROOT = SCRIPT_DIR.parent.parent
 
 def _clean_str(value: str) -> str:
     """Repo-wide string-property sanitiser (see CLAUDE.md)."""
-    return value.replace("'", "^").replace("|", "")
+    return value.replace("'", "\u2019").replace("|", "")
 
 
 def _clean_value(value):

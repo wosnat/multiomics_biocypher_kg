@@ -719,11 +719,11 @@ class Pathway:
             props = {}
             if PathwayNodeField.NAME.value in self.pathway_node_fields:
                 props[PathwayNodeField.NAME.value] = p.pathway_name.replace(
-                    "'", "^"
+                    "'", "\u2019"
                 )
 
             if PathwayNodeField.ORGANISM.value in self.pathway_node_fields:
-                props[PathwayNodeField.ORGANISM.value] = p.organism.replace("'","^") if p.organism else None
+                props[PathwayNodeField.ORGANISM.value] = p.organism.replace("'", "\u2019") if p.organism else None
 
             if PathwayNodeField.BIOKEEN_EMBEDDING.value in self.pathway_node_fields and self.pathway_id_to_biokeen_embedding.get(p.pathway_id) is not None:
                 props[PathwayNodeField.BIOKEEN_EMBEDDING.value] = [str(emb) for emb in self.pathway_id_to_biokeen_embedding[p.pathway_id]]
@@ -741,12 +741,12 @@ class Pathway:
             props = {}
             if PathwayNodeField.NAME.value in self.pathway_node_fields:
                 props[PathwayNodeField.NAME.value] = (
-                    p[1].split("-")[0].strip().replace("'", "^")
+                    p[1].split("-")[0].strip().replace("'", "\u2019")
                 )
 
             if PathwayNodeField.ORGANISM.value in self.pathway_node_fields:
                 props[PathwayNodeField.ORGANISM.value] = (
-                    self.kegg_pathway_abbv_organism_name_dict.get(p[0][:3]).replace("'", "^") if self.kegg_pathway_abbv_organism_name_dict.get(p[0][:3]) else None
+                    self.kegg_pathway_abbv_organism_name_dict.get(p[0][:3]).replace("'", "\u2019") if self.kegg_pathway_abbv_organism_name_dict.get(p[0][:3]) else None
                 )
             
             if PathwayNodeField.BIOKEEN_EMBEDDING.value in self.pathway_node_fields and self.pathway_id_to_biokeen_embedding.get(p[0]) is not None:

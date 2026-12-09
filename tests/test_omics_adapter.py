@@ -205,7 +205,7 @@ def test_growth_phase_sanitized(tmp_path):
 
     assert len(expression_edges) == 1
     _, _, _, _, props = expression_edges[0]
-    # clean_text strips | → "" and ' → "^"
+    # clean_text strips | → "" and ' → "’"
     assert "growth_phase" in props
     assert "|" not in props["growth_phase"]
     assert "'" not in props["growth_phase"]

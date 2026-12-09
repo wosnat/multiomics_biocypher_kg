@@ -37,7 +37,7 @@ def get_id(prefix: str, identifier: str, sep: str = ":") -> str:
 # Pre-built translation table — faster than chained .replace().
 _BIOCYPHER_SAFE_TRANSLATION = str.maketrans({
     "|": ",",  # pipe is the list-value separator in BioCypher CSV output
-    "'": "^",  # single quote wraps string values in BioCypher CSV output
+    "'": "\u2019",  # single quote wraps string values in BioCypher CSV output
 })
 
 

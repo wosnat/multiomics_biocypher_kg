@@ -32,7 +32,7 @@ logger = logging.getLogger(__name__)
 
 def _clean_str(value: str) -> str:
     """Strip BioCypher-breaking characters from a string property."""
-    return str(value).replace("'", "^").replace("|", "")
+    return str(value).replace("'", "\u2019").replace("|", "")
 
 
 class PublicationTopicsAdapter:

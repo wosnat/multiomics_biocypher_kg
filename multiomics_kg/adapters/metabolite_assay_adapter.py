@@ -88,7 +88,7 @@ def _clean_str(value) -> str:
         return ""
     if not isinstance(value, str):
         return str(value)
-    return value.replace("'", "^").replace("|", ",")
+    return value.replace("'", "\u2019").replace("|", ",")
 
 
 def _make_metabolite_assay_id(

@@ -36,7 +36,7 @@ _TYPE_OF_ROOT = {"Pathway modules": "pathway", "Signature modules": "signature"}
 
 
 def _clean_str(value: str) -> str:
-    return value.replace("'", "^").replace("|", "")
+    return value.replace("'", "\u2019").replace("|", "")
 
 
 def _ints(values: list[int]) -> list[str]:

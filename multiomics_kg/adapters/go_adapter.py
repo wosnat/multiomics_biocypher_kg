@@ -856,7 +856,7 @@ class GO:
                 ):
                     node_props[GONodeField.NAME.value] = (
                         self.go_ontology.name[go_term]
-                        .replace("'", "^")
+                        .replace("'", "\u2019")
                         .replace("|", "")
                     )
                 

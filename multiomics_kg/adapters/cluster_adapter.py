@@ -37,7 +37,7 @@ def _clean_str(value) -> str:
     """Sanitize string for BioCypher CSV output."""
     if not isinstance(value, str):
         return str(value) if value is not None else ""
-    return value.replace("'", "^").replace("|", ",")
+    return value.replace("'", "\u2019").replace("|", ",")
 
 
 # LLM extraction prompts instruct the model to write the literal string "N/A"

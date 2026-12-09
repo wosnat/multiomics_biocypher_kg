@@ -114,7 +114,7 @@ def _gene_node_id(locus_tag: str) -> str:
 
 def _clean_str(value: str) -> str:
     """Sanitize a string for Neo4j CSV import: replace single quotes and pipes."""
-    return value.replace("'", "^").replace("|", "")
+    return value.replace("'", "\u2019").replace("|", "")
 
 
 class GoAnnotationAdapter:
