@@ -52,6 +52,14 @@ tag with nothing logged.
 
 ## [Unreleased]
 
+### Added
+
+### Changed
+
+### Fixed
+
+## [0.1.0-alpha.10] - 2026-12-09
+
 ### Highlights
 
 - You can now ask which strains have a complete route for a function such as assimilatory
