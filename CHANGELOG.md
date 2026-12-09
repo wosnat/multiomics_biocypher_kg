@@ -145,6 +145,10 @@ tag with nothing logged.
 
 **Reference databases**
 
+- Expasy ENZYME refreshed to its 2026-12 release: 98 new EC numbers (8,405 → 8,503 entries).
+  One is carried by our genes: 1.2.8.1, pyruvate synthase (flavodoxin), which InterPro assigns to
+  10 pyruvate:ferredoxin (flavodoxin) oxidoreductase genes; those edges were dropped before because
+  Expasy did not list the number. No gene's EC numbers move under the new transfer map.
 - InterProScan rescan of all 118 strains with InterProScan 6 against InterPro 111.0 (was
   InterProScan 5 / InterPro 109.0), plus the Pfam reference rebuilt from Pfam 39.0 (it had stayed
   at a March 2026 release, so 272 Pfam nodes in alpha.9 were named only by their accession).
