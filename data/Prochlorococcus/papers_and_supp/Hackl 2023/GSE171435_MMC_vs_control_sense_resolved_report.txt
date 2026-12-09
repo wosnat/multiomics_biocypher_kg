@@ -4,32 +4,32 @@ name_col: gene
 id_columns: ['gene']
 
 Total rows with IDs: 2047
-Resolved: 2003 (97.9%)
-Unresolved: 44
+Resolved: 2015 (98.4%)
+Unresolved: 32
 
 Resolution method breakdown:
-  tier1:gene: 2003
-  unresolved: 44
+  tier1:gene: 2015
+  unresolved: 32
 
-Unresolved rows (44):
-  row 21: raw_id='MIT0604_00022'  reason=unresolved  [gene='MIT0604_00022']
+Unresolved rows (32):
   row 124: raw_id='MIT0604_00127'  reason=unresolved  [gene='MIT0604_00127']
-  row 143: raw_id='MIT0604_00146'  reason=unresolved  [gene='MIT0604_00146']
-  row 148: raw_id='MIT0604_00152'  reason=unresolved  [gene='MIT0604_00152']
-  row 276: raw_id='MIT0604_00281'  reason=unresolved  [gene='MIT0604_00281']
-  row 279: raw_id='MIT0604_00284'  reason=unresolved  [gene='MIT0604_00284']
+  row 374: raw_id='MIT0604_00388'  reason=unresolved  [gene='MIT0604_00388']
+  row 394: raw_id='MIT0604_00408'  reason=unresolved  [gene='MIT0604_00408']
+  row 401: raw_id='MIT0604_00415'  reason=unresolved  [gene='MIT0604_00415']
   row 402: raw_id='MIT0604_00416'  reason=unresolved  [gene='MIT0604_00416']
-  row 607: raw_id='MIT0604_00626'  reason=unresolved  [gene='MIT0604_00626']
-  row 625: raw_id='MIT0604_00644'  reason=unresolved  [gene='MIT0604_00644']
-  row 674: raw_id='MIT0604_00693'  reason=unresolved  [gene='MIT0604_00693']
-  row 741: raw_id='MIT0604_00761'  reason=unresolved  [gene='MIT0604_00761']
-  row 746: raw_id='MIT0604_00766'  reason=unresolved  [gene='MIT0604_00766']
-  row 1039: raw_id='MIT0604_01062'  reason=unresolved  [gene='MIT0604_01062']
-  row 1065: raw_id='MIT0604_01088'  reason=unresolved  [gene='MIT0604_01088']
-  row 1077: raw_id='MIT0604_01101'  reason=unresolved  [gene='MIT0604_01101']
-  row 1097: raw_id='MIT0604_01121'  reason=unresolved  [gene='MIT0604_01121']
-  row 1156: raw_id='MIT0604_01180'  reason=unresolved  [gene='MIT0604_01180']
-  row 1160: raw_id='MIT0604_01184'  reason=unresolved  [gene='MIT0604_01184']
-  row 1371: raw_id='MIT0604_01398'  reason=unresolved  [gene='MIT0604_01398']
-  row 1419: raw_id='MIT0604_01447'  reason=unresolved  [gene='MIT0604_01447']
-  ... (24 more)
+  row 410: raw_id='MIT0604_00424'  reason=unresolved  [gene='MIT0604_00424']
+  row 412: raw_id='MIT0604_00426'  reason=unresolved  [gene='MIT0604_00426']
+  row 617: raw_id='MIT0604_00636'  reason=unresolved  [gene='MIT0604_00636']
+  row 685: raw_id='MIT0604_00704'  reason=unresolved  [gene='MIT0604_00704']
+  row 712: raw_id='MIT0604_00732'  reason=unresolved  [gene='MIT0604_00732']
+  row 820: raw_id='MIT0604_00840'  reason=unresolved  [gene='MIT0604_00840']
+  row 923: raw_id='MIT0604_00943'  reason=unresolved  [gene='MIT0604_00943']
+  row 949: raw_id='MIT0604_00970'  reason=unresolved  [gene='MIT0604_00970']
+  row 1105: raw_id='MIT0604_01129'  reason=unresolved  [gene='MIT0604_01129']
+  row 1112: raw_id='MIT0604_01136'  reason=unresolved  [gene='MIT0604_01136']
+  row 1139: raw_id='MIT0604_01163'  reason=unresolved  [gene='MIT0604_01163']
+  row 1146: raw_id='MIT0604_01170'  reason=unresolved  [gene='MIT0604_01170']
+  row 1316: raw_id='MIT0604_01343'  reason=unresolved  [gene='MIT0604_01343']
+  row 1327: raw_id='MIT0604_01354'  reason=unresolved  [gene='MIT0604_01354']
+  row 1384: raw_id='MIT0604_01411'  reason=unresolved  [gene='MIT0604_01411']
+  ... (12 more)

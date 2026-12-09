@@ -25,10 +25,10 @@ DEFAULT_KEGG_DATA = PROJECT_ROOT / "cache" / "data" / "kegg" / "kegg_data.json"
 
 
 def _clean_str(value: str) -> str:
-    """Sanitize string for BioCypher CSV: replace single quotes → ^, strip pipes."""
+    """Sanitize string for BioCypher CSV: replace single quotes → ’ (U+2019), strip pipes."""
     if not isinstance(value, str):
         return value
-    return value.replace("'", "^").replace("|", "")
+    return value.replace("'", "\u2019").replace("|", "")
 
 
 def _drop_nulls(props: dict) -> dict:

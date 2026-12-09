@@ -74,6 +74,11 @@ tag with nothing logged.
 
 ### Breaking
 
+- Apostrophes and primes in text are stored as ’ (U+2019) instead of `^`: "5’-nucleotidase",
+  "the ocean’s most abundant". Applies to every string property (gene products and summaries,
+  ortholog-group descriptions, publication titles, ontology names). A `^` left in the graph is now
+  a real caret (NCBIfam restriction sites "GC^NGC", ChEBI names). Full-text search for a word with
+  an apostrophe must use ’.
 - UniProt is no longer a `curated` source: GO / EC / Pfam annotations backed only by UniProt read
   `family_inferred` (Pfam: `signature`). 142,813 gene annotation edges move off `curated`.
 - Expression edges of the 23 experiments whose paper marks significance with asterisks carry no
@@ -140,6 +145,10 @@ tag with nothing logged.
 
 **Reference databases**
 
+- Expasy ENZYME refreshed to its 2026-12 release: 98 new EC numbers (8,405 → 8,503 entries).
+  One is carried by our genes: 1.2.8.1, pyruvate synthase (flavodoxin), which InterPro assigns to
+  10 pyruvate:ferredoxin (flavodoxin) oxidoreductase genes; those edges were dropped before because
+  Expasy did not list the number. No gene's EC numbers move under the new transfer map.
 - InterProScan rescan of all 118 strains with InterProScan 6 against InterPro 111.0 (was
   InterProScan 5 / InterPro 109.0), plus the Pfam reference rebuilt from Pfam 39.0 (it had stayed
   at a March 2026 release, so 272 Pfam nodes in alpha.9 were named only by their accession).
@@ -186,6 +195,24 @@ tag with nothing logged.
 
 **Corrections to existing papers**
 
+- Experiments that change the light regime or run under a light–dark cycle (74 over 16 papers)
+  now say, in their control description, which light phase the control arm was in at each
+  sampled time, read from each paper's Methods: e.g. Biller 2018 extended darkness, where the
+  controls were in the light at 36 and 40 h and at dusk at 48 h. Where the paper never says
+  (barreto 2022, Hennon 2017, Fuszard 2012, Pandhal 2007, Ferrer 2020) the text reads "not
+  reported" with the reason. Two statements the papers do not support were corrected: Ferrer
+  2020's glucose control was said to be sampled in the light, Oleza 2015b's control in
+  continuous light.
+- Hackl 2023 (10.1016/j.cell.2022.12.006), MIT0604 DNA damage (mitomycin C vs control, UV vs
+  control, mitomycin C vs UV): rows were on the wrong genes. The authors' `MIT0604_*` ids were
+  bridged to Cyanorak by number, but the two numberings drift apart along the genome, so 1,892 of
+  2,047 rows sat on a neighbouring gene (the authors' lexA was on thiS; an *hli* on
+  tyrosyl-tRNA synthetase). Rows are now bridged by genome position, using the coordinates the
+  authors publish. 2,015 rows resolve (was 2,003); 32 are genes our annotation does not call.
+  The SOS response now reads as the paper reports it: under mitomycin C recA +2.4, umuC +3.7,
+  lexA +0.8 log2, with prophage-like integrases on top.
+  An audit of every other resolved paper table (the paper's product column against the KG
+  product of the gene each row landed on, about 150 tables) found no other misassigned bridge.
 - Two table rows on one gene: in alpha.9, 85 genes over 10 papers got two rows of one table and
   the graph silently kept whichever came last. Where the duplicate was a resolution error it is
   fixed (85 → 14); a row naming a gene more directly (its own locus tag > a Tier-1 alias > an

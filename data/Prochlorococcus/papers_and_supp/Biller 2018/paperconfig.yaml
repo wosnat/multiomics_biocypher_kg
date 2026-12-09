@@ -7,7 +7,7 @@ publication:
       name: Axenic NATL2A Extended darkness vs 13:11 diel light:dark cycle control (RNASEQ)
       organism: Prochlorococcus NATL2A
       treatment_condition: Extended darkness
-      control_condition: 13:11 diel light:dark cycle control
+      control_condition: "13:11 diel light:dark cycle control. Light phase at sampling: light at 36 h and 40 h (1 h and 5 h after its lights-on at 35 h) and at its scheduled lights-off (dusk) at 48 h, while the treatment arm was in darkness; 13:11 L:D with simulated dawn and dusk at 55 umol photons m-2 s-1 (derived from the stated schedule)."
       experimental_context: Axenic Prochlorococcus NATL2A in Pro99 medium at 24C, bubbled with air
       omics_type: RNASEQ
       test_type: DESeq2
@@ -37,7 +37,7 @@ publication:
       name: NATL2A in coculture with MIT1002, Extended darkness vs 13:11 diel light:dark cycle control (RNASEQ)
       organism: Prochlorococcus NATL2A
       treatment_condition: Extended darkness
-      control_condition: 13:11 diel light:dark cycle control
+      control_condition: "13:11 diel light:dark cycle control. Light phase at sampling: light at 36 h and 40 h (1 h and 5 h after its lights-on at 35 h) and at its scheduled lights-off (dusk) at 48 h, while the treatment arm was in darkness; 13:11 L:D with simulated dawn and dusk at 55 umol photons m-2 s-1 (derived from the stated schedule)."
       experimental_context: Prochlorococcus NATL2A co-cultured with Alteromonas macleodii MIT1002 in Pro99 medium at 24C,
         bubbled with air
       omics_type: RNASEQ
@@ -68,7 +68,7 @@ publication:
       name: MIT1002 Extended darkness vs 13:11 diel light:dark cycle control (RNASEQ)
       organism: Alteromonas macleodii MIT1002
       treatment_condition: Extended darkness
-      control_condition: 13:11 diel light:dark cycle control
+      control_condition: "13:11 diel light:dark cycle control. Light phase at sampling: light at 36 h and 40 h (1 h and 5 h after its lights-on at 35 h), while the treatment arm was in darkness; 13:11 L:D with simulated dawn and dusk at 55 umol photons m-2 s-1 (derived from the stated schedule)."
       experimental_context: Alteromonas macleodii MIT1002 co-cultured with Prochlorococcus NATL2A in Pro99 medium at 24C,
         bubbled with air
       omics_type: RNASEQ

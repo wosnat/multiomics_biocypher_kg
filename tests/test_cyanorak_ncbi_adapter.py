@@ -334,18 +334,18 @@ class TestCleanText:
     def test_pipe_replaced_with_comma(self, adapter):
         assert adapter.clean_text("a|b") == "a,b"
 
-    def test_single_quote_replaced_with_caret(self, adapter):
-        assert adapter.clean_text("it's") == "it^s"
+    def test_single_quote_replaced_with_right_quote(self, adapter):
+        assert adapter.clean_text("it's") == "it’s"
 
     def test_both_special_chars(self, adapter):
-        assert adapter.clean_text("a|b'c") == "a,b^c"
+        assert adapter.clean_text("a|b'c") == "a,b’c"
 
     def test_no_special_chars(self, adapter):
         assert adapter.clean_text("hello") == "hello"
 
     def test_list_input(self, adapter):
         result = adapter.clean_text(["a|b", "c'd"])
-        assert result == ["a,b", "c^d"]
+        assert result == ["a,b", "c’d"]
 
     def test_non_string_passthrough(self, adapter):
         assert adapter.clean_text(42) == 42
@@ -1358,7 +1358,7 @@ class TestOrganismAssemblyProperties:
         self._write_report(temp_data_dir, mutate)
         props = self._adapter(temp_data_dir, merged_json_path)._get_organism_node()[0][2]
         assert "'" not in props["assembly_name"] and "|" not in props["assembly_name"]
-        assert "^" in props["assembly_name"]
+        assert "’" in props["assembly_name"]
 
     def test_treatment_nodes_have_no_assembly_properties(self, tmp_path, multi_config_csv):
         treat = tmp_path / "treatment.csv"

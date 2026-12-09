@@ -26,7 +26,7 @@ CHEBI_CACHE_PATH = _REPO_ROOT / "cache" / "data" / "chebi" / "chebi_metabolite_x
 GO_RELEASE_PATH = _REPO_ROOT / "cache" / "data" / "go_terms" / "go_release.txt"
 PFAM_REFERENCE_PATH = _REPO_ROOT / "cache" / "data" / "pfam" / "pfam_reference.json"
 
-# `'` → `^` and `|` deleted by the adapters' _clean_str; `"` is swapped for `'`
+# `'` → `’` (U+2019) and `|` deleted by the adapters' _clean_str; `"` is swapped for `'`
 # when post-import injects build_citations as a Cypher list; `\` escapes there.
 FORBIDDEN_CHARS = ("'", '"', "|", "\\")
 

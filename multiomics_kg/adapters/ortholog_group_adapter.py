@@ -45,7 +45,7 @@ _UNINFORMATIVE_COG_CATEGORIES = frozenset({
 
 def _clean_str(value: str) -> str:
     """Sanitize strings for BioCypher CSV export."""
-    return value.replace("'", "^").replace("|", "")
+    return value.replace("'", "\u2019").replace("|", "")
 
 
 def _consensus_value(values: list, exclude: set | None = None) -> str | None:

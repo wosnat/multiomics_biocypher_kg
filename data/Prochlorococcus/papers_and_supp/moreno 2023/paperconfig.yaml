@@ -84,7 +84,7 @@ publication:
       name: "MED4 proteomics: darkness +100 nM glucose vs darkness (control)"
       organism: "Prochlorococcus MED4"
       treatment_condition: "Darkness + 100 nM glucose addition"
-      control_condition: "Darkness (no glucose)"
+      control_condition: "Darkness (no glucose). Light phase at sampling: dark for the 24 h before harvest, as the glucose arms (split from cultures grown in continuous light)."
       experimental_context: "Non-axenic MED4 in PCR-S11, continuous darkness, 100 nM glucose; n=3."
       omics_type: PROTEOMICS
       test_type: "t-test"
@@ -110,7 +110,7 @@ publication:
       name: "MED4 proteomics: darkness +5 mM glucose vs darkness (control)"
       organism: "Prochlorococcus MED4"
       treatment_condition: "Darkness + 5 mM glucose addition"
-      control_condition: "Darkness (no glucose)"
+      control_condition: "Darkness (no glucose). Light phase at sampling: dark for the 24 h before harvest, as the glucose arms (split from cultures grown in continuous light)."
       experimental_context: "Non-axenic MED4 in PCR-S11, continuous darkness, 5 mM glucose; n=3."
       omics_type: PROTEOMICS
       test_type: "t-test"
@@ -194,7 +194,7 @@ publication:
       name: "SS120 proteomics: darkness +100 nM glucose vs darkness (control)"
       organism: "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)"
       treatment_condition: "Darkness + 100 nM glucose addition"
-      control_condition: "Darkness (no glucose)"
+      control_condition: "Darkness (no glucose). Light phase at sampling: dark for the 24 h before harvest, as the glucose arms (split from cultures grown in continuous light)."
       experimental_context: "Non-axenic SS120 in PCR-S11, continuous darkness, 100 nM glucose; n=3."
       omics_type: PROTEOMICS
       test_type: "t-test"
@@ -220,7 +220,7 @@ publication:
       name: "SS120 proteomics: darkness +5 mM glucose vs darkness (control)"
       organism: "Prochlorococcus marinus subsp. marinus CCMP1375 (SS120)"
       treatment_condition: "Darkness + 5 mM glucose addition"
-      control_condition: "Darkness (no glucose)"
+      control_condition: "Darkness (no glucose). Light phase at sampling: dark for the 24 h before harvest, as the glucose arms (split from cultures grown in continuous light)."
       experimental_context: "Non-axenic SS120 in PCR-S11, continuous darkness, 5 mM glucose; n=3."
       omics_type: PROTEOMICS
       test_type: "t-test"
@@ -304,7 +304,7 @@ publication:
       name: "WH7803 proteomics: darkness +100 nM glucose vs darkness (control)"
       organism: "Synechococcus WH7803"
       treatment_condition: "Darkness + 100 nM glucose addition"
-      control_condition: "Darkness (no glucose)"
+      control_condition: "Darkness (no glucose). Light phase at sampling: dark for the 24 h before harvest, as the glucose arms (split from cultures grown in continuous light)."
       experimental_context: "Non-axenic WH7803 in ASW, continuous darkness, 100 nM glucose; n=3."
       omics_type: PROTEOMICS
       test_type: "t-test"
@@ -330,7 +330,7 @@ publication:
       name: "WH7803 proteomics: darkness +5 mM glucose vs darkness (control)"
       organism: "Synechococcus WH7803"
       treatment_condition: "Darkness + 5 mM glucose addition"
-      control_condition: "Darkness (no glucose)"
+      control_condition: "Darkness (no glucose). Light phase at sampling: dark for the 24 h before harvest, as the glucose arms (split from cultures grown in continuous light)."
       experimental_context: "Non-axenic WH7803 in ASW, continuous darkness, 5 mM glucose; n=3."
       omics_type: PROTEOMICS
       test_type: "t-test"
@@ -410,7 +410,7 @@ publication:
       name: "WH8102 proteomics: darkness +100 nM glucose vs darkness (control)"
       organism: "Synechococcus WH8102"
       treatment_condition: "Darkness + 100 nM glucose addition"
-      control_condition: "Darkness (no glucose)"
+      control_condition: "Darkness (no glucose). Light phase at sampling: dark for the 24 h before harvest, as the glucose arms (split from cultures grown in continuous light)."
       experimental_context: "Non-axenic WH8102 in ASW, continuous darkness, 100 nM glucose; n=3."
       omics_type: PROTEOMICS
       test_type: "t-test"
@@ -436,7 +436,7 @@ publication:
       name: "WH8102 proteomics: darkness +5 mM glucose vs darkness (control)"
       organism: "Synechococcus WH8102"
       treatment_condition: "Darkness + 5 mM glucose addition"
-      control_condition: "Darkness (no glucose)"
+      control_condition: "Darkness (no glucose). Light phase at sampling: dark for the 24 h before harvest, as the glucose arms (split from cultures grown in continuous light)."
       experimental_context: "Non-axenic WH8102 in ASW, continuous darkness, 5 mM glucose; n=3."
       omics_type: PROTEOMICS
       test_type: "t-test"
@@ -516,7 +516,7 @@ publication:
       name: "BL107 proteomics: darkness +100 nM glucose vs darkness (control)"
       organism: "Synechococcus sp. BL107"
       treatment_condition: "Darkness + 100 nM glucose addition"
-      control_condition: "Darkness (no glucose)"
+      control_condition: "Darkness (no glucose). Light phase at sampling: dark for the 24 h before harvest, as the glucose arms (split from cultures grown in continuous light)."
       experimental_context: "Non-axenic BL107 in ASW, continuous darkness, 100 nM glucose; n=3."
       omics_type: PROTEOMICS
       test_type: "t-test"
@@ -542,7 +542,7 @@ publication:
       name: "BL107 proteomics: darkness +5 mM glucose vs darkness (control)"
       organism: "Synechococcus sp. BL107"
       treatment_condition: "Darkness + 5 mM glucose addition"
-      control_condition: "Darkness (no glucose)"
+      control_condition: "Darkness (no glucose). Light phase at sampling: dark for the 24 h before harvest, as the glucose arms (split from cultures grown in continuous light)."
       experimental_context: "Non-axenic BL107 in ASW, continuous darkness, 5 mM glucose; n=3."
       omics_type: PROTEOMICS
       test_type: "t-test"
@@ -633,7 +633,7 @@ publication:
       organism: "Marinobacter (MarRef v6)"
       assembly_accession: "GCF_000166295.1"
       treatment_condition: "Darkness + 100 nM glucose addition"
-      control_condition: "Darkness (no glucose)"
+      control_condition: "Darkness (no glucose). Light phase at sampling: dark for the 24 h before harvest, as the glucose arms (split from cultures grown in continuous light)."
       experimental_context: "Marinobacter fraction of non-axenic MED4 in PCR-S11, continuous darkness, 100 nM glucose; n=3."
       omics_type: PROTEOMICS
       test_type: "t-test"
@@ -661,7 +661,7 @@ publication:
       organism: "Marinobacter (MarRef v6)"
       assembly_accession: "GCF_000166295.1"
       treatment_condition: "Darkness + 5 mM glucose addition"
-      control_condition: "Darkness (no glucose)"
+      control_condition: "Darkness (no glucose). Light phase at sampling: dark for the 24 h before harvest, as the glucose arms (split from cultures grown in continuous light)."
       experimental_context: "Marinobacter fraction of non-axenic MED4 in PCR-S11, continuous darkness, 5 mM glucose; n=3."
       omics_type: PROTEOMICS
       test_type: "t-test"
@@ -751,7 +751,7 @@ publication:
       organism: "Marinobacter (MarRef v6)"
       assembly_accession: "GCF_000166295.1"
       treatment_condition: "Darkness + 100 nM glucose addition"
-      control_condition: "Darkness (no glucose)"
+      control_condition: "Darkness (no glucose). Light phase at sampling: dark for the 24 h before harvest, as the glucose arms (split from cultures grown in continuous light)."
       experimental_context: "Marinobacter fraction of non-axenic SS120 in PCR-S11, continuous darkness, 100 nM glucose; n=3."
       omics_type: PROTEOMICS
       test_type: "t-test"
@@ -779,7 +779,7 @@ publication:
       organism: "Marinobacter (MarRef v6)"
       assembly_accession: "GCF_000166295.1"
       treatment_condition: "Darkness + 5 mM glucose addition"
-      control_condition: "Darkness (no glucose)"
+      control_condition: "Darkness (no glucose). Light phase at sampling: dark for the 24 h before harvest, as the glucose arms (split from cultures grown in continuous light)."
       experimental_context: "Marinobacter fraction of non-axenic SS120 in PCR-S11, continuous darkness, 5 mM glucose; n=3."
       omics_type: PROTEOMICS
       test_type: "t-test"
@@ -869,7 +869,7 @@ publication:
       organism: "Marinobacter (MarRef v6)"
       assembly_accession: "GCF_000166295.1"
       treatment_condition: "Darkness + 100 nM glucose addition"
-      control_condition: "Darkness (no glucose)"
+      control_condition: "Darkness (no glucose). Light phase at sampling: dark for the 24 h before harvest, as the glucose arms (split from cultures grown in continuous light)."
       experimental_context: "Marinobacter fraction of non-axenic WH7803 in ASW, continuous darkness, 100 nM glucose; n=3."
       omics_type: PROTEOMICS
       test_type: "t-test"
@@ -897,7 +897,7 @@ publication:
       organism: "Marinobacter (MarRef v6)"
       assembly_accession: "GCF_000166295.1"
       treatment_condition: "Darkness + 5 mM glucose addition"
-      control_condition: "Darkness (no glucose)"
+      control_condition: "Darkness (no glucose). Light phase at sampling: dark for the 24 h before harvest, as the glucose arms (split from cultures grown in continuous light)."
       experimental_context: "Marinobacter fraction of non-axenic WH7803 in ASW, continuous darkness, 5 mM glucose; n=3."
       omics_type: PROTEOMICS
       test_type: "t-test"
@@ -983,7 +983,7 @@ publication:
       organism: "Marinobacter (MarRef v6)"
       assembly_accession: "GCF_000166295.1"
       treatment_condition: "Darkness + 100 nM glucose addition"
-      control_condition: "Darkness (no glucose)"
+      control_condition: "Darkness (no glucose). Light phase at sampling: dark for the 24 h before harvest, as the glucose arms (split from cultures grown in continuous light)."
       experimental_context: "Marinobacter fraction of non-axenic WH8102 in ASW, continuous darkness, 100 nM glucose; n=3."
       omics_type: PROTEOMICS
       test_type: "t-test"
@@ -1011,7 +1011,7 @@ publication:
       organism: "Marinobacter (MarRef v6)"
       assembly_accession: "GCF_000166295.1"
       treatment_condition: "Darkness + 5 mM glucose addition"
-      control_condition: "Darkness (no glucose)"
+      control_condition: "Darkness (no glucose). Light phase at sampling: dark for the 24 h before harvest, as the glucose arms (split from cultures grown in continuous light)."
       experimental_context: "Marinobacter fraction of non-axenic WH8102 in ASW, continuous darkness, 5 mM glucose; n=3."
       omics_type: PROTEOMICS
       test_type: "t-test"
@@ -1098,7 +1098,7 @@ publication:
       organism: "Marinobacter (MarRef v6)"
       assembly_accession: "GCF_000166295.1"
       treatment_condition: "Darkness + 100 nM glucose addition"
-      control_condition: "Darkness (no glucose)"
+      control_condition: "Darkness (no glucose). Light phase at sampling: dark for the 24 h before harvest, as the glucose arms (split from cultures grown in continuous light)."
       experimental_context: "Marinobacter fraction of non-axenic BL107 in ASW, continuous darkness, 100 nM glucose; n=3."
       omics_type: PROTEOMICS
       test_type: "t-test"
@@ -1126,7 +1126,7 @@ publication:
       organism: "Marinobacter (MarRef v6)"
       assembly_accession: "GCF_000166295.1"
       treatment_condition: "Darkness + 5 mM glucose addition"
-      control_condition: "Darkness (no glucose)"
+      control_condition: "Darkness (no glucose). Light phase at sampling: dark for the 24 h before harvest, as the glucose arms (split from cultures grown in continuous light)."
       experimental_context: "Marinobacter fraction of non-axenic BL107 in ASW, continuous darkness, 5 mM glucose; n=3."
       omics_type: PROTEOMICS
       test_type: "t-test"
@@ -1221,7 +1221,7 @@ publication:
       organism: "Alteromonas (MarRef v6)"
       assembly_accession: "GCA_003513035.1"
       treatment_condition: "Darkness + 100 nM glucose addition"
-      control_condition: "Darkness (no glucose)"
+      control_condition: "Darkness (no glucose). Light phase at sampling: dark for the 24 h before harvest, as the glucose arms (split from cultures grown in continuous light)."
       experimental_context: "Alteromonas fraction of non-axenic MED4 in PCR-S11, continuous darkness, 100 nM glucose; n=3. Proteomics LC-MS/MS, MarRef v6 reference DB."
       omics_type: PROTEOMICS
       test_type: "t-test"
@@ -1249,7 +1249,7 @@ publication:
       organism: "Alteromonas (MarRef v6)"
       assembly_accession: "GCA_003513035.1"
       treatment_condition: "Darkness + 5 mM glucose addition"
-      control_condition: "Darkness (no glucose)"
+      control_condition: "Darkness (no glucose). Light phase at sampling: dark for the 24 h before harvest, as the glucose arms (split from cultures grown in continuous light)."
       experimental_context: "Alteromonas fraction of non-axenic MED4 in PCR-S11, continuous darkness, 5 mM glucose; n=3. Proteomics LC-MS/MS, MarRef v6 reference DB."
       omics_type: PROTEOMICS
       test_type: "t-test"
@@ -1339,7 +1339,7 @@ publication:
       organism: "Alteromonas (MarRef v6)"
       assembly_accession: "GCA_003513035.1"
       treatment_condition: "Darkness + 100 nM glucose addition"
-      control_condition: "Darkness (no glucose)"
+      control_condition: "Darkness (no glucose). Light phase at sampling: dark for the 24 h before harvest, as the glucose arms (split from cultures grown in continuous light)."
       experimental_context: "Alteromonas fraction of non-axenic SS120 in PCR-S11, continuous darkness, 100 nM glucose; n=3. Proteomics LC-MS/MS, MarRef v6 reference DB."
       omics_type: PROTEOMICS
       test_type: "t-test"
@@ -1373,7 +1373,7 @@ publication:
       organism: "Alteromonas (MarRef v6)"
       assembly_accession: "GCA_003513035.1"
       treatment_condition: "Darkness + 5 mM glucose addition"
-      control_condition: "Darkness (no glucose)"
+      control_condition: "Darkness (no glucose). Light phase at sampling: dark for the 24 h before harvest, as the glucose arms (split from cultures grown in continuous light)."
       experimental_context: "Alteromonas fraction of non-axenic SS120 in PCR-S11, continuous darkness, 5 mM glucose; n=3. Proteomics LC-MS/MS, MarRef v6 reference DB."
       omics_type: PROTEOMICS
       test_type: "t-test"
@@ -1471,7 +1471,7 @@ publication:
       organism: "Alteromonas (MarRef v6)"
       assembly_accession: "GCA_003513035.1"
       treatment_condition: "Darkness + 100 nM glucose addition"
-      control_condition: "Darkness (no glucose)"
+      control_condition: "Darkness (no glucose). Light phase at sampling: dark for the 24 h before harvest, as the glucose arms (split from cultures grown in continuous light)."
       experimental_context: "Alteromonas fraction of non-axenic WH7803 in ASW, continuous darkness, 100 nM glucose; n=3. Proteomics LC-MS/MS, MarRef v6 reference DB."
       omics_type: PROTEOMICS
       test_type: "t-test"
@@ -1499,7 +1499,7 @@ publication:
       organism: "Alteromonas (MarRef v6)"
       assembly_accession: "GCA_003513035.1"
       treatment_condition: "Darkness + 5 mM glucose addition"
-      control_condition: "Darkness (no glucose)"
+      control_condition: "Darkness (no glucose). Light phase at sampling: dark for the 24 h before harvest, as the glucose arms (split from cultures grown in continuous light)."
       experimental_context: "Alteromonas fraction of non-axenic WH7803 in ASW, continuous darkness, 5 mM glucose; n=3. Proteomics LC-MS/MS, MarRef v6 reference DB."
       omics_type: PROTEOMICS
       test_type: "t-test"
@@ -1597,7 +1597,7 @@ publication:
       organism: "Alteromonas (MarRef v6)"
       assembly_accession: "GCA_003513035.1"
       treatment_condition: "Darkness + 100 nM glucose addition"
-      control_condition: "Darkness (no glucose)"
+      control_condition: "Darkness (no glucose). Light phase at sampling: dark for the 24 h before harvest, as the glucose arms (split from cultures grown in continuous light)."
       experimental_context: "Alteromonas fraction of non-axenic WH8102 in ASW, continuous darkness, 100 nM glucose; n=3. Proteomics LC-MS/MS, MarRef v6 reference DB."
       omics_type: PROTEOMICS
       test_type: "t-test"
@@ -1631,7 +1631,7 @@ publication:
       organism: "Alteromonas (MarRef v6)"
       assembly_accession: "GCA_003513035.1"
       treatment_condition: "Darkness + 5 mM glucose addition"
-      control_condition: "Darkness (no glucose)"
+      control_condition: "Darkness (no glucose). Light phase at sampling: dark for the 24 h before harvest, as the glucose arms (split from cultures grown in continuous light)."
       experimental_context: "Alteromonas fraction of non-axenic WH8102 in ASW, continuous darkness, 5 mM glucose; n=3. Proteomics LC-MS/MS, MarRef v6 reference DB."
       omics_type: PROTEOMICS
       test_type: "t-test"
@@ -1735,7 +1735,7 @@ publication:
       organism: "Alteromonas (MarRef v6)"
       assembly_accession: "GCA_003513035.1"
       treatment_condition: "Darkness + 100 nM glucose addition"
-      control_condition: "Darkness (no glucose)"
+      control_condition: "Darkness (no glucose). Light phase at sampling: dark for the 24 h before harvest, as the glucose arms (split from cultures grown in continuous light)."
       experimental_context: "Alteromonas fraction of non-axenic BL107 in ASW, continuous darkness, 100 nM glucose; n=3. Proteomics LC-MS/MS, MarRef v6 reference DB."
       omics_type: PROTEOMICS
       test_type: "t-test"
@@ -1769,7 +1769,7 @@ publication:
       organism: "Alteromonas (MarRef v6)"
       assembly_accession: "GCA_003513035.1"
       treatment_condition: "Darkness + 5 mM glucose addition"
-      control_condition: "Darkness (no glucose)"
+      control_condition: "Darkness (no glucose). Light phase at sampling: dark for the 24 h before harvest, as the glucose arms (split from cultures grown in continuous light)."
       experimental_context: "Alteromonas fraction of non-axenic BL107 in ASW, continuous darkness, 5 mM glucose; n=3. Proteomics LC-MS/MS, MarRef v6 reference DB."
       omics_type: PROTEOMICS
       test_type: "t-test"

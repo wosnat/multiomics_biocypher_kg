@@ -794,7 +794,7 @@ class TestListFieldSanitisation:
         }
         out = self.builder.build_merged("P00002", row)
         assert "'" not in out["catalytic_activities"][0]
-        assert "2^-deoxyribonucleoside" in out["catalytic_activities"][0]
+        assert "2’-deoxyribonucleoside" in out["catalytic_activities"][0]
 
     def test_every_element_of_a_multi_value_list_is_sanitised(self):
         row = {"cc_catalytic_activity": "Reaction=a|b;;Reaction=c'd;;Reaction=clean"}

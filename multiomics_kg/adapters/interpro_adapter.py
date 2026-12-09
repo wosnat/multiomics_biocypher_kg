@@ -71,7 +71,7 @@ _BARE_EC_RE = re.compile(r"^\d+\.\d+\.\d+$")  # 3.4.21 (no 4th field) — needs 
 def _clean_str(value: str | None) -> str:
     if value is None:
         return ""
-    return value.replace("'", "^").replace("|", "")
+    return value.replace("'", "\u2019").replace("|", "")
 
 
 def _gene_node_id(locus_tag: str) -> str:

@@ -58,8 +58,8 @@ class PrunedTree:
 
 
 def _clean_str(value: str) -> str:
-    """Sanitize string for BioCypher CSV: replace single quotes → ^, strip pipes."""
-    return value.replace("'", "^").replace("|", "")
+    """Sanitize string for BioCypher CSV: replace single quotes → ’ (U+2019), strip pipes."""
+    return value.replace("'", "\u2019").replace("|", "")
 
 
 def _brite_node_id(tree_code: str, path: list[int]) -> str:

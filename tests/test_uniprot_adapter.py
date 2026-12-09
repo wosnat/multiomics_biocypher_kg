@@ -472,8 +472,8 @@ class TestNodePropertySanitisation:
             {"WP_1": [("PMM0001", "GCF_000011465.1")]},
         )
         _, _, props = next(iter(adapter.get_nodes()))
-        assert props["catalytic_activities"] == ["Reaction=Xaa--Yaa", "Reaction=2^-deoxy"]
-        assert props["function_description"] == "cleaves X--Y using Mg^2+"
+        assert props["catalytic_activities"] == ["Reaction=Xaa--Yaa", "Reaction=2’-deoxy"]
+        assert props["function_description"] == "cleaves X--Y using Mg’2+"
         # non-string properties pass through untouched
         assert props["sequence_length"] == 367
 

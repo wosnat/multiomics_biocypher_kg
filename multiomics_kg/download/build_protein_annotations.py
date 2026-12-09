@@ -47,7 +47,7 @@ def _sanitize(value: str) -> str:
     pipe silently SPLITS one value into several array elements. Applied to every
     string that reaches a node property, scalar or list element alike.
     """
-    return value.replace("|", ",").replace("'", "^")
+    return value.replace("|", ",").replace("'", "\u2019")
 
 
 # ─── data loader ──────────────────────────────────────────────────────────────

@@ -7,7 +7,7 @@ publication:
       name: MED4 High white light (55 umol photons m-2 s-1) vs Darkness control (MICROARRAY)
       organism: Prochlorococcus MED4
       treatment_condition: High white light (55 umol photons m-2 s-1)
-      control_condition: Darkness control
+      control_condition: "Darkness control. Light phase at sampling: dark (kept in darkness after the 5 h dark adaptation; cultures grown in continuous light), while the treatment arm was in light."
       experimental_context: Prochlorococcus MED4 in Sargasso seawater-based Pro99 medium at 21C, 45 min light exposure after
         5h dark adaptation
       omics_type: MICROARRAY
@@ -32,7 +32,7 @@ publication:
       name: MED4 White light (13 umol photons m-2 s-1) vs Darkness control (MICROARRAY)
       organism: Prochlorococcus MED4
       treatment_condition: White light (13 umol photons m-2 s-1)
-      control_condition: Darkness control
+      control_condition: "Darkness control. Light phase at sampling: dark (kept in darkness after the 5 h dark adaptation; cultures grown in continuous light), while the treatment arm was in light."
       experimental_context: Prochlorococcus MED4 in Sargasso seawater-based Pro99 medium at 21C, 45 min light exposure after
         5h dark adaptation
       omics_type: MICROARRAY
@@ -57,7 +57,7 @@ publication:
       name: MED4 Blue light (13 umol photons m-2 s-1) vs Darkness control (MICROARRAY)
       organism: Prochlorococcus MED4
       treatment_condition: Blue light (13 umol photons m-2 s-1)
-      control_condition: Darkness control
+      control_condition: "Darkness control. Light phase at sampling: dark (kept in darkness after the 5 h dark adaptation; cultures grown in continuous light), while the treatment arm was in light."
       experimental_context: Prochlorococcus MED4 in Sargasso seawater-based Pro99 medium at 21C, 45 min light exposure after
         5h dark adaptation
       omics_type: MICROARRAY
@@ -82,7 +82,7 @@ publication:
       name: MED4 Red light (13 umol photons m-2 s-1) vs Darkness control (MICROARRAY)
       organism: Prochlorococcus MED4
       treatment_condition: Red light (13 umol photons m-2 s-1)
-      control_condition: Darkness control
+      control_condition: "Darkness control. Light phase at sampling: dark (kept in darkness after the 5 h dark adaptation; cultures grown in continuous light), while the treatment arm was in light."
       experimental_context: Prochlorococcus MED4 in Sargasso seawater-based Pro99 medium at 21C, 45 min light exposure after
         5h dark adaptation
       omics_type: MICROARRAY
@@ -107,7 +107,7 @@ publication:
       name: MED4 Green light (13 umol photons m-2 s-1) vs Darkness control (MICROARRAY)
       organism: Prochlorococcus MED4
       treatment_condition: Green light (13 umol photons m-2 s-1)
-      control_condition: Darkness control
+      control_condition: "Darkness control. Light phase at sampling: dark (kept in darkness after the 5 h dark adaptation; cultures grown in continuous light), while the treatment arm was in light."
       experimental_context: Prochlorococcus MED4 in Sargasso seawater-based Pro99 medium at 21C, 45 min light exposure after
         5h dark adaptation
       omics_type: MICROARRAY
@@ -132,7 +132,7 @@ publication:
       name: MED4 DCMU + white light (13 umol photons m-2 s-1) vs White light (13 umol photons m-2 s-1) (MICROARRAY)
       organism: Prochlorococcus MED4
       treatment_condition: DCMU + white light (13 umol photons m-2 s-1)
-      control_condition: White light (13 umol photons m-2 s-1)
+      control_condition: "White light (13 umol photons m-2 s-1). Light phase at sampling: light (45 min of white light after the 5 h dark adaptation, as the DCMU arm)."
       experimental_context: Prochlorococcus MED4 in Sargasso seawater-based Pro99 medium at 21C, 45 min exposure after 5h
         dark adaptation. DCMU (4 uM) inhibits PSII electron transport.
       omics_type: MICROARRAY

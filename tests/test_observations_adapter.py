@@ -16,7 +16,7 @@ from multiomics_kg.adapters.observations_adapter import (
 
 
 def test_clean_str_replaces_single_quote_and_pipe():
-    assert _clean_str("it's | great") == "it^s , great"
+    assert _clean_str("it's | great") == "it’s , great"
 
 
 def test_clean_str_handles_none():

@@ -594,7 +594,7 @@ class EC:
         """
         special_chars_map = {
             "|": ",", # pipe used to separate multiple values in biocypher
-            "'": "^", # single quote used to quote strings in biocypher
+            "'": "\u2019", # single quote used to quote strings in biocypher
         }
         if isinstance(text, str):
             for char, replacement in special_chars_map.items():

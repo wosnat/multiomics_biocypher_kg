@@ -33,6 +33,19 @@ up — this file is the index, not the plan.
       Cypher in `multiomics_explorer/docs/kg-specs/2026-12-03-backlog-triage-kg-asks.md` (T1) —
       `no_seed` near the RefSeq-gene rate, `with_ko` > 0. (`contributing_sources` for these genes was
       fixed in alpha.10: they read `['cyanorak']` until the tools run.)
+      Seen again in the spock *hli* non-MED4 analysis (2026-12-07): more than 25 Cyanorak *hli* genes
+      (SS120, MIT9312, MIT9301, MIT9303, Ford 2021 strains) have no eggNOG group, so they drop out of
+      cross-strain ortholog grouping.
+- [ ] **Paperconfig light-field cleanups found during the control light-phase curation (2026-12-09).**
+      Read from the papers by the curation subagents, not yet fixed: Steglich 2006 DCMU experiment has
+      `treatment_type: [light]` but both arms had the same light (variable is DCMU: `chemical`);
+      Thompson 2016 `light_stress_constant_dark_*` use `treatment_type: [light]` for a darkness
+      treatment; Hackl 2023 UV-C shock is typed `light`; Moreno 2023 `dark_*` say `light_condition:
+      continuous darkness` and `growth_phase: darkness` for cultures grown in light then kept dark
+      24 h; Coe 2024 `darkness` is the selection history, both arms are on 13:11 at sampling; Oleza
+      2015b's other experiments claim `continuous light`, which the paper never states; barreto 2022
+      samples are "late log" per the paper, not mid-exponential; Biller 2018's folder holds
+      `41396_2016_bfismej201670_moesm47_esm.docx`, a legend from a different paper.
 - [ ] **PCC 7942: move from the draft to the complete genome (explorer triage T2, 2026-12-03; target alpha.11).**
       Loaded from `GCF_014698905.1` (contig level, 9 contigs, `H6G84_`, 2,717 genes), chosen because
       Kratzl 2024 uses `H6G84_` ids. The draft collapses multi-copy genes: one psbA, no psbD, so no
@@ -619,6 +632,18 @@ papers. Zero-count fold-change magnitudes stay under KG semantics.
       cluster from Fig. 1 cross-checked with Table 1; the starred clusters are only in the figure image.
 
 ## Explorer / MCP coordination
+
+- [ ] **Apostrophes in Publication text: an encoding the explorer can undo (spock *hli* non-MED4 analysis, 2026-12-07; target alpha.10).**
+      `_clean_str` turns `'` into `^` because BioCypher's CSV quoting can't hold a single quote. Titles
+      and abstracts therefore reach the explorer and analysis references as "the ocean^s most abundant".
+      A bare `^` can't be reversed safely, because a real `^` (superscripts, formulas) looks the same.
+      Decided with the explorer and template (2026-12-09): store U+2019 (’) for `'` on **every**
+      string property; no decoding needed anywhere. Sites: `curie_utils` translation table, ~25
+      per-adapter `_clean_str` copies, step 1 `build_protein_annotations` (bakes `^` into the
+      committed caches; MED4 merged has 104). First check sources for genuine `^`. Then steps
+      1 2 3 4 8 for all strains + rebuild; CHANGELOG `### Breaking`. Explorer maps `'` → ’ in
+      `search_text` and updates its `^` docs / goldens. Source:
+      `spock_osnat/analyses/2026-12-04-hli_non_med4/gaps_and_friction.md` (Methods milestone).
 
 - [ ] **KEGG KO catalogue as a `KeggKoCatalog` node (open-items spec X4 / K4, after alpha.10).**
       QA found KEGG-valid KOs (ArgZ K27545/K27542, tnaA K01667, tpl K01668, PAL K10775) that are

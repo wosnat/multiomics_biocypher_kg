@@ -19,7 +19,7 @@ publication:
       treatment_type: ["coculture"]
       background_factors: ["diel"]
       treatment_condition: "Co-culture with axenic T. pseudonana CCMP1335 (7-day culture; diatom exometabolites as sole carbon source), 8 h after inoculation"
-      control_condition: "Axenic R. pomeroyi DSS-3 in L1+Si medium with 2.5 mM glucose, 8 h after inoculation"
+      control_condition: "Axenic R. pomeroyi DSS-3 in L1+Si medium with 2.5 mM glucose, 8 h after inoculation. Light phase at sampling: not reported (the coculture arm was in light; the light conditions of the glucose control are not given)."
       experimental_context: "L1+Si medium (organic-carbon-free) at 18C, 16:8 h light:dark at 160 umol photons m-2 s-1; bacteria pre-grown in YTSS, washed and inoculated at about 1e6 cells/mL into triplicate diatom cultures; duplicate libraries per treatment; bacteria collected on 0.2 um filters after 2 um pre-filtration"
       medium: "L1+Si (diatom culture) vs L1+Si with 2.5 mM glucose (control)"
       temperature: "18C"
@@ -30,7 +30,8 @@ publication:
       table_scope: all_detected_genes
       table_scope_detail: "All 4,277 DSS-3 genes in Table S5 (DESeq2 output)"
       design_notes: >-
-        Both arms sampled 8 h after bacterial inoculation, during the light period. The control is
+        Both arms sampled 8 h after bacterial inoculation; the coculture was in the light period, the
+        light conditions of the glucose control are not given. The control is
         axenic DSS-3 on glucose rather than DSS-3 alone without carbon, so the contrast also
         includes the carbon-source difference (diatom exometabolites vs glucose); the authors chose
         it to give a baseline of actively growing cells. Table sign was control minus co-culture and

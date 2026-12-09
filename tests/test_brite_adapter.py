@@ -227,7 +227,7 @@ def test_get_nodes_different_trees_different_id_namespaces():
 # ---------------------------------------------------------------------------
 
 def test_get_nodes_string_sanitization_single_quote():
-    """Single quotes in names are replaced with ^."""
+    """Single quotes in names are replaced with ’ (U+2019)."""
     tree = {
         "ko02000": {
             "name": "ko02000",
@@ -238,7 +238,7 @@ def test_get_nodes_string_sanitization_single_quote():
     }
     adapter = _make_adapter(tree)
     nodes = list(adapter.get_nodes())
-    assert nodes[0][2]["name"] == "It^s a transporter"
+    assert nodes[0][2]["name"] == "It’s a transporter"
 
 
 def test_get_nodes_string_sanitization_pipe():

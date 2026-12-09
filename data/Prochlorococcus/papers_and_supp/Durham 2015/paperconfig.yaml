@@ -16,7 +16,7 @@ publication:
       treatment_type: ["coculture"]
       background_factors: ["diel"]
       treatment_condition: "Co-culture with B12-limited T. pseudonana CCMP1335 in f/2 (+Si, -B12), 8 h after bacterial inoculation"
-      control_condition: "R. pomeroyi DSS-3 alone in f/2 (+Si, -B12), 8 h after inoculation"
+      control_condition: "R. pomeroyi DSS-3 alone in f/2 (+Si, -B12), 8 h after inoculation. Light phase at sampling: light, at the midpoint of the 16:8 L:D light period, as the coculture arm."
       experimental_context: "f/2 (+Si, -B12) at 18C, 16:8 h light:dark at about 160 umol photons m-2 s-1; DSS-3 pre-grown in 1/2 YTSS to exponential phase, washed and inoculated 1:100; cells collected at the midpoint of the light cycle; co-culture n = 4, bacterium-alone n = 2; Illumina MiSeq / SOLiD 4 sequencing"
       medium: "f/2 (+Si, -B12)"
       temperature: "18C"

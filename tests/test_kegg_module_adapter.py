@@ -61,7 +61,7 @@ def test_module_and_class_nodes(adapter):
         "kegg.module:M00901", "kegg.module:M00902", "kegg.module:M00903"}   # M00904: deleted KO only
     m = nodes["kegg.module:M00903"]
     assert m[1] == "kegg module"
-    assert m[2] == {"name": "Marker^s set", "level": 3, "level_kind": "kegg_module",
+    assert m[2] == {"name": "Marker’s set", "level": 3, "level_kind": "kegg_module",
                     "module_type": "signature", "module_id": "M00903",
                     "definition": "K00003+K00004 K00005", "step_count": 2}
     sub = nodes["kegg.module:signature_modules.drug_resistance.beta_lactam_resistance"][2]
